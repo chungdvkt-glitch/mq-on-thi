@@ -1,5 +1,5 @@
 {
-  "updated": "12/12/2026 (bản 4)",
+  "updated": "12/12/2026 (bản 5)",
   "exams": [
     {
       "id": "dai-ly-thue",
@@ -11,7 +11,7 @@
         { "id": "thue", "name": "Pháp luật về thuế", "file": "data/dai-ly-thue/phap-luat-thue.json",
           "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
           "exam": { "minutes": 150, "pass": 50, "mcq": { "count": 30, "points": 30 }, "exercises": { "count": 2, "points": 70 },
-                    "weights": { "qlt": 2, "hoadon": 1.5, "gtgt": 2, "tndn": 2, "tncn": 1.5, "hkd": 0.5, "ntnn": 0.5 } } },
+                    "weights": { "qlt": 2, "hoadon": 1.5, "gtgt": 2, "tndn": 2, "tncn": 1.5, "hkd": 0.5, "ntnn": 0.5, "khac": 0.5 } } },
         { "id": "ketoan", "name": "Kế toán", "file": "data/dai-ly-thue/ke-toan.json",
           "scope": "Luật Kế toán, chuẩn mực kế toán, chế độ kế toán doanh nghiệp TT 99/2025, nghiệp vụ, báo cáo tài chính.",
           "exam": { "minutes": 150, "pass": 50, "mcq": { "count": 30, "points": 30 }, "exercises": { "count": 2, "points": 70 } } }

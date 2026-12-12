@@ -30,6 +30,10 @@
   {
    "id": "ntnn",
    "name": "Thuế nhà thầu nước ngoài"
+  },
+  {
+   "id": "khac",
+   "name": "Thuế TTĐB, BVMT, tài nguyên, lệ phí"
   }
  ],
  "notes": [
@@ -3618,6 +3622,499 @@
    "explain": "Nhà cung cấp nước ngoài đã tự đăng ký, khai nộp thì bên Việt Nam không khấu trừ nộp thay.",
    "ref": "Luật QLT 108/2025/QH15; TT 20/2026/TT-BTC; Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC",
    "review": true
+  },
+  {
+   "id": "d4k-1",
+   "topic": "khac",
+   "q": "Hàng hóa nào sau đây thuộc đối tượng chịu thuế tiêu thụ đặc biệt?",
+   "options": [
+    "Điều hòa nhiệt độ công suất trên 90.000 BTU",
+    "Điều hòa nhiệt độ công suất từ 90.000 BTU trở xuống",
+    "Xe máy điện mọi loại",
+    "Tủ lạnh"
+   ],
+   "answer": 1,
+   "explain": "Điều hòa từ 90.000 BTU trở xuống thuộc đối tượng chịu TTĐB.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn"
+  },
+  {
+   "id": "d4k-2",
+   "topic": "khac",
+   "q": "Hàng hóa chịu thuế TTĐB do cơ sở sản xuất trực tiếp xuất khẩu thì:",
+   "options": [
+    "Chịu thuế TTĐB",
+    "Không chịu thuế TTĐB",
+    "Chịu thuế 50%",
+    "Được hoàn sau 1 năm"
+   ],
+   "answer": 1,
+   "explain": "Hàng hóa xuất khẩu không thuộc diện chịu thuế TTĐB.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn"
+  },
+  {
+   "id": "d4k-3",
+   "topic": "khac",
+   "q": "Giá tính thuế TTĐB đối với hàng hóa sản xuất trong nước là:",
+   "options": [
+    "Giá bán đã có thuế GTGT",
+    "Giá bán chưa có thuế GTGT, chưa có thuế TTĐB và chưa có thuế BVMT (nếu có)",
+    "Giá thành sản xuất",
+    "Giá bán lẻ"
+   ],
+   "answer": 1,
+   "explain": "Giá tính thuế TTĐB = (Giá bán chưa GTGT − thuế BVMT) / (1 + thuế suất TTĐB).",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn"
+  },
+  {
+   "id": "d4k-4",
+   "topic": "khac",
+   "q": "Giá tính thuế TTĐB đối với hàng hóa nhập khẩu tại khâu nhập khẩu là:",
+   "options": [
+    "Giá CIF",
+    "Giá tính thuế nhập khẩu cộng thuế nhập khẩu (kể cả thuế NK bổ sung nếu có)",
+    "Giá bán trong nước",
+    "Giá tính thuế GTGT"
+   ],
+   "answer": 1,
+   "explain": "Hàng NK: giá tính thuế NK + thuế NK.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn"
+  },
+  {
+   "id": "d4k-5",
+   "topic": "khac",
+   "q": "Cơ sở sản xuất hàng hóa chịu thuế TTĐB bằng nguyên liệu chịu thuế TTĐB (có chứng từ hợp pháp) thì:",
+   "options": [
+    "Không được khấu trừ",
+    "Được khấu trừ số thuế TTĐB đã nộp đối với nguyên liệu tương ứng với số hàng tiêu thụ",
+    "Được hoàn toàn bộ",
+    "Phải nộp gấp đôi"
+   ],
+   "answer": 1,
+   "explain": "Được khấu trừ thuế TTĐB của nguyên liệu đầu vào tương ứng.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn"
+  },
+  {
+   "id": "d4k-6",
+   "topic": "khac",
+   "q": "Kinh doanh dịch vụ nào sau đây chịu thuế TTĐB?",
+   "options": [
+    "Dịch vụ ăn uống",
+    "Kinh doanh karaoke, mát-xa, vũ trường, casino, đặt cược, golf",
+    "Dịch vụ vận tải",
+    "Dịch vụ giáo dục"
+   ],
+   "answer": 1,
+   "explain": "Các dịch vụ này thuộc đối tượng chịu TTĐB.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn"
+  },
+  {
+   "id": "d4k-7",
+   "topic": "khac",
+   "q": "Thuế bảo vệ môi trường được thu:",
+   "options": [
+    "Nhiều lần qua mỗi khâu lưu thông",
+    "Một lần đối với hàng hóa sản xuất hoặc nhập khẩu",
+    "Chỉ ở khâu bán lẻ",
+    "Theo năm"
+   ],
+   "answer": 1,
+   "explain": "Thuế BVMT chỉ thu một lần khi sản xuất bán ra hoặc nhập khẩu.",
+   "ref": "Luật Thuế BVMT 2010 và văn bản sửa đổi"
+  },
+  {
+   "id": "d4k-8",
+   "topic": "khac",
+   "q": "Thuế bảo vệ môi trường áp dụng phương pháp tính:",
+   "options": [
+    "Thuế suất % trên giá",
+    "Mức thuế tuyệt đối trên một đơn vị hàng hóa",
+    "Theo lợi nhuận",
+    "Theo doanh thu"
+   ],
+   "answer": 1,
+   "explain": "Thuế BVMT = số lượng hàng hóa × mức thuế tuyệt đối.",
+   "ref": "Luật Thuế BVMT 2010"
+  },
+  {
+   "id": "d4k-9",
+   "topic": "khac",
+   "q": "Hàng hóa nào sau đây chịu thuế bảo vệ môi trường?",
+   "options": [
+    "Xăng, dầu, than đá, túi ni lông thuộc diện chịu thuế",
+    "Gạo",
+    "Quần áo",
+    "Sách"
+   ],
+   "answer": 0,
+   "explain": "Xăng dầu, than, HCFC, túi ni lông, thuốc thuộc loại hạn chế sử dụng… chịu thuế BVMT.",
+   "ref": "Luật Thuế BVMT 2010"
+  },
+  {
+   "id": "d4k-10",
+   "topic": "khac",
+   "q": "Người nộp thuế tài nguyên là:",
+   "options": [
+    "Người mua tài nguyên",
+    "Tổ chức, cá nhân khai thác tài nguyên thuộc đối tượng chịu thuế",
+    "Cơ quan quản lý đất đai",
+    "Người vận chuyển"
+   ],
+   "answer": 1,
+   "explain": "Tổ chức, cá nhân khai thác tài nguyên là người nộp thuế.",
+   "ref": "Luật Thuế tài nguyên 2009 và văn bản sửa đổi"
+  },
+  {
+   "id": "d4k-11",
+   "topic": "khac",
+   "q": "Lệ phí môn bài từ ngày 01/01/2026:",
+   "options": [
+    "Tăng gấp đôi",
+    "Được bãi bỏ",
+    "Giữ nguyên mức 3 triệu đồng",
+    "Chỉ áp dụng cho hộ kinh doanh"
+   ],
+   "answer": 1,
+   "explain": "Nghị quyết 198/2025/QH15 bãi bỏ lệ phí môn bài từ 01/01/2026.",
+   "ref": "NQ 198/2025/QH15",
+   "review": true
+  },
+  {
+   "id": "d4k-12",
+   "topic": "khac",
+   "q": "Thuế TNDN, thuế GTGT và thuế TTĐB khác nhau cơ bản ở điểm:",
+   "options": [
+    "Đều là thuế gián thu",
+    "Thuế TNDN là thuế trực thu; GTGT và TTĐB là thuế gián thu",
+    "Đều là thuế trực thu",
+    "Thuế TTĐB là thuế trực thu"
+   ],
+   "answer": 1,
+   "explain": "TNDN đánh vào thu nhập (trực thu); GTGT, TTĐB cộng vào giá bán (gián thu).",
+   "ref": "Lý luận chung về thuế"
+  },
+  {
+   "id": "d4k-13",
+   "topic": "khac",
+   "q": "Hàng hóa nhập khẩu thời điểm tính thuế nhập khẩu là:",
+   "options": [
+    "Ngày hàng về cảng",
+    "Ngày đăng ký tờ khai hải quan",
+    "Ngày thanh toán",
+    "Ngày nhập kho"
+   ],
+   "answer": 1,
+   "explain": "Thời điểm tính thuế XNK là thời điểm đăng ký tờ khai hải quan.",
+   "ref": "Luật Thuế xuất khẩu, thuế nhập khẩu 2016"
+  },
+  {
+   "id": "d4k-14",
+   "topic": "khac",
+   "q": "Hàng hóa tạm nhập để tái xuất trong thời hạn quy định:",
+   "options": [
+    "Chịu thuế nhập khẩu bình thường",
+    "Được miễn thuế nhập khẩu theo quy định",
+    "Chịu thuế gấp đôi",
+    "Chịu thuế TTĐB"
+   ],
+   "answer": 1,
+   "explain": "Hàng tạm nhập tái xuất được miễn thuế theo điều kiện luật định.",
+   "ref": "Luật Thuế xuất khẩu, thuế nhập khẩu 2016",
+   "review": true
+  },
+  {
+   "id": "d4k-15",
+   "topic": "khac",
+   "q": "Giá tính thuế TTĐB của dịch vụ kinh doanh golf (bán thẻ hội viên, vé chơi golf) là:",
+   "options": [
+    "Giá dịch vụ đã có thuế GTGT",
+    "Giá bán thẻ, vé chơi golf chưa có thuế GTGT và chưa có thuế TTĐB",
+    "Doanh thu sân golf trừ chi phí",
+    "Giá trị sân golf"
+   ],
+   "answer": 1,
+   "explain": "Giá tính thuế dịch vụ là giá chưa có GTGT và chưa có TTĐB.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn",
+   "review": true
+  },
+  {
+   "id": "d4t-1",
+   "topic": "gtgt",
+   "q": "Công ty bán lô hàng giá chưa thuế 200 triệu, thuế suất 10%, cho khách hàng khuyến mại kèm hàng mẫu (theo pháp luật thương mại) giá trị 5 triệu. Thuế GTGT đầu ra là:",
+   "options": [
+    "20,5 triệu",
+    "20 triệu",
+    "0",
+    "21 triệu"
+   ],
+   "answer": 1,
+   "explain": "Hàng khuyến mại đúng pháp luật thương mại có giá tính thuế bằng 0; thuế đầu ra = 200 × 10% = 20 triệu.",
+   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "d4t-2",
+   "topic": "gtgt",
+   "q": "Công ty xuất 100 sản phẩm biếu tặng đối tác, giá bán cùng loại chưa thuế 500.000 đồng/sp, thuế suất 10%. Thuế GTGT đầu ra phải kê khai là:",
+   "options": [
+    "0",
+    "5 triệu",
+    "50 triệu",
+    "500.000 đồng"
+   ],
+   "answer": 1,
+   "explain": "100 × 500.000 × 10% = 5.000.000 đồng.",
+   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "d4t-3",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp bán hàng trả góp: giá bán trả ngay chưa thuế 100 triệu, tổng tiền trả góp 120 triệu (chênh lệch là lãi). Thuế GTGT đầu ra (thuế suất 10%) là:",
+   "options": [
+    "12 triệu",
+    "10 triệu",
+    "2 triệu",
+    "11 triệu"
+   ],
+   "answer": 1,
+   "explain": "Tính trên giá bán trả một lần: 100 × 10% = 10 triệu.",
+   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "d4t-4",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp cho thuê văn phòng, thu trước tiền thuê 3 năm 360 triệu (chưa thuế), thuế suất 10%. Thuế GTGT đầu ra phải kê khai khi thu tiền là:",
+   "options": [
+    "12 triệu",
+    "36 triệu",
+    "120 triệu",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "Cho thuê thu trước nhiều kỳ: tính trên số tiền thu trước 360 × 10% = 36 triệu.",
+   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "d4t-5",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp nhập khẩu hàng hóa: giá tính thuế nhập khẩu 1.000 triệu, thuế nhập khẩu 10%, không chịu TTĐB, thuế suất GTGT 10%. Thuế GTGT khâu nhập khẩu là:",
+   "options": [
+    "100 triệu",
+    "110 triệu",
+    "121 triệu",
+    "10 triệu"
+   ],
+   "answer": 1,
+   "explain": "(1.000 + 100) × 10% = 110 triệu.",
+   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "d4t-6",
+   "topic": "gtgt",
+   "q": "Tháng 5, doanh nghiệp có thuế GTGT đầu ra 150 triệu, đầu vào được khấu trừ 180 triệu, thuế còn được khấu trừ kỳ trước chuyển sang 20 triệu. Kết quả tháng 5:",
+   "options": [
+    "Phải nộp 30 triệu",
+    "Còn được khấu trừ chuyển kỳ sau 50 triệu",
+    "Được hoàn 50 triệu ngay",
+    "Phải nộp 10 triệu"
+   ],
+   "answer": 1,
+   "explain": "150 − 180 − 20 = −50: còn được khấu trừ chuyển kỳ sau 50 triệu (chưa đủ điều kiện hoàn thì chuyển kỳ sau).",
+   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "d4t-7",
+   "topic": "tndn",
+   "q": "Doanh nghiệp có doanh thu 5 tỷ, chi phí được trừ 4,2 tỷ, thu nhập khác 0,1 tỷ, thu nhập miễn thuế 0,1 tỷ, không có lỗ chuyển sang. Thu nhập tính thuế là:",
+   "options": [
+    "0,9 tỷ",
+    "0,8 tỷ",
+    "0,7 tỷ",
+    "1,0 tỷ"
+   ],
+   "answer": 1,
+   "explain": "TNCT = 5 − 4,2 + 0,1 = 0,9; TNTT = 0,9 − 0,1 = 0,8 tỷ.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "d4t-8",
+   "topic": "tndn",
+   "q": "Doanh nghiệp có thu nhập tính thuế 800 triệu, trích quỹ phát triển KH&CN 10%, tổng doanh thu năm 5 tỷ. Thuế TNDN phải nộp là:",
+   "options": [
+    "160 triệu",
+    "122,4 triệu",
+    "136 triệu",
+    "144 triệu"
+   ],
+   "answer": 1,
+   "explain": "(800 − 80) × 17% = 122,4 triệu (doanh thu trên 3 tỷ đến 50 tỷ: 17%).",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "d4t-9",
+   "topic": "tndn",
+   "q": "Doanh nghiệp chi phúc lợi trực tiếp cho người lao động 300 triệu; quỹ lương thực hiện năm 2.400 triệu (12 tháng). Phần chi phúc lợi không được trừ là:",
+   "options": [
+    "0",
+    "100 triệu",
+    "200 triệu",
+    "300 triệu"
+   ],
+   "answer": 1,
+   "explain": "Mức trần = 1 tháng lương bình quân = 2.400/12 = 200 triệu; vượt 100 triệu không được trừ.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "d4t-10",
+   "topic": "tndn",
+   "q": "Doanh nghiệp có tổng doanh thu năm 2,9 tỷ, thu nhập tính thuế 300 triệu. Thuế TNDN là:",
+   "options": [
+    "60 triệu",
+    "51 triệu",
+    "45 triệu",
+    "30 triệu"
+   ],
+   "answer": 2,
+   "explain": "Doanh thu không quá 3 tỷ: 15% × 300 = 45 triệu.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "d4t-11",
+   "topic": "tndn",
+   "q": "Doanh nghiệp mua hàng 30 triệu (đã có thuế) có hóa đơn nhưng trả bằng tiền mặt. Khi quyết toán TNDN, khoản chi phí này:",
+   "options": [
+    "Được trừ toàn bộ",
+    "Không được trừ (trừ khi chưa đến hạn thanh toán theo hợp đồng)",
+    "Được trừ 50%",
+    "Được trừ nếu có phiếu chi"
+   ],
+   "answer": 1,
+   "explain": "Hóa đơn từ 5 triệu phải có chứng từ thanh toán không dùng tiền mặt.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "d4t-12",
+   "topic": "tncn",
+   "q": "Anh B (cư trú) có thu nhập chịu thuế từ tiền lương tháng 30 triệu, đóng bảo hiểm 2,1 triệu, có 2 người phụ thuộc. Thu nhập tính thuế là:",
+   "options": [
+    "12,4 triệu",
+    "2,1 triệu",
+    "0 đồng",
+    "8,6 triệu"
+   ],
+   "answer": 2,
+   "explain": "Giảm trừ gia cảnh = 15,5 + 2 × 6,2 = 27,9 triệu. Thu nhập tính thuế = 30 − 2,1 − 27,9 = 0, không phải nộp thuế.",
+   "ref": "Điều 10 Luật Thuế TNCN 109/2025/QH15"
+  },
+  {
+   "id": "d4t-13",
+   "topic": "tncn",
+   "q": "Thu nhập tính thuế từ tiền lương tháng là 60 triệu đồng. Thuế TNCN theo biểu 5 bậc là:",
+   "options": [
+    "8,5 triệu",
+    "9,0 triệu",
+    "12,0 triệu",
+    "6,5 triệu"
+   ],
+   "answer": 0,
+   "explain": "0,5 + 2 + (60 − 30) × 20% = 0,5 + 2 + 6 = 8,5 triệu.",
+   "ref": "Điều 9 Luật Thuế TNCN 109/2025/QH15"
+  },
+  {
+   "id": "d4t-14",
+   "topic": "tncn",
+   "q": "Thu nhập tính thuế từ tiền lương tháng là 8 triệu đồng. Thuế TNCN là:",
+   "options": [
+    "0,4 triệu",
+    "0,8 triệu",
+    "0,25 triệu",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "Bậc 1: 8 × 5% = 0,4 triệu.",
+   "ref": "Điều 9 Luật Thuế TNCN 109/2025/QH15"
+  },
+  {
+   "id": "d4t-15",
+   "topic": "tncn",
+   "q": "Cá nhân nhận cổ tức 20 triệu đồng. Thuế TNCN phải nộp là:",
+   "options": [
+    "2 triệu",
+    "1 triệu",
+    "0,02 triệu",
+    "4 triệu"
+   ],
+   "answer": 1,
+   "explain": "Cổ tức: 5% × 20 = 1 triệu.",
+   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
+  },
+  {
+   "id": "d4t-16",
+   "topic": "qlt",
+   "q": "Công ty nộp thuế 50 triệu chậm 20 ngày. Tiền chậm nộp là:",
+   "options": [
+    "300.000 đồng",
+    "100.000 đồng",
+    "1.000.000 đồng",
+    "30.000 đồng"
+   ],
+   "answer": 0,
+   "explain": "50.000.000 × 0,03% × 20 = 300.000 đồng.",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15"
+  },
+  {
+   "id": "d4t-17",
+   "topic": "qlt",
+   "q": "Tờ khai thuế GTGT quý 4/2026 có hạn nộp rơi vào Chủ nhật 31/01/2027. Hạn nộp thực tế là:",
+   "options": [
+    "Thứ Bảy 30/01/2027",
+    "Thứ Hai 01/02/2027",
+    "Thứ Sáu 29/01/2027",
+    "Chủ nhật 31/01/2027"
+   ],
+   "answer": 1,
+   "explain": "Ngày cuối cùng của thời hạn trùng ngày nghỉ thì tính là ngày làm việc tiếp theo.",
+   "ref": "Khoản 7 Điều 3, khoản 3 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "d4t-18",
+   "topic": "qlt",
+   "q": "Tờ khai thuế TNCN tháng 12/2026 khai theo tháng có hạn nộp là:",
+   "options": [
+    "10/01/2027",
+    "20/01/2027",
+    "31/01/2027",
+    "31/12/2026"
+   ],
+   "answer": 1,
+   "explain": "Ngày thứ 20 của tháng tiếp theo.",
+   "ref": "Khoản 2 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "d4t-19",
+   "topic": "qlt",
+   "q": "Hồ sơ quyết toán thuế TNDN năm 2026 (năm dương lịch) có hạn nộp là:",
+   "options": [
+    "31/01/2027",
+    "31/03/2027",
+    "30/04/2027",
+    "30/06/2027"
+   ],
+   "answer": 1,
+   "explain": "Ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán: 31/03/2027.",
+   "ref": "Điểm a khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "d4t-20",
+   "topic": "qlt",
+   "q": "Cá nhân trực tiếp quyết toán thuế TNCN năm 2026 có hạn nộp là:",
+   "options": [
+    "31/03/2027",
+    "30/04/2027",
+    "31/05/2027",
+    "30/06/2027"
+   ],
+   "answer": 1,
+   "explain": "Ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch: 30/04/2027 (nếu trùng ngày nghỉ thì lùi sang ngày làm việc tiếp theo).",
+   "ref": "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
   }
  ],
  "exercises": [

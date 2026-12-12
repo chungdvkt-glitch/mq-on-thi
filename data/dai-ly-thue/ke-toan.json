@@ -185,6 +185,14 @@
    "title": "Nguyên tắc trình bày Báo cáo tình hình tài chính",
    "body": "• Tài sản, nợ phải trả phân loại ngắn hạn (trong 12 tháng hoặc một chu kỳ kinh doanh thông thường) và dài hạn.\n• Không bù trừ tài sản với nợ phải trả: số dư Có TK 131 (người mua trả tiền trước) trình bày bên nợ phải trả; số dư Nợ TK 331 (trả trước người bán) trình bày bên tài sản.\n• Các khoản dự phòng, hao mòn lũy kế ghi số âm, trừ vào khoản mục tài sản liên quan.",
    "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "l62-n1",
+   "topic": "luatkt",
+   "title": "Luật 62/2026/QH16 – điểm mới (hiệu lực 01/3/2027)",
+   "body": "• Sửa đổi Luật Kế toán 88/2015/QH13 và Luật Kiểm toán độc lập 67/2011/QH12; Quốc hội thông qua 21/11/2026, hiệu lực 01/3/2027 (trước kỳ thi 2027).\n• Dịch vụ kế toán: bãi bỏ điều kiện kinh doanh và thủ tục cấp phép trước, chuyển sang hậu kiểm.\n• Ba loại cá nhân cung cấp dịch vụ kế toán: (1) cá nhân trực tiếp ký hợp đồng và cung cấp dịch vụ; (2) cá nhân được tổ chức dịch vụ kế toán phân công; (3) chủ hộ kinh doanh hoặc thành viên được chủ hộ phân công.\n• Ghi sổ, không ký BCTC: đáp ứng tiêu chuẩn người làm kế toán. Ký BCTC cho khách hàng: phải có chứng chỉ chuyên môn. Dịch vụ kế toán trưởng: có chứng chỉ chuyên môn, chứng chỉ bồi dưỡng kế toán trưởng và ít nhất 02 năm kinh nghiệm làm kế toán.\n• Cấm cho thuê, cho mượn, đi mượn chứng chỉ; mạo danh, dùng tên, chữ ký người khác.\n• Kiểm toán độc lập: cấp giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán rút từ 30 ngày xuống 10 ngày làm việc; cấp lại, điều chỉnh từ 15 ngày xuống 5 ngày làm việc.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
   }
  ],
  "cards": [
@@ -516,6 +524,46 @@
    "front": "Tiêu chí phân loại ngắn hạn trên Báo cáo tình hình tài chính?",
    "back": "Thu hồi hoặc thanh toán trong 12 tháng hoặc trong một chu kỳ sản xuất kinh doanh thông thường.",
    "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "l62-c1",
+   "topic": "luatkt",
+   "front": "Luật 62/2026/QH16 có hiệu lực từ ngày nào?",
+   "back": "01/3/2027 (Quốc hội thông qua 21/11/2026).",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-c2",
+   "topic": "luatkt",
+   "front": "Luật 62/2026 thay đổi cách quản lý dịch vụ kế toán thế nào?",
+   "back": "Bãi bỏ điều kiện kinh doanh, thủ tục cấp phép trước; chuyển sang hậu kiểm.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-c3",
+   "topic": "luatkt",
+   "front": "Ba loại cá nhân cung cấp dịch vụ kế toán theo Luật 62/2026?",
+   "back": "Cá nhân trực tiếp ký hợp đồng; cá nhân được tổ chức dịch vụ kế toán phân công; chủ hộ kinh doanh hoặc thành viên được chủ hộ phân công.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-c4",
+   "topic": "luatkt",
+   "front": "Điều kiện cung cấp dịch vụ kế toán trưởng theo Luật 62/2026?",
+   "back": "Có chứng chỉ chuyên môn, chứng chỉ bồi dưỡng kế toán trưởng và ít nhất 02 năm kinh nghiệm làm kế toán.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-c5",
+   "topic": "luatkt",
+   "front": "Thời hạn cấp giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán sau sửa đổi?",
+   "back": "10 ngày làm việc (trước đây 30 ngày); cấp lại, điều chỉnh 5 ngày làm việc.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
   }
  ],
  "questions": [
@@ -1428,6 +1476,2102 @@
    "answer": 1,
    "explain": "Chi phí thuế TNDN hiện hành là một chỉ tiêu của Báo cáo KQHĐKD (B02).",
    "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3l-1",
+   "topic": "luatkt",
+   "q": "Chữ số sử dụng trong kế toán theo Luật Kế toán là:",
+   "options": [
+    "Chữ số La Mã",
+    "Chữ số Ả-rập; dấu chấm phân cách hàng nghìn, dấu phẩy phân cách sau chữ số hàng đơn vị",
+    "Tùy doanh nghiệp",
+    "Chữ số Ả-rập; dấu phẩy phân cách hàng nghìn"
+   ],
+   "answer": 1,
+   "explain": "Luật Kế toán quy định chữ số Ả-rập; sau hàng nghìn đặt dấu chấm, sau hàng đơn vị đặt dấu phẩy.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-2",
+   "topic": "luatkt",
+   "q": "Chữ viết sử dụng trong kế toán là:",
+   "options": [
+    "Tiếng Anh",
+    "Tiếng Việt; trường hợp phải dùng tiếng nước ngoài thì dùng đồng thời tiếng Việt và tiếng nước ngoài",
+    "Tùy chọn",
+    "Tiếng Việt không dấu"
+   ],
+   "answer": 1,
+   "explain": "Chữ viết là tiếng Việt; nếu dùng tiếng nước ngoài thì kèm tiếng Việt.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-3",
+   "topic": "luatkt",
+   "q": "Chứng từ kế toán bằng tiếng nước ngoài khi sử dụng để ghi sổ kế toán ở Việt Nam phải:",
+   "options": [
+    "Dịch toàn bộ",
+    "Được dịch các nội dung chủ yếu sang tiếng Việt",
+    "Không cần dịch",
+    "Công chứng"
+   ],
+   "answer": 1,
+   "explain": "Phải dịch các nội dung chủ yếu theo quy định của Bộ Tài chính sang tiếng Việt.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-4",
+   "topic": "luatkt",
+   "q": "Mỗi nghiệp vụ kinh tế, tài chính phát sinh được lập chứng từ kế toán:",
+   "options": [
+    "Nhiều lần",
+    "Chỉ lập một lần",
+    "Tùy kế toán",
+    "Lập hai liên giống nhau rồi hủy một liên"
+   ],
+   "answer": 1,
+   "explain": "Chứng từ kế toán chỉ được lập một lần cho một nghiệp vụ.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-5",
+   "topic": "luatkt",
+   "q": "Đơn vị kế toán phải kiểm kê tài sản trong trường hợp nào?",
+   "options": [
+    "Hằng tháng",
+    "Cuối kỳ kế toán năm; khi chia, tách, hợp nhất, sáp nhập, giải thể, chuyển đổi; khi xảy ra hỏa hoạn, lũ lụt; khi đánh giá lại tài sản theo quyết định của cơ quan nhà nước",
+    "Chỉ khi có thanh tra",
+    "Không bắt buộc"
+   ],
+   "answer": 1,
+   "explain": "Các trường hợp phải kiểm kê theo Luật Kế toán.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-6",
+   "topic": "luatkt",
+   "q": "Tài liệu kế toán bị tạm giữ, tịch thu thì:",
+   "options": [
+    "Không cần thủ tục gì",
+    "Phải lập biên bản ghi rõ loại, số lượng tài liệu và chữ ký của người thu giữ và đơn vị",
+    "Kế toán tự lập lại",
+    "Báo cơ quan thuế"
+   ],
+   "answer": 1,
+   "explain": "Cơ quan có thẩm quyền tạm giữ, tịch thu phải lập biên bản.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-7",
+   "topic": "luatkt",
+   "q": "Đơn vị kế toán khi bị mất, hủy hoại tài liệu kế toán phải:",
+   "options": [
+    "Bỏ qua",
+    "Kiểm tra, xác định, lập biên bản, thông báo cơ quan có thẩm quyền và phục hồi tài liệu",
+    "Lập lại toàn bộ sổ",
+    "Chỉ báo cáo giám đốc"
+   ],
+   "answer": 1,
+   "explain": "Phải xác định, lập biên bản, thông báo và tổ chức phục hồi tài liệu.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-8",
+   "topic": "luatkt",
+   "q": "Doanh nghiệp siêu nhỏ theo quy định về kế toán:",
+   "options": [
+    "Bắt buộc bố trí kế toán trưởng",
+    "Được bố trí người phụ trách kế toán, không bắt buộc bổ nhiệm kế toán trưởng",
+    "Không phải làm kế toán",
+    "Phải thuê kiểm toán"
+   ],
+   "answer": 1,
+   "explain": "DN siêu nhỏ được bố trí phụ trách kế toán mà không bắt buộc kế toán trưởng.",
+   "ref": "NĐ 174/2016/NĐ-CP",
+   "review": true
+  },
+  {
+   "id": "d3l-9",
+   "topic": "luatkt",
+   "q": "Đơn vị kế toán được thuê dịch vụ làm kế toán trưởng khi:",
+   "options": [
+    "Không được thuê",
+    "Thuê doanh nghiệp dịch vụ kế toán hoặc cá nhân có chứng chỉ hành nghề dịch vụ kế toán đủ điều kiện",
+    "Chỉ thuê người nhà",
+    "Chỉ khi có giấy phép riêng"
+   ],
+   "answer": 1,
+   "explain": "Được thuê dịch vụ làm kế toán trưởng theo quy định.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-10",
+   "topic": "luatkt",
+   "q": "Kỳ kế toán gồm:",
+   "options": [
+    "Chỉ kỳ kế toán năm",
+    "Kỳ kế toán năm, kỳ kế toán quý, kỳ kế toán tháng",
+    "Kỳ 6 tháng",
+    "Theo chu kỳ kinh doanh"
+   ],
+   "answer": 1,
+   "explain": "Kỳ kế toán năm, quý, tháng.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-11",
+   "topic": "luatkt",
+   "q": "Tài liệu kế toán phải lưu trữ vĩnh viễn là:",
+   "options": [
+    "Phiếu thu, phiếu chi",
+    "Tài liệu kế toán có tính sử liệu, có ý nghĩa quan trọng về kinh tế, an ninh, quốc phòng",
+    "Sổ kế toán chi tiết",
+    "Hóa đơn GTGT"
+   ],
+   "answer": 1,
+   "explain": "Lưu trữ vĩnh viễn với tài liệu có tính sử liệu, ý nghĩa quan trọng.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-12",
+   "topic": "luatkt",
+   "q": "Người đại diện theo pháp luật của đơn vị kế toán:",
+   "options": [
+    "Không chịu trách nhiệm về công tác kế toán",
+    "Chịu trách nhiệm tổ chức bộ máy kế toán và thực hiện công tác kế toán tại đơn vị",
+    "Chỉ ký BCTC",
+    "Chỉ chịu trách nhiệm khi có sai phạm hình sự"
+   ],
+   "answer": 1,
+   "explain": "Người đại diện theo pháp luật chịu trách nhiệm tổ chức công tác kế toán.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-13",
+   "topic": "luatkt",
+   "q": "Báo cáo tài chính năm của đơn vị kế toán phải được:",
+   "options": [
+    "Kế toán viên ký",
+    "Người lập, kế toán trưởng (người phụ trách kế toán) và người đại diện theo pháp luật ký",
+    "Chỉ giám đốc ký",
+    "Không cần ký"
+   ],
+   "answer": 1,
+   "explain": "BCTC phải có chữ ký người lập, kế toán trưởng và người đại diện theo pháp luật.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-14",
+   "topic": "luatkt",
+   "q": "Sổ kế toán phải được khóa sổ:",
+   "options": [
+    "Khi cơ quan thuế yêu cầu",
+    "Vào cuối kỳ kế toán trước khi lập báo cáo tài chính và các trường hợp khác theo quy định",
+    "Mỗi ngày",
+    "Không cần khóa"
+   ],
+   "answer": 1,
+   "explain": "Khóa sổ cuối kỳ trước khi lập BCTC.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-15",
+   "topic": "luatkt",
+   "q": "Phương pháp sửa sổ kế toán bằng cách gạch một đường thẳng xóa bỏ chỗ ghi sai, ghi số đúng phía trên, có chữ ký của kế toán trưởng là phương pháp:",
+   "options": [
+    "Ghi số âm",
+    "Cải chính",
+    "Ghi bổ sung",
+    "Điều chỉnh hồi tố"
+   ],
+   "answer": 1,
+   "explain": "Đó là phương pháp cải chính.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-16",
+   "topic": "luatkt",
+   "q": "Hành vi nào sau đây bị nghiêm cấm?",
+   "options": [
+    "Mở sổ kế toán chi tiết theo yêu cầu quản lý",
+    "Để ngoài sổ kế toán tài sản, nợ phải trả hoặc có liên quan đến tài sản, nợ phải trả của đơn vị",
+    "Thuê dịch vụ kế toán",
+    "Lựa chọn hình thức sổ Nhật ký chung"
+   ],
+   "answer": 1,
+   "explain": "Để ngoài sổ kế toán tài sản, nợ phải trả là hành vi bị nghiêm cấm.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3l-17",
+   "topic": "luatkt",
+   "q": "Chứng từ kế toán phải có các nội dung chủ yếu, trong đó KHÔNG bắt buộc:",
+   "options": [
+    "Tên và số hiệu chứng từ",
+    "Ngày, tháng, năm lập chứng từ",
+    "Con dấu của đơn vị trong mọi trường hợp",
+    "Chữ ký, họ tên người lập và người chịu trách nhiệm"
+   ],
+   "answer": 2,
+   "explain": "Luật Kế toán không quy định con dấu là nội dung bắt buộc của mọi chứng từ.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP",
+   "review": true
+  },
+  {
+   "id": "d3l-18",
+   "topic": "luatkt",
+   "q": "Đơn vị kế toán sử dụng phần mềm kế toán thì:",
+   "options": [
+    "Không cần in sổ",
+    "Phải đáp ứng tiêu chuẩn, điều kiện của Bộ Tài chính; sổ kế toán lưu trên phương tiện điện tử phải in ra giấy hoặc lưu trữ điện tử theo quy định",
+    "Không phải lưu trữ",
+    "Chỉ lưu bản mềm 1 năm"
+   ],
+   "answer": 1,
+   "explain": "Phần mềm phải đáp ứng tiêu chuẩn; sổ được in hoặc lưu trữ điện tử theo quy định.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d3v-1",
+   "topic": "nguyentac",
+   "q": "Theo VAS 01, yêu cầu cơ bản đối với kế toán gồm:",
+   "options": [
+    "Trung thực, khách quan, đầy đủ, kịp thời, dễ hiểu, có thể so sánh",
+    "Nhanh, rẻ, đẹp",
+    "Bảo mật, an toàn",
+    "Đúng ý chủ doanh nghiệp"
+   ],
+   "answer": 0,
+   "explain": "Sáu yêu cầu cơ bản theo VAS 01.",
+   "ref": "VAS 01"
+  },
+  {
+   "id": "d3v-2",
+   "topic": "nguyentac",
+   "q": "Các yếu tố liên quan trực tiếp đến tình hình tài chính theo VAS 01 gồm:",
+   "options": [
+    "Doanh thu, chi phí",
+    "Tài sản, nợ phải trả và vốn chủ sở hữu",
+    "Tiền và tương đương tiền",
+    "Lợi nhuận"
+   ],
+   "answer": 1,
+   "explain": "Tình hình tài chính: tài sản, nợ phải trả, vốn chủ sở hữu.",
+   "ref": "VAS 01"
+  },
+  {
+   "id": "d3v-3",
+   "topic": "nguyentac",
+   "q": "Theo VAS 02, khoản nào KHÔNG được tính vào giá gốc hàng tồn kho?",
+   "options": [
+    "Giá mua",
+    "Chi phí vận chuyển trong quá trình mua",
+    "Chi phí bán hàng",
+    "Thuế nhập khẩu"
+   ],
+   "answer": 2,
+   "explain": "Chi phí bán hàng, chi phí QLDN không tính vào giá gốc hàng tồn kho.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d3v-4",
+   "topic": "nguyentac",
+   "q": "Giá trị thuần có thể thực hiện được của hàng tồn kho là:",
+   "options": [
+    "Giá mua gần nhất",
+    "Giá bán ước tính trừ chi phí ước tính để hoàn thành sản phẩm và chi phí ước tính cần thiết cho việc tiêu thụ",
+    "Giá thị trường",
+    "Giá gốc trừ dự phòng"
+   ],
+   "answer": 1,
+   "explain": "Định nghĩa theo VAS 02.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d3v-5",
+   "topic": "nguyentac",
+   "q": "Chi phí bảo quản hàng tồn kho sau khi mua (không cần thiết cho quá trình sản xuất tiếp theo) được:",
+   "options": [
+    "Tính vào giá gốc hàng tồn kho",
+    "Ghi nhận vào chi phí sản xuất kinh doanh trong kỳ",
+    "Phân bổ 3 năm",
+    "Ghi vào TSCĐ"
+   ],
+   "answer": 1,
+   "explain": "Chi phí bảo quản (trừ khoản cần thiết cho sản xuất tiếp theo) không tính vào giá gốc.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d3v-6",
+   "topic": "nguyentac",
+   "q": "Các phương pháp khấu hao TSCĐ hữu hình theo VAS 03 gồm:",
+   "options": [
+    "Đường thẳng; số dư giảm dần; số lượng sản phẩm",
+    "Chỉ đường thẳng",
+    "Khấu hao nhanh không giới hạn",
+    "Khấu hao theo doanh thu"
+   ],
+   "answer": 0,
+   "explain": "Ba phương pháp khấu hao.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "d3v-7",
+   "topic": "nguyentac",
+   "q": "Thời gian sử dụng hữu ích và phương pháp khấu hao TSCĐ phải được xem xét lại:",
+   "options": [
+    "Không bao giờ",
+    "Định kỳ, thường là cuối năm tài chính",
+    "Mỗi tháng",
+    "Khi thanh lý"
+   ],
+   "answer": 1,
+   "explain": "Phải xem xét lại định kỳ, thường là cuối năm tài chính.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "d3v-8",
+   "topic": "nguyentac",
+   "q": "TSCĐ hữu hình mua dưới hình thức trao đổi với một TSCĐ tương tự thì nguyên giá TSCĐ nhận về được tính bằng:",
+   "options": [
+    "Giá trị hợp lý của tài sản nhận về",
+    "Giá trị còn lại của TSCĐ đem trao đổi",
+    "Nguyên giá TSCĐ đem trao đổi",
+    "Giá thị trường"
+   ],
+   "answer": 1,
+   "explain": "Trao đổi tương tự: nguyên giá = giá trị còn lại của TSCĐ đem đi, không ghi lãi, lỗ.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "d3v-9",
+   "topic": "nguyentac",
+   "q": "Theo VAS 04, chi phí phát sinh trong giai đoạn nghiên cứu được:",
+   "options": [
+    "Ghi nhận là TSCĐ vô hình",
+    "Ghi nhận là chi phí sản xuất kinh doanh trong kỳ",
+    "Ghi vào chi phí trả trước 5 năm",
+    "Ghi giảm vốn"
+   ],
+   "answer": 1,
+   "explain": "Chi phí giai đoạn nghiên cứu ghi nhận vào chi phí; giai đoạn triển khai đủ điều kiện mới ghi TSCĐ vô hình.",
+   "ref": "VAS 04"
+  },
+  {
+   "id": "d3v-10",
+   "topic": "nguyentac",
+   "q": "Khoản nào sau đây KHÔNG được ghi nhận là TSCĐ vô hình?",
+   "options": [
+    "Phần mềm máy tính mua",
+    "Bản quyền, bằng sáng chế mua",
+    "Lợi thế thương mại được tạo ra từ nội bộ doanh nghiệp",
+    "Quyền sử dụng đất có thời hạn"
+   ],
+   "answer": 2,
+   "explain": "Lợi thế thương mại tự tạo ra không được ghi nhận là tài sản.",
+   "ref": "VAS 04"
+  },
+  {
+   "id": "d3v-11",
+   "topic": "nguyentac",
+   "q": "Chi phí thành lập doanh nghiệp, chi phí đào tạo nhân viên, chi phí quảng cáo phát sinh trước khi hoạt động được:",
+   "options": [
+    "Ghi nhận TSCĐ vô hình",
+    "Ghi nhận vào chi phí (có thể phân bổ qua chi phí chờ phân bổ theo quy định của chế độ kế toán)",
+    "Ghi tăng vốn",
+    "Không ghi sổ"
+   ],
+   "answer": 1,
+   "explain": "VAS 04 không cho ghi nhận là TSCĐ vô hình; ghi chi phí.",
+   "ref": "VAS 04"
+  },
+  {
+   "id": "d3v-12",
+   "topic": "nguyentac",
+   "q": "Bất động sản đầu tư theo VAS 05 là bất động sản được nắm giữ nhằm mục đích:",
+   "options": [
+    "Sử dụng làm văn phòng",
+    "Thu lợi từ việc cho thuê hoặc chờ tăng giá",
+    "Bán trong kỳ kinh doanh thông thường",
+    "Xây dựng cho bên thứ ba"
+   ],
+   "answer": 1,
+   "explain": "BĐS đầu tư nắm giữ để cho thuê hoặc chờ tăng giá.",
+   "ref": "VAS 05"
+  },
+  {
+   "id": "d3v-13",
+   "topic": "nguyentac",
+   "q": "Thuê tài chính theo VAS 06 là thuê tài sản mà:",
+   "options": [
+    "Thời gian thuê dưới 1 năm",
+    "Bên cho thuê chuyển giao phần lớn rủi ro và lợi ích gắn với quyền sở hữu tài sản cho bên thuê",
+    "Bên thuê không có quyền sử dụng",
+    "Không có tiền thuê"
+   ],
+   "answer": 1,
+   "explain": "Định nghĩa thuê tài chính.",
+   "ref": "VAS 06"
+  },
+  {
+   "id": "d3v-14",
+   "topic": "nguyentac",
+   "q": "Nhà đầu tư nắm giữ trực tiếp hoặc gián tiếp từ bao nhiêu % quyền biểu quyết thì được coi là có ảnh hưởng đáng kể (công ty liên kết)?",
+   "options": [
+    "10%",
+    "20%",
+    "50%",
+    "51%"
+   ],
+   "answer": 1,
+   "explain": "Từ 20% quyền biểu quyết (trừ khi có thỏa thuận khác).",
+   "ref": "VAS 07"
+  },
+  {
+   "id": "d3v-15",
+   "topic": "nguyentac",
+   "q": "Công ty mẹ là công ty nắm giữ trên bao nhiêu % quyền biểu quyết ở công ty con (trừ trường hợp đặc biệt)?",
+   "options": [
+    "20%",
+    "30%",
+    "50%",
+    "100%"
+   ],
+   "answer": 2,
+   "explain": "Trên 50% quyền biểu quyết.",
+   "ref": "VAS 25"
+  },
+  {
+   "id": "d3v-16",
+   "topic": "nguyentac",
+   "q": "Trên báo cáo tài chính hợp nhất, khoản đầu tư vào công ty liên kết được kế toán theo phương pháp:",
+   "options": [
+    "Giá gốc",
+    "Vốn chủ sở hữu",
+    "Giá trị hợp lý",
+    "Hợp nhất toàn bộ"
+   ],
+   "answer": 1,
+   "explain": "BCTC hợp nhất: phương pháp vốn chủ sở hữu.",
+   "ref": "VAS 07"
+  },
+  {
+   "id": "d3v-17",
+   "topic": "nguyentac",
+   "q": "Theo VAS 14, doanh thu cung cấp dịch vụ được ghi nhận khi thỏa mãn mấy điều kiện?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "Bốn điều kiện: doanh thu chắc chắn; có khả năng thu lợi ích; xác định được phần công việc hoàn thành; xác định được chi phí.",
+   "ref": "VAS 14"
+  },
+  {
+   "id": "d3v-18",
+   "topic": "nguyentac",
+   "q": "Theo VAS 15, doanh thu hợp đồng xây dựng khi kết quả thực hiện ước tính đáng tin cậy được ghi nhận:",
+   "options": [
+    "Khi hoàn thành toàn bộ công trình",
+    "Tương ứng với phần công việc đã hoàn thành (theo tiến độ)",
+    "Khi nhận tiền",
+    "Khi ký hợp đồng"
+   ],
+   "answer": 1,
+   "explain": "Ghi nhận theo phần công việc hoàn thành.",
+   "ref": "VAS 15"
+  },
+  {
+   "id": "d3v-19",
+   "topic": "nguyentac",
+   "q": "Theo VAS 16, chi phí đi vay được vốn hóa khi:",
+   "options": [
+    "Mọi khoản vay",
+    "Liên quan trực tiếp đến đầu tư xây dựng hoặc sản xuất tài sản dở dang cần thời gian đủ dài (trên 12 tháng) để đưa vào sử dụng hoặc bán",
+    "Vay ngắn hạn mua hàng",
+    "Vay trả lương"
+   ],
+   "answer": 1,
+   "explain": "Chỉ vốn hóa chi phí đi vay của tài sản dở dang đủ điều kiện.",
+   "ref": "VAS 16"
+  },
+  {
+   "id": "d3v-20",
+   "topic": "nguyentac",
+   "q": "Việc vốn hóa chi phí đi vay bị tạm ngừng khi:",
+   "options": [
+    "Có gián đoạn bình thường",
+    "Quá trình đầu tư xây dựng bị gián đoạn bất thường (trừ khi sự gián đoạn là cần thiết)",
+    "Đã vay đủ tiền",
+    "Cuối năm tài chính"
+   ],
+   "answer": 1,
+   "explain": "Tạm ngừng vốn hóa khi gián đoạn bất thường.",
+   "ref": "VAS 16"
+  },
+  {
+   "id": "d3v-21",
+   "topic": "nguyentac",
+   "q": "Theo VAS 17, chênh lệch tạm thời chịu thuế làm phát sinh:",
+   "options": [
+    "Tài sản thuế thu nhập hoãn lại",
+    "Thuế thu nhập hoãn lại phải trả",
+    "Thuế TNDN hiện hành",
+    "Không ảnh hưởng"
+   ],
+   "answer": 1,
+   "explain": "Chênh lệch tạm thời chịu thuế → thuế hoãn lại phải trả (TK 347).",
+   "ref": "VAS 17"
+  },
+  {
+   "id": "d3v-22",
+   "topic": "nguyentac",
+   "q": "Theo VAS 17, chênh lệch tạm thời được khấu trừ làm phát sinh:",
+   "options": [
+    "Tài sản thuế thu nhập hoãn lại",
+    "Thuế hoãn lại phải trả",
+    "Chi phí thuế hiện hành",
+    "Thu nhập khác"
+   ],
+   "answer": 0,
+   "explain": "Chênh lệch tạm thời được khấu trừ → tài sản thuế hoãn lại (TK 243).",
+   "ref": "VAS 17"
+  },
+  {
+   "id": "d3v-23",
+   "topic": "nguyentac",
+   "q": "Theo VAS 18, khoản dự phòng phải trả được ghi nhận khi thỏa mãn:",
+   "options": [
+    "Có nghĩa vụ nợ hiện tại do kết quả từ sự kiện đã xảy ra; có khả năng giảm sút lợi ích kinh tế; ước tính đáng tin cậy",
+    "Giám đốc yêu cầu",
+    "Có lãi",
+    "Có hợp đồng tương lai"
+   ],
+   "answer": 0,
+   "explain": "Ba điều kiện ghi nhận dự phòng phải trả.",
+   "ref": "VAS 18"
+  },
+  {
+   "id": "d3v-24",
+   "topic": "nguyentac",
+   "q": "Theo VAS 18, nợ tiềm tàng được:",
+   "options": [
+    "Ghi nhận vào BCTC",
+    "Không ghi nhận, chỉ trình bày trong thuyết minh (trừ khi khả năng xảy ra là rất thấp)",
+    "Ghi vào chi phí",
+    "Ghi vào vốn"
+   ],
+   "answer": 1,
+   "explain": "Nợ tiềm tàng không ghi nhận, chỉ thuyết minh.",
+   "ref": "VAS 18"
+  },
+  {
+   "id": "d3v-25",
+   "topic": "nguyentac",
+   "q": "Theo VAS 18, tài sản tiềm tàng được:",
+   "options": [
+    "Ghi nhận ngay",
+    "Không ghi nhận; thuyết minh khi có khả năng chắc chắn thu được lợi ích",
+    "Ghi vào thu nhập khác",
+    "Ghi giảm nợ"
+   ],
+   "answer": 1,
+   "explain": "Tài sản tiềm tàng không ghi nhận trên BCTC.",
+   "ref": "VAS 18"
+  },
+  {
+   "id": "d3v-26",
+   "topic": "nguyentac",
+   "q": "Theo VAS 21, nguyên tắc nào sau đây là nguyên tắc lập và trình bày BCTC?",
+   "options": [
+    "Hoạt động liên tục; cơ sở dồn tích; nhất quán; trọng yếu và tập hợp; bù trừ; có thể so sánh",
+    "Chỉ trình bày số liệu có lợi",
+    "Bù trừ tự do",
+    "Không cần số liệu so sánh"
+   ],
+   "answer": 0,
+   "explain": "Sáu nguyên tắc theo VAS 21.",
+   "ref": "VAS 21"
+  },
+  {
+   "id": "d3v-27",
+   "topic": "nguyentac",
+   "q": "Theo VAS 21, các khoản mục tài sản và nợ phải trả trình bày trên BCTC:",
+   "options": [
+    "Được bù trừ tùy ý",
+    "Không được bù trừ, trừ khi một chuẩn mực khác quy định hoặc cho phép",
+    "Luôn bù trừ",
+    "Bù trừ nếu cùng đối tượng"
+   ],
+   "answer": 1,
+   "explain": "Nguyên tắc không bù trừ.",
+   "ref": "VAS 21"
+  },
+  {
+   "id": "d3v-28",
+   "topic": "nguyentac",
+   "q": "Theo VAS 26, bên liên quan là:",
+   "options": [
+    "Mọi khách hàng",
+    "Các bên mà một bên có khả năng kiểm soát hoặc có ảnh hưởng đáng kể đối với bên kia trong việc ra quyết định tài chính và hoạt động",
+    "Nhà cung cấp lớn nhất",
+    "Ngân hàng cho vay"
+   ],
+   "answer": 1,
+   "explain": "Định nghĩa bên liên quan.",
+   "ref": "VAS 26"
+  },
+  {
+   "id": "d3v-29",
+   "topic": "nguyentac",
+   "q": "Theo VAS 30, lãi cơ bản trên cổ phiếu được tính bằng:",
+   "options": [
+    "Lợi nhuận sau thuế chia vốn điều lệ",
+    "Lợi nhuận hoặc lỗ phân bổ cho cổ đông sở hữu cổ phiếu phổ thông chia cho số bình quân gia quyền cổ phiếu phổ thông đang lưu hành trong kỳ",
+    "Doanh thu chia số cổ phiếu",
+    "Cổ tức chia số cổ phiếu"
+   ],
+   "answer": 1,
+   "explain": "Công thức EPS cơ bản.",
+   "ref": "VAS 30"
+  },
+  {
+   "id": "d3v-30",
+   "topic": "nguyentac",
+   "q": "Theo VAS 10, nghiệp vụ phát sinh bằng ngoại tệ được ghi nhận ban đầu theo:",
+   "options": [
+    "Tỷ giá cuối năm",
+    "Tỷ giá giao dịch thực tế tại ngày phát sinh giao dịch",
+    "Tỷ giá bình quân năm",
+    "Tỷ giá do doanh nghiệp tự chọn"
+   ],
+   "answer": 1,
+   "explain": "Ghi nhận theo tỷ giá giao dịch thực tế tại ngày giao dịch.",
+   "ref": "VAS 10"
+  },
+  {
+   "id": "d3v-31",
+   "topic": "nguyentac",
+   "q": "Theo VAS 29, việc thay đổi phương pháp tính giá hàng xuất kho từ bình quân sang nhập trước xuất trước là:",
+   "options": [
+    "Thay đổi ước tính kế toán",
+    "Thay đổi chính sách kế toán, áp dụng hồi tố",
+    "Sai sót",
+    "Không phải điều chỉnh"
+   ],
+   "answer": 1,
+   "explain": "Thay đổi phương pháp tính giá là thay đổi chính sách kế toán.",
+   "ref": "VAS 29"
+  },
+  {
+   "id": "d3v-32",
+   "topic": "nguyentac",
+   "q": "Theo VAS 29, thay đổi tỷ lệ trích dự phòng nợ phải thu khó đòi là:",
+   "options": [
+    "Thay đổi chính sách kế toán",
+    "Thay đổi ước tính kế toán, áp dụng phi hồi tố",
+    "Sai sót trọng yếu",
+    "Sự kiện sau ngày khóa sổ"
+   ],
+   "answer": 1,
+   "explain": "Đây là thay đổi ước tính kế toán.",
+   "ref": "VAS 29"
+  },
+  {
+   "id": "d3v-33",
+   "topic": "nguyentac",
+   "q": "Nguyên tắc giá gốc theo VAS 01 yêu cầu tài sản được ghi nhận theo:",
+   "options": [
+    "Giá thị trường hiện tại",
+    "Số tiền hoặc tương đương tiền đã trả, phải trả hoặc giá trị hợp lý của tài sản tại thời điểm được ghi nhận",
+    "Giá bán",
+    "Giá do hội đồng định giá"
+   ],
+   "answer": 1,
+   "explain": "Giá gốc là số tiền đã trả, phải trả hoặc giá trị hợp lý tại thời điểm ghi nhận.",
+   "ref": "VAS 01"
+  },
+  {
+   "id": "d3v-34",
+   "topic": "nguyentac",
+   "q": "Theo VAS 11 và chế độ kế toán, lợi thế thương mại phát sinh trong hợp nhất kinh doanh được phân bổ dần vào chi phí trong thời gian:",
+   "options": [
+    "Không quá 3 năm",
+    "Không quá 10 năm",
+    "Không quá 20 năm",
+    "Không phân bổ"
+   ],
+   "answer": 1,
+   "explain": "Phân bổ dần không quá 10 năm.",
+   "ref": "VAS 11; TT 202/2014/TT-BTC",
+   "review": true
+  },
+  {
+   "id": "d3v-35",
+   "topic": "nguyentac",
+   "q": "Theo VAS 24, các khoản tương đương tiền là:",
+   "options": [
+    "Mọi khoản đầu tư",
+    "Các khoản đầu tư ngắn hạn (không quá 3 tháng), có khả năng chuyển đổi dễ dàng thành tiền và không có nhiều rủi ro trong chuyển đổi",
+    "Hàng tồn kho",
+    "Khoản phải thu"
+   ],
+   "answer": 1,
+   "explain": "Định nghĩa tương đương tiền.",
+   "ref": "VAS 24"
+  },
+  {
+   "id": "d3n-1",
+   "topic": "tt99",
+   "q": "Mua nguyên vật liệu nhập kho chưa thanh toán (DN khấu trừ thuế GTGT), kế toán ghi:",
+   "options": [
+    "Nợ 152, Nợ 133 / Có 331",
+    "Nợ 152 / Có 331 (gồm cả thuế)",
+    "Nợ 156 / Có 111",
+    "Nợ 621 / Có 331"
+   ],
+   "answer": 0,
+   "explain": "Nợ 152 (giá chưa thuế), Nợ 133 / Có 331.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-2",
+   "topic": "tt99",
+   "q": "Xuất kho nguyên vật liệu trực tiếp sản xuất sản phẩm, kế toán ghi:",
+   "options": [
+    "Nợ 627 / Có 152",
+    "Nợ 621 / Có 152",
+    "Nợ 632 / Có 152",
+    "Nợ 642 / Có 152"
+   ],
+   "answer": 1,
+   "explain": "NVL trực tiếp: Nợ 621.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-3",
+   "topic": "tt99",
+   "q": "Tiền lương phải trả công nhân trực tiếp sản xuất được ghi:",
+   "options": [
+    "Nợ 622 / Có 334",
+    "Nợ 627 / Có 334",
+    "Nợ 642 / Có 334",
+    "Nợ 334 / Có 622"
+   ],
+   "answer": 0,
+   "explain": "Nhân công trực tiếp: Nợ 622 / Có 334.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-4",
+   "topic": "tt99",
+   "q": "Tiền lương nhân viên quản lý phân xưởng được ghi vào:",
+   "options": [
+    "TK 622",
+    "TK 627",
+    "TK 641",
+    "TK 642"
+   ],
+   "answer": 1,
+   "explain": "Quản lý phân xưởng thuộc chi phí sản xuất chung TK 627.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-5",
+   "topic": "tt99",
+   "q": "Cuối kỳ kết chuyển chi phí sản xuất để tính giá thành (phương pháp kê khai thường xuyên), kế toán ghi:",
+   "options": [
+    "Nợ 154 / Có 621, 622, 627",
+    "Nợ 632 / Có 621, 622, 627",
+    "Nợ 911 / Có 621, 622, 627",
+    "Nợ 155 / Có 621"
+   ],
+   "answer": 0,
+   "explain": "Kết chuyển chi phí vào TK 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-6",
+   "topic": "tt99",
+   "q": "Nhập kho thành phẩm hoàn thành từ sản xuất, kế toán ghi:",
+   "options": [
+    "Nợ 155 / Có 154",
+    "Nợ 156 / Có 154",
+    "Nợ 154 / Có 155",
+    "Nợ 632 / Có 154"
+   ],
+   "answer": 0,
+   "explain": "Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-7",
+   "topic": "tt99",
+   "q": "Bán thành phẩm thu tiền gửi ngân hàng (DN khấu trừ), ghi nhận doanh thu:",
+   "options": [
+    "Nợ 112 / Có 511, Có 3331",
+    "Nợ 112 / Có 711",
+    "Nợ 131 / Có 155",
+    "Nợ 112 / Có 155"
+   ],
+   "answer": 0,
+   "explain": "Doanh thu: Nợ 112 / Có 511, Có 33311.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-8",
+   "topic": "tt99",
+   "q": "Đồng thời với ghi nhận doanh thu bán thành phẩm, kế toán ghi giá vốn:",
+   "options": [
+    "Nợ 632 / Có 155",
+    "Nợ 155 / Có 632",
+    "Nợ 911 / Có 155",
+    "Nợ 641 / Có 155"
+   ],
+   "answer": 0,
+   "explain": "Giá vốn: Nợ 632 / Có 155.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-9",
+   "topic": "tt99",
+   "q": "Thuế GTGT đầu vào được khấu trừ với thuế GTGT đầu ra cuối kỳ, kế toán ghi:",
+   "options": [
+    "Nợ 133 / Có 3331",
+    "Nợ 3331 / Có 133",
+    "Nợ 3331 / Có 111",
+    "Nợ 811 / Có 133"
+   ],
+   "answer": 1,
+   "explain": "Bù trừ: Nợ 33311 / Có 133.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-10",
+   "topic": "tt99",
+   "q": "Doanh nghiệp nộp thuế GTGT bằng chuyển khoản, kế toán ghi:",
+   "options": [
+    "Nợ 3331 / Có 112",
+    "Nợ 133 / Có 112",
+    "Nợ 642 / Có 112",
+    "Nợ 112 / Có 3331"
+   ],
+   "answer": 0,
+   "explain": "Nộp thuế: Nợ 33311 / Có 112.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-11",
+   "topic": "tt99",
+   "q": "Trích khấu hao TSCĐ dùng cho bộ phận quản lý doanh nghiệp, kế toán ghi:",
+   "options": [
+    "Nợ 627 / Có 214",
+    "Nợ 642 / Có 214",
+    "Nợ 214 / Có 642",
+    "Nợ 641 / Có 211"
+   ],
+   "answer": 1,
+   "explain": "Nợ 642 / Có 214.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-12",
+   "topic": "tt99",
+   "q": "Mua TSCĐ hữu hình bằng tiền gửi ngân hàng (DN khấu trừ), kế toán ghi:",
+   "options": [
+    "Nợ 211, Nợ 133 / Có 112",
+    "Nợ 211 / Có 112 (gồm cả thuế)",
+    "Nợ 241 / Có 112",
+    "Nợ 642 / Có 112"
+   ],
+   "answer": 0,
+   "explain": "Nợ 211 (nguyên giá), Nợ 1332 / Có 112.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-13",
+   "topic": "tt99",
+   "q": "Tạm ứng tiền mặt cho nhân viên đi mua hàng, kế toán ghi:",
+   "options": [
+    "Nợ 141 / Có 111",
+    "Nợ 334 / Có 111",
+    "Nợ 138 / Có 111",
+    "Nợ 331 / Có 111"
+   ],
+   "answer": 0,
+   "explain": "Tạm ứng: Nợ 141 / Có 111.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-14",
+   "topic": "tt99",
+   "q": "Nhân viên thanh toán tạm ứng bằng hàng hóa nhập kho (có hóa đơn, DN khấu trừ), kế toán ghi:",
+   "options": [
+    "Nợ 156, Nợ 133 / Có 141",
+    "Nợ 141 / Có 156",
+    "Nợ 156 / Có 111",
+    "Nợ 642 / Có 141"
+   ],
+   "answer": 0,
+   "explain": "Nợ 156, Nợ 133 / Có 141.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-15",
+   "topic": "tt99",
+   "q": "Vay ngắn hạn ngân hàng nhận bằng tiền gửi, kế toán ghi:",
+   "options": [
+    "Nợ 112 / Có 341",
+    "Nợ 341 / Có 112",
+    "Nợ 112 / Có 411",
+    "Nợ 112 / Có 711"
+   ],
+   "answer": 0,
+   "explain": "Vay: Nợ 112 / Có 341.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-16",
+   "topic": "tt99",
+   "q": "Trả lãi tiền vay ngân hàng bằng chuyển khoản (lãi vay không vốn hóa), kế toán ghi:",
+   "options": [
+    "Nợ 635 / Có 112",
+    "Nợ 642 / Có 112",
+    "Nợ 341 / Có 112",
+    "Nợ 811 / Có 112"
+   ],
+   "answer": 0,
+   "explain": "Lãi vay: Nợ 635 / Có 112.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-17",
+   "topic": "tt99",
+   "q": "Lãi tiền gửi ngân hàng nhận được, kế toán ghi:",
+   "options": [
+    "Nợ 112 / Có 711",
+    "Nợ 112 / Có 515",
+    "Nợ 112 / Có 511",
+    "Nợ 112 / Có 635"
+   ],
+   "answer": 1,
+   "explain": "Lãi tiền gửi: Nợ 112 / Có 515.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-18",
+   "topic": "tt99",
+   "q": "Khách hàng ứng trước tiền mua hàng bằng chuyển khoản, kế toán ghi:",
+   "options": [
+    "Nợ 112 / Có 131",
+    "Nợ 112 / Có 511",
+    "Nợ 131 / Có 112",
+    "Nợ 112 / Có 3387"
+   ],
+   "answer": 0,
+   "explain": "Nhận tiền ứng trước: Nợ 112 / Có 131 (chi tiết khách hàng).",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-19",
+   "topic": "tt99",
+   "q": "Doanh nghiệp ứng trước tiền cho nhà cung cấp, kế toán ghi:",
+   "options": [
+    "Nợ 331 / Có 112",
+    "Nợ 141 / Có 112",
+    "Nợ 156 / Có 112",
+    "Nợ 244 / Có 112"
+   ],
+   "answer": 0,
+   "explain": "Trả trước cho người bán: Nợ 331 / Có 112.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-20",
+   "topic": "tt99",
+   "q": "Doanh nghiệp đặt cọc tiền thuê văn phòng (sẽ được hoàn lại), kế toán ghi:",
+   "options": [
+    "Nợ 242 / Có 112",
+    "Nợ 244 / Có 112",
+    "Nợ 642 / Có 112",
+    "Nợ 331 / Có 112"
+   ],
+   "answer": 1,
+   "explain": "Ký quỹ, ký cược: Nợ 244.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-21",
+   "topic": "tt99",
+   "q": "Trả trước tiền thuê văn phòng 12 tháng, kế toán ghi:",
+   "options": [
+    "Nợ 642 / Có 112 toàn bộ",
+    "Nợ 242 / Có 112, sau đó phân bổ dần vào 642",
+    "Nợ 244 / Có 112",
+    "Nợ 331 / Có 112"
+   ],
+   "answer": 1,
+   "explain": "Chi phí trả trước nhiều kỳ: Nợ 242 rồi phân bổ.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-22",
+   "topic": "tt99",
+   "q": "Cuối kỳ kết chuyển doanh thu thuần để xác định kết quả kinh doanh, kế toán ghi:",
+   "options": [
+    "Nợ 511 / Có 911",
+    "Nợ 911 / Có 511",
+    "Nợ 511 / Có 421",
+    "Nợ 911 / Có 421"
+   ],
+   "answer": 0,
+   "explain": "Nợ 511 / Có 911.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-23",
+   "topic": "tt99",
+   "q": "Kết chuyển lãi sau thuế cuối kỳ, kế toán ghi:",
+   "options": [
+    "Nợ 911 / Có 421",
+    "Nợ 421 / Có 911",
+    "Nợ 911 / Có 411",
+    "Nợ 821 / Có 421"
+   ],
+   "answer": 0,
+   "explain": "Lãi: Nợ 911 / Có 421; lỗ ghi ngược lại.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-24",
+   "topic": "tt99",
+   "q": "Kết chuyển chi phí thuế TNDN hiện hành cuối kỳ, kế toán ghi:",
+   "options": [
+    "Nợ 911 / Có 821",
+    "Nợ 821 / Có 911",
+    "Nợ 3334 / Có 821",
+    "Nợ 421 / Có 821"
+   ],
+   "answer": 0,
+   "explain": "Nợ 911 / Có 821.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-25",
+   "topic": "tt99",
+   "q": "Doanh nghiệp được nhà cung cấp giảm giá hàng mua do hàng kém chất lượng (hàng còn trong kho), kế toán ghi:",
+   "options": [
+    "Nợ 331 / Có 156, Có 133",
+    "Nợ 331 / Có 711",
+    "Nợ 156 / Có 331",
+    "Nợ 331 / Có 515"
+   ],
+   "answer": 0,
+   "explain": "Giảm giá hàng mua còn tồn: ghi giảm giá trị hàng và thuế GTGT đầu vào.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-26",
+   "topic": "tt99",
+   "q": "Chiết khấu thanh toán được người bán cho hưởng khi trả tiền sớm, kế toán ghi:",
+   "options": [
+    "Nợ 331 / Có 515",
+    "Nợ 331 / Có 156",
+    "Nợ 331 / Có 711",
+    "Nợ 331 / Có 635"
+   ],
+   "answer": 0,
+   "explain": "Chiết khấu thanh toán được hưởng: Có 515.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-27",
+   "topic": "tt99",
+   "q": "Hàng đã bán bị khách hàng trả lại (DN khấu trừ), kế toán ghi giảm doanh thu:",
+   "options": [
+    "Nợ 521, Nợ 3331 / Có 131",
+    "Nợ 511 / Có 131",
+    "Nợ 632 / Có 131",
+    "Nợ 131 / Có 521"
+   ],
+   "answer": 0,
+   "explain": "Hàng bán bị trả lại: Nợ 5213, Nợ 33311 / Có 131.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-28",
+   "topic": "tt99",
+   "q": "Nhận góp vốn bằng TSCĐ hữu hình của thành viên, kế toán ghi:",
+   "options": [
+    "Nợ 211 / Có 411",
+    "Nợ 211 / Có 711",
+    "Nợ 211 / Có 341",
+    "Nợ 411 / Có 211"
+   ],
+   "answer": 0,
+   "explain": "Nợ 211 (giá trị đánh giá) / Có 411.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-29",
+   "topic": "tt99",
+   "q": "Chi phí sửa chữa nhỏ TSCĐ ở bộ phận bán hàng thanh toán bằng tiền mặt, kế toán ghi:",
+   "options": [
+    "Nợ 641 / Có 111",
+    "Nợ 211 / Có 111",
+    "Nợ 2414 / Có 111",
+    "Nợ 627 / Có 111"
+   ],
+   "answer": 0,
+   "explain": "Sửa chữa thường xuyên ghi vào chi phí của bộ phận sử dụng.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-30",
+   "topic": "tt99",
+   "q": "Chi phí nâng cấp, cải tạo TSCĐ phát sinh (chưa hoàn thành) được tập hợp vào:",
+   "options": [
+    "TK 2413",
+    "TK 2414 theo TT99",
+    "TK 242",
+    "TK 642"
+   ],
+   "answer": 1,
+   "explain": "TT99 dùng TK 2414 – Nâng cấp, cải tạo TSCĐ.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-31",
+   "topic": "tt99",
+   "q": "Số thuế TNDN tạm nộp lớn hơn số phải nộp theo quyết toán, phần chênh lệch ghi:",
+   "options": [
+    "Nợ 3334 / Có 821",
+    "Nợ 821 / Có 3334",
+    "Nợ 3334 / Có 711",
+    "Nợ 421 / Có 3334"
+   ],
+   "answer": 0,
+   "explain": "Ghi giảm chi phí thuế: Nợ 3334 / Có 8211.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-32",
+   "topic": "tt99",
+   "q": "Nộp tiền phạt vi phạm hành chính về thuế bằng chuyển khoản, kế toán ghi:",
+   "options": [
+    "Nợ 642 / Có 112",
+    "Nợ 811 / Có 112 (thông qua 3339 nếu ghi nhận nghĩa vụ trước)",
+    "Nợ 635 / Có 112",
+    "Nợ 421 / Có 112"
+   ],
+   "answer": 1,
+   "explain": "Tiền phạt vi phạm hành chính ghi chi phí khác TK 811.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-33",
+   "topic": "tt99",
+   "q": "Phân bổ chi phí trả trước (công cụ dụng cụ) cho bộ phận bán hàng hằng tháng, kế toán ghi:",
+   "options": [
+    "Nợ 641 / Có 242",
+    "Nợ 242 / Có 641",
+    "Nợ 641 / Có 153",
+    "Nợ 627 / Có 242"
+   ],
+   "answer": 0,
+   "explain": "Nợ 641 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-34",
+   "topic": "tt99",
+   "q": "Chi phí phải trả (trích trước chi phí lãi vay trả sau) được ghi:",
+   "options": [
+    "Nợ 635 / Có 335",
+    "Nợ 335 / Có 635",
+    "Nợ 635 / Có 242",
+    "Nợ 642 / Có 335"
+   ],
+   "answer": 0,
+   "explain": "Trích trước: Nợ 635 / Có 335.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-35",
+   "topic": "tt99",
+   "q": "Theo TT99, quỹ khen thưởng, phúc lợi được trích từ:",
+   "options": [
+    "Chi phí quản lý",
+    "Lợi nhuận sau thuế chưa phân phối (Nợ 421 / Có 353)",
+    "Doanh thu",
+    "Vốn góp"
+   ],
+   "answer": 1,
+   "explain": "Nợ 421 / Có 353.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-36",
+   "topic": "tt99",
+   "q": "Cuối năm, khoản dự phòng giảm giá hàng tồn kho cần lập lớn hơn số đã lập, phần chênh lệch ghi:",
+   "options": [
+    "Nợ 632 / Có 2294",
+    "Nợ 2294 / Có 632",
+    "Nợ 642 / Có 2294",
+    "Nợ 811 / Có 2294"
+   ],
+   "answer": 0,
+   "explain": "Trích thêm dự phòng giảm giá HTK: Nợ 632 / Có 2294.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-37",
+   "topic": "tt99",
+   "q": "Trường hợp số dự phòng nợ phải thu khó đòi cần lập nhỏ hơn số đã lập năm trước, phần chênh lệch:",
+   "options": [
+    "Ghi tăng chi phí",
+    "Hoàn nhập, ghi giảm chi phí quản lý doanh nghiệp (Nợ 2293 / Có 642)",
+    "Ghi thu nhập khác",
+    "Không xử lý"
+   ],
+   "answer": 1,
+   "explain": "Hoàn nhập: Nợ 2293 / Có 642.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3n-38",
+   "topic": "tt99",
+   "q": "Xử lý tài sản thiếu khi kiểm kê do thủ kho phải bồi thường, trừ vào lương, kế toán ghi:",
+   "options": [
+    "Nợ 334 / Có 1381",
+    "Nợ 1381 / Có 334",
+    "Nợ 811 / Có 1381",
+    "Nợ 632 / Có 334"
+   ],
+   "answer": 0,
+   "explain": "Bồi thường trừ lương: Nợ 334 / Có 1381.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-1",
+   "topic": "bctc",
+   "q": "Mục đích của báo cáo tài chính là:",
+   "options": [
+    "Phục vụ riêng cơ quan thuế",
+    "Cung cấp thông tin về tình hình tài chính, kết quả kinh doanh và luồng tiền của doanh nghiệp, đáp ứng nhu cầu của người sử dụng trong việc ra quyết định kinh tế",
+    "Báo cáo nội bộ cho giám đốc",
+    "Để vay vốn"
+   ],
+   "answer": 1,
+   "explain": "Mục đích BCTC theo chế độ kế toán.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-2",
+   "topic": "bctc",
+   "q": "Kỳ lập báo cáo tài chính năm là:",
+   "options": [
+    "Năm dương lịch hoặc kỳ kế toán năm 12 tháng tròn sau khi thông báo cơ quan thuế",
+    "Năm hoạt động",
+    "Mỗi quý",
+    "Hai năm"
+   ],
+   "answer": 0,
+   "explain": "BCTC năm lập theo kỳ kế toán năm.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-3",
+   "topic": "bctc",
+   "q": "Doanh nghiệp nhà nước, doanh nghiệp niêm yết phải lập báo cáo tài chính giữa niên độ theo kỳ:",
+   "options": [
+    "Năm",
+    "Quý (và bán niên đối với một số đối tượng)",
+    "Tháng",
+    "Không phải lập"
+   ],
+   "answer": 1,
+   "explain": "DN nhà nước, DN niêm yết lập BCTC giữa niên độ dạng đầy đủ theo quý.",
+   "ref": "Thông tư 99/2025/TT-BTC",
+   "review": true
+  },
+  {
+   "id": "d3b-4",
+   "topic": "bctc",
+   "q": "Tài sản được phân loại ngắn hạn khi:",
+   "options": [
+    "Giá trị nhỏ",
+    "Dự kiến thu hồi, sử dụng trong vòng 12 tháng hoặc một chu kỳ sản xuất kinh doanh thông thường",
+    "Mua trong năm",
+    "Nằm trong kho"
+   ],
+   "answer": 1,
+   "explain": "Tiêu chí ngắn hạn: 12 tháng hoặc một chu kỳ kinh doanh thông thường.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-5",
+   "topic": "bctc",
+   "q": "Hao mòn lũy kế TSCĐ trên Báo cáo tình hình tài chính được trình bày:",
+   "options": [
+    "Bên nợ phải trả",
+    "Ghi số âm, trừ vào nguyên giá TSCĐ trong phần tài sản",
+    "Trong vốn chủ sở hữu",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Hao mòn lũy kế ghi âm trong phần tài sản.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-6",
+   "topic": "bctc",
+   "q": "Số dư Nợ TK 331 (doanh nghiệp đã trả trước cho người bán) được trình bày:",
+   "options": [
+    "Bên nợ phải trả, ghi âm",
+    "Bên tài sản, chỉ tiêu Trả trước cho người bán",
+    "Bù trừ với phải trả người bán",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Trả trước cho người bán trình bày bên tài sản.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-7",
+   "topic": "bctc",
+   "q": "Thuế GTGT còn được khấu trừ (số dư Nợ TK 133) trình bày trên Báo cáo tình hình tài chính ở:",
+   "options": [
+    "Nợ phải trả",
+    "Tài sản ngắn hạn khác – Thuế GTGT được khấu trừ",
+    "Vốn chủ sở hữu",
+    "Tài sản dài hạn"
+   ],
+   "answer": 1,
+   "explain": "Trình bày ở tài sản ngắn hạn.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-8",
+   "topic": "bctc",
+   "q": "Lợi nhuận sau thuế chưa phân phối bị lỗ được trình bày trên Báo cáo tình hình tài chính:",
+   "options": [
+    "Bên tài sản",
+    "Ghi số âm trong phần vốn chủ sở hữu",
+    "Bên nợ phải trả",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Lỗ lũy kế ghi âm trong vốn chủ sở hữu.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-9",
+   "topic": "bctc",
+   "q": "Khoản vay dài hạn đến hạn trả trong vòng 12 tháng tới được trình bày:",
+   "options": [
+    "Vay dài hạn",
+    "Vay và nợ thuê tài chính ngắn hạn",
+    "Vốn chủ sở hữu",
+    "Phải trả khác"
+   ],
+   "answer": 1,
+   "explain": "Phần đến hạn trả trong 12 tháng chuyển sang nợ ngắn hạn.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-10",
+   "topic": "bctc",
+   "q": "Khoản mục 'Doanh thu hoạt động tài chính' trên Báo cáo KQHĐKD gồm:",
+   "options": [
+    "Thu nhập từ thanh lý TSCĐ",
+    "Lãi tiền gửi, lãi cho vay, cổ tức được chia, lãi chênh lệch tỷ giá",
+    "Doanh thu bán hàng",
+    "Tiền phạt thu được"
+   ],
+   "answer": 1,
+   "explain": "Doanh thu tài chính gồm lãi, cổ tức, chênh lệch tỷ giá lãi…",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-11",
+   "topic": "bctc",
+   "q": "Thu nhập từ tiền phạt khách hàng vi phạm hợp đồng được trình bày ở chỉ tiêu:",
+   "options": [
+    "Doanh thu bán hàng",
+    "Thu nhập khác",
+    "Doanh thu tài chính",
+    "Giảm chi phí bán hàng"
+   ],
+   "answer": 1,
+   "explain": "Tiền phạt thu được là thu nhập khác TK 711.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-12",
+   "topic": "bctc",
+   "q": "Khi lập báo cáo lưu chuyển tiền tệ theo phương pháp gián tiếp, khấu hao TSCĐ được:",
+   "options": [
+    "Trừ đi",
+    "Cộng vào lợi nhuận trước thuế",
+    "Không điều chỉnh",
+    "Trình bày ở hoạt động đầu tư"
+   ],
+   "answer": 1,
+   "explain": "Khấu hao là chi phí không bằng tiền, được cộng lại.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-13",
+   "topic": "bctc",
+   "q": "Khi lập báo cáo lưu chuyển tiền tệ theo phương pháp gián tiếp, khoản phải thu khách hàng tăng trong kỳ được:",
+   "options": [
+    "Cộng vào",
+    "Trừ đi",
+    "Không điều chỉnh",
+    "Trình bày ở hoạt động tài chính"
+   ],
+   "answer": 1,
+   "explain": "Phải thu tăng nghĩa là tiền chưa thu, được trừ đi.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-14",
+   "topic": "bctc",
+   "q": "Khi lập báo cáo lưu chuyển tiền tệ theo phương pháp gián tiếp, khoản phải trả người bán tăng trong kỳ được:",
+   "options": [
+    "Cộng vào",
+    "Trừ đi",
+    "Không điều chỉnh",
+    "Trình bày ở hoạt động đầu tư"
+   ],
+   "answer": 0,
+   "explain": "Phải trả tăng nghĩa là chưa chi tiền, được cộng vào.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-15",
+   "topic": "bctc",
+   "q": "Tiền thu từ phát hành cổ phiếu được trình bày ở luồng tiền:",
+   "options": [
+    "Kinh doanh",
+    "Đầu tư",
+    "Tài chính",
+    "Không trình bày"
+   ],
+   "answer": 2,
+   "explain": "Nhận vốn góp, phát hành cổ phiếu thuộc hoạt động tài chính.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-16",
+   "topic": "bctc",
+   "q": "Tiền chi cho vay đơn vị khác được trình bày ở luồng tiền:",
+   "options": [
+    "Kinh doanh",
+    "Đầu tư",
+    "Tài chính",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Cho vay, mua công cụ nợ của đơn vị khác thuộc hoạt động đầu tư.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-17",
+   "topic": "bctc",
+   "q": "Bản thuyết minh báo cáo tài chính (B09-DN) KHÔNG bao gồm nội dung nào?",
+   "options": [
+    "Đặc điểm hoạt động của doanh nghiệp",
+    "Chính sách kế toán áp dụng",
+    "Kế hoạch kinh doanh năm sau của ban giám đốc",
+    "Thông tin bổ sung cho các khoản mục trên BCTC"
+   ],
+   "answer": 2,
+   "explain": "Thuyết minh không bắt buộc trình bày kế hoạch kinh doanh.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-18",
+   "topic": "bctc",
+   "q": "Chỉ tiêu 'Lợi nhuận khác' trên Báo cáo KQHĐKD được tính bằng:",
+   "options": [
+    "Doanh thu tài chính − chi phí tài chính",
+    "Thu nhập khác − Chi phí khác",
+    "Lợi nhuận gộp − chi phí bán hàng",
+    "Lợi nhuận trước thuế − thuế"
+   ],
+   "answer": 1,
+   "explain": "LN khác = Thu nhập khác − Chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d3b-19",
+   "topic": "bctc",
+   "q": "Thông tin so sánh trên báo cáo tài chính năm là:",
+   "options": [
+    "Không bắt buộc",
+    "Số liệu tương ứng của kỳ trước",
+    "Số liệu kế hoạch",
+    "Số liệu ngành"
+   ],
+   "answer": 1,
+   "explain": "BCTC trình bày số liệu so sánh của kỳ trước.",
+   "ref": "VAS 21"
+  },
+  {
+   "id": "d5-1",
+   "topic": "nghiepvu",
+   "q": "Tồn đầu kỳ 200 kg × 20.000 đ; nhập 300 kg × 22.000 đ; xuất 400 kg. Trị giá xuất theo FIFO là:",
+   "options": [
+    "8.400.000",
+    "8.800.000",
+    "8.640.000",
+    "8.000.000"
+   ],
+   "answer": 0,
+   "explain": "200 × 20.000 + 200 × 22.000 = 4.000.000 + 4.400.000 = 8.400.000 đồng.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d5-2",
+   "topic": "nghiepvu",
+   "q": "Tồn đầu kỳ 200 kg × 20.000 đ; nhập 300 kg × 22.000 đ; xuất 400 kg. Trị giá xuất theo bình quân gia quyền cuối kỳ là:",
+   "options": [
+    "8.400.000",
+    "8.480.000",
+    "8.800.000",
+    "8.640.000"
+   ],
+   "answer": 1,
+   "explain": "Đơn giá BQ = (4.000.000 + 6.600.000)/500 = 21.200; xuất = 400 × 21.200 = 8.480.000.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d5-3",
+   "topic": "nghiepvu",
+   "q": "Máy móc nguyên giá 600 triệu, thời gian sử dụng 10 năm, khấu hao đường thẳng. Mức khấu hao năm là:",
+   "options": [
+    "50 triệu",
+    "60 triệu",
+    "100 triệu",
+    "120 triệu"
+   ],
+   "answer": 1,
+   "explain": "600 / 10 = 60 triệu.",
+   "ref": "TT 45/2013/TT-BTC"
+  },
+  {
+   "id": "d5-4",
+   "topic": "nghiepvu",
+   "q": "TSCĐ nguyên giá 500 triệu, đã khấu hao 300 triệu, thanh lý thu 150 triệu (chưa thuế), chi phí thanh lý 10 triệu. Lãi (lỗ) thanh lý là:",
+   "options": [
+    "Lãi 140 triệu",
+    "Lỗ 60 triệu",
+    "Lãi 50 triệu",
+    "Lỗ 50 triệu"
+   ],
+   "answer": 1,
+   "explain": "GTCL = 200; thu 150 − (200 + 10) = −60 triệu (lỗ).",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-5",
+   "topic": "nghiepvu",
+   "q": "Hàng tồn kho giá gốc 100 triệu, giá bán ước tính 95 triệu, chi phí ước tính để bán 5 triệu. Dự phòng giảm giá cần lập là:",
+   "options": [
+    "0",
+    "5 triệu",
+    "10 triệu",
+    "15 triệu"
+   ],
+   "answer": 2,
+   "explain": "Giá trị thuần = 95 − 5 = 90; dự phòng = 100 − 90 = 10 triệu.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d5-6",
+   "topic": "nghiepvu",
+   "q": "Khoản nợ 100 triệu quá hạn 1 năm 6 tháng, mức trích dự phòng là:",
+   "options": [
+    "30 triệu",
+    "50 triệu",
+    "70 triệu",
+    "100 triệu"
+   ],
+   "answer": 1,
+   "explain": "Từ 1 năm đến dưới 2 năm: 50%.",
+   "ref": "TT 48/2019/TT-BTC"
+  },
+  {
+   "id": "d5-7",
+   "topic": "nghiepvu",
+   "q": "Khoản nợ 80 triệu quá hạn 3 năm 2 tháng, mức trích dự phòng là:",
+   "options": [
+    "24 triệu",
+    "40 triệu",
+    "56 triệu",
+    "80 triệu"
+   ],
+   "answer": 3,
+   "explain": "Từ 3 năm trở lên: 100%.",
+   "ref": "TT 48/2019/TT-BTC"
+  },
+  {
+   "id": "d5-8",
+   "topic": "nghiepvu",
+   "q": "Mua hàng hóa giá chưa thuế 100 triệu, thuế GTGT 10%, chi phí vận chuyển chưa thuế 2 triệu, được chiết khấu thương mại 1% trên giá mua. Giá gốc hàng nhập kho là:",
+   "options": [
+    "102 triệu",
+    "101 triệu",
+    "100 triệu",
+    "112 triệu"
+   ],
+   "answer": 1,
+   "explain": "100 − 1 + 2 = 101 triệu (thuế GTGT được khấu trừ không tính vào giá gốc).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d5-9",
+   "topic": "nghiepvu",
+   "q": "Doanh nghiệp nộp thuế GTGT theo phương pháp trực tiếp mua hàng giá chưa thuế 50 triệu, thuế GTGT 5 triệu. Giá gốc hàng nhập kho là:",
+   "options": [
+    "50 triệu",
+    "55 triệu",
+    "45 triệu",
+    "52,5 triệu"
+   ],
+   "answer": 1,
+   "explain": "Thuế GTGT không được khấu trừ tính vào giá gốc: 55 triệu.",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "d5-10",
+   "topic": "nghiepvu",
+   "q": "Nhân viên có lương đóng bảo hiểm 8 triệu. Số trừ vào lương (10,5%) là:",
+   "options": [
+    "840.000",
+    "1.880.000",
+    "720.000",
+    "1.720.000"
+   ],
+   "answer": 0,
+   "explain": "8.000.000 × 10,5% = 840.000 đồng.",
+   "ref": "Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "d5-11",
+   "topic": "nghiepvu",
+   "q": "Nhân viên có lương đóng bảo hiểm 8 triệu. Bảo hiểm doanh nghiệp đóng (21,5%) là:",
+   "options": [
+    "1.720.000",
+    "1.880.000",
+    "840.000",
+    "1.400.000"
+   ],
+   "answer": 0,
+   "explain": "8.000.000 × 21,5% = 1.720.000 đồng (chưa gồm KPCĐ 2%).",
+   "ref": "Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "d5-12",
+   "topic": "nghiepvu",
+   "q": "Trả trước tiền thuê kho 12 tháng 120 triệu từ ngày 01/10/2026. Chi phí thuê kho ghi nhận năm 2026 là:",
+   "options": [
+    "120 triệu",
+    "30 triệu",
+    "40 triệu",
+    "10 triệu"
+   ],
+   "answer": 1,
+   "explain": "Phân bổ 10 triệu/tháng × 3 tháng = 30 triệu; còn 90 triệu trên TK 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-13",
+   "topic": "nghiepvu",
+   "q": "Ngày 01/11/2026 khách hàng trả trước 6 tháng tiền thuê nhà 60 triệu (chưa thuế). Doanh thu năm 2026 (phân bổ theo thời gian) là:",
+   "options": [
+    "60 triệu",
+    "20 triệu",
+    "10 triệu",
+    "30 triệu"
+   ],
+   "answer": 1,
+   "explain": "10 triệu/tháng × 2 tháng = 20 triệu; 40 triệu còn trên TK 3387.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-14",
+   "topic": "nghiepvu",
+   "q": "Nợ phải trả 5.000 USD ghi sổ 25.200 đ/USD, cuối năm đánh giá lại theo tỷ giá bán 25.500 đ/USD. Chênh lệch tỷ giá là:",
+   "options": [
+    "Lãi 1,5 triệu",
+    "Lỗ 1,5 triệu",
+    "Lãi 1,0 triệu",
+    "Không phát sinh"
+   ],
+   "answer": 1,
+   "explain": "Nợ phải trả tăng 5.000 × 300 = 1.500.000 đồng, là lỗ tỷ giá.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-15",
+   "topic": "nghiepvu",
+   "q": "Doanh thu bán hàng 800 triệu, giảm giá hàng bán 20 triệu, hàng bán bị trả lại 30 triệu. Doanh thu thuần là:",
+   "options": [
+    "800 triệu",
+    "770 triệu",
+    "750 triệu",
+    "780 triệu"
+   ],
+   "answer": 2,
+   "explain": "800 − 20 − 30 = 750 triệu.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-16",
+   "topic": "bctc",
+   "q": "Lợi nhuận gộp 400; doanh thu tài chính 20; chi phí tài chính 30; chi phí bán hàng 100; chi phí QLDN 150; thu nhập khác 10; chi phí khác 5 (triệu đồng). Lợi nhuận kế toán trước thuế là:",
+   "options": [
+    "140",
+    "145",
+    "150",
+    "135"
+   ],
+   "answer": 1,
+   "explain": "LN thuần HĐKD = 400 + 20 − 30 − 100 − 150 = 140; LN khác = 5; tổng 145 triệu.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-17",
+   "topic": "bctc",
+   "q": "Phương pháp gián tiếp: LN trước thuế 500; khấu hao 100; phải thu tăng 80; hàng tồn kho giảm 30; phải trả người bán tăng 50 (triệu đồng, bỏ qua yếu tố khác). Lưu chuyển tiền thuần từ hoạt động kinh doanh là:",
+   "options": [
+    "600",
+    "760",
+    "440",
+    "520"
+   ],
+   "answer": 0,
+   "explain": "500 + 100 − 80 + 30 + 50 = 600 triệu.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-18",
+   "topic": "nguyentac",
+   "q": "Doanh nghiệp vay riêng 2 tỷ để xây nhà xưởng (thời gian xây 18 tháng), lãi vay trong năm 200 triệu, trong đó 20 triệu là thu nhập từ tạm đầu tư khoản vay. Chi phí đi vay được vốn hóa là:",
+   "options": [
+    "200 triệu",
+    "180 triệu",
+    "220 triệu",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "Vốn hóa chi phí đi vay riêng trừ thu nhập tạm đầu tư: 200 − 20 = 180 triệu.",
+   "ref": "VAS 16"
+  },
+  {
+   "id": "d5-19",
+   "topic": "nguyentac",
+   "q": "Chi phí sửa chữa định kỳ máy móc 15 triệu (không làm tăng năng lực). Kế toán:",
+   "options": [
+    "Ghi tăng nguyên giá",
+    "Ghi vào chi phí sản xuất kinh doanh",
+    "Ghi vào chi phí xây dựng dở dang",
+    "Ghi giảm hao mòn"
+   ],
+   "answer": 1,
+   "explain": "Sửa chữa duy trì không làm tăng lợi ích ghi chi phí.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "d5-20",
+   "topic": "nguyentac",
+   "q": "Doanh nghiệp xuất kho hàng hóa giá vốn 40 triệu để trao đổi lấy hàng hóa không tương tự có giá trị hợp lý 45 triệu. Doanh thu ghi nhận là:",
+   "options": [
+    "40 triệu",
+    "45 triệu",
+    "0",
+    "85 triệu"
+   ],
+   "answer": 1,
+   "explain": "Trao đổi không tương tự tạo ra doanh thu theo giá trị hợp lý hàng nhận về (điều chỉnh tiền nếu có).",
+   "ref": "VAS 14"
+  },
+  {
+   "id": "d5-21",
+   "topic": "tt99",
+   "q": "Cuối năm, chi phí thuế TNDN hiện hành phải nộp theo quyết toán là 120 triệu, đã tạm nộp và ghi nhận 100 triệu. Bút toán bổ sung:",
+   "options": [
+    "Nợ 8211 / Có 3334: 20 triệu",
+    "Nợ 3334 / Có 8211: 20 triệu",
+    "Nợ 421 / Có 3334: 20 triệu",
+    "Nợ 911 / Có 3334: 20 triệu"
+   ],
+   "answer": 0,
+   "explain": "Ghi bổ sung chi phí thuế: Nợ 8211 (82111) / Có 3334.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-22",
+   "topic": "tt99",
+   "q": "Doanh nghiệp xuất quỹ tiền mặt nộp vào tài khoản ngân hàng nhưng cuối tháng chưa nhận giấy báo Có, kế toán ghi:",
+   "options": [
+    "Nợ 112 / Có 111",
+    "Nợ 113 / Có 111",
+    "Nợ 141 / Có 111",
+    "Nợ 138 / Có 111"
+   ],
+   "answer": 1,
+   "explain": "Tiền đang chuyển: Nợ 113.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-23",
+   "topic": "tt99",
+   "q": "Chi phí tiếp khách có hóa đơn hợp lệ ở bộ phận quản lý, kế toán ghi:",
+   "options": [
+    "Nợ 642, Nợ 133 / Có 111",
+    "Nợ 811 / Có 111",
+    "Nợ 641 / Có 111",
+    "Nợ 421 / Có 111"
+   ],
+   "answer": 0,
+   "explain": "Chi phí quản lý: Nợ 642.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-24",
+   "topic": "tt99",
+   "q": "Doanh nghiệp mua chứng khoán kinh doanh bằng chuyển khoản, kế toán ghi:",
+   "options": [
+    "Nợ 121 / Có 112",
+    "Nợ 221 / Có 112",
+    "Nợ 228 / Có 112",
+    "Nợ 128 / Có 112"
+   ],
+   "answer": 0,
+   "explain": "Chứng khoán kinh doanh: TK 121.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-25",
+   "topic": "tt99",
+   "q": "Gửi tiết kiệm kỳ hạn 6 tháng tại ngân hàng, kế toán ghi:",
+   "options": [
+    "Nợ 112 / Có 111",
+    "Nợ 1281 (đầu tư nắm giữ đến ngày đáo hạn) / Có 112",
+    "Nợ 121 / Có 112",
+    "Nợ 244 / Có 112"
+   ],
+   "answer": 1,
+   "explain": "Tiền gửi có kỳ hạn: TK 128.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-26",
+   "topic": "tt99",
+   "q": "Doanh nghiệp đầu tư vào công ty con, kế toán ghi:",
+   "options": [
+    "Nợ 221 / Có 112",
+    "Nợ 222 / Có 112",
+    "Nợ 228 / Có 112",
+    "Nợ 121 / Có 112"
+   ],
+   "answer": 0,
+   "explain": "Đầu tư vào công ty con: TK 221.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-27",
+   "topic": "tt99",
+   "q": "Nhận tiền phạt khách hàng do vi phạm hợp đồng, kế toán ghi:",
+   "options": [
+    "Nợ 112 / Có 511",
+    "Nợ 112 / Có 711",
+    "Nợ 112 / Có 515",
+    "Nợ 112 / Có 3388"
+   ],
+   "answer": 1,
+   "explain": "Tiền phạt thu được: thu nhập khác TK 711.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-28",
+   "topic": "tt99",
+   "q": "Thuế nhập khẩu phải nộp khi nhập khẩu hàng hóa được ghi:",
+   "options": [
+    "Nợ 156 / Có 3333",
+    "Nợ 642 / Có 3333",
+    "Nợ 133 / Có 3333",
+    "Nợ 811 / Có 3333"
+   ],
+   "answer": 0,
+   "explain": "Thuế nhập khẩu tính vào giá gốc hàng: Nợ 156 / Có 3333.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-29",
+   "topic": "tt99",
+   "q": "Thuế GTGT hàng nhập khẩu được khấu trừ, kế toán ghi:",
+   "options": [
+    "Nợ 133 / Có 33312",
+    "Nợ 156 / Có 33312",
+    "Nợ 33312 / Có 133",
+    "Nợ 642 / Có 33312"
+   ],
+   "answer": 0,
+   "explain": "Thuế GTGT hàng nhập khẩu: Nợ 133 / Có 33312.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-30",
+   "topic": "tt99",
+   "q": "Phải trả cổ tức cho cổ đông theo nghị quyết đại hội đồng cổ đông (TT99), kế toán ghi:",
+   "options": [
+    "Nợ 421 / Có 3388",
+    "Nợ 421 / Có 332",
+    "Nợ 411 / Có 332",
+    "Nợ 911 / Có 332"
+   ],
+   "answer": 1,
+   "explain": "TT99: Nợ 421 / Có 332.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "d5-31",
+   "topic": "luatkt",
+   "q": "Năm tài chính của doanh nghiệp từ 01/04 năm nay đến 31/03 năm sau. Doanh nghiệp phải:",
+   "options": [
+    "Không được áp dụng",
+    "Thông báo cho cơ quan tài chính, cơ quan thuế",
+    "Xin phép Bộ Tài chính",
+    "Chỉ cần quyết định nội bộ"
+   ],
+   "answer": 1,
+   "explain": "Kỳ kế toán năm khác năm dương lịch phải thông báo cho cơ quan tài chính, cơ quan thuế.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "d5-32",
+   "topic": "luatkt",
+   "q": "Doanh nghiệp thành lập ngày 20/11/2026, chọn kỳ kế toán năm theo năm dương lịch. Kỳ kế toán năm đầu tiên có thể:",
+   "options": [
+    "Bắt buộc kết thúc 31/12/2026",
+    "Cộng vào kỳ kế toán năm 2027, kết thúc 31/12/2027 (không quá 15 tháng)",
+    "Kết thúc 30/06/2027",
+    "Kéo dài 18 tháng"
+   ],
+   "answer": 1,
+   "explain": "Kỳ đầu dưới 90 ngày được cộng vào kỳ kế toán năm tiếp theo, tổng không quá 15 tháng.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "l62-1",
+   "topic": "luatkt",
+   "q": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập có hiệu lực từ:",
+   "options": [
+    "21/11/2026",
+    "01/01/2027",
+    "01/3/2027",
+    "01/7/2027"
+   ],
+   "answer": 2,
+   "explain": "Thông qua 21/11/2026, hiệu lực 01/3/2027.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập"
+  },
+  {
+   "id": "l62-2",
+   "topic": "luatkt",
+   "q": "Theo Luật 62/2026/QH16, phương thức quản lý nhà nước đối với dịch vụ kế toán chuyển sang:",
+   "options": [
+    "Tiền kiểm, cấp phép trước",
+    "Bãi bỏ điều kiện kinh doanh, thủ tục cấp phép trước, chuyển sang hậu kiểm",
+    "Chỉ doanh nghiệp được cung cấp",
+    "Cấm cá nhân cung cấp"
+   ],
+   "answer": 1,
+   "explain": "Luật 62/2026 bãi bỏ điều kiện kinh doanh và tiền kiểm.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-3",
+   "topic": "luatkt",
+   "q": "Đối tượng nào sau đây KHÔNG thuộc ba loại cá nhân cung cấp dịch vụ kế toán theo Luật 62/2026/QH16?",
+   "options": [
+    "Cá nhân trực tiếp ký hợp đồng và cung cấp dịch vụ",
+    "Cá nhân được tổ chức dịch vụ kế toán phân công",
+    "Chủ hộ kinh doanh hoặc thành viên được chủ hộ phân công",
+    "Công chức cơ quan thuế làm thêm ngoài giờ"
+   ],
+   "answer": 3,
+   "explain": "Ba loại: cá nhân tự ký hợp đồng; cá nhân được tổ chức phân công; chủ hộ kinh doanh hoặc thành viên được phân công.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-4",
+   "topic": "luatkt",
+   "q": "Theo Luật 62/2026/QH16, cá nhân cung cấp dịch vụ làm kế toán trưởng phải đáp ứng:",
+   "options": [
+    "Chỉ cần bằng đại học",
+    "Có chứng chỉ chuyên môn, chứng chỉ bồi dưỡng kế toán trưởng và ít nhất 02 năm kinh nghiệm làm kế toán",
+    "Có 5 năm kinh nghiệm",
+    "Không cần điều kiện"
+   ],
+   "answer": 1,
+   "explain": "Ba điều kiện theo Luật 62/2026.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-5",
+   "topic": "luatkt",
+   "q": "Theo Luật 62/2026/QH16, cá nhân cung cấp dịch vụ ghi sổ kế toán nhưng không ký báo cáo tài chính cho khách hàng phải:",
+   "options": [
+    "Có chứng chỉ kiểm toán viên",
+    "Đáp ứng tiêu chuẩn của người làm kế toán theo quy định",
+    "Có giấy chứng nhận đăng ký hành nghề",
+    "Thành lập doanh nghiệp"
+   ],
+   "answer": 1,
+   "explain": "Ghi sổ không ký BCTC chỉ cần đáp ứng tiêu chuẩn người làm kế toán; ký BCTC phải có chứng chỉ chuyên môn.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-6",
+   "topic": "luatkt",
+   "q": "Hành vi nào bị nghiêm cấm theo Luật 62/2026/QH16?",
+   "options": [
+    "Cá nhân tự ký hợp đồng dịch vụ kế toán",
+    "Cho thuê, cho mượn, đi mượn chứng chỉ chuyên môn; mạo danh, sử dụng tên, chữ ký người khác",
+    "Hộ kinh doanh cung cấp dịch vụ kế toán",
+    "Ký báo cáo tài chính khi có chứng chỉ"
+   ],
+   "answer": 1,
+   "explain": "Luật 62/2026 nghiêm cấm cho thuê, mượn chứng chỉ, mạo danh.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
+  },
+  {
+   "id": "l62-7",
+   "topic": "luatkt",
+   "q": "Theo Luật 62/2026/QH16, thời hạn cấp giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kiểm toán là:",
+   "options": [
+    "30 ngày",
+    "15 ngày",
+    "10 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+    "5 ngày làm việc"
+   ],
+   "answer": 2,
+   "explain": "Rút từ 30 ngày xuống 10 ngày làm việc; cấp lại, điều chỉnh 5 ngày làm việc.",
+   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
+   "review": true
   }
  ],
  "exercises": [

@@ -28,7 +28,7 @@ def mk(p):
 # ======================= MÔN PHÁP LUẬT VỀ THUẾ =======================
 T = pack("thue", "Pháp luật về thuế", [
     ("qlt", "Quản lý thuế và đại lý thuế"), ("hoadon", "Hóa đơn điện tử"), ("gtgt", "Thuế GTGT"),
-    ("tndn", "Thuế TNDN"), ("tncn", "Thuế TNCN"), ("hkd", "Hộ, cá nhân kinh doanh"), ("ntnn", "Thuế nhà thầu nước ngoài")])
+    ("tndn", "Thuế TNDN"), ("tncn", "Thuế TNCN"), ("hkd", "Hộ, cá nhân kinh doanh"), ("ntnn", "Thuế nhà thầu nước ngoài"), ("khac", "Thuế TTĐB, BVMT, tài nguyên, lệ phí")])
 N, C, Q, X = mk(T)
 R_QLT = "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
 R_HD = "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
