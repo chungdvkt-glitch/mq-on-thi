@@ -46,9 +46,12 @@ N("qlt", "Chế độ ưu tiên cho NNT tuân thủ tốt",
 N("qlt", "Đại lý thuế",
   "• Doanh nghiệp có tối thiểu 02 người có chứng chỉ hành nghề dịch vụ làm thủ tục về thuế, làm việc toàn thời gian.\n• Dịch vụ: đăng ký, khai, nộp, quyết toán thuế; miễn, giảm, hoàn thuế thay NNT; tư vấn thuế; dịch vụ kế toán.\n• Điểm mới: được cung cấp dịch vụ kế toán cho doanh nghiệp siêu nhỏ, hộ và cá nhân kinh doanh khi có ít nhất 01 người có chứng chỉ kế toán viên (Điều 70a Luật Kế toán bổ sung).\n• TT 109/2026/TT-BTC thay TT 10/2021: chuyển từ thi cấp chứng chỉ sang đánh giá năng lực do tổ chức xã hội nghề nghiệp thực hiện.",
   "Điều 40, 51 Luật 108/2025; Điều 64 NĐ 252/2026; TT 109/2026/TT-BTC")
-N("qlt", "Thời hạn nộp hồ sơ khai thuế (để ôn)",
-  "• Khai tháng: chậm nhất ngày 20 tháng sau.\n• Khai quý: chậm nhất ngày cuối cùng của tháng đầu quý sau.\n• Quyết toán năm (TNDN, TNCN tổ chức chi trả): chậm nhất ngày cuối cùng của tháng thứ 3 kể từ kết thúc năm.\n• Cá nhân tự quyết toán TNCN: chậm nhất ngày cuối cùng tháng thứ 4.\n• Thời hạn nộp thuế: chậm nhất là ngày cuối cùng của thời hạn nộp hồ sơ khai thuế.",
-  R_QLT, review=True)
+N("qlt", "Thời hạn nộp hồ sơ khai thuế (Điều 10 NĐ 252/2026/NĐ-CP)",
+  "• Khoản 1 – khai theo từng lần phát sinh: chậm nhất là ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế.\n• Khoản 2 – khai theo tháng: chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế.\n• Khoản 3 – khai theo quý: chậm nhất là ngày cuối cùng của tháng đầu của quý tiếp theo quý phát sinh nghĩa vụ thuế.\n• Khoản 4 – khai theo năm: chậm nhất là ngày cuối cùng của tháng đầu tiên của năm dương lịch hoặc năm tài chính tiếp theo.\n• Khoản 5 điểm a – quyết toán năm: chậm nhất là ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế.\n• Khoản 5 điểm b – chấm dứt hoạt động, giải thể, phá sản…: chậm nhất là ngày thứ 45 kể từ ngày có quyết định về việc chấm dứt hoạt động, giải thể.\n• Khoản 5 điểm c – cá nhân trực tiếp quyết toán TNCN từ tiền lương, tiền công: chậm nhất là ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch.\n• Ngày cuối cùng của thời hạn trùng ngày nghỉ thì tính là ngày làm việc tiếp theo (khoản 7 Điều 3 NĐ 252/2026/NĐ-CP).",
+  "Điều 10, khoản 7 Điều 3 NĐ 252/2026/NĐ-CP; Luật QLT 108/2025/QH15")
+N("qlt", "Tiền chậm nộp",
+  "• Mức tính tiền chậm nộp bằng 0,03%/ngày tính trên số tiền thuế chậm nộp (khoản 2 Điều 16 Luật QLT 108/2025/QH15).\n• Tiền chậm nộp = Số tiền thuế chậm nộp × 0,03% × Số ngày chậm nộp.\n• Số ngày chậm nộp tính liên tục từ ngày tiếp theo ngày hết thời hạn nộp đến ngày liền kề trước ngày nộp tiền vào ngân sách.\n• Tạm nộp thuế TNDN theo quý: tổng 4 quý không thấp hơn 80% số thuế phải nộp theo quyết toán năm, nếu thấp hơn thì phần chênh lệch bị tính tiền chậm nộp (Điều 24 NĐ 252/2026/NĐ-CP).",
+  "Điều 16 Luật QLT 108/2025/QH15; Điều 24 NĐ 252/2026/NĐ-CP")
 N("qlt", "Khai bổ sung",
   "Được khai bổ sung trong 05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, nhưng trước khi cơ quan thuế công bố quyết định thanh tra, kiểm tra tại trụ sở NNT.", R_QLT)
 
@@ -60,7 +63,14 @@ C("qlt", "Đại lý thuế được làm dịch vụ kế toán cho ai, cần �
 C("qlt", "Thời hạn khai bổ sung hồ sơ khai thuế?", "05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót (trước khi công bố quyết định thanh tra, kiểm tra tại trụ sở).", R_QLT)
 C("qlt", "Mã số thuế của cá nhân, hộ kinh doanh hiện nay là gì?", "Số định danh cá nhân.", "TT 90/2026/TT-BTC")
 C("qlt", "Mã số thuế 10 số và 13 số dùng cho đối tượng nào?", "10 số: doanh nghiệp, tổ chức. 13 số: đơn vị phụ thuộc, chi nhánh.", "TT 90/2026/TT-BTC")
-C("qlt", "Mức tính tiền chậm nộp thuế?", "0,03%/ngày tính trên số tiền thuế chậm nộp.", R_QLT, review=True)
+C("qlt", "Mức tính tiền chậm nộp thuế?", "0,03%/ngày tính trên số tiền thuế chậm nộp (khoản 2 Điều 16 Luật QLT 108/2025/QH15).", "Điều 16 Luật QLT 108/2025/QH15")
+C("qlt", "Thời hạn nộp hồ sơ khai thuế theo tháng?", "Chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế.", "Khoản 2 Điều 10 NĐ 252/2026/NĐ-CP")
+C("qlt", "Thời hạn nộp hồ sơ khai thuế theo quý?", "Chậm nhất là ngày cuối cùng của tháng đầu của quý tiếp theo quý phát sinh nghĩa vụ thuế.", "Khoản 3 Điều 10 NĐ 252/2026/NĐ-CP")
+C("qlt", "Thời hạn nộp hồ sơ khai thuế theo từng lần phát sinh?", "Chậm nhất là ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế.", "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP")
+C("qlt", "Thời hạn nộp hồ sơ quyết toán thuế năm?", "Chậm nhất là ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế.", "Điểm a khoản 5 Điều 10 NĐ 252/2026/NĐ-CP")
+C("qlt", "Thời hạn cá nhân trực tiếp quyết toán TNCN từ tiền lương, tiền công?", "Chậm nhất là ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch.", "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP")
+C("qlt", "Thời hạn nộp hồ sơ khai thuế khi chấm dứt hoạt động, giải thể?", "Chậm nhất là ngày thứ 45 kể từ ngày có quyết định về việc chấm dứt hoạt động, giải thể.", "Điểm b khoản 5 Điều 10 NĐ 252/2026/NĐ-CP")
+C("qlt", "Hạn nộp hồ sơ trùng ngày nghỉ thì sao?", "Ngày hết hạn là ngày làm việc tiếp theo ngày nghỉ đó.", "Khoản 7 Điều 3 NĐ 252/2026/NĐ-CP")
 
 Q("qlt", "Luật Quản lý thuế số 108/2025/QH15 có hiệu lực thi hành chung từ ngày nào?",
   ["01/01/2026", "01/07/2026", "01/01/2027", "01/07/2025"], "B",
@@ -81,11 +91,29 @@ Q("qlt", "Doanh nghiệp kinh doanh dịch vụ làm thủ tục về thuế ph�
 Q("qlt", "Người nộp thuế phát hiện sai sót trên hồ sơ khai thuế được khai bổ sung trong thời hạn:",
   ["02 năm", "03 năm", "05 năm", "10 năm"], "C",
   "Thời hạn khai bổ sung là 05 năm kể từ ngày hết hạn nộp hồ sơ của kỳ có sai sót, trước khi có quyết định thanh tra, kiểm tra tại trụ sở.", R_QLT)
-Q("qlt", "Hồ sơ khai thuế GTGT theo tháng phải nộp chậm nhất vào ngày nào?",
-  ["Ngày 10 tháng sau", "Ngày 20 tháng sau", "Ngày 30 tháng sau", "Ngày cuối cùng của tháng sau"], "B", "Khai theo tháng: chậm nhất ngày 20 của tháng tiếp theo.", R_QLT, review=True)
+Q("qlt", "Đối với loại thuế khai theo tháng, thời hạn nộp hồ sơ khai thuế là:",
+  ["Chậm nhất là ngày thứ 10 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế", "Chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế", "Chậm nhất là ngày thứ 30 của tháng tiếp theo", "Chậm nhất là ngày cuối cùng của tháng tiếp theo"], "B", "Khoản 2 Điều 10 NĐ 252/2026: chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế.", "Khoản 2 Điều 10 NĐ 252/2026/NĐ-CP")
 Q("qlt", "Hồ sơ quyết toán thuế TNDN năm phải nộp chậm nhất vào:",
-  ["Ngày 31/01 năm sau", "Ngày cuối cùng của tháng thứ 3 kể từ ngày kết thúc năm tài chính", "Ngày cuối cùng của tháng thứ 4", "Ngày 30/6 năm sau"], "B",
-  "Quyết toán năm nộp chậm nhất ngày cuối cùng tháng thứ 3 sau khi kết thúc năm. Cá nhân tự quyết toán TNCN là tháng thứ 4.", R_QLT, review=True)
+  ["Ngày 31/01 năm sau", "Ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế", "Ngày cuối cùng của tháng thứ 04", "Ngày 30/6 năm sau"], "B",
+  "Điểm a khoản 5 Điều 10 NĐ 252/2026: ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế. Cá nhân tự quyết toán TNCN là tháng thứ 04.", "Điểm a khoản 5 Điều 10 NĐ 252/2026/NĐ-CP")
+Q("qlt", "Đối với loại thuế khai theo quý, thời hạn nộp hồ sơ khai thuế là:",
+  ["Chậm nhất là ngày thứ 20 của tháng đầu của quý tiếp theo", "Chậm nhất là ngày cuối cùng của tháng đầu của quý tiếp theo quý phát sinh nghĩa vụ thuế", "Chậm nhất là ngày cuối cùng của quý tiếp theo", "Chậm nhất là ngày thứ 30 kể từ ngày kết thúc quý"], "B", "Khoản 3 Điều 10 NĐ 252/2026/NĐ-CP.", "Khoản 3 Điều 10 NĐ 252/2026/NĐ-CP")
+Q("qlt", "Đối với loại thuế khai theo từng lần phát sinh, thời hạn nộp hồ sơ khai thuế chậm nhất là:",
+  ["Ngày thứ 05 kể từ ngày phát sinh", "Ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế", "Ngày thứ 20 của tháng tiếp theo", "Ngày thứ 30 kể từ ngày phát sinh"], "B", "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP.", "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP")
+Q("qlt", "Doanh nghiệp có quyết định giải thể. Thời hạn nộp hồ sơ khai thuế, hồ sơ quyết toán thuế là:",
+  ["Chậm nhất ngày thứ 30 kể từ ngày có quyết định", "Chậm nhất ngày thứ 45 kể từ ngày có quyết định về việc chấm dứt hoạt động, giải thể", "Chậm nhất ngày thứ 90", "Cuối năm dương lịch"], "B", "Điểm b khoản 5 Điều 10 NĐ 252/2026: ngày thứ 45.", "Điểm b khoản 5 Điều 10 NĐ 252/2026/NĐ-CP")
+Q("qlt", "Cá nhân có thu nhập từ tiền lương, tiền công trực tiếp quyết toán thuế TNCN với cơ quan thuế, thời hạn nộp hồ sơ là:",
+  ["Ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc năm dương lịch", "Ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch", "Ngày 30/6 năm sau", "Ngày 31/12 năm sau"], "B", "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP.", "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP")
+Q("qlt", "Mức tính tiền chậm nộp theo Luật Quản lý thuế 108/2025/QH15 là:",
+  ["0,02%/ngày", "0,03%/ngày tính trên số tiền thuế chậm nộp", "0,05%/ngày", "0,07%/ngày"], "B", "Khoản 2 Điều 16 Luật QLT 108/2025/QH15.", "Điều 16 Luật QLT 108/2025/QH15")
+Q("qlt", "Hạn nộp tờ khai thuế quý trùng ngày Chủ nhật thì:",
+  ["Phải nộp trước đó một ngày", "Ngày hết hạn là ngày làm việc tiếp theo", "Bị tính chậm nộp từ ngày Chủ nhật", "Được gia hạn 10 ngày"], "B", "Khoản 7 Điều 3 NĐ 252/2026: ngày cuối cùng của thời hạn trùng ngày nghỉ thì tính là ngày làm việc tiếp theo.", "Khoản 7 Điều 3 NĐ 252/2026/NĐ-CP")
+Q("qlt", "Tổng số thuế TNDN tạm nộp của 4 quý không được thấp hơn bao nhiêu % số thuế phải nộp theo quyết toán năm để không bị tính tiền chậm nộp phần chênh lệch?",
+  ["70%", "75%", "80%", "90%"], "C", "Tổng 4 quý tạm nộp không thấp hơn 80% số thuế quyết toán.", "Điều 24 NĐ 252/2026/NĐ-CP")
+X("qlt", "Tính tiền chậm nộp",
+  "Công ty H phải nộp thuế GTGT tháng 3/2026 là 100.000.000 đồng, hạn nộp ngày 20/4/2026 (thứ Hai). Công ty nộp tiền vào ngày 30/4/2026.\nYêu cầu: xác định số ngày chậm nộp và tiền chậm nộp.",
+  [("Số ngày chậm nộp", 9, None), ("Tiền chậm nộp", 270_000, None)],
+  "• Số ngày chậm nộp tính từ ngày tiếp theo ngày hết hạn (21/4) đến ngày liền kề trước ngày nộp (29/4): 9 ngày.\n• Tiền chậm nộp = 100.000.000 × 0,03% × 9 = 270.000 đồng.", "Điều 16 Luật QLT 108/2025/QH15; khoản 2 Điều 10 NĐ 252/2026/NĐ-CP", review=True)
 Q("qlt", "Đối với cá nhân, hộ kinh doanh, mã số thuế được sử dụng là:",
   ["Mã số do cơ quan thuế cấp 10 chữ số", "Mã số 13 chữ số", "Số định danh cá nhân", "Số hộ chiếu"], "C", "Cá nhân, hộ gia đình, hộ và cá nhân kinh doanh dùng số định danh cá nhân làm mã số thuế.", "TT 90/2026/TT-BTC")
 Q("qlt", "Ưu tiên nào sau đây thuộc chế độ ưu tiên dành cho NNT tuân thủ tốt?",
@@ -259,15 +287,15 @@ N("tncn", "Cá nhân cư trú",
   R_TNCN)
 N("tncn", "Giảm trừ gia cảnh và biểu thuế lũy tiến",
   "• Giảm trừ bản thân: 15,5 triệu đồng/tháng; mỗi người phụ thuộc: 6,2 triệu đồng/tháng (áp dụng từ kỳ tính thuế 2026).\n• Biểu thuế lũy tiến từng phần 5 bậc (thu nhập tính thuế/tháng):\n  – Đến 10 triệu: 5%\n  – Trên 10 đến 30 triệu: 10%\n  – Trên 30 đến 60 triệu: 20%\n  – Trên 60 đến 100 triệu: 30%\n  – Trên 100 triệu: 35%",
-  R_TNCN, review=True)
+  "Điều 9, Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15")
 N("tncn", "Thuế suất toàn phần thường gặp",
   "• Khấu trừ 10% với cá nhân không ký HĐLĐ hoặc HĐLĐ dưới 3 tháng, thu nhập từ 2 triệu đồng/lần trở lên.\n• Cá nhân không cư trú có thu nhập từ tiền lương: 20%.\n• Cổ tức, lợi tức: 5%.\n• Chuyển nhượng chứng khoán: 0,1% trên giá chuyển nhượng từng lần.\n• Chuyển nhượng bất động sản: 2% trên giá chuyển nhượng.\n• Trúng thưởng, thừa kế, quà tặng: 10% trên phần vượt ngưỡng quy định.",
   R_TNCN, review=True)
 
 C("tncn", "Hai tiêu chí xác định cá nhân cư trú?", "(1) Có mặt tại VN từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục; hoặc (2) có nơi ở thường xuyên (đăng ký thường trú, hoặc thuê nhà với hợp đồng từ 183 ngày trong năm).", R_TNCN)
 C("tncn", "Ngày đến và ngày đi tính bao nhiêu ngày cư trú?", "Tính chung là 01 ngày.", R_TNCN)
-C("tncn", "Mức giảm trừ gia cảnh từ kỳ tính thuế 2026?", "Bản thân 15,5 triệu đồng/tháng; người phụ thuộc 6,2 triệu đồng/tháng.", R_TNCN, review=True)
-C("tncn", "Biểu thuế lũy tiến TNCN hiện hành có mấy bậc?", "5 bậc: 5%, 10%, 20%, 30%, 35% (ngưỡng 10 – 30 – 60 – 100 triệu/tháng).", R_TNCN, review=True)
+C("tncn", "Mức giảm trừ gia cảnh từ kỳ tính thuế 2026?", "Bản thân 15,5 triệu đồng/tháng; người phụ thuộc 6,2 triệu đồng/tháng.", "Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15")
+C("tncn", "Biểu thuế lũy tiến TNCN hiện hành có mấy bậc?", "5 bậc: 5%, 10%, 20%, 30%, 35% (ngưỡng 10 – 30 – 60 – 100 triệu/tháng).", "Điều 9 Luật Thuế TNCN 109/2025/QH15")
 C("tncn", "Thuế suất TNCN tiền lương của cá nhân không cư trú?", "20% trên thu nhập chịu thuế.", R_TNCN)
 C("tncn", "Thuế TNCN chuyển nhượng chứng khoán và bất động sản?", "Chứng khoán 0,1% giá chuyển nhượng từng lần; BĐS 2% giá chuyển nhượng.", R_TNCN, review=True)
 C("tncn", "Khi nào khấu trừ 10% thuế TNCN?", "Trả thu nhập cho cá nhân không ký HĐLĐ hoặc HĐLĐ dưới 3 tháng, từ 2 triệu đồng/lần trở lên.", R_TNCN, review=True)
@@ -279,7 +307,7 @@ Q("tncn", "Ông An có đăng ký thường trú tại Hà Nội, năm 2026 ch�
 Q("tncn", "Cá nhân không cư trú chịu thuế TNCN đối với:",
   ["Thu nhập phát sinh trong và ngoài Việt Nam", "Chỉ thu nhập phát sinh ngoài Việt Nam", "Thu nhập phát sinh tại Việt Nam, không phân biệt nơi trả và nhận thu nhập", "Chỉ thu nhập do tổ chức tại Việt Nam chi trả"], "C", "Không cư trú chỉ chịu thuế thu nhập phát sinh tại Việt Nam, không phân biệt nơi trả, nơi nhận.", R_TNCN)
 Q("tncn", "Mức giảm trừ gia cảnh cho mỗi người phụ thuộc áp dụng từ kỳ tính thuế 2026 là:",
-  ["4,4 triệu đồng/tháng", "5,5 triệu đồng/tháng", "6,2 triệu đồng/tháng", "7 triệu đồng/tháng"], "C", "Từ kỳ tính thuế 2026: bản thân 15,5 triệu, người phụ thuộc 6,2 triệu đồng/tháng.", R_TNCN, review=True)
+  ["4,4 triệu đồng/tháng", "5,5 triệu đồng/tháng", "6,2 triệu đồng/tháng", "7 triệu đồng/tháng"], "C", "Từ kỳ tính thuế 2026: bản thân 15,5 triệu, người phụ thuộc 6,2 triệu đồng/tháng.", "Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15")
 Q("tncn", "Thuế suất thuế TNCN đối với thu nhập từ tiền lương, tiền công của cá nhân không cư trú là:",
   ["10%", "20%", "Biểu lũy tiến từng phần", "5%"], "B", "Cá nhân không cư trú: 20% trên thu nhập chịu thuế từ tiền lương.", R_TNCN)
 Q("tncn", "Công ty trả thù lao 3 triệu đồng cho cộng tác viên không ký hợp đồng lao động. Số thuế TNCN công ty phải khấu trừ là:",
@@ -290,7 +318,7 @@ Q("tncn", "Ngày nhập cảnh và ngày xuất cảnh của cá nhân được 
 X("tncn", "Thuế TNCN từ tiền lương tháng",
   "Bà Hoa là cá nhân cư trú, tháng 5/2026 có:\n• Tiền lương 40 triệu đồng.\n• Lương làm căn cứ đóng bảo hiểm bắt buộc 20 triệu đồng; bà đóng BHXH, BHYT, BHTN 10,5%.\n• Đăng ký 01 người phụ thuộc.\nÁp dụng giảm trừ 15,5 triệu (bản thân), 6,2 triệu (người phụ thuộc) và biểu thuế 5 bậc.\nYêu cầu: tính tiền bảo hiểm được trừ, thu nhập tính thuế và thuế TNCN.",
   [("Bảo hiểm bắt buộc được trừ", 2_100_000, None), ("Thu nhập tính thuế", 16_200_000, None), ("Thuế TNCN phải khấu trừ", 1_120_000, None)],
-  "• Bảo hiểm = 20 triệu × 10,5% = 2,1 triệu.\n• Thu nhập tính thuế = 40 − 2,1 − 15,5 − 6,2 = 16,2 triệu.\n• Thuế: 10 triệu × 5% = 0,5 triệu; 6,2 triệu × 10% = 0,62 triệu. Tổng 1,12 triệu.", R_TNCN, review=True)
+  "• Bảo hiểm = 20 triệu × 10,5% = 2,1 triệu.\n• Thu nhập tính thuế = 40 − 2,1 − 15,5 − 6,2 = 16,2 triệu.\n• Thuế: 10 triệu × 5% = 0,5 triệu; 6,2 triệu × 10% = 0,62 triệu. Tổng 1,12 triệu.", "Điều 9, Điều 10 Luật Thuế TNCN 109/2025/QH15")
 
 # --- Hộ kinh doanh ---
 N("hkd", "Hộ, cá nhân kinh doanh (điểm chính)",
@@ -466,6 +494,12 @@ X("bctc", "Lập nhanh kết quả kinh doanh",
   "• DTT = 1.000 − 50 = 950.\n• LN gộp = 950 − 600 = 350.\n• LN thuần = 350 + 10 − 20 − 80 − 120 = 140 (triệu đồng).", R_99)
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ketoan_bosung.py"), encoding="utf-8").read())
+
+for _p in (T, K):
+    for _x in _p["exercises"]:
+        for _s in _x["steps"]:
+            if _s["label"].startswith("Số ngày"): _s["unit"] = "ngày"; _s["tol"] = 0
+            if "(đ/kg)" in _s["label"]: _s["label"] = _s["label"].replace(" (đ/kg)", ""); _s["unit"] = "đ/kg"
 
 for p, fname in ((T, "phap-luat-thue.json"), (K, "ke-toan.json")):
     with open(os.path.join(OUT, "dai-ly-thue", fname), "w", encoding="utf-8") as f:

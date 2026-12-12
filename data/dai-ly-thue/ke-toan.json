@@ -1443,9 +1443,9 @@
      "unit": "đồng"
     },
     {
-     "label": "Đơn giá bình quân cuối kỳ (đ/kg)",
+     "label": "Đơn giá bình quân cuối kỳ",
      "answer": 11000,
-     "unit": "đồng"
+     "unit": "đ/kg"
     },
     {
      "label": "Trị giá xuất kho theo bình quân",

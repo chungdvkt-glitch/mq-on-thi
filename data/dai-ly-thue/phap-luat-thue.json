@@ -71,111 +71,117 @@
   {
    "id": "n6",
    "topic": "qlt",
-   "title": "Thời hạn nộp hồ sơ khai thuế (để ôn)",
-   "body": "• Khai tháng: chậm nhất ngày 20 tháng sau.\n• Khai quý: chậm nhất ngày cuối cùng của tháng đầu quý sau.\n• Quyết toán năm (TNDN, TNCN tổ chức chi trả): chậm nhất ngày cuối cùng của tháng thứ 3 kể từ kết thúc năm.\n• Cá nhân tự quyết toán TNCN: chậm nhất ngày cuối cùng tháng thứ 4.\n• Thời hạn nộp thuế: chậm nhất là ngày cuối cùng của thời hạn nộp hồ sơ khai thuế.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "title": "Thời hạn nộp hồ sơ khai thuế (Điều 10 NĐ 252/2026/NĐ-CP)",
+   "body": "• Khoản 1 – khai theo từng lần phát sinh: chậm nhất là ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế.\n• Khoản 2 – khai theo tháng: chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế.\n• Khoản 3 – khai theo quý: chậm nhất là ngày cuối cùng của tháng đầu của quý tiếp theo quý phát sinh nghĩa vụ thuế.\n• Khoản 4 – khai theo năm: chậm nhất là ngày cuối cùng của tháng đầu tiên của năm dương lịch hoặc năm tài chính tiếp theo.\n• Khoản 5 điểm a – quyết toán năm: chậm nhất là ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế.\n• Khoản 5 điểm b – chấm dứt hoạt động, giải thể, phá sản…: chậm nhất là ngày thứ 45 kể từ ngày có quyết định về việc chấm dứt hoạt động, giải thể.\n• Khoản 5 điểm c – cá nhân trực tiếp quyết toán TNCN từ tiền lương, tiền công: chậm nhất là ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch.\n• Ngày cuối cùng của thời hạn trùng ngày nghỉ thì tính là ngày làm việc tiếp theo (khoản 7 Điều 3 NĐ 252/2026/NĐ-CP).",
+   "ref": "Điều 10, khoản 7 Điều 3 NĐ 252/2026/NĐ-CP; Luật QLT 108/2025/QH15"
   },
   {
    "id": "n7",
+   "topic": "qlt",
+   "title": "Tiền chậm nộp",
+   "body": "• Mức tính tiền chậm nộp bằng 0,03%/ngày tính trên số tiền thuế chậm nộp (khoản 2 Điều 16 Luật QLT 108/2025/QH15).\n• Tiền chậm nộp = Số tiền thuế chậm nộp × 0,03% × Số ngày chậm nộp.\n• Số ngày chậm nộp tính liên tục từ ngày tiếp theo ngày hết thời hạn nộp đến ngày liền kề trước ngày nộp tiền vào ngân sách.\n• Tạm nộp thuế TNDN theo quý: tổng 4 quý không thấp hơn 80% số thuế phải nộp theo quyết toán năm, nếu thấp hơn thì phần chênh lệch bị tính tiền chậm nộp (Điều 24 NĐ 252/2026/NĐ-CP).",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15; Điều 24 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "n8",
    "topic": "qlt",
    "title": "Khai bổ sung",
    "body": "Được khai bổ sung trong 05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, nhưng trước khi cơ quan thuế công bố quyết định thanh tra, kiểm tra tại trụ sở NNT.",
    "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
   },
   {
-   "id": "n8",
+   "id": "n9",
    "topic": "hoadon",
    "title": "Thời điểm lập hóa đơn",
    "body": "• Bán hàng hóa: thời điểm chuyển giao quyền sở hữu, quyền sử dụng, không phân biệt đã thu tiền hay chưa.\n• Xuất khẩu: chậm nhất ngày làm việc tiếp theo kể từ ngày thông quan.\n• Dịch vụ: khi hoàn thành cung cấp dịch vụ; nếu thu tiền trước hoặc trong khi cung cấp thì lập khi thu tiền (trừ tiền đặt cọc).\n• Xây dựng, lắp đặt: khi nghiệm thu, bàn giao công trình, hạng mục, khối lượng hoàn thành.\n• Bán lẻ xăng dầu: khi kết thúc từng lần bán.\n• Dịch vụ cần đối soát (viễn thông, ngân hàng…): khi hoàn thành đối soát, chậm nhất ngày 07 tháng sau.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "n9",
+   "id": "n10",
    "topic": "hoadon",
    "title": "Ký hiệu hóa đơn",
    "body": "Mẫu số (1 ký tự): 1 GTGT; 2 bán hàng; 3 bán tài sản công; 4 bán hàng dự trữ quốc gia; 5 tem, vé, thẻ; 6 phiếu xuất kho kiêm vận chuyển nội bộ, gửi bán đại lý; 7 hóa đơn thương mại điện tử.\nKý hiệu (6 ký tự): ký tự 1 C (có mã) / K (không mã); ký tự 2-3 năm lập (26); ký tự 4 loại: T đăng ký sử dụng, D tài sản công/đặc thù, L cấp từng lần, M máy tính tiền, N phiếu XK nội bộ, B phiếu XK gửi đại lý, X TMĐT; ký tự 5-6 do người bán tự đặt.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "n10",
+   "id": "n11",
    "topic": "hoadon",
    "title": "Xử lý hóa đơn có sai sót",
    "body": "• Sai tên, địa chỉ người mua nhưng đúng MST và đúng số tiền: thông báo người mua, gửi Mẫu 04/SS-HĐĐT, không phải lập lại hóa đơn.\n• Sai MST, số lượng, đơn giá, thuế suất, tiền thuế…: lập hóa đơn điều chỉnh (ghi dương hoặc âm) hoặc hóa đơn thay thế, ghi rõ điều chỉnh/thay thế cho hóa đơn số… ngày….\n• Trả lại hàng: người bán lập hóa đơn điều chỉnh (hoặc người mua lập hóa đơn trả lại nếu có thỏa thuận).",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "n11",
+   "id": "n12",
    "topic": "hoadon",
    "title": "Trường hợp không phải lập hóa đơn",
    "body": "• Góp vốn bằng tài sản; điều chuyển tài sản nội bộ, khi chia, tách, sáp nhập, chuyển đổi loại hình.\n• Hàng hóa, dịch vụ tiêu dùng nội bộ để tiếp tục sản xuất kinh doanh.\n• Khoản thu không gắn với bán hàng: bồi thường, tiền thưởng, thu hộ, chi hộ.\n• Máy móc cho mượn không thu tiền.",
    "ref": "Điều 7 NĐ 254/2026/NĐ-CP"
   },
   {
-   "id": "n12",
+   "id": "n13",
    "topic": "gtgt",
    "title": "Thuế suất GTGT",
    "body": "• 0%: hàng hóa, dịch vụ xuất khẩu; vận tải quốc tế. Không áp dụng 0% cho: chuyển giao công nghệ, quyền SHTT ra nước ngoài; cấp tín dụng; chuyển nhượng vốn; thuốc lá, rượu, bia NK rồi XK; xăng dầu NK rồi bán vào khu phi thuế quan; ô tô bán vào khu phi thuế quan…\n• Điều kiện 0%: hợp đồng; chứng từ thanh toán không dùng tiền mặt; tờ khai hải quan (hàng hóa).\n• 5%: nước sạch, phân bón, thiết bị y tế, thuốc chữa bệnh, sách, đồ chơi trẻ em, nhà ở xã hội…\n• 10%: còn lại. Không xác định được thì tính theo mức cao nhất.\n• Giảm 2% (10% còn 8%) theo nghị quyết của Quốc hội trong thời hạn áp dụng.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "n13",
+   "id": "n14",
    "topic": "gtgt",
    "title": "Điều kiện khấu trừ thuế GTGT đầu vào",
    "body": "• Có hóa đơn GTGT hợp pháp hoặc chứng từ nộp thuế khâu nhập khẩu / nộp thay nhà thầu nước ngoài.\n• Có chứng từ thanh toán không dùng tiền mặt với hàng hóa, dịch vụ mua từng lần từ 5 triệu đồng trở lên (giá đã có thuế).\n• Mua trả chậm từ 5 triệu: chưa đến hạn vẫn khấu trừ; đến hạn không có chứng từ thì kê khai điều chỉnh giảm.\n• Ô tô chở người từ 9 chỗ trở xuống (không kinh doanh vận tải, du lịch, khách sạn): chỉ khấu trừ thuế tương ứng phần giá trị đến 1,6 tỷ đồng.\n• Dùng chung cho chịu thuế và không chịu thuế: khấu trừ theo tỷ lệ doanh thu chịu thuế / tổng doanh thu nếu không hạch toán riêng.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "n14",
+   "id": "n15",
    "topic": "gtgt",
    "title": "Phương pháp tính thuế",
    "body": "• Khấu trừ: thuế phải nộp = thuế đầu ra − thuế đầu vào được khấu trừ. Áp dụng với cơ sở có doanh thu năm từ 1 tỷ đồng trở lên hoặc đăng ký tự nguyện.\n• Trực tiếp trên GTGT: mua bán, chế tác vàng, bạc, đá quý.\n• Trực tiếp theo tỷ lệ % trên doanh thu: phân phối, cung cấp hàng hóa 1%; dịch vụ, xây dựng không bao thầu NVL 5%; sản xuất, vận tải, dịch vụ gắn hàng hóa, xây dựng có bao thầu NVL 3%; hoạt động khác 2%.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "n15",
+   "id": "n16",
    "topic": "gtgt",
    "title": "Hoàn thuế GTGT",
    "body": "• Xuất khẩu: thuế đầu vào chưa khấu trừ hết từ 300 triệu đồng trở lên; số hoàn không vượt 10% doanh thu xuất khẩu của kỳ, phần vượt chuyển kỳ sau.\n• Dự án đầu tư: sau khi bù trừ với thuế phải nộp của hoạt động SXKD, còn từ 300 triệu trở lên.\n• Chỉ sản xuất hàng hóa, dịch vụ chịu thuế 5%: còn từ 300 triệu sau 12 tháng hoặc 4 quý liên tục.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "n16",
+   "id": "n17",
    "topic": "gtgt",
    "title": "Giá tính thuế các trường hợp đặc biệt",
    "body": "• Hàng khuyến mại theo pháp luật thương mại: giá tính thuế bằng 0.\n• Biếu, tặng, trao đổi, tiêu dùng nội bộ: giá của hàng cùng loại tại thời điểm phát sinh. Tiêu dùng nội bộ để tiếp tục sản xuất kinh doanh thì không phải tính thuế.\n• Bất động sản: giá bán chưa thuế trừ giá đất được trừ.\n• Gia công: giá gia công gồm tiền công, nhiên liệu, vật liệu phụ.\n• Xây dựng: giá trị công trình, hạng mục bàn giao chưa thuế.\n• Nhập khẩu: giá tính thuế NK + thuế NK + thuế TTĐB + thuế BVMT (nếu có).",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "n17",
+   "id": "n18",
    "topic": "tndn",
    "title": "Thuế suất thuế TNDN",
    "body": "• Phổ thông 20%.\n• Doanh nghiệp có tổng doanh thu năm không quá 3 tỷ đồng: 15%.\n• Tổng doanh thu năm trên 3 tỷ đến không quá 50 tỷ đồng: 17%.\n• Dầu khí, tài nguyên quý hiếm: 25% – 50%.\n• Chuyển nhượng vốn, chuyển nhượng BĐS: tính vào thu nhập khác, thuế suất 20%.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "n18",
+   "id": "n19",
    "topic": "tndn",
    "title": "Công thức tính thuế TNDN",
    "body": "Thu nhập chịu thuế = Doanh thu − Chi phí được trừ + Thu nhập khác.\nThu nhập tính thuế = Thu nhập chịu thuế − Thu nhập miễn thuế − Lỗ được kết chuyển.\nThuế TNDN = (Thu nhập tính thuế − Trích quỹ KH&CN) × Thuế suất.\n• Lỗ chuyển liên tục, không quá 05 năm kể từ năm sau năm phát sinh lỗ.\n• Quỹ KH&CN trích tối đa 20% thu nhập tính thuế; sau 5 năm không dùng hoặc dùng không hết 70% thì bị thu hồi thuế và tính lãi.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "n19",
+   "id": "n20",
    "topic": "tndn",
    "title": "Điều kiện chi phí được trừ",
    "body": "1. Thực tế phát sinh, liên quan đến hoạt động sản xuất kinh doanh.\n2. Có hóa đơn, chứng từ hợp pháp.\n3. Hóa đơn từng lần từ 5 triệu đồng trở lên phải có chứng từ thanh toán không dùng tiền mặt.\nChi R&D được tính vào chi phí được trừ tối đa 200% chi phí thực tế.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "n20",
+   "id": "n21",
    "topic": "tndn",
    "title": "Khoản chi không được trừ hay ra thi",
    "body": "• Khấu hao phần nguyên giá vượt 1,6 tỷ đồng/xe ô tô chở người từ 9 chỗ trở xuống (trừ kinh doanh vận tải, du lịch, khách sạn).\n• Tiền lương không thực chi, không ghi trong HĐLĐ, quy chế; trích quỹ dự phòng tiền lương vượt 17% quỹ lương thực hiện.\n• Lãi vay tương ứng phần vốn điều lệ còn thiếu theo tiến độ góp; lãi vay của đối tượng không phải tổ chức tín dụng vượt mức Bộ luật Dân sự.\n• Chi phúc lợi trực tiếp cho người lao động vượt 01 tháng lương bình quân thực hiện trong năm.\n• Bảo hiểm hưu trí tự nguyện, nhân thọ cho người lao động vượt 5 triệu đồng/tháng/người.\n• Tiền phạt vi phạm hành chính; tài trợ không đúng đối tượng.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "n21",
+   "id": "n22",
    "topic": "tndn",
    "title": "Thu nhập miễn thuế tiêu biểu",
    "body": "• Trồng trọt, chăn nuôi, chế biến nông, thủy sản ở địa bàn đặc biệt khó khăn.\n• Thực hiện hợp đồng nghiên cứu khoa học, đổi mới sáng tạo, chuyển đổi số (tối đa 3 năm).\n• Thu nhập được chia từ góp vốn trong nước sau khi bên nhận góp vốn đã nộp thuế TNDN.\n• Doanh nghiệp sử dụng lao động là người khuyết tật, sau cai nghiện… theo điều kiện.\n• Chính sách miễn thuế với doanh nghiệp, hộ có tổng doanh thu năm từ 1 tỷ đồng trở xuống theo quy định.",
@@ -183,22 +189,21 @@
    "review": true
   },
   {
-   "id": "n22",
+   "id": "n23",
    "topic": "tncn",
    "title": "Cá nhân cư trú",
    "body": "Đáp ứng một trong hai điều kiện:\n1. Có mặt tại Việt Nam từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục kể từ ngày đầu tiên có mặt (ngày đến và ngày đi tính là 01 ngày).\n2. Có nơi ở thường xuyên: nơi đăng ký thường trú, hoặc nhà thuê để ở với tổng thời hạn hợp đồng thuê từ 183 ngày trở lên trong năm.\nCó nơi ở thường xuyên nhưng có mặt dưới 183 ngày: nếu chứng minh là cư trú nước khác thì là không cư trú; không chứng minh được thì là cư trú.\nCư trú chịu thuế trên thu nhập toàn cầu; không cư trú chỉ chịu thuế thu nhập phát sinh tại Việt Nam.",
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "n23",
+   "id": "n24",
    "topic": "tncn",
    "title": "Giảm trừ gia cảnh và biểu thuế lũy tiến",
    "body": "• Giảm trừ bản thân: 15,5 triệu đồng/tháng; mỗi người phụ thuộc: 6,2 triệu đồng/tháng (áp dụng từ kỳ tính thuế 2026).\n• Biểu thuế lũy tiến từng phần 5 bậc (thu nhập tính thuế/tháng):\n  – Đến 10 triệu: 5%\n  – Trên 10 đến 30 triệu: 10%\n  – Trên 30 đến 60 triệu: 20%\n  – Trên 60 đến 100 triệu: 30%\n  – Trên 100 triệu: 35%",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điều 9, Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
   },
   {
-   "id": "n24",
+   "id": "n25",
    "topic": "tncn",
    "title": "Thuế suất toàn phần thường gặp",
    "body": "• Khấu trừ 10% với cá nhân không ký HĐLĐ hoặc HĐLĐ dưới 3 tháng, thu nhập từ 2 triệu đồng/lần trở lên.\n• Cá nhân không cư trú có thu nhập từ tiền lương: 20%.\n• Cổ tức, lợi tức: 5%.\n• Chuyển nhượng chứng khoán: 0,1% trên giá chuyển nhượng từng lần.\n• Chuyển nhượng bất động sản: 2% trên giá chuyển nhượng.\n• Trúng thưởng, thừa kế, quà tặng: 10% trên phần vượt ngưỡng quy định.",
@@ -206,7 +211,7 @@
    "review": true
   },
   {
-   "id": "n25",
+   "id": "n26",
    "topic": "hkd",
    "title": "Hộ, cá nhân kinh doanh (điểm chính)",
    "body": "• Từ 2026 bỏ thuế khoán; hộ kinh doanh tự khai, tự nộp.\n• Hộ, cá nhân có doanh thu năm từ ngưỡng không chịu thuế trở xuống không phải nộp thuế GTGT, TNCN.\n• Hộ có doanh thu năm từ 1 tỷ đồng trở lên phải dùng hóa đơn điện tử khởi tạo từ máy tính tiền.\n• Cá nhân kinh doanh trên sàn TMĐT có chức năng thanh toán: sàn khấu trừ, nộp thay.\n• Mã số thuế của hộ là số định danh cá nhân của chủ hộ.",
@@ -214,7 +219,7 @@
    "review": true
   },
   {
-   "id": "n26",
+   "id": "n27",
    "topic": "ntnn",
    "title": "Thuế nhà thầu nước ngoài",
    "body": "• Bên Việt Nam khấu trừ, nộp thay trước khi thanh toán.\n• Tỷ lệ GTGT trên doanh thu: dịch vụ 5%; xây dựng không bao thầu 5%; sản xuất, vận tải, xây dựng có bao thầu 3%.\n• Tỷ lệ TNDN trên doanh thu: thương mại hàng hóa 1%; dịch vụ 5%; xây dựng, vận tải 2%; lãi tiền vay 5%; bản quyền 10%; chuyển nhượng chứng khoán 0,1%.\n• Hợp đồng net: doanh thu tính thuế TNDN = doanh thu chưa có thuế TNDN / (1 − tỷ lệ TNDN); doanh thu tính thuế GTGT = doanh thu chưa có GTGT / (1 − tỷ lệ GTGT).",
@@ -282,224 +287,270 @@
    "id": "c9",
    "topic": "qlt",
    "front": "Mức tính tiền chậm nộp thuế?",
-   "back": "0,03%/ngày tính trên số tiền thuế chậm nộp.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "back": "0,03%/ngày tính trên số tiền thuế chậm nộp (khoản 2 Điều 16 Luật QLT 108/2025/QH15).",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15"
   },
   {
    "id": "c10",
+   "topic": "qlt",
+   "front": "Thời hạn nộp hồ sơ khai thuế theo tháng?",
+   "back": "Chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế.",
+   "ref": "Khoản 2 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c11",
+   "topic": "qlt",
+   "front": "Thời hạn nộp hồ sơ khai thuế theo quý?",
+   "back": "Chậm nhất là ngày cuối cùng của tháng đầu của quý tiếp theo quý phát sinh nghĩa vụ thuế.",
+   "ref": "Khoản 3 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c12",
+   "topic": "qlt",
+   "front": "Thời hạn nộp hồ sơ khai thuế theo từng lần phát sinh?",
+   "back": "Chậm nhất là ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế.",
+   "ref": "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c13",
+   "topic": "qlt",
+   "front": "Thời hạn nộp hồ sơ quyết toán thuế năm?",
+   "back": "Chậm nhất là ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế.",
+   "ref": "Điểm a khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c14",
+   "topic": "qlt",
+   "front": "Thời hạn cá nhân trực tiếp quyết toán TNCN từ tiền lương, tiền công?",
+   "back": "Chậm nhất là ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch.",
+   "ref": "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c15",
+   "topic": "qlt",
+   "front": "Thời hạn nộp hồ sơ khai thuế khi chấm dứt hoạt động, giải thể?",
+   "back": "Chậm nhất là ngày thứ 45 kể từ ngày có quyết định về việc chấm dứt hoạt động, giải thể.",
+   "ref": "Điểm b khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c16",
+   "topic": "qlt",
+   "front": "Hạn nộp hồ sơ trùng ngày nghỉ thì sao?",
+   "back": "Ngày hết hạn là ngày làm việc tiếp theo ngày nghỉ đó.",
+   "ref": "Khoản 7 Điều 3 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "c17",
    "topic": "hoadon",
    "front": "Thời điểm lập hóa đơn khi cung cấp dịch vụ có thu tiền trước?",
    "back": "Thời điểm thu tiền (không tính tiền đặt cọc bảo đảm thực hiện hợp đồng).",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c11",
+   "id": "c18",
    "topic": "hoadon",
    "front": "Thời điểm lập hóa đơn hoạt động xây dựng, lắp đặt?",
    "back": "Thời điểm nghiệm thu, bàn giao công trình, hạng mục, khối lượng hoàn thành, không phân biệt đã thu tiền hay chưa.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c12",
+   "id": "c19",
    "topic": "hoadon",
    "front": "Hóa đơn xuất khẩu lập chậm nhất khi nào?",
    "back": "Chậm nhất ngày làm việc tiếp theo kể từ ngày thông quan.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c13",
+   "id": "c20",
    "topic": "hoadon",
    "front": "Ký tự đầu C và K trong ký hiệu hóa đơn nghĩa là gì?",
    "back": "C: hóa đơn có mã của cơ quan thuế. K: hóa đơn không có mã.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c14",
+   "id": "c21",
    "topic": "hoadon",
    "front": "Ký tự thứ 4 là M trong ký hiệu hóa đơn?",
    "back": "Hóa đơn điện tử khởi tạo từ máy tính tiền.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c15",
+   "id": "c22",
    "topic": "hoadon",
    "front": "Mẫu số hóa đơn 1 và 2?",
    "back": "1: hóa đơn GTGT (phương pháp khấu trừ). 2: hóa đơn bán hàng (phương pháp trực tiếp, khu phi thuế quan).",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c16",
+   "id": "c23",
    "topic": "hoadon",
    "front": "Hóa đơn sai tên, địa chỉ người mua nhưng đúng MST, đúng tiền xử lý thế nào?",
    "back": "Thông báo người mua, gửi Mẫu 04/SS-HĐĐT cho cơ quan thuế; không phải lập lại hóa đơn.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c17",
+   "id": "c24",
    "topic": "hoadon",
    "front": "Dịch vụ viễn thông, ngân hàng cần đối soát lập hóa đơn khi nào?",
    "back": "Khi hoàn thành đối soát dữ liệu, chậm nhất ngày 07 của tháng sau tháng phát sinh.",
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "c18",
+   "id": "c25",
    "topic": "gtgt",
    "front": "Ngưỡng thanh toán không dùng tiền mặt để được khấu trừ thuế GTGT đầu vào?",
    "back": "Hàng hóa, dịch vụ mua từng lần từ 5 triệu đồng trở lên (giá đã có thuế GTGT).",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c19",
+   "id": "c26",
    "topic": "gtgt",
    "front": "Ô tô chở người từ 9 chỗ trở xuống được khấu trừ thuế GTGT đầu vào tối đa phần giá trị bao nhiêu?",
    "back": "Phần tương ứng giá trị đến 1,6 tỷ đồng (trừ xe dùng kinh doanh vận tải, du lịch, khách sạn).",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c20",
+   "id": "c27",
    "topic": "gtgt",
    "front": "Ngưỡng doanh thu bắt buộc áp dụng phương pháp khấu trừ thuế GTGT?",
    "back": "Doanh thu năm từ 1 tỷ đồng trở lên (hoặc đăng ký tự nguyện).",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c21",
+   "id": "c28",
    "topic": "gtgt",
    "front": "Tỷ lệ % tính thuế GTGT trực tiếp trên doanh thu?",
    "back": "Phân phối, cung cấp hàng hóa 1%; dịch vụ, xây dựng không bao thầu NVL 5%; sản xuất, vận tải, xây dựng có bao thầu NVL 3%; khác 2%.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c22",
+   "id": "c29",
    "topic": "gtgt",
    "front": "Điều kiện và trần hoàn thuế GTGT hàng xuất khẩu?",
    "back": "Thuế đầu vào chưa khấu trừ hết từ 300 triệu đồng; số hoàn không vượt 10% doanh thu xuất khẩu của kỳ.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c23",
+   "id": "c30",
    "topic": "gtgt",
    "front": "Giá tính thuế GTGT của hàng khuyến mại theo pháp luật thương mại?",
    "back": "Bằng 0.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c24",
+   "id": "c31",
    "topic": "gtgt",
    "front": "Ba điều kiện áp dụng thuế suất 0% cho hàng hóa xuất khẩu?",
    "back": "Hợp đồng; chứng từ thanh toán không dùng tiền mặt; tờ khai hải quan.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c25",
+   "id": "c32",
    "topic": "gtgt",
    "front": "Thời điểm xác định thuế GTGT với hàng hóa?",
    "back": "Thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng (hoặc thời điểm lập hóa đơn), không phân biệt đã thu tiền hay chưa.",
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "c26",
+   "id": "c33",
    "topic": "tndn",
    "front": "Thuế suất TNDN cho DN có tổng doanh thu năm không quá 3 tỷ đồng?",
    "back": "15%.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c27",
+   "id": "c34",
    "topic": "tndn",
    "front": "Thuế suất TNDN cho DN có tổng doanh thu năm trên 3 tỷ đến 50 tỷ đồng?",
    "back": "17%.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c28",
+   "id": "c35",
    "topic": "tndn",
    "front": "Thời gian chuyển lỗ tối đa?",
    "back": "Không quá 05 năm, kể từ năm tiếp theo năm phát sinh lỗ, chuyển toàn bộ và liên tục.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c29",
+   "id": "c36",
    "topic": "tndn",
    "front": "Mức trích tối đa quỹ phát triển khoa học và công nghệ?",
    "back": "20% thu nhập tính thuế. Sau 5 năm sử dụng dưới 70% thì bị thu hồi thuế và tính lãi.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c30",
+   "id": "c37",
    "topic": "tndn",
    "front": "Giới hạn chi phúc lợi cho người lao động được trừ?",
    "back": "Không vượt 01 tháng lương bình quân thực tế thực hiện trong năm.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c31",
+   "id": "c38",
    "topic": "tndn",
    "front": "Giới hạn bảo hiểm hưu trí tự nguyện, nhân thọ mua cho người lao động được trừ?",
    "back": "Không quá 5 triệu đồng/tháng/người.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c32",
+   "id": "c39",
    "topic": "tndn",
    "front": "Giới hạn trích quỹ dự phòng tiền lương được trừ?",
    "back": "Không quá 17% quỹ tiền lương thực hiện.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c33",
+   "id": "c40",
    "topic": "tndn",
    "front": "Chi R&D được tính vào chi phí được trừ tối đa bao nhiêu?",
    "back": "Tối đa 200% chi phí thực tế phát sinh.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c34",
+   "id": "c41",
    "topic": "tndn",
    "front": "Tạm nộp thuế TNDN chuyển nhượng BĐS thu tiền theo tiến độ?",
    "back": "1% trên doanh thu thu tiền.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "c35",
+   "id": "c42",
    "topic": "tncn",
    "front": "Hai tiêu chí xác định cá nhân cư trú?",
    "back": "(1) Có mặt tại VN từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục; hoặc (2) có nơi ở thường xuyên (đăng ký thường trú, hoặc thuê nhà với hợp đồng từ 183 ngày trong năm).",
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "c36",
+   "id": "c43",
    "topic": "tncn",
    "front": "Ngày đến và ngày đi tính bao nhiêu ngày cư trú?",
    "back": "Tính chung là 01 ngày.",
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "c37",
+   "id": "c44",
    "topic": "tncn",
    "front": "Mức giảm trừ gia cảnh từ kỳ tính thuế 2026?",
    "back": "Bản thân 15,5 triệu đồng/tháng; người phụ thuộc 6,2 triệu đồng/tháng.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
   },
   {
-   "id": "c38",
+   "id": "c45",
    "topic": "tncn",
    "front": "Biểu thuế lũy tiến TNCN hiện hành có mấy bậc?",
    "back": "5 bậc: 5%, 10%, 20%, 30%, 35% (ngưỡng 10 – 30 – 60 – 100 triệu/tháng).",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điều 9 Luật Thuế TNCN 109/2025/QH15"
   },
   {
-   "id": "c39",
+   "id": "c46",
    "topic": "tncn",
    "front": "Thuế suất TNCN tiền lương của cá nhân không cư trú?",
    "back": "20% trên thu nhập chịu thuế.",
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "c40",
+   "id": "c47",
    "topic": "tncn",
    "front": "Thuế TNCN chuyển nhượng chứng khoán và bất động sản?",
    "back": "Chứng khoán 0,1% giá chuyển nhượng từng lần; BĐS 2% giá chuyển nhượng.",
@@ -507,7 +558,7 @@
    "review": true
   },
   {
-   "id": "c41",
+   "id": "c48",
    "topic": "tncn",
    "front": "Khi nào khấu trừ 10% thuế TNCN?",
    "back": "Trả thu nhập cho cá nhân không ký HĐLĐ hoặc HĐLĐ dưới 3 tháng, từ 2 triệu đồng/lần trở lên.",
@@ -515,28 +566,28 @@
    "review": true
   },
   {
-   "id": "c42",
+   "id": "c49",
    "topic": "hkd",
    "front": "Mã số thuế của hộ kinh doanh?",
    "back": "Số định danh cá nhân của chủ hộ.",
    "ref": "TT 90/2026/TT-BTC"
   },
   {
-   "id": "c43",
+   "id": "c50",
    "topic": "hkd",
    "front": "Ai khấu trừ, nộp thay thuế cho cá nhân bán hàng trên sàn TMĐT có chức năng thanh toán?",
    "back": "Tổ chức quản lý sàn TMĐT.",
    "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
   },
   {
-   "id": "c44",
+   "id": "c51",
    "topic": "ntnn",
    "front": "Tỷ lệ thuế TNDN nhà thầu với tiền bản quyền?",
    "back": "10% trên doanh thu tính thuế.",
    "ref": "TT 20/2026/TT-BTC"
   },
   {
-   "id": "c45",
+   "id": "c52",
    "topic": "ntnn",
    "front": "Tỷ lệ thuế TNDN nhà thầu với cung cấp dịch vụ?",
    "back": "5% trên doanh thu tính thuế.",
@@ -645,17 +696,16 @@
   {
    "id": "q8",
    "topic": "qlt",
-   "q": "Hồ sơ khai thuế GTGT theo tháng phải nộp chậm nhất vào ngày nào?",
+   "q": "Đối với loại thuế khai theo tháng, thời hạn nộp hồ sơ khai thuế là:",
    "options": [
-    "Ngày 10 tháng sau",
-    "Ngày 20 tháng sau",
-    "Ngày 30 tháng sau",
-    "Ngày cuối cùng của tháng sau"
+    "Chậm nhất là ngày thứ 10 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế",
+    "Chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế",
+    "Chậm nhất là ngày thứ 30 của tháng tiếp theo",
+    "Chậm nhất là ngày cuối cùng của tháng tiếp theo"
    ],
    "answer": 1,
-   "explain": "Khai theo tháng: chậm nhất ngày 20 của tháng tiếp theo.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "explain": "Khoản 2 Điều 10 NĐ 252/2026: chậm nhất là ngày thứ 20 của tháng tiếp theo tháng phát sinh nghĩa vụ thuế.",
+   "ref": "Khoản 2 Điều 10 NĐ 252/2026/NĐ-CP"
   },
   {
    "id": "q9",
@@ -663,17 +713,114 @@
    "q": "Hồ sơ quyết toán thuế TNDN năm phải nộp chậm nhất vào:",
    "options": [
     "Ngày 31/01 năm sau",
-    "Ngày cuối cùng của tháng thứ 3 kể từ ngày kết thúc năm tài chính",
-    "Ngày cuối cùng của tháng thứ 4",
+    "Ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế",
+    "Ngày cuối cùng của tháng thứ 04",
     "Ngày 30/6 năm sau"
    ],
    "answer": 1,
-   "explain": "Quyết toán năm nộp chậm nhất ngày cuối cùng tháng thứ 3 sau khi kết thúc năm. Cá nhân tự quyết toán TNCN là tháng thứ 4.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "explain": "Điểm a khoản 5 Điều 10 NĐ 252/2026: ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế. Cá nhân tự quyết toán TNCN là tháng thứ 04.",
+   "ref": "Điểm a khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
   },
   {
    "id": "q10",
+   "topic": "qlt",
+   "q": "Đối với loại thuế khai theo quý, thời hạn nộp hồ sơ khai thuế là:",
+   "options": [
+    "Chậm nhất là ngày thứ 20 của tháng đầu của quý tiếp theo",
+    "Chậm nhất là ngày cuối cùng của tháng đầu của quý tiếp theo quý phát sinh nghĩa vụ thuế",
+    "Chậm nhất là ngày cuối cùng của quý tiếp theo",
+    "Chậm nhất là ngày thứ 30 kể từ ngày kết thúc quý"
+   ],
+   "answer": 1,
+   "explain": "Khoản 3 Điều 10 NĐ 252/2026/NĐ-CP.",
+   "ref": "Khoản 3 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "q11",
+   "topic": "qlt",
+   "q": "Đối với loại thuế khai theo từng lần phát sinh, thời hạn nộp hồ sơ khai thuế chậm nhất là:",
+   "options": [
+    "Ngày thứ 05 kể từ ngày phát sinh",
+    "Ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế",
+    "Ngày thứ 20 của tháng tiếp theo",
+    "Ngày thứ 30 kể từ ngày phát sinh"
+   ],
+   "answer": 1,
+   "explain": "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP.",
+   "ref": "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "q12",
+   "topic": "qlt",
+   "q": "Doanh nghiệp có quyết định giải thể. Thời hạn nộp hồ sơ khai thuế, hồ sơ quyết toán thuế là:",
+   "options": [
+    "Chậm nhất ngày thứ 30 kể từ ngày có quyết định",
+    "Chậm nhất ngày thứ 45 kể từ ngày có quyết định về việc chấm dứt hoạt động, giải thể",
+    "Chậm nhất ngày thứ 90",
+    "Cuối năm dương lịch"
+   ],
+   "answer": 1,
+   "explain": "Điểm b khoản 5 Điều 10 NĐ 252/2026: ngày thứ 45.",
+   "ref": "Điểm b khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "q13",
+   "topic": "qlt",
+   "q": "Cá nhân có thu nhập từ tiền lương, tiền công trực tiếp quyết toán thuế TNCN với cơ quan thuế, thời hạn nộp hồ sơ là:",
+   "options": [
+    "Ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc năm dương lịch",
+    "Ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch",
+    "Ngày 30/6 năm sau",
+    "Ngày 31/12 năm sau"
+   ],
+   "answer": 1,
+   "explain": "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP.",
+   "ref": "Điểm c khoản 5 Điều 10 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "q14",
+   "topic": "qlt",
+   "q": "Mức tính tiền chậm nộp theo Luật Quản lý thuế 108/2025/QH15 là:",
+   "options": [
+    "0,02%/ngày",
+    "0,03%/ngày tính trên số tiền thuế chậm nộp",
+    "0,05%/ngày",
+    "0,07%/ngày"
+   ],
+   "answer": 1,
+   "explain": "Khoản 2 Điều 16 Luật QLT 108/2025/QH15.",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15"
+  },
+  {
+   "id": "q15",
+   "topic": "qlt",
+   "q": "Hạn nộp tờ khai thuế quý trùng ngày Chủ nhật thì:",
+   "options": [
+    "Phải nộp trước đó một ngày",
+    "Ngày hết hạn là ngày làm việc tiếp theo",
+    "Bị tính chậm nộp từ ngày Chủ nhật",
+    "Được gia hạn 10 ngày"
+   ],
+   "answer": 1,
+   "explain": "Khoản 7 Điều 3 NĐ 252/2026: ngày cuối cùng của thời hạn trùng ngày nghỉ thì tính là ngày làm việc tiếp theo.",
+   "ref": "Khoản 7 Điều 3 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "q16",
+   "topic": "qlt",
+   "q": "Tổng số thuế TNDN tạm nộp của 4 quý không được thấp hơn bao nhiêu % số thuế phải nộp theo quyết toán năm để không bị tính tiền chậm nộp phần chênh lệch?",
+   "options": [
+    "70%",
+    "75%",
+    "80%",
+    "90%"
+   ],
+   "answer": 2,
+   "explain": "Tổng 4 quý tạm nộp không thấp hơn 80% số thuế quyết toán.",
+   "ref": "Điều 24 NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "q17",
    "topic": "qlt",
    "q": "Đối với cá nhân, hộ kinh doanh, mã số thuế được sử dụng là:",
    "options": [
@@ -687,7 +834,7 @@
    "ref": "TT 90/2026/TT-BTC"
   },
   {
-   "id": "q11",
+   "id": "q18",
    "topic": "qlt",
    "q": "Ưu tiên nào sau đây thuộc chế độ ưu tiên dành cho NNT tuân thủ tốt?",
    "options": [
@@ -701,7 +848,7 @@
    "ref": "Điều 34 Luật 108/2025"
   },
   {
-   "id": "q12",
+   "id": "q19",
    "topic": "hoadon",
    "q": "Doanh nghiệp cung cấp dịch vụ tư vấn, khách hàng trả trước 50% giá trị hợp đồng ngày 05/03, dịch vụ hoàn thành ngày 20/04. Thời điểm lập hóa đơn cho khoản tiền 50% là:",
    "options": [
@@ -715,7 +862,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q13",
+   "id": "q20",
    "topic": "hoadon",
    "q": "Thời điểm lập hóa đơn đối với hoạt động xây dựng, lắp đặt là:",
    "options": [
@@ -729,7 +876,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q14",
+   "id": "q21",
    "topic": "hoadon",
    "q": "Ký hiệu hóa đơn C26TAB cho biết:",
    "options": [
@@ -743,7 +890,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q15",
+   "id": "q22",
    "topic": "hoadon",
    "q": "Hóa đơn đã lập sai tên người mua nhưng đúng mã số thuế và đúng các chỉ tiêu tiền. Người bán xử lý thế nào?",
    "options": [
@@ -757,7 +904,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q16",
+   "id": "q23",
    "topic": "hoadon",
    "q": "Hóa đơn sai đơn giá, người bán có thể xử lý bằng cách nào?",
    "options": [
@@ -771,7 +918,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q17",
+   "id": "q24",
    "topic": "hoadon",
    "q": "Trường hợp nào sau đây KHÔNG phải lập hóa đơn?",
    "options": [
@@ -785,7 +932,7 @@
    "ref": "Điều 7 NĐ 254/2026/NĐ-CP"
   },
   {
-   "id": "q18",
+   "id": "q25",
    "topic": "hoadon",
    "q": "Thời điểm lập hóa đơn đối với hàng hóa xuất khẩu là:",
    "options": [
@@ -799,7 +946,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q19",
+   "id": "q26",
    "topic": "hoadon",
    "q": "Mẫu số hóa đơn 6 dùng cho chứng từ nào?",
    "options": [
@@ -813,7 +960,7 @@
    "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
   },
   {
-   "id": "q20",
+   "id": "q27",
    "topic": "gtgt",
    "q": "Doanh nghiệp mua hàng hóa trị giá 4,8 triệu đồng chưa thuế, thuế GTGT 10%, thanh toán bằng tiền mặt. Thuế GTGT đầu vào:",
    "options": [
@@ -827,7 +974,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q21",
+   "id": "q28",
    "topic": "gtgt",
    "q": "Hàng hóa nào sau đây áp dụng thuế suất GTGT 5%?",
    "options": [
@@ -841,7 +988,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q22",
+   "id": "q29",
    "topic": "gtgt",
    "q": "Doanh nghiệp mua ô tô 7 chỗ dùng cho quản lý, giá chưa thuế 2 tỷ đồng, thuế GTGT 200 triệu. Số thuế GTGT đầu vào được khấu trừ là:",
    "options": [
@@ -855,7 +1002,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q23",
+   "id": "q30",
    "topic": "gtgt",
    "q": "Điều kiện hoàn thuế GTGT đối với hàng hóa xuất khẩu là số thuế đầu vào chưa được khấu trừ hết từ:",
    "options": [
@@ -869,7 +1016,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q24",
+   "id": "q31",
    "topic": "gtgt",
    "q": "Giá tính thuế GTGT đối với hàng hóa dùng để khuyến mại theo quy định pháp luật thương mại là:",
    "options": [
@@ -883,7 +1030,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q25",
+   "id": "q32",
    "topic": "gtgt",
    "q": "Tỷ lệ % tính thuế GTGT theo phương pháp trực tiếp đối với dịch vụ, xây dựng không bao thầu nguyên vật liệu là:",
    "options": [
@@ -897,7 +1044,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q26",
+   "id": "q33",
    "topic": "gtgt",
    "q": "Doanh nghiệp có hàng hóa, dịch vụ dùng chung cho hoạt động chịu thuế và không chịu thuế GTGT nhưng không hạch toán riêng được thì thuế đầu vào được khấu trừ:",
    "options": [
@@ -911,7 +1058,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q27",
+   "id": "q34",
    "topic": "gtgt",
    "q": "Trường hợp nào KHÔNG được áp dụng thuế suất 0%?",
    "options": [
@@ -925,7 +1072,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q28",
+   "id": "q35",
    "topic": "gtgt",
    "q": "Doanh nghiệp xuất hàng hóa để tiếp tục quá trình sản xuất trong nội bộ doanh nghiệp thì:",
    "options": [
@@ -939,7 +1086,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q29",
+   "id": "q36",
    "topic": "gtgt",
    "q": "Thời điểm xác định thuế GTGT đối với hoạt động xây dựng, lắp đặt là:",
    "options": [
@@ -953,7 +1100,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q30",
+   "id": "q37",
    "topic": "gtgt",
    "q": "Cơ sở kinh doanh chỉ sản xuất hàng hóa chịu thuế suất 5% được hoàn thuế khi số thuế đầu vào chưa khấu trừ hết từ 300 triệu đồng trở lên sau:",
    "options": [
@@ -967,7 +1114,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q31",
+   "id": "q38",
    "topic": "gtgt",
    "q": "Mua hàng trả chậm trị giá 50 triệu, đến hạn thanh toán theo hợp đồng doanh nghiệp trả bằng tiền mặt. Doanh nghiệp phải:",
    "options": [
@@ -981,7 +1128,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "q32",
+   "id": "q39",
    "topic": "tndn",
    "q": "Doanh nghiệp có tổng doanh thu năm 2026 là 2,8 tỷ đồng (không thuộc diện ưu đãi). Thuế suất thuế TNDN áp dụng là:",
    "options": [
@@ -995,7 +1142,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q33",
+   "id": "q40",
    "topic": "tndn",
    "q": "Doanh nghiệp có tổng doanh thu năm 40 tỷ đồng, không thuộc diện ưu đãi. Thuế suất TNDN là:",
    "options": [
@@ -1009,7 +1156,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q34",
+   "id": "q41",
    "topic": "tndn",
    "q": "Doanh nghiệp bị lỗ năm 2025 được chuyển lỗ vào thu nhập chịu thuế các năm sau tối đa đến năm:",
    "options": [
@@ -1023,7 +1170,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q35",
+   "id": "q42",
    "topic": "tndn",
    "q": "Khoản chi nào sau đây KHÔNG được tính vào chi phí được trừ?",
    "options": [
@@ -1037,7 +1184,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q36",
+   "id": "q43",
    "topic": "tndn",
    "q": "Doanh nghiệp được trích lập quỹ phát triển khoa học và công nghệ tối đa:",
    "options": [
@@ -1051,7 +1198,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q37",
+   "id": "q44",
    "topic": "tndn",
    "q": "Doanh nghiệp chi phúc lợi trực tiếp cho người lao động. Phần chi được tính vào chi phí được trừ không vượt quá:",
    "options": [
@@ -1065,7 +1212,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q38",
+   "id": "q45",
    "topic": "tndn",
    "q": "Doanh nghiệp mua bảo hiểm nhân thọ cho người lao động 6 triệu đồng/tháng/người. Phần chi được trừ là:",
    "options": [
@@ -1079,7 +1226,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q39",
+   "id": "q46",
    "topic": "tndn",
    "q": "Công ty mua ô tô 5 chỗ dùng cho giám đốc, nguyên giá 2,4 tỷ đồng, trích khấu hao năm 240 triệu. Khấu hao được trừ là:",
    "options": [
@@ -1093,7 +1240,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q40",
+   "id": "q47",
    "topic": "tndn",
    "q": "Điều kiện về thanh toán để chi phí được trừ đối với hóa đơn mua hàng hóa, dịch vụ:",
    "options": [
@@ -1107,7 +1254,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q41",
+   "id": "q48",
    "topic": "tndn",
    "q": "Chi phí cho hoạt động nghiên cứu và phát triển của doanh nghiệp được tính vào chi phí được trừ tối đa:",
    "options": [
@@ -1121,7 +1268,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q42",
+   "id": "q49",
    "topic": "tndn",
    "q": "Lãi tiền vay tương ứng với phần vốn điều lệ còn thiếu theo tiến độ góp vốn:",
    "options": [
@@ -1135,7 +1282,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q43",
+   "id": "q50",
    "topic": "tndn",
    "q": "Thu nhập từ chuyển nhượng vốn của doanh nghiệp được xác định là:",
    "options": [
@@ -1149,7 +1296,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "q44",
+   "id": "q51",
    "topic": "tncn",
    "q": "Cá nhân được xác định là cá nhân cư trú khi có mặt tại Việt Nam:",
    "options": [
@@ -1163,7 +1310,7 @@
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "q45",
+   "id": "q52",
    "topic": "tncn",
    "q": "Ông An có đăng ký thường trú tại Hà Nội, năm 2026 chỉ có mặt tại Việt Nam 100 ngày và không có giấy chứng nhận cư trú nước ngoài. Ông An là:",
    "options": [
@@ -1177,7 +1324,7 @@
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "q46",
+   "id": "q53",
    "topic": "tncn",
    "q": "Cá nhân không cư trú chịu thuế TNCN đối với:",
    "options": [
@@ -1191,7 +1338,7 @@
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "q47",
+   "id": "q54",
    "topic": "tncn",
    "q": "Mức giảm trừ gia cảnh cho mỗi người phụ thuộc áp dụng từ kỳ tính thuế 2026 là:",
    "options": [
@@ -1202,11 +1349,10 @@
    ],
    "answer": 2,
    "explain": "Từ kỳ tính thuế 2026: bản thân 15,5 triệu, người phụ thuộc 6,2 triệu đồng/tháng.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
   },
   {
-   "id": "q48",
+   "id": "q55",
    "topic": "tncn",
    "q": "Thuế suất thuế TNCN đối với thu nhập từ tiền lương, tiền công của cá nhân không cư trú là:",
    "options": [
@@ -1220,7 +1366,7 @@
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "q49",
+   "id": "q56",
    "topic": "tncn",
    "q": "Công ty trả thù lao 3 triệu đồng cho cộng tác viên không ký hợp đồng lao động. Số thuế TNCN công ty phải khấu trừ là:",
    "options": [
@@ -1235,7 +1381,7 @@
    "review": true
   },
   {
-   "id": "q50",
+   "id": "q57",
    "topic": "tncn",
    "q": "Ngày nhập cảnh và ngày xuất cảnh của cá nhân được tính như thế nào khi xác định số ngày cư trú?",
    "options": [
@@ -1249,7 +1395,7 @@
    "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
   },
   {
-   "id": "q51",
+   "id": "q58",
    "topic": "hkd",
    "q": "Đối với cá nhân kinh doanh trên sàn thương mại điện tử có chức năng thanh toán, việc khấu trừ, nộp thay thuế do ai thực hiện?",
    "options": [
@@ -1263,7 +1409,7 @@
    "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
   },
   {
-   "id": "q52",
+   "id": "q59",
    "topic": "hkd",
    "q": "Theo quy định từ năm 2026, phương pháp quản lý thuế đối với hộ kinh doanh là:",
    "options": [
@@ -1278,7 +1424,7 @@
    "review": true
   },
   {
-   "id": "q53",
+   "id": "q60",
    "topic": "ntnn",
    "q": "Tỷ lệ % tính thuế TNDN đối với nhà thầu nước ngoài nhận tiền bản quyền là:",
    "options": [
@@ -1292,7 +1438,7 @@
    "ref": "TT 20/2026/TT-BTC"
   },
   {
-   "id": "q54",
+   "id": "q61",
    "topic": "ntnn",
    "q": "Doanh nghiệp Việt Nam trả tiền dịch vụ cho nhà thầu nước ngoài không có cơ sở thường trú. Nghĩa vụ khấu trừ, nộp thay thuế nhà thầu thuộc về:",
    "options": [
@@ -1309,6 +1455,28 @@
  "exercises": [
   {
    "id": "x1",
+   "topic": "qlt",
+   "title": "Tính tiền chậm nộp",
+   "prompt": "Công ty H phải nộp thuế GTGT tháng 3/2026 là 100.000.000 đồng, hạn nộp ngày 20/4/2026 (thứ Hai). Công ty nộp tiền vào ngày 30/4/2026.\nYêu cầu: xác định số ngày chậm nộp và tiền chậm nộp.",
+   "steps": [
+    {
+     "label": "Số ngày chậm nộp",
+     "answer": 9,
+     "unit": "ngày",
+     "tol": 0
+    },
+    {
+     "label": "Tiền chậm nộp",
+     "answer": 270000,
+     "unit": "đồng"
+    }
+   ],
+   "solution": "• Số ngày chậm nộp tính từ ngày tiếp theo ngày hết hạn (21/4) đến ngày liền kề trước ngày nộp (29/4): 9 ngày.\n• Tiền chậm nộp = 100.000.000 × 0,03% × 9 = 270.000 đồng.",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15; khoản 2 Điều 10 NĐ 252/2026/NĐ-CP",
+   "review": true
+  },
+  {
+   "id": "x2",
    "topic": "gtgt",
    "title": "Tính thuế GTGT phải nộp trong tháng",
    "prompt": "Công ty A nộp thuế GTGT theo phương pháp khấu trừ. Tháng 3/2026 có số liệu:\n1. Bán hàng trong nước giá chưa thuế 2.000 triệu, thuế suất 10%.\n2. Xuất khẩu hàng hóa 500 triệu, đủ điều kiện thuế suất 0%.\n3. Mua hàng hóa dùng cho cả hai hoạt động trên, giá chưa thuế 1.200 triệu, thuế GTGT 120 triệu, thanh toán chuyển khoản.\n4. Mua văn phòng phẩm giá chưa thuế 8 triệu, thuế GTGT 0,8 triệu, trả bằng tiền mặt.\nYêu cầu: tính thuế GTGT đầu ra, thuế đầu vào được khấu trừ và thuế phải nộp.",
@@ -1333,7 +1501,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "x2",
+   "id": "x3",
    "topic": "gtgt",
    "title": "Phân bổ thuế đầu vào dùng chung",
    "prompt": "Công ty B kinh doanh cả hàng chịu thuế 10% và hàng không chịu thuế GTGT. Trong kỳ:\n• Doanh thu hàng chịu thuế (chưa thuế): 3.000 triệu.\n• Doanh thu hàng không chịu thuế: 1.000 triệu.\n• Thuế GTGT đầu vào dùng chung, không hạch toán riêng được: 200 triệu (đủ điều kiện khấu trừ).\nYêu cầu: tính thuế đầu vào được khấu trừ, thuế đầu ra và thuế phải nộp.",
@@ -1358,7 +1526,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "x3",
+   "id": "x4",
    "topic": "gtgt",
    "title": "Hoàn thuế GTGT hàng xuất khẩu",
    "prompt": "Công ty C chuyên sản xuất hàng xuất khẩu. Quý 2/2026: doanh thu xuất khẩu 2.000 triệu; thuế GTGT đầu vào chưa được khấu trừ hết của hàng xuất khẩu là 350 triệu (sau khi đã bù trừ với thuế phải nộp nội địa).\nYêu cầu: xác định số thuế được hoàn và số chuyển kỳ sau.",
@@ -1378,7 +1546,7 @@
    "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
   },
   {
-   "id": "x4",
+   "id": "x5",
    "topic": "tndn",
    "title": "Quyết toán thuế TNDN năm",
    "prompt": "Công ty D (không thuộc diện ưu đãi), năm 2026:\n• Doanh thu bán hàng: 2.500 triệu. Thu nhập khác (lãi tiền gửi): 10 triệu.\n• Chi phí kế toán: 2.100 triệu, trong đó:\n  – Tiền phạt vi phạm hành chính về thuế: 10 triệu.\n  – Hóa đơn mua hàng 20 triệu thanh toán bằng tiền mặt.\n  – Khấu hao ô tô 4 chỗ dùng cho quản lý, nguyên giá 2.000 triệu, trích khấu hao năm 200 triệu.\n• Lỗ năm 2025 được chuyển: 80 triệu.\nYêu cầu: tính chi phí được trừ, thu nhập chịu thuế, thu nhập tính thuế và thuế TNDN phải nộp.",
@@ -1408,7 +1576,7 @@
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
   },
   {
-   "id": "x5",
+   "id": "x6",
    "topic": "tncn",
    "title": "Thuế TNCN từ tiền lương tháng",
    "prompt": "Bà Hoa là cá nhân cư trú, tháng 5/2026 có:\n• Tiền lương 40 triệu đồng.\n• Lương làm căn cứ đóng bảo hiểm bắt buộc 20 triệu đồng; bà đóng BHXH, BHYT, BHTN 10,5%.\n• Đăng ký 01 người phụ thuộc.\nÁp dụng giảm trừ 15,5 triệu (bản thân), 6,2 triệu (người phụ thuộc) và biểu thuế 5 bậc.\nYêu cầu: tính tiền bảo hiểm được trừ, thu nhập tính thuế và thuế TNCN.",
@@ -1430,11 +1598,10 @@
     }
    ],
    "solution": "• Bảo hiểm = 20 triệu × 10,5% = 2,1 triệu.\n• Thu nhập tính thuế = 40 − 2,1 − 15,5 − 6,2 = 16,2 triệu.\n• Thuế: 10 triệu × 5% = 0,5 triệu; 6,2 triệu × 10% = 0,62 triệu. Tổng 1,12 triệu.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điều 9, Điều 10 Luật Thuế TNCN 109/2025/QH15"
   },
   {
-   "id": "x6",
+   "id": "x7",
    "topic": "ntnn",
    "title": "Thuế nhà thầu hợp đồng net",
    "prompt": "Công ty E thuê nhà thầu nước ngoài cung cấp dịch vụ tư vấn, hợp đồng ghi nhà thầu nhận đủ 95 triệu đồng (net, chưa bao gồm thuế GTGT và TNDN). Tỷ lệ GTGT 5%, TNDN 5% trên doanh thu.\nYêu cầu: tính doanh thu tính thuế TNDN, thuế TNDN, doanh thu tính thuế GTGT và thuế GTGT nộp thay (làm tròn đến đồng).",
