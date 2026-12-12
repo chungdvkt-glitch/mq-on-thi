@@ -39,3 +39,8 @@ Cấu hình đề thi thử trong `catalog.json`: `minutes`, `pass`, `mcq.count`
 
 ## Dữ liệu cá nhân
 Tiến độ lưu trong trình duyệt của từng máy (localStorage), không gửi đi đâu. Dùng Cài đặt → Xuất/Nhập sao lưu để chuyển giữa các máy.
+
+## Sinh lại nội dung
+Gói Đại lý thuế được sinh từ `tools/gen_dai_ly_thue.py` (kèm `tools/ketoan_bosung.py`):
+`python3 tools/gen_dai_ly_thue.py data`. Thêm câu mới vào cuối mỗi phần để giữ nguyên `id` câu cũ.
+Mỗi lần cập nhật nội dung, tăng tên bộ nhớ đệm `CACHE` trong `sw.js` và đẩy lên cả nhánh `main` lẫn `gh-pages`.

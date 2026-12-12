@@ -91,10 +91,9 @@
   {
    "id": "n10",
    "topic": "nghiepvu",
-   "title": "Trích theo lương 2026 (để ôn)",
-   "body": "Doanh nghiệp: BHXH 17,5%; BHYT 3%; BHTN 1%; KPCĐ 2% → 23,5%.\nNgười lao động: BHXH 8%; BHYT 1,5%; BHTN 1% → 10,5%.\nBút toán: Nợ 622, 627, 641, 642 / Có 338 (phần DN); Nợ 334 / Có 338 (phần NLĐ).",
-   "ref": "Luật BHXH 2024; Luật Việc làm; Luật Công đoàn",
-   "review": true
+   "title": "Trích theo lương 2026 (lao động Việt Nam)",
+   "body": "Người sử dụng lao động đóng bảo hiểm 21,5%:\n• BHXH 17,5% (hưu trí, tử tuất 14%; ốm đau, thai sản 3%; tai nạn lao động, bệnh nghề nghiệp 0,5%)\n• BHYT 3%\n• BHTN 1%\nNgoài bảo hiểm, doanh nghiệp đóng kinh phí công đoàn 2% → tổng tính vào chi phí 23,5%.\nNgười lao động đóng 10,5%: BHXH (hưu trí, tử tuất) 8%; BHYT 1,5%; BHTN 1%.\nBút toán: Nợ 622, 627, 641, 642 / Có 338 (phần DN); Nợ 334 / Có 338 (phần NLĐ).",
+   "ref": "Luật BHXH 41/2024/QH15; Luật BHYT; Luật Việc làm; Luật Công đoàn 2024"
   },
   {
    "id": "n11",
@@ -115,6 +114,76 @@
    "topic": "bctc",
    "title": "Cấu trúc báo cáo kết quả kinh doanh",
    "body": "Doanh thu thuần = Doanh thu − Các khoản giảm trừ.\nLợi nhuận gộp = Doanh thu thuần − Giá vốn.\nLợi nhuận thuần từ HĐKD = LN gộp + DT tài chính − CP tài chính − CP bán hàng − CP quản lý DN.\nLợi nhuận khác = Thu nhập khác − Chi phí khác.\nLN trước thuế = LN thuần HĐKD + LN khác.\nLN sau thuế = LN trước thuế − Chi phí thuế TNDN.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "n14",
+   "topic": "luatkt",
+   "title": "Nộp và công khai báo cáo tài chính năm",
+   "body": "• Doanh nghiệp tư nhân, công ty hợp danh: nộp BCTC năm chậm nhất 30 ngày kể từ ngày kết thúc kỳ kế toán năm.\n• Doanh nghiệp khác: chậm nhất 90 ngày.\n• Công khai BCTC năm trong 120 ngày kể từ ngày kết thúc kỳ kế toán năm.\n• BCTC của đơn vị thuộc diện phải kiểm toán phải kèm báo cáo kiểm toán khi nộp và công khai.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "n15",
+   "topic": "luatkt",
+   "title": "Sửa chữa sổ kế toán",
+   "body": "• Phương pháp cải chính (gạch một đường thẳng chỗ sai, ghi số đúng phía trên, có chữ ký kế toán trưởng): sai sót trong diễn giải hoặc số liệu không liên quan quan hệ đối ứng tài khoản, phát hiện trước khi báo cáo.\n• Phương pháp ghi số âm (ghi đỏ): ghi sai quan hệ đối ứng, hoặc ghi số tiền lớn hơn số đúng, phát hiện sau khi đã cộng sổ hoặc báo cáo.\n• Phương pháp ghi bổ sung: ghi đúng quan hệ đối ứng nhưng số tiền ghi nhỏ hơn số đúng hoặc bỏ sót.\n• Sổ trên máy vi tính: sửa trực tiếp trước khi khóa sổ; sau khi in, khóa sổ thì dùng ghi số âm hoặc ghi bổ sung.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "n16",
+   "topic": "luatkt",
+   "title": "Người không được làm kế toán",
+   "body": "• Người chưa thành niên; người bị hạn chế hoặc mất năng lực hành vi dân sự.\n• Người đang bị cấm hành nghề, cấm làm kế toán; người đang bị truy cứu trách nhiệm hình sự, chấp hành hình phạt tù.\n• Bố, mẹ, vợ, chồng, con, anh, chị, em ruột của người đại diện theo pháp luật, giám đốc, kế toán trưởng, người phụ trách mua sắm tài sản; thủ kho, thủ quỹ, người mua bán tài sản (trừ DN tư nhân, công ty TNHH do một cá nhân làm chủ sở hữu và một số trường hợp khác).",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "n17",
+   "topic": "nguyentac",
+   "title": "Nguyên giá TSCĐ hữu hình mua sắm",
+   "body": "Nguyên giá = Giá mua (trừ chiết khấu thương mại, giảm giá) + Các khoản thuế không được hoàn lại (thuế NK, lệ phí trước bạ…) + Chi phí liên quan trực tiếp đến việc đưa tài sản vào trạng thái sẵn sàng sử dụng (vận chuyển, lắp đặt, chạy thử trừ thu hồi sản phẩm chạy thử).\n• Thuế GTGT được khấu trừ không tính vào nguyên giá.\n• Chiết khấu thanh toán được hưởng ghi doanh thu tài chính, không giảm nguyên giá.\n• Chi phí sau ghi nhận: nâng cấp làm tăng lợi ích kinh tế thì tăng nguyên giá; sửa chữa, bảo dưỡng thường xuyên ghi vào chi phí.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "n18",
+   "topic": "nguyentac",
+   "title": "Thay đổi chính sách, ước tính và sai sót (VAS 29)",
+   "body": "• Thay đổi chính sách kế toán: áp dụng hồi tố.\n• Thay đổi ước tính kế toán (thời gian khấu hao, tỷ lệ dự phòng…): áp dụng phi hồi tố, ghi nhận vào kỳ hiện tại và tương lai.\n• Sai sót trọng yếu của kỳ trước: điều chỉnh hồi tố.",
+   "ref": "VAS 29 – Thay đổi chính sách kế toán, ước tính kế toán và sai sót"
+  },
+  {
+   "id": "n19",
+   "topic": "nguyentac",
+   "title": "Sự kiện phát sinh sau ngày kết thúc kỳ kế toán (VAS 23)",
+   "body": "• Sự kiện cần điều chỉnh: cung cấp bằng chứng về tình trạng đã tồn tại tại ngày kết thúc kỳ (ví dụ kết luận vụ kiện, khách hàng phá sản phát hiện sau ngày khóa sổ cho khoản nợ đã có trước đó) → điều chỉnh số liệu BCTC.\n• Sự kiện không cần điều chỉnh: phát sinh mới sau ngày kết thúc kỳ (hỏa hoạn, mua bán doanh nghiệp, phát hành cổ phiếu) → chỉ thuyết minh nếu trọng yếu.",
+   "ref": "VAS 23 – Các sự kiện phát sinh sau ngày kết thúc kỳ kế toán năm"
+  },
+  {
+   "id": "n20",
+   "topic": "nguyentac",
+   "title": "Chênh lệch tỷ giá và chi phí đi vay",
+   "body": "• Chênh lệch tỷ giá đã thực hiện trong kỳ: lãi ghi TK 515, lỗ ghi TK 635.\n• Đánh giá lại khoản mục tiền tệ gốc ngoại tệ cuối kỳ: qua TK 413 rồi kết chuyển sang 515 hoặc 635.\n• Chi phí đi vay liên quan trực tiếp đến đầu tư xây dựng, sản xuất tài sản dở dang (thời gian trên 12 tháng) được vốn hóa vào giá trị tài sản; các trường hợp khác ghi chi phí tài chính.",
+   "ref": "VAS 10; VAS 16; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "n21",
+   "topic": "tt99",
+   "title": "Tài khoản hay dùng trong nghiệp vụ",
+   "body": "• 141 Tạm ứng; 151 Hàng mua đang đi đường; 157 Hàng gửi đi bán; 242 Chi phí chờ phân bổ; 244 Ký quỹ, ký cược.\n• 3335 Thuế TNCN; 3387 Doanh thu chờ phân bổ; 3381 Tài sản thừa chờ giải quyết; 1381 Tài sản thiếu chờ xử lý.\n• 352 Dự phòng phải trả; 353 Quỹ khen thưởng, phúc lợi; 414 Quỹ đầu tư phát triển; 421 Lợi nhuận sau thuế chưa phân phối.\n• 521 Các khoản giảm trừ doanh thu; 711 Thu nhập khác; 811 Chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "n22",
+   "topic": "bctc",
+   "title": "Phân loại luồng tiền (VAS 24)",
+   "body": "• Hoạt động kinh doanh: thu bán hàng, chi trả người bán, trả lương, nộp thuế, trả lãi vay.\n• Hoạt động đầu tư: mua, thanh lý TSCĐ; cho vay, thu hồi cho vay; góp vốn, thu hồi đầu tư; thu lãi cho vay, cổ tức nhận được.\n• Hoạt động tài chính: nhận vốn góp, mua lại cổ phiếu; đi vay, trả nợ gốc vay; trả cổ tức cho chủ sở hữu.\n• Phương pháp gián tiếp: đi từ lợi nhuận trước thuế, điều chỉnh khấu hao, dự phòng, lãi lỗ chênh lệch tỷ giá chưa thực hiện, lãi lỗ từ hoạt động đầu tư, thay đổi vốn lưu động.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "n23",
+   "topic": "bctc",
+   "title": "Nguyên tắc trình bày Báo cáo tình hình tài chính",
+   "body": "• Tài sản, nợ phải trả phân loại ngắn hạn (trong 12 tháng hoặc một chu kỳ kinh doanh thông thường) và dài hạn.\n• Không bù trừ tài sản với nợ phải trả: số dư Có TK 131 (người mua trả tiền trước) trình bày bên nợ phải trả; số dư Nợ TK 331 (trả trước người bán) trình bày bên tài sản.\n• Các khoản dự phòng, hao mòn lũy kế ghi số âm, trừ vào khoản mục tài sản liên quan.",
    "ref": "Thông tư 99/2025/TT-BTC"
   }
  ],
@@ -241,10 +310,9 @@
   {
    "id": "c18",
    "topic": "nghiepvu",
-   "front": "Tổng tỷ lệ trích theo lương phần doanh nghiệp và người lao động?",
-   "back": "DN 23,5% (BHXH 17,5, BHYT 3, BHTN 1, KPCĐ 2); NLĐ 10,5% (8; 1,5; 1).",
-   "ref": "Luật BHXH; Luật Việc làm",
-   "review": true
+   "front": "Tỷ lệ đóng bảo hiểm bắt buộc của doanh nghiệp và người lao động (2026)?",
+   "back": "DN 21,5%: BHXH 17,5% (14 + 3 + 0,5), BHYT 3%, BHTN 1%. NLĐ 10,5%: BHXH 8%, BHYT 1,5%, BHTN 1%. KPCĐ 2% do DN đóng riêng.",
+   "ref": "Luật BHXH 41/2024/QH15; Luật Công đoàn 2024"
   },
   {
    "id": "c19",
@@ -286,6 +354,167 @@
    "topic": "bctc",
    "front": "Công thức lợi nhuận thuần từ hoạt động kinh doanh?",
    "back": "LN gộp + DT tài chính − CP tài chính − CP bán hàng − CP quản lý DN.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c25",
+   "topic": "luatkt",
+   "front": "Thời hạn nộp BCTC năm của công ty TNHH, cổ phần?",
+   "back": "Chậm nhất 90 ngày kể từ ngày kết thúc kỳ kế toán năm (DN tư nhân, công ty hợp danh: 30 ngày).",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c26",
+   "topic": "luatkt",
+   "front": "Thời hạn công khai BCTC năm?",
+   "back": "Trong 120 ngày kể từ ngày kết thúc kỳ kế toán năm.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "c27",
+   "topic": "luatkt",
+   "front": "Ba phương pháp sửa chữa sổ kế toán?",
+   "back": "Cải chính; ghi số âm; ghi bổ sung.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "c28",
+   "topic": "luatkt",
+   "front": "Khi nào dùng phương pháp ghi số âm để sửa sổ?",
+   "back": "Ghi sai quan hệ đối ứng tài khoản, hoặc ghi số tiền lớn hơn số đúng, phát hiện sau khi đã cộng sổ, báo cáo.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "c29",
+   "topic": "luatkt",
+   "front": "Thời điểm bắt đầu tính thời hạn lưu trữ tài liệu kế toán?",
+   "back": "Từ ngày kết thúc kỳ kế toán năm.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "c30",
+   "topic": "luatkt",
+   "front": "Năm hình thức ghi sổ kế toán?",
+   "back": "Nhật ký chung; Nhật ký – Sổ Cái; Chứng từ ghi sổ; Nhật ký – Chứng từ; kế toán trên máy vi tính.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c31",
+   "topic": "nguyentac",
+   "front": "Chiết khấu thanh toán được hưởng khi mua TSCĐ hạch toán thế nào?",
+   "back": "Ghi doanh thu hoạt động tài chính (TK 515), không giảm nguyên giá.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c32",
+   "topic": "nguyentac",
+   "front": "Thay đổi thời gian khấu hao TSCĐ được xử lý theo hồi tố hay phi hồi tố?",
+   "back": "Là thay đổi ước tính kế toán nên áp dụng phi hồi tố (kỳ hiện tại và tương lai).",
+   "ref": "VAS 29 – Thay đổi chính sách kế toán, ước tính kế toán và sai sót"
+  },
+  {
+   "id": "c33",
+   "topic": "nguyentac",
+   "front": "Thay đổi chính sách kế toán áp dụng thế nào?",
+   "back": "Áp dụng hồi tố.",
+   "ref": "VAS 29 – Thay đổi chính sách kế toán, ước tính kế toán và sai sót"
+  },
+  {
+   "id": "c34",
+   "topic": "nguyentac",
+   "front": "Lãi, lỗ chênh lệch tỷ giá đã thực hiện ghi vào tài khoản nào?",
+   "back": "Lãi: TK 515; lỗ: TK 635.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c35",
+   "topic": "nguyentac",
+   "front": "Sự kiện cần điều chỉnh sau ngày kết thúc kỳ kế toán là gì?",
+   "back": "Sự kiện cung cấp bằng chứng về tình trạng đã tồn tại tại ngày kết thúc kỳ; phải điều chỉnh số liệu BCTC.",
+   "ref": "VAS 23"
+  },
+  {
+   "id": "c36",
+   "topic": "nguyentac",
+   "front": "Chi phí sửa chữa, bảo dưỡng TSCĐ thường xuyên ghi vào đâu?",
+   "back": "Chi phí sản xuất kinh doanh trong kỳ; chỉ chi nâng cấp làm tăng lợi ích kinh tế mới ghi tăng nguyên giá.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "c37",
+   "topic": "tt99",
+   "front": "Hàng đã mua, đã có hóa đơn nhưng cuối tháng chưa về kho hạch toán vào tài khoản nào?",
+   "back": "TK 151 – Hàng mua đang đi đường.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c38",
+   "topic": "tt99",
+   "front": "Tiền khách hàng trả trước cho nhiều kỳ cho thuê tài sản hạch toán vào tài khoản nào?",
+   "back": "TK 3387 – Doanh thu chờ phân bổ.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c39",
+   "topic": "tt99",
+   "front": "Tài sản phát hiện thừa khi kiểm kê chưa rõ nguyên nhân hạch toán vào đâu?",
+   "back": "Có TK 3381 – Tài sản thừa chờ giải quyết.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c40",
+   "topic": "tt99",
+   "front": "Chia cổ tức cho cổ đông (chưa trả) theo TT99 hạch toán thế nào?",
+   "back": "Nợ TK 421 / Có TK 332.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c41",
+   "topic": "tt99",
+   "front": "Thanh lý TSCĐ: tiền thu và giá trị còn lại ghi vào đâu?",
+   "back": "Thu thanh lý ghi Có TK 711; giá trị còn lại ghi Nợ TK 811 (đồng thời ghi giảm 211, 214).",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c42",
+   "topic": "tt99",
+   "front": "Chiết khấu thương mại dành cho khách mua hàng ghi vào tài khoản nào?",
+   "back": "TK 521 – Các khoản giảm trừ doanh thu.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c43",
+   "topic": "bctc",
+   "front": "Tiền trả lãi vay thuộc luồng tiền nào?",
+   "back": "Hoạt động kinh doanh.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c44",
+   "topic": "bctc",
+   "front": "Tiền trả cổ tức cho chủ sở hữu thuộc luồng tiền nào?",
+   "back": "Hoạt động tài chính.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c45",
+   "topic": "bctc",
+   "front": "Cổ tức, lãi cho vay nhận được thuộc luồng tiền nào?",
+   "back": "Hoạt động đầu tư.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c46",
+   "topic": "bctc",
+   "front": "Số dư Có TK 131 trình bày ở đâu trên Báo cáo tình hình tài chính?",
+   "back": "Bên nợ phải trả, chỉ tiêu Người mua trả tiền trước; không bù trừ với phải thu khách hàng.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "c47",
+   "topic": "bctc",
+   "front": "Tiêu chí phân loại ngắn hạn trên Báo cáo tình hình tài chính?",
+   "back": "Thu hồi hoặc thanh toán trong 12 tháng hoặc trong một chu kỳ sản xuất kinh doanh thông thường.",
    "ref": "Thông tư 99/2025/TT-BTC"
   }
  ],
@@ -559,17 +788,16 @@
   {
    "id": "q20",
    "topic": "nghiepvu",
-   "q": "Tỷ lệ trích bảo hiểm và KPCĐ tính vào chi phí của doanh nghiệp (2026) là:",
+   "q": "Tổng tỷ lệ BHXH, BHYT, BHTN bắt buộc mà người sử dụng lao động đóng cho lao động Việt Nam (2026) là:",
    "options": [
+    "17,5%",
     "21,5%",
     "23,5%",
-    "32%",
-    "34%"
+    "32%"
    ],
    "answer": 1,
-   "explain": "BHXH 17,5% + BHYT 3% + BHTN 1% + KPCĐ 2% = 23,5%.",
-   "ref": "Luật BHXH; Luật Công đoàn",
-   "review": true
+   "explain": "BHXH 17,5% + BHYT 3% + BHTN 1% = 21,5%. Con số 23,5% là khi cộng thêm kinh phí công đoàn 2%, đây là bẫy hay gặp.",
+   "ref": "Luật BHXH 41/2024/QH15"
   },
   {
    "id": "q21",
@@ -654,6 +882,552 @@
    "answer": 1,
    "explain": "LN gộp = Doanh thu thuần − Giá vốn hàng bán.",
    "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q27",
+   "topic": "luatkt",
+   "q": "Công ty cổ phần (không phải doanh nghiệp tư nhân, công ty hợp danh) phải nộp báo cáo tài chính năm chậm nhất:",
+   "options": [
+    "30 ngày kể từ ngày kết thúc kỳ kế toán năm",
+    "45 ngày",
+    "90 ngày",
+    "120 ngày"
+   ],
+   "answer": 2,
+   "explain": "Doanh nghiệp khác nộp chậm nhất 90 ngày; DN tư nhân và công ty hợp danh 30 ngày.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q28",
+   "topic": "luatkt",
+   "q": "Doanh nghiệp tư nhân phải nộp báo cáo tài chính năm chậm nhất:",
+   "options": [
+    "30 ngày kể từ ngày kết thúc kỳ kế toán năm",
+    "60 ngày",
+    "90 ngày",
+    "120 ngày"
+   ],
+   "answer": 0,
+   "explain": "DN tư nhân và công ty hợp danh: 30 ngày.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q29",
+   "topic": "luatkt",
+   "q": "Thời hạn công khai báo cáo tài chính năm của đơn vị kế toán thuộc hoạt động kinh doanh là:",
+   "options": [
+    "30 ngày",
+    "60 ngày",
+    "90 ngày",
+    "120 ngày kể từ ngày kết thúc kỳ kế toán năm"
+   ],
+   "answer": 3,
+   "explain": "Công khai trong 120 ngày kể từ ngày kết thúc kỳ kế toán năm.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "q30",
+   "topic": "luatkt",
+   "q": "Kế toán ghi nhầm Nợ TK 641 thay vì Nợ TK 642, phát hiện sau khi đã lập báo cáo. Phương pháp sửa sổ phù hợp là:",
+   "options": [
+    "Cải chính",
+    "Ghi số âm",
+    "Ghi bổ sung",
+    "Xé bỏ trang sổ và ghi lại"
+   ],
+   "answer": 1,
+   "explain": "Sai quan hệ đối ứng tài khoản phát hiện sau khi đã báo cáo thì dùng phương pháp ghi số âm, sau đó ghi lại bút toán đúng.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "q31",
+   "topic": "luatkt",
+   "q": "Bút toán đúng tài khoản nhưng số tiền ghi nhỏ hơn số thực tế. Phương pháp sửa sổ phù hợp là:",
+   "options": [
+    "Cải chính",
+    "Ghi số âm",
+    "Ghi bổ sung",
+    "Không cần sửa"
+   ],
+   "answer": 2,
+   "explain": "Ghi thiếu số tiền với quan hệ đối ứng đúng thì ghi bổ sung phần chênh lệch.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "q32",
+   "topic": "luatkt",
+   "q": "Thời hạn lưu trữ tài liệu kế toán được tính từ:",
+   "options": [
+    "Ngày lập chứng từ",
+    "Ngày kết thúc kỳ kế toán năm",
+    "Ngày nộp BCTC",
+    "Ngày kiểm toán xong"
+   ],
+   "answer": 1,
+   "explain": "Thời hạn lưu trữ tính từ ngày kết thúc kỳ kế toán năm.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "q33",
+   "topic": "luatkt",
+   "q": "Trường hợp nào sau đây KHÔNG được bố trí làm kế toán tại công ty cổ phần?",
+   "options": [
+    "Người có chứng chỉ kế toán viên",
+    "Em ruột của giám đốc công ty",
+    "Người đã nghỉ hưu",
+    "Người làm việc bán thời gian"
+   ],
+   "answer": 1,
+   "explain": "Bố, mẹ, vợ, chồng, con, anh, chị, em ruột của giám đốc không được làm kế toán tại đơn vị (trừ các trường hợp ngoại lệ như DN tư nhân).",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "q34",
+   "topic": "luatkt",
+   "q": "Hình thức ghi sổ nào sau đây KHÔNG thuộc các hình thức sổ kế toán được hướng dẫn?",
+   "options": [
+    "Nhật ký chung",
+    "Chứng từ ghi sổ",
+    "Nhật ký – Sổ Cái",
+    "Sổ nhật ký kép"
+   ],
+   "answer": 3,
+   "explain": "Năm hình thức: Nhật ký chung, Nhật ký – Sổ Cái, Chứng từ ghi sổ, Nhật ký – Chứng từ, kế toán trên máy vi tính.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q35",
+   "topic": "luatkt",
+   "q": "Chứng từ điện tử đáp ứng quy định của pháp luật có giá trị:",
+   "options": [
+    "Thấp hơn chứng từ giấy",
+    "Như chứng từ kế toán bằng giấy",
+    "Chỉ dùng để tham khảo",
+    "Phải in ra và ký tay mới có giá trị"
+   ],
+   "answer": 1,
+   "explain": "Chứng từ điện tử có giá trị như chứng từ kế toán bằng giấy.",
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+  },
+  {
+   "id": "q36",
+   "topic": "nguyentac",
+   "q": "Khoản nào sau đây KHÔNG được tính vào nguyên giá TSCĐ hữu hình mua sắm?",
+   "options": [
+    "Chi phí vận chuyển, lắp đặt",
+    "Lệ phí trước bạ",
+    "Thuế GTGT đầu vào được khấu trừ",
+    "Thuế nhập khẩu"
+   ],
+   "answer": 2,
+   "explain": "Thuế GTGT được khấu trừ hạch toán vào TK 133, không tính vào nguyên giá.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "q37",
+   "topic": "nguyentac",
+   "q": "Doanh nghiệp được hưởng chiết khấu thanh toán khi trả sớm tiền mua TSCĐ. Khoản chiết khấu này được ghi:",
+   "options": [
+    "Giảm nguyên giá TSCĐ",
+    "Doanh thu hoạt động tài chính",
+    "Thu nhập khác",
+    "Giảm chi phí quản lý"
+   ],
+   "answer": 1,
+   "explain": "Chiết khấu thanh toán được hưởng ghi TK 515.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q38",
+   "topic": "nguyentac",
+   "q": "Doanh nghiệp thay đổi thời gian trích khấu hao của một TSCĐ từ 5 năm lên 7 năm. Đây là:",
+   "options": [
+    "Thay đổi chính sách kế toán, áp dụng hồi tố",
+    "Thay đổi ước tính kế toán, áp dụng phi hồi tố",
+    "Sai sót kỳ trước, điều chỉnh hồi tố",
+    "Không phải điều chỉnh gì"
+   ],
+   "answer": 1,
+   "explain": "Thời gian sử dụng hữu ích là ước tính kế toán; thay đổi áp dụng phi hồi tố.",
+   "ref": "VAS 29 – Thay đổi chính sách kế toán, ước tính kế toán và sai sót"
+  },
+  {
+   "id": "q39",
+   "topic": "nguyentac",
+   "q": "Sai sót trọng yếu của các kỳ trước phát hiện trong kỳ này được xử lý:",
+   "options": [
+    "Ghi vào kết quả kỳ hiện tại",
+    "Điều chỉnh hồi tố",
+    "Bỏ qua",
+    "Chỉ thuyết minh"
+   ],
+   "answer": 1,
+   "explain": "Sai sót trọng yếu kỳ trước điều chỉnh hồi tố.",
+   "ref": "VAS 29 – Thay đổi chính sách kế toán, ước tính kế toán và sai sót"
+  },
+  {
+   "id": "q40",
+   "topic": "nguyentac",
+   "q": "Sau ngày 31/12 nhưng trước ngày phát hành BCTC, kho hàng bị cháy (sự việc phát sinh mới). Đây là:",
+   "options": [
+    "Sự kiện cần điều chỉnh số liệu BCTC năm",
+    "Sự kiện không cần điều chỉnh, thuyết minh nếu trọng yếu",
+    "Sai sót kỳ trước",
+    "Thay đổi ước tính"
+   ],
+   "answer": 1,
+   "explain": "Hỏa hoạn phát sinh sau ngày kết thúc kỳ là sự kiện không cần điều chỉnh.",
+   "ref": "VAS 23"
+  },
+  {
+   "id": "q41",
+   "topic": "nguyentac",
+   "q": "Sau ngày kết thúc kỳ kế toán, có kết luận của tòa án về vụ kiện đã phát sinh từ trước ngày 31/12, xác nhận doanh nghiệp phải bồi thường. Kế toán phải:",
+   "options": [
+    "Chỉ thuyết minh",
+    "Điều chỉnh số liệu BCTC năm",
+    "Ghi vào kỳ sau",
+    "Không xử lý"
+   ],
+   "answer": 1,
+   "explain": "Vụ kiện đã tồn tại tại ngày kết thúc kỳ nên đây là sự kiện cần điều chỉnh.",
+   "ref": "VAS 23"
+  },
+  {
+   "id": "q42",
+   "topic": "nguyentac",
+   "q": "Lỗ chênh lệch tỷ giá đã thực hiện khi thanh toán nợ phải trả bằng ngoại tệ được ghi vào:",
+   "options": [
+    "TK 515",
+    "TK 635",
+    "TK 811",
+    "TK 413 và giữ nguyên số dư"
+   ],
+   "answer": 1,
+   "explain": "Lỗ tỷ giá đã thực hiện ghi chi phí tài chính TK 635.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q43",
+   "topic": "nguyentac",
+   "q": "Chi phí nâng cấp TSCĐ làm tăng công suất và kéo dài thời gian sử dụng được:",
+   "options": [
+    "Ghi vào chi phí trong kỳ",
+    "Ghi tăng nguyên giá TSCĐ",
+    "Ghi vào chi phí trả trước",
+    "Ghi giảm hao mòn"
+   ],
+   "answer": 1,
+   "explain": "Chi phí sau ghi nhận ban đầu làm tăng lợi ích kinh tế được ghi tăng nguyên giá.",
+   "ref": "VAS 03"
+  },
+  {
+   "id": "q44",
+   "topic": "nguyentac",
+   "q": "Theo nguyên tắc thận trọng, kế toán phải:",
+   "options": [
+    "Ghi nhận doanh thu khi có khả năng thu được",
+    "Lập dự phòng nhưng không lập quá lớn",
+    "Ghi nhận chi phí ngay khi có bằng chứng thu được lợi ích",
+    "Đánh giá cao tài sản để phản ánh đúng giá thị trường"
+   ],
+   "answer": 1,
+   "explain": "Thận trọng: lập dự phòng nhưng không quá lớn, không đánh giá cao tài sản, thu nhập; không đánh giá thấp nợ, chi phí.",
+   "ref": "VAS 01"
+  },
+  {
+   "id": "q45",
+   "topic": "tt99",
+   "q": "Hàng mua đã có hóa đơn nhưng cuối tháng hàng chưa về nhập kho, kế toán ghi:",
+   "options": [
+    "Nợ TK 156",
+    "Nợ TK 151",
+    "Nợ TK 157",
+    "Không ghi sổ"
+   ],
+   "answer": 1,
+   "explain": "Hàng mua đang đi đường ghi Nợ TK 151.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q46",
+   "topic": "tt99",
+   "q": "Doanh nghiệp xuất hàng gửi cho đại lý bán hộ, kế toán ghi:",
+   "options": [
+    "Nợ TK 632 / Có TK 156",
+    "Nợ TK 157 / Có TK 156",
+    "Nợ TK 131 / Có TK 511",
+    "Nợ TK 151 / Có TK 156"
+   ],
+   "answer": 1,
+   "explain": "Hàng gửi đi bán chưa xác định tiêu thụ ghi Nợ 157.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q47",
+   "topic": "tt99",
+   "q": "Khách hàng trả trước tiền thuê văn phòng 12 tháng. Doanh nghiệp (không chọn ghi nhận một lần) ghi phần chưa thực hiện vào:",
+   "options": [
+    "TK 511",
+    "TK 3387",
+    "TK 131",
+    "TK 711"
+   ],
+   "answer": 1,
+   "explain": "Doanh thu nhận trước ghi TK 3387 rồi phân bổ dần vào 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q48",
+   "topic": "tt99",
+   "q": "Kiểm kê phát hiện thiếu hàng hóa chưa rõ nguyên nhân, kế toán ghi:",
+   "options": [
+    "Nợ TK 1381 / Có TK 156",
+    "Nợ TK 632 / Có TK 156",
+    "Nợ TK 156 / Có TK 3381",
+    "Nợ TK 811 / Có TK 156"
+   ],
+   "answer": 0,
+   "explain": "Tài sản thiếu chờ xử lý ghi Nợ 1381.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q49",
+   "topic": "tt99",
+   "q": "Doanh nghiệp nhận vốn góp của chủ sở hữu bằng tiền gửi ngân hàng, kế toán ghi:",
+   "options": [
+    "Nợ TK 112 / Có TK 411",
+    "Nợ TK 112 / Có TK 341",
+    "Nợ TK 411 / Có TK 112",
+    "Nợ TK 112 / Có TK 711"
+   ],
+   "answer": 0,
+   "explain": "Nhận vốn góp: Nợ 112 / Có 411.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q50",
+   "topic": "tt99",
+   "q": "Thuế TNCN khấu trừ của người lao động được hạch toán:",
+   "options": [
+    "Nợ TK 334 / Có TK 3335",
+    "Nợ TK 642 / Có TK 3335",
+    "Nợ TK 3335 / Có TK 334",
+    "Nợ TK 334 / Có TK 338"
+   ],
+   "answer": 0,
+   "explain": "Khấu trừ thuế TNCN từ lương: Nợ 334 / Có 3335.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q51",
+   "topic": "tt99",
+   "q": "Khấu hao TSCĐ dùng ở bộ phận bán hàng được ghi vào:",
+   "options": [
+    "TK 627",
+    "TK 641",
+    "TK 642",
+    "TK 811"
+   ],
+   "answer": 1,
+   "explain": "Bộ phận bán hàng ghi chi phí bán hàng TK 641.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q52",
+   "topic": "tt99",
+   "q": "Chiết khấu thương mại doanh nghiệp dành cho khách hàng khi bán hàng (ghi giảm sau khi đã xuất hóa đơn) hạch toán vào:",
+   "options": [
+    "TK 635",
+    "TK 641",
+    "TK 521",
+    "TK 811"
+   ],
+   "answer": 2,
+   "explain": "Chiết khấu thương mại cho khách ghi TK 521. Chiết khấu thanh toán cho khách mới ghi TK 635.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q53",
+   "topic": "tt99",
+   "q": "Chiết khấu thanh toán doanh nghiệp dành cho khách hàng trả tiền sớm được ghi vào:",
+   "options": [
+    "TK 521",
+    "TK 635",
+    "TK 641",
+    "TK 515"
+   ],
+   "answer": 1,
+   "explain": "Chiết khấu thanh toán cho khách là chi phí tài chính TK 635.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q54",
+   "topic": "tt99",
+   "q": "Mua công cụ dụng cụ dùng cho nhiều kỳ, giá trị lớn, kế toán phân bổ dần thông qua tài khoản:",
+   "options": [
+    "TK 153 rồi ghi thẳng vào chi phí",
+    "TK 242",
+    "TK 211",
+    "TK 335"
+   ],
+   "answer": 1,
+   "explain": "Công cụ dụng cụ dùng nhiều kỳ ghi Nợ 242 rồi phân bổ dần.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q55",
+   "topic": "tt99",
+   "q": "Trích lập dự phòng bảo hành sản phẩm đã bán, kế toán ghi Có tài khoản:",
+   "options": [
+    "TK 2293",
+    "TK 335",
+    "TK 352",
+    "TK 353"
+   ],
+   "answer": 2,
+   "explain": "Dự phòng phải trả (bảo hành) ghi Có 352, Nợ 641.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q56",
+   "topic": "tt99",
+   "q": "Trích quỹ đầu tư phát triển từ lợi nhuận sau thuế, kế toán ghi:",
+   "options": [
+    "Nợ TK 421 / Có TK 414",
+    "Nợ TK 414 / Có TK 421",
+    "Nợ TK 911 / Có TK 414",
+    "Nợ TK 642 / Có TK 414"
+   ],
+   "answer": 0,
+   "explain": "Phân phối lợi nhuận lập quỹ: Nợ 421 / Có 414.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q57",
+   "topic": "tt99",
+   "q": "Tiền thu từ thanh lý TSCĐ được ghi vào:",
+   "options": [
+    "TK 511",
+    "TK 515",
+    "TK 711",
+    "TK 214"
+   ],
+   "answer": 2,
+   "explain": "Thu thanh lý TSCĐ là thu nhập khác TK 711.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q58",
+   "topic": "bctc",
+   "q": "Trên báo cáo lưu chuyển tiền tệ, tiền trả lãi vay được trình bày trong luồng tiền từ:",
+   "options": [
+    "Hoạt động kinh doanh",
+    "Hoạt động đầu tư",
+    "Hoạt động tài chính",
+    "Không trình bày"
+   ],
+   "answer": 0,
+   "explain": "Tiền lãi vay đã trả thuộc hoạt động kinh doanh.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q59",
+   "topic": "bctc",
+   "q": "Tiền chi trả cổ tức cho chủ sở hữu được trình bày trong luồng tiền từ:",
+   "options": [
+    "Hoạt động kinh doanh",
+    "Hoạt động đầu tư",
+    "Hoạt động tài chính",
+    "Thu nhập khác"
+   ],
+   "answer": 2,
+   "explain": "Trả cổ tức, lợi nhuận cho chủ sở hữu thuộc hoạt động tài chính.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q60",
+   "topic": "bctc",
+   "q": "Tiền thu lãi cho vay, cổ tức được chia được trình bày trong luồng tiền từ:",
+   "options": [
+    "Hoạt động kinh doanh",
+    "Hoạt động đầu tư",
+    "Hoạt động tài chính",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Thu lãi cho vay, cổ tức nhận được thuộc hoạt động đầu tư.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q61",
+   "topic": "bctc",
+   "q": "Khi lập báo cáo lưu chuyển tiền tệ theo phương pháp gián tiếp, chỉ tiêu khởi đầu là:",
+   "options": [
+    "Doanh thu thuần",
+    "Lợi nhuận trước thuế",
+    "Lợi nhuận sau thuế",
+    "Tiền đầu kỳ"
+   ],
+   "answer": 1,
+   "explain": "Phương pháp gián tiếp đi từ lợi nhuận trước thuế rồi điều chỉnh các khoản không bằng tiền.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q62",
+   "topic": "bctc",
+   "q": "Khoản người mua trả tiền trước (số dư Có TK 131) được trình bày trên Báo cáo tình hình tài chính:",
+   "options": [
+    "Bù trừ với phải thu khách hàng",
+    "Bên tài sản, ghi số âm",
+    "Bên nợ phải trả, chỉ tiêu Người mua trả tiền trước",
+    "Không trình bày"
+   ],
+   "answer": 2,
+   "explain": "Không bù trừ; trình bày bên nợ phải trả.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q63",
+   "topic": "bctc",
+   "q": "Khoản dự phòng phải thu khó đòi được trình bày trên Báo cáo tình hình tài chính như thế nào?",
+   "options": [
+    "Bên nợ phải trả",
+    "Ghi số âm trong phần tài sản, trừ vào phải thu",
+    "Trong vốn chủ sở hữu",
+    "Chỉ thuyết minh"
+   ],
+   "answer": 1,
+   "explain": "Dự phòng ghi số âm, trừ vào khoản phải thu tương ứng.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q64",
+   "topic": "bctc",
+   "q": "Khoản vay ngân hàng phải trả trong 10 tháng tới được phân loại là:",
+   "options": [
+    "Nợ dài hạn",
+    "Nợ ngắn hạn",
+    "Vốn chủ sở hữu",
+    "Tài sản ngắn hạn"
+   ],
+   "answer": 1,
+   "explain": "Thanh toán trong vòng 12 tháng là nợ ngắn hạn.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "q65",
+   "topic": "bctc",
+   "q": "Chi phí thuế TNDN hiện hành được trình bày trên báo cáo nào?",
+   "options": [
+    "Báo cáo tình hình tài chính",
+    "Báo cáo kết quả hoạt động kinh doanh",
+    "Báo cáo lưu chuyển tiền tệ",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Chi phí thuế TNDN hiện hành là một chỉ tiêu của Báo cáo KQHĐKD (B02).",
+   "ref": "Thông tư 99/2025/TT-BTC"
   }
  ],
  "exercises": [
@@ -711,10 +1485,20 @@
    "id": "x3",
    "topic": "nghiepvu",
    "title": "Trích theo lương",
-   "prompt": "Nhân viên văn phòng có lương đóng bảo hiểm 10 triệu đồng/tháng. Tỷ lệ 2026: DN 23,5%; NLĐ 10,5%.\nYêu cầu: tính số trích tính vào chi phí DN và số trừ vào lương NLĐ.",
+   "prompt": "Nhân viên văn phòng có tiền lương đóng bảo hiểm 10 triệu đồng/tháng. Tỷ lệ 2026: DN đóng bảo hiểm 21,5% và KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: tính bảo hiểm DN đóng, KPCĐ, tổng tính vào chi phí DN và số trừ vào lương NLĐ.",
    "steps": [
     {
-     "label": "Số tính vào chi phí doanh nghiệp",
+     "label": "Bảo hiểm doanh nghiệp đóng (21,5%)",
+     "answer": 2150000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Kinh phí công đoàn (2%)",
+     "answer": 200000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Tổng tính vào chi phí doanh nghiệp",
      "answer": 2350000,
      "unit": "đồng"
     },
@@ -724,9 +1508,8 @@
      "unit": "đồng"
     }
    ],
-   "solution": "• DN: 10 triệu × 23,5% = 2.350.000 đồng (Nợ 642 / Có 338).\n• NLĐ: 10 triệu × 10,5% = 1.050.000 đồng (Nợ 334 / Có 338).",
-   "ref": "Luật BHXH; Luật Công đoàn",
-   "review": true
+   "solution": "• Bảo hiểm DN: 10 triệu × 21,5% = 2.150.000 đồng.\n• KPCĐ: 10 triệu × 2% = 200.000 đồng.\n• Tổng vào chi phí: 2.350.000 đồng (Nợ 642 / Có 338).\n• NLĐ: 10 triệu × 10,5% = 1.050.000 đồng (Nợ 334 / Có 338).",
+   "ref": "Luật BHXH 41/2024/QH15; Luật Công đoàn 2024"
   },
   {
    "id": "x4",
@@ -777,6 +1560,106 @@
    ],
    "solution": "• DTT = 1.000 − 50 = 950.\n• LN gộp = 950 − 600 = 350.\n• LN thuần = 350 + 10 − 20 − 80 − 120 = 140 (triệu đồng).",
    "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "x6",
+   "topic": "nguyentac",
+   "title": "Xác định nguyên giá TSCĐ",
+   "prompt": "Doanh nghiệp (thuế GTGT khấu trừ) mua một máy móc: giá mua chưa thuế 500 triệu, được chiết khấu thương mại 2% ngay trên hóa đơn, thuế GTGT 10%. Chi phí vận chuyển, lắp đặt chưa thuế 15 triệu. Trả sớm nên được chiết khấu thanh toán 3 triệu.\nYêu cầu (nhập theo đồng): chiết khấu thương mại, nguyên giá TSCĐ, khoản ghi doanh thu tài chính.",
+   "steps": [
+    {
+     "label": "Chiết khấu thương mại",
+     "answer": 10000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 505000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Doanh thu hoạt động tài chính",
+     "answer": 3000000,
+     "unit": "đồng"
+    }
+   ],
+   "solution": "• Chiết khấu thương mại = 500 × 2% = 10 triệu, ghi giảm giá mua.\n• Nguyên giá = 500 − 10 + 15 = 505 triệu (thuế GTGT được khấu trừ không tính vào).\n• Chiết khấu thanh toán 3 triệu ghi TK 515, không giảm nguyên giá.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "x7",
+   "topic": "tt99",
+   "title": "Thanh lý TSCĐ",
+   "prompt": "Doanh nghiệp thanh lý một xe tải: nguyên giá 300 triệu, hao mòn lũy kế 240 triệu. Bán thu 80 triệu chưa thuế GTGT. Chi phí tháo dỡ, môi giới 5 triệu.\nYêu cầu (nhập theo đồng): giá trị còn lại, thu nhập khác, chi phí khác, lãi (lỗ) thanh lý.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 60000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Thu nhập khác (TK 711)",
+     "answer": 80000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Chi phí khác (TK 811)",
+     "answer": 65000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Lãi thanh lý",
+     "answer": 15000000,
+     "unit": "đồng"
+    }
+   ],
+   "solution": "• Giá trị còn lại = 300 − 240 = 60 triệu (Nợ 811, Nợ 214 / Có 211).\n• Thu nhập khác = 80 triệu (Có 711).\n• Chi phí khác = 60 + 5 = 65 triệu.\n• Lãi thanh lý = 80 − 65 = 15 triệu.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "x8",
+   "topic": "nguyentac",
+   "title": "Chênh lệch tỷ giá khi thanh toán",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp nước ngoài 10.000 USD, đã ghi sổ theo tỷ giá 25.000 đ/USD. Khi thanh toán, doanh nghiệp chuyển khoản theo tỷ giá bán của ngân hàng 25.300 đ/USD.\nYêu cầu: số tiền VND phải chi và chênh lệch tỷ giá (ghi số dương).",
+   "steps": [
+    {
+     "label": "Số tiền VND chi ra",
+     "answer": 253000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Lỗ chênh lệch tỷ giá (TK 635)",
+     "answer": 3000000,
+     "unit": "đồng"
+    }
+   ],
+   "solution": "• Chi ra: 10.000 × 25.300 = 253 triệu.\n• Ghi giảm nợ theo tỷ giá ghi sổ: 10.000 × 25.000 = 250 triệu.\n• Lỗ tỷ giá = 3 triệu, ghi Nợ 635.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "x9",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền thuần theo hoạt động",
+   "prompt": "Trong năm, công ty G có các luồng tiền (triệu đồng): thu bán hàng 2.000; trả người bán 1.200; trả lương 300; trả lãi vay 40; mua TSCĐ 500; thu thanh lý TSCĐ 60; đi vay ngân hàng 400; trả cổ tức 100.\nYêu cầu (nhập theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh, đầu tư, tài chính.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ hoạt động kinh doanh",
+     "answer": 460000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "Tiền chi ra thuần cho hoạt động đầu tư (số dương)",
+     "answer": 440000000,
+     "unit": "đồng"
+    },
+    {
+     "label": "LCTT thuần từ hoạt động tài chính",
+     "answer": 300000000,
+     "unit": "đồng"
+    }
+   ],
+   "solution": "• Kinh doanh: 2.000 − 1.200 − 300 − 40 = 460.\n• Đầu tư: −500 + 60 = −440 (chi ra thuần 440, trên báo cáo ghi số âm).\n• Tài chính: 400 − 100 = 300.\nĐơn vị: triệu đồng.",
+   "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
   }
  ]
 }
