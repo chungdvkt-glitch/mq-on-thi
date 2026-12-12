@@ -1,5 +1,8 @@
 # Sinh gói nội dung "Đại lý thuế" cho MQ Ôn Thi. Chạy: python3 gen_dai_ly_thue.py <thư mục data>
-import json, sys, os
+import json, sys, os, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bank_util import add_batch
+HERE = os.path.dirname(os.path.abspath(__file__))
 
 OUT = sys.argv[1]
 os.makedirs(os.path.join(OUT, "dai-ly-thue"), exist_ok=True)
@@ -346,6 +349,10 @@ X("ntnn", "Thuế nhà thầu hợp đồng net",
   [("Doanh thu tính thuế TNDN", 100_000_000, 2), ("Thuế TNDN nộp thay", 5_000_000, 2), ("Doanh thu tính thuế GTGT", 105_263_158, 2), ("Thuế GTGT nộp thay", 5_263_158, 2)],
   "• DT tính TNDN = 95 / (1 − 5%) = 100 triệu; TNDN = 5 triệu.\n• DT tính GTGT = 100 / (1 − 5%) = 105.263.158 đồng; GTGT = 5.263.158 đồng.", "TT 20/2026/TT-BTC; " + R_GTGT)
 
+# Các đợt bổ sung môn Thuế: tools/thue_dot*.py
+for _f in sorted(glob.glob(os.path.join(HERE, "thue_dot*.py"))):
+    exec(open(_f, encoding="utf-8").read())
+
 # ======================= MÔN KẾ TOÁN =======================
 K = pack("ketoan", "Kế toán", [
     ("luatkt", "Luật Kế toán"), ("nguyentac", "Chuẩn mực và nguyên tắc kế toán"), ("tt99", "Chế độ kế toán TT99/2025"),
@@ -493,7 +500,9 @@ X("bctc", "Lập nhanh kết quả kinh doanh",
   [("Doanh thu thuần", 950_000_000, None), ("Lợi nhuận gộp", 350_000_000, None), ("Lợi nhuận thuần từ HĐKD", 140_000_000, None)],
   "• DTT = 1.000 − 50 = 950.\n• LN gộp = 950 − 600 = 350.\n• LN thuần = 350 + 10 − 20 − 80 − 120 = 140 (triệu đồng).", R_99)
 
-exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ketoan_bosung.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "ketoan_bosung.py"), encoding="utf-8").read())
+for _f in sorted(glob.glob(os.path.join(HERE, "ketoan_dot*.py"))):
+    exec(open(_f, encoding="utf-8").read())
 
 for _p in (T, K):
     for _x in _p["exercises"]:
