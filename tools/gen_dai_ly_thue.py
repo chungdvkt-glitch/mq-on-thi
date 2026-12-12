@@ -352,6 +352,7 @@ X("ntnn", "Thuế nhà thầu hợp đồng net",
 # Các đợt bổ sung môn Thuế: tools/thue_dot*.py
 for _f in sorted(glob.glob(os.path.join(HERE, "thue_dot*.py"))):
     exec(open(_f, encoding="utf-8").read())
+exec(open(os.path.join(HERE, "baitap_thue.py"), encoding="utf-8").read())
 
 # ======================= MÔN KẾ TOÁN =======================
 K = pack("ketoan", "Kế toán", [
@@ -503,6 +504,7 @@ X("bctc", "Lập nhanh kết quả kinh doanh",
 exec(open(os.path.join(HERE, "ketoan_bosung.py"), encoding="utf-8").read())
 for _f in sorted(glob.glob(os.path.join(HERE, "ketoan_dot*.py"))):
     exec(open(_f, encoding="utf-8").read())
+exec(open(os.path.join(HERE, "baitap_ketoan.py"), encoding="utf-8").read())
 
 for _p in (T, K):
     for _x in _p["exercises"]:

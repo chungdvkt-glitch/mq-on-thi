@@ -3804,6 +3804,5286 @@
    ],
    "solution": "• Kinh doanh: 2.000 − 1.200 − 300 − 40 = 460.\n• Đầu tư: −500 + 60 = −440 (chi ra thuần 440, trên báo cáo ghi số âm).\n• Tài chính: 400 − 100 = 300.\nĐơn vị: triệu đồng.",
    "ref": "VAS 24 – Báo cáo lưu chuyển tiền tệ; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-001",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (1)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 890 triệu, thuế GTGT 10%, trả bằng chuyển khoản.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 890000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 89000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 979000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 890 tr; Nợ 133: 89,00 tr / Có 112: 979,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-002",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (2)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua nguyên vật liệu nhập kho, giá chưa thuế 80 triệu, thuế GTGT 10%, chưa thanh toán.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 152,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 80000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 8000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 88000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 152: 80 tr; Nợ 133: 8,00 tr / Có 331: 88,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-003",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (3)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua nguyên vật liệu nhập kho, giá chưa thuế 330 triệu, thuế GTGT 10%, chưa thanh toán.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 152,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 330000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 33000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 363000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 152: 330 tr; Nợ 133: 33,00 tr / Có 331: 363,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-004",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (4)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 810 triệu, thuế GTGT 10%, trả bằng chuyển khoản.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 810000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 81000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 891000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 810 tr; Nợ 133: 81,00 tr / Có 112: 891,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-005",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (5)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua nguyên vật liệu nhập kho, giá chưa thuế 290 triệu, thuế GTGT 10%, trả bằng chuyển khoản.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 152,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 290000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 29000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 319000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 152: 290 tr; Nợ 133: 29,00 tr / Có 112: 319,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-006",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (6)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 40 triệu, thuế GTGT 10%, trả bằng chuyển khoản.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 40000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 4000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 44000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 40 tr; Nợ 133: 4,00 tr / Có 112: 44,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-007",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (7)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 440 triệu, thuế GTGT 5%, trả bằng chuyển khoản.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 440000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 22000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 462000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 440 tr; Nợ 133: 22,00 tr / Có 112: 462,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-008",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (8)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 140 triệu, thuế GTGT 10%, trả bằng chuyển khoản.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 140000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 14000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 154000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 140 tr; Nợ 133: 14,00 tr / Có 112: 154,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-009",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (9)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 590 triệu, thuế GTGT 10%, chưa thanh toán.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 590000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 59000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 649000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 590 tr; Nợ 133: 59,00 tr / Có 331: 649,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-01-010",
+   "topic": "nghiepvu",
+   "title": "Định khoản mua hàng nhập kho (10)",
+   "prompt": "Doanh nghiệp (khấu trừ thuế GTGT) mua công cụ dụng cụ nhập kho, giá chưa thuế 340 triệu, thuế GTGT 5%, chưa thanh toán.\nYêu cầu: định khoản (nhập số hiệu tài khoản) và số tiền.",
+   "steps": [
+    {
+     "label": "TK ghi Nợ (hàng nhập kho)",
+     "answer": 153,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền ghi Nợ TK hàng",
+     "answer": 340000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ (thuế được khấu trừ)",
+     "answer": 133,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số tiền thuế",
+     "answer": 17000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng số tiền ghi Có",
+     "answer": 357000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 153: 340 tr; Nợ 133: 17,00 tr / Có 331: 357,00 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-001",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (1)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 713 triệu, giá bán chưa thuế 810 triệu, thuế GTGT 10%, chưa thu tiền.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 131,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 891000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 81000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 713000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 131 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 713 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-002",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (2)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 597 triệu, giá bán chưa thuế 730 triệu, thuế GTGT 10%, thu chuyển khoản.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 803000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 73000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 597000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 112 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 597 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-003",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (3)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 1.411 triệu, giá bán chưa thuế 1.700 triệu, thuế GTGT 10%, thu chuyển khoản.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 1870000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 170000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 1411000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 112 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 1.411 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-004",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (4)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 941 triệu, giá bán chưa thuế 1.190 triệu, thuế GTGT 10%, chưa thu tiền.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 131,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 1309000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 119000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 941000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 131 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 941 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-005",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (5)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 1.087 triệu, giá bán chưa thuế 1.700 triệu, thuế GTGT 10%, chưa thu tiền.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 131,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 1870000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 170000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 1087000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 131 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 1.087 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-006",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (6)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 1.117 triệu, giá bán chưa thuế 1.890 triệu, thuế GTGT 10%, chưa thu tiền.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 131,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 2079000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 189000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 1117000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 131 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 1.117 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-007",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (7)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 332 triệu, giá bán chưa thuế 460 triệu, thuế GTGT 10%, thu chuyển khoản.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 506000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 46000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 332000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 112 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 332 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-008",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (8)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 778 triệu, giá bán chưa thuế 960 triệu, thuế GTGT 10%, thu chuyển khoản.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 1056000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 96000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 778000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 112 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 778 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-009",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (9)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 1.226 triệu, giá bán chưa thuế 1.490 triệu, thuế GTGT 10%, chưa thu tiền.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 131,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 1639000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 149000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 1226000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 131 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 1.226 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-02-010",
+   "topic": "nghiepvu",
+   "title": "Định khoản bán thành phẩm (10)",
+   "prompt": "Doanh nghiệp (khấu trừ) xuất kho thành phẩm bán cho khách, giá vốn 1.121 triệu, giá bán chưa thuế 1.900 triệu, thuế GTGT 10%, thu chuyển khoản.\nYêu cầu: định khoản ghi nhận doanh thu và giá vốn.",
+   "steps": [
+    {
+     "label": "Doanh thu – TK ghi Nợ",
+     "answer": 112,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền thanh toán",
+     "answer": 2090000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có doanh thu",
+     "answer": 511,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có thuế GTGT đầu ra",
+     "answer": 3331,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 190000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Nợ",
+     "answer": 632,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn – TK ghi Có",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Giá vốn",
+     "answer": 1121000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Nợ 112 / Có 511, Có 3331; đồng thời Nợ 632 / Có 155: 1.121 tr.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-03-001",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (1)",
+   "prompt": "Tiền lương phải trả nhân viên bán hàng trong tháng 800 triệu; tiền lương đóng bảo hiểm 634 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 800000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 148990000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 66570000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 641 / Có 334: 800; Nợ 641 / Có 338: 148,990; Nợ 334 / Có 338: 66,570 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-002",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (2)",
+   "prompt": "Tiền lương phải trả nhân viên bán hàng trong tháng 30 triệu; tiền lương đóng bảo hiểm 26 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 30000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 6110000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 2730000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 641 / Có 334: 30; Nợ 641 / Có 338: 6,110; Nợ 334 / Có 338: 2,730 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-003",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (3)",
+   "prompt": "Tiền lương phải trả nhân viên quản lý doanh nghiệp trong tháng 260 triệu; tiền lương đóng bảo hiểm 246 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 260000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 57810000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 25830000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 642 / Có 334: 260; Nợ 642 / Có 338: 57,810; Nợ 334 / Có 338: 25,830 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-004",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (4)",
+   "prompt": "Tiền lương phải trả nhân viên bán hàng trong tháng 900 triệu; tiền lương đóng bảo hiểm 738 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 900000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 173430000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 77490000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 641 / Có 334: 900; Nợ 641 / Có 338: 173,430; Nợ 334 / Có 338: 77,490 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-005",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (5)",
+   "prompt": "Tiền lương phải trả nhân viên bán hàng trong tháng 790 triệu; tiền lương đóng bảo hiểm 680 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 790000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 159800000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 71400000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 641 / Có 334: 790; Nợ 641 / Có 338: 159,800; Nợ 334 / Có 338: 71,400 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-006",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (6)",
+   "prompt": "Tiền lương phải trả nhân viên quản lý doanh nghiệp trong tháng 790 triệu; tiền lương đóng bảo hiểm 784 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 790000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 184240000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 82320000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 642 / Có 334: 790; Nợ 642 / Có 338: 184,240; Nợ 334 / Có 338: 82,320 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-007",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (7)",
+   "prompt": "Tiền lương phải trả nhân viên bán hàng trong tháng 740 triệu; tiền lương đóng bảo hiểm 707 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 740000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 166145000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 74235000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 641 / Có 334: 740; Nợ 641 / Có 338: 166,145; Nợ 334 / Có 338: 74,235 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-008",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (8)",
+   "prompt": "Tiền lương phải trả nhân viên bán hàng trong tháng 760 triệu; tiền lương đóng bảo hiểm 715 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 760000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 168025000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 75075000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 641 / Có 334: 760; Nợ 641 / Có 338: 168,025; Nợ 334 / Có 338: 75,075 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-009",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (9)",
+   "prompt": "Tiền lương phải trả công nhân trực tiếp sản xuất trong tháng 200 triệu; tiền lương đóng bảo hiểm 154 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 622,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 200000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 36190000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 16170000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 622 / Có 334: 200; Nợ 622 / Có 338: 36,190; Nợ 334 / Có 338: 16,170 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-03-010",
+   "topic": "nghiepvu",
+   "title": "Định khoản tiền lương và trích theo lương (10)",
+   "prompt": "Tiền lương phải trả công nhân trực tiếp sản xuất trong tháng 300 triệu; tiền lương đóng bảo hiểm 282 triệu. Tỷ lệ: DN đóng bảo hiểm 21,5% + KPCĐ 2%; NLĐ đóng 10,5%.\nYêu cầu: định khoản tiền lương và các khoản trích theo lương.",
+   "steps": [
+    {
+     "label": "Tiền lương – TK ghi Nợ",
+     "answer": 622,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương – TK ghi Có",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Tiền lương",
+     "answer": 300000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Số DN trích vào chi phí (23,5%)",
+     "answer": 66270000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Nợ",
+     "answer": 334,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Phần NLĐ đóng – TK ghi Có",
+     "answer": 338,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "Số trừ lương NLĐ (10,5%)",
+     "answer": 29610000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Nợ 622 / Có 334: 300; Nợ 622 / Có 338: 66,270; Nợ 334 / Có 338: 29,610 (triệu).",
+   "ref": "Thông tư 99/2025/TT-BTC; Luật BHXH 41/2024/QH15"
+  },
+  {
+   "id": "bt-a-04-001",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (1)",
+   "prompt": "TSCĐ dùng ở phân xưởng sản xuất nguyên giá 2.320 triệu, thời gian khấu hao 20 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 11/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 116000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 9666667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 19333333,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 627,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 2.320/20; tháng = năm/12; năm 2026 = tháng × 2. Nợ 627 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-002",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (2)",
+   "prompt": "TSCĐ dùng ở bộ phận bán hàng nguyên giá 2.370 triệu, thời gian khấu hao 8 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 1/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 296250000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 24687500,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 296250000,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 2.370/8; tháng = năm/12; năm 2026 = tháng × 12. Nợ 641 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-003",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (3)",
+   "prompt": "TSCĐ dùng ở bộ phận bán hàng nguyên giá 370 triệu, thời gian khấu hao 6 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 1/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 61666667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 5138889,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 61666667,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 370/6; tháng = năm/12; năm 2026 = tháng × 12. Nợ 641 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-004",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (4)",
+   "prompt": "TSCĐ dùng ở bộ phận bán hàng nguyên giá 190 triệu, thời gian khấu hao 10 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 11/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 19000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 1583333,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 3166667,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 190/10; tháng = năm/12; năm 2026 = tháng × 2. Nợ 641 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-005",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (5)",
+   "prompt": "TSCĐ dùng ở phân xưởng sản xuất nguyên giá 3.150 triệu, thời gian khấu hao 6 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 3/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 525000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 43750000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 437500000,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 627,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 3.150/6; tháng = năm/12; năm 2026 = tháng × 10. Nợ 627 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-006",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (6)",
+   "prompt": "TSCĐ dùng ở bộ phận bán hàng nguyên giá 2.780 triệu, thời gian khấu hao 8 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 12/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 347500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 28958333,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 28958333,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 2.780/8; tháng = năm/12; năm 2026 = tháng × 1. Nợ 641 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-007",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (7)",
+   "prompt": "TSCĐ dùng ở bộ phận quản lý nguyên giá 5.680 triệu, thời gian khấu hao 6 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 5/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 946666667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 78888889,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 631111111,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 5.680/6; tháng = năm/12; năm 2026 = tháng × 8. Nợ 642 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-008",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (8)",
+   "prompt": "TSCĐ dùng ở bộ phận bán hàng nguyên giá 3.930 triệu, thời gian khấu hao 3 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 6/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 1310000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 109166667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 764166667,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 3.930/3; tháng = năm/12; năm 2026 = tháng × 7. Nợ 641 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-009",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (9)",
+   "prompt": "TSCĐ dùng ở phân xưởng sản xuất nguyên giá 300 triệu, thời gian khấu hao 6 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 2/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 50000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 4166667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 45833333,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 627,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 300/6; tháng = năm/12; năm 2026 = tháng × 11. Nợ 627 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-04-010",
+   "topic": "nghiepvu",
+   "title": "Khấu hao TSCĐ đường thẳng (10)",
+   "prompt": "TSCĐ dùng ở bộ phận bán hàng nguyên giá 3.720 triệu, thời gian khấu hao 6 năm, đường thẳng, đưa vào sử dụng từ đầu tháng 9/2026 (trích tròn tháng).\nYêu cầu: khấu hao năm, khấu hao tháng, khấu hao năm 2026, định khoản.",
+   "steps": [
+    {
+     "label": "Khấu hao năm",
+     "answer": 620000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao tháng",
+     "answer": 51666667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Khấu hao năm 2026",
+     "answer": 206666667,
+     "unit": "đồng",
+     "tol": 3
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 641,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 214,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Năm = 3.720/6; tháng = năm/12; năm 2026 = tháng × 4. Nợ 641 / Có 214.",
+   "ref": "TT 45/2013/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-05-001",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (1)",
+   "prompt": "Vật liệu tồn đầu kỳ 250 kg × 20.000 đ; nhập trong kỳ 270 kg × 23.000 đ; xuất trong kỳ 320 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 6610000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 21558,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 6898462,
+     "unit": "đồng",
+     "tol": 66
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (250×20.000 + 270×23.000)/(520).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-002",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (2)",
+   "prompt": "Vật liệu tồn đầu kỳ 70 kg × 12.000 đ; nhập trong kỳ 470 kg × 12.500 đ; xuất trong kỳ 340 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 4215000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 12435,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 4227963,
+     "unit": "đồng",
+     "tol": 70
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (70×12.000 + 470×12.500)/(540).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-003",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (3)",
+   "prompt": "Vật liệu tồn đầu kỳ 210 kg × 12.000 đ; nhập trong kỳ 450 kg × 12.500 đ; xuất trong kỳ 640 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 7895000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 12341,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 7898182,
+     "unit": "đồng",
+     "tol": 130
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (210×12.000 + 450×12.500)/(660).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-004",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (4)",
+   "prompt": "Vật liệu tồn đầu kỳ 20 kg × 15.000 đ; nhập trong kỳ 190 kg × 15.500 đ; xuất trong kỳ 200 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 3090000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 15452,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 3090476,
+     "unit": "đồng",
+     "tol": 42
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (20×15.000 + 190×15.500)/(210).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-005",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (5)",
+   "prompt": "Vật liệu tồn đầu kỳ 370 kg × 15.000 đ; nhập trong kỳ 350 kg × 18.000 đ; xuất trong kỳ 710 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 11670000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 16458,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 11685417,
+     "unit": "đồng",
+     "tol": 144
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (370×15.000 + 350×18.000)/(720).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-006",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (6)",
+   "prompt": "Vật liệu tồn đầu kỳ 190 kg × 10.000 đ; nhập trong kỳ 320 kg × 11.000 đ; xuất trong kỳ 170 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 1700000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 10627,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 1806667,
+     "unit": "đồng",
+     "tol": 36
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (190×10.000 + 320×11.000)/(510).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-007",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (7)",
+   "prompt": "Vật liệu tồn đầu kỳ 300 kg × 15.000 đ; nhập trong kỳ 30 kg × 15.500 đ; xuất trong kỳ 110 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 1650000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 15045,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 1655000,
+     "unit": "đồng",
+     "tol": 24
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (300×15.000 + 30×15.500)/(330).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-008",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (8)",
+   "prompt": "Vật liệu tồn đầu kỳ 220 kg × 20.000 đ; nhập trong kỳ 300 kg × 21.000 đ; xuất trong kỳ 440 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 9020000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 20577,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 9053846,
+     "unit": "đồng",
+     "tol": 90
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (220×20.000 + 300×21.000)/(520).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-009",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (9)",
+   "prompt": "Vật liệu tồn đầu kỳ 280 kg × 25.000 đ; nhập trong kỳ 390 kg × 27.000 đ; xuất trong kỳ 600 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 15640000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 26164,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 15698507,
+     "unit": "đồng",
+     "tol": 122
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (280×25.000 + 390×27.000)/(670).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-05-010",
+   "topic": "nghiepvu",
+   "title": "Tính giá xuất kho (10)",
+   "prompt": "Vật liệu tồn đầu kỳ 190 kg × 20.000 đ; nhập trong kỳ 350 kg × 22.000 đ; xuất trong kỳ 110 kg (sau khi nhập).\nYêu cầu: trị giá xuất theo FIFO, đơn giá bình quân cuối kỳ, trị giá xuất theo bình quân (làm tròn đến đồng).",
+   "steps": [
+    {
+     "label": "Trị giá xuất FIFO",
+     "answer": 2200000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Đơn giá bình quân",
+     "answer": 21296,
+     "unit": "đ/kg",
+     "tol": 1
+    },
+    {
+     "label": "Trị giá xuất bình quân",
+     "answer": 2342593,
+     "unit": "đồng",
+     "tol": 24
+    }
+   ],
+   "solution": "FIFO: xuất hết lô đầu kỳ rồi đến lô nhập. BQ = (190×20.000 + 350×22.000)/(540).",
+   "ref": "VAS 02"
+  },
+  {
+   "id": "bt-a-06-001",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (1)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 1.570 triệu, hao mòn lũy kế 1.563 triệu; tiền thu thanh lý chưa thuế 40 triệu; chi phí thanh lý 40 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 7000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 47000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": -7000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 1.570 − 1.563; chi phí khác = GTCL + chi phí thanh lý; lãi = 40 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-002",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (2)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 220 triệu, hao mòn lũy kế 119 triệu; tiền thu thanh lý chưa thuế 210 triệu; chi phí thanh lý 40 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 101000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 141000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": 69000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 220 − 119; chi phí khác = GTCL + chi phí thanh lý; lãi = 210 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-003",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (3)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 1.280 triệu, hao mòn lũy kế 781 triệu; tiền thu thanh lý chưa thuế 570 triệu; chi phí thanh lý 0 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 499000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 499000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": 71000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 1.280 − 781; chi phí khác = GTCL + chi phí thanh lý; lãi = 570 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-004",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (4)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 200 triệu, hao mòn lũy kế 62 triệu; tiền thu thanh lý chưa thuế 190 triệu; chi phí thanh lý 0 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 138000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 138000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": 52000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 200 − 62; chi phí khác = GTCL + chi phí thanh lý; lãi = 190 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-005",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (5)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 2.710 triệu, hao mòn lũy kế 1.530 triệu; tiền thu thanh lý chưa thuế 600 triệu; chi phí thanh lý 30 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 1180000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 1210000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": -610000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 2.710 − 1.530; chi phí khác = GTCL + chi phí thanh lý; lãi = 600 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-006",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (6)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 2.090 triệu, hao mòn lũy kế 804 triệu; tiền thu thanh lý chưa thuế 220 triệu; chi phí thanh lý 10 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 1286000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 1296000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": -1076000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 2.090 − 804; chi phí khác = GTCL + chi phí thanh lý; lãi = 220 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-007",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (7)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 1.370 triệu, hao mòn lũy kế 683 triệu; tiền thu thanh lý chưa thuế 160 triệu; chi phí thanh lý 50 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 687000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 737000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": -577000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 1.370 − 683; chi phí khác = GTCL + chi phí thanh lý; lãi = 160 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-008",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (8)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 2.740 triệu, hao mòn lũy kế 2.232 triệu; tiền thu thanh lý chưa thuế 30 triệu; chi phí thanh lý 10 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 508000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 518000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": -488000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 2.740 − 2.232; chi phí khác = GTCL + chi phí thanh lý; lãi = 30 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-009",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (9)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 1.990 triệu, hao mòn lũy kế 1.875 triệu; tiền thu thanh lý chưa thuế 420 triệu; chi phí thanh lý 20 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 115000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 135000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": 285000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 1.990 − 1.875; chi phí khác = GTCL + chi phí thanh lý; lãi = 420 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-06-010",
+   "topic": "nghiepvu",
+   "title": "Thanh lý TSCĐ (10)",
+   "prompt": "Thanh lý TSCĐ nguyên giá 1.310 triệu, hao mòn lũy kế 882 triệu; tiền thu thanh lý chưa thuế 350 triệu; chi phí thanh lý 20 triệu.\nYêu cầu: giá trị còn lại, chi phí khác, lãi (lỗ) thanh lý (âm nếu lỗ), tài khoản ghi nhận giá trị còn lại và tiền thu.",
+   "steps": [
+    {
+     "label": "Giá trị còn lại",
+     "answer": 428000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Tổng chi phí khác",
+     "answer": 448000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lãi (lỗ) thanh lý",
+     "answer": -98000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận giá trị còn lại",
+     "answer": 811,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận tiền thu thanh lý",
+     "answer": 711,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "GTCL = 1.310 − 882; chi phí khác = GTCL + chi phí thanh lý; lãi = 350 − chi phí khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-001",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (1)",
+   "prompt": "Khoản nợ phải thu 670 triệu quá hạn thanh toán 11 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 30,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 201000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-002",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (2)",
+   "prompt": "Khoản nợ phải thu 130 triệu quá hạn thanh toán 14 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 50,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 65000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-003",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (3)",
+   "prompt": "Khoản nợ phải thu 420 triệu quá hạn thanh toán 11 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 30,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 126000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-004",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (4)",
+   "prompt": "Khoản nợ phải thu 580 triệu quá hạn thanh toán 26 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 70,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 406000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-005",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (5)",
+   "prompt": "Khoản nợ phải thu 770 triệu quá hạn thanh toán 11 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 30,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 231000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-006",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (6)",
+   "prompt": "Khoản nợ phải thu 210 triệu quá hạn thanh toán 40 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 100,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 210000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-007",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (7)",
+   "prompt": "Khoản nợ phải thu 510 triệu quá hạn thanh toán 40 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 100,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 510000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-008",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (8)",
+   "prompt": "Khoản nợ phải thu 740 triệu quá hạn thanh toán 26 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 70,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 518000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-009",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (9)",
+   "prompt": "Khoản nợ phải thu 580 triệu quá hạn thanh toán 11 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 30,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 174000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-07-010",
+   "topic": "nghiepvu",
+   "title": "Dự phòng nợ phải thu khó đòi (10)",
+   "prompt": "Khoản nợ phải thu 820 triệu quá hạn thanh toán 20 tháng, doanh nghiệp đã đòi nhiều lần chưa thu được.\nYêu cầu: tỷ lệ trích dự phòng (%), số dự phòng, định khoản.",
+   "steps": [
+    {
+     "label": "Tỷ lệ trích",
+     "answer": 50,
+     "unit": "%",
+     "tol": 0
+    },
+    {
+     "label": "Số dự phòng",
+     "answer": 410000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 642,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 2293,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Dưới 6 tháng: chưa trích; 6 tháng–dưới 1 năm 30%; 1–dưới 2 năm 50%; 2–dưới 3 năm 70%; từ 3 năm 100%.",
+   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-001",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (1)",
+   "prompt": "Ngày 01/05/2026 doanh nghiệp trả trước tiền thuê văn phòng 12 tháng, tổng 396 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 33000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 264000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 132000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 12 tháng; năm 2026 có 8 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-002",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (2)",
+   "prompt": "Ngày 01/12/2026 doanh nghiệp trả trước tiền thuê văn phòng 12 tháng, tổng 204 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 17000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 17000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 187000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 12 tháng; năm 2026 có 1 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-003",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (3)",
+   "prompt": "Ngày 01/04/2026 doanh nghiệp trả trước tiền thuê văn phòng 6 tháng, tổng 276 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 46000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 276000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 6 tháng; năm 2026 có 6 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-004",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (4)",
+   "prompt": "Ngày 01/09/2026 doanh nghiệp trả trước tiền thuê văn phòng 24 tháng, tổng 96 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 4000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 16000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 80000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 24 tháng; năm 2026 có 4 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-005",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (5)",
+   "prompt": "Ngày 01/10/2026 doanh nghiệp trả trước tiền thuê văn phòng 12 tháng, tổng 120 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 10000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 30000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 90000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 12 tháng; năm 2026 có 3 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-006",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (6)",
+   "prompt": "Ngày 01/05/2026 doanh nghiệp trả trước tiền thuê văn phòng 6 tháng, tổng 504 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 84000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 504000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 6 tháng; năm 2026 có 6 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-007",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (7)",
+   "prompt": "Ngày 01/03/2026 doanh nghiệp trả trước tiền thuê văn phòng 6 tháng, tổng 576 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 96000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 576000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 6 tháng; năm 2026 có 6 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-008",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (8)",
+   "prompt": "Ngày 01/06/2026 doanh nghiệp trả trước tiền thuê văn phòng 24 tháng, tổng 60 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 2500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 17500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 42500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 24 tháng; năm 2026 có 7 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-009",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (9)",
+   "prompt": "Ngày 01/05/2026 doanh nghiệp trả trước tiền thuê văn phòng 6 tháng, tổng 216 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 36000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 216000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 6 tháng; năm 2026 có 6 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-08-010",
+   "topic": "nghiepvu",
+   "title": "Phân bổ chi phí trả trước (10)",
+   "prompt": "Ngày 01/06/2026 doanh nghiệp trả trước tiền thuê văn phòng 12 tháng, tổng 444 triệu (chưa thuế), dùng cho bộ phận quản lý.\nYêu cầu: chi phí mỗi tháng, chi phí năm 2026, số còn lại trên TK chờ phân bổ cuối năm, TK theo dõi.",
+   "steps": [
+    {
+     "label": "Chi phí mỗi tháng",
+     "answer": 37000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Chi phí năm 2026",
+     "answer": 259000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn lại cuối năm",
+     "answer": 185000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK theo dõi chi phí chờ phân bổ",
+     "answer": 242,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Phân bổ đều 12 tháng; năm 2026 có 7 tháng. Nợ 242 / Có 112 khi trả; hằng tháng Nợ 642 / Có 242.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-001",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (1)",
+   "prompt": "Ngày 01/02/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 36 tháng, tổng 804 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 245666667,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 558333333,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-002",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (2)",
+   "prompt": "Ngày 01/11/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 12 tháng, tổng 816 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 136000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 680000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-003",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (3)",
+   "prompt": "Ngày 01/04/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 6 tháng, tổng 636 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 636000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-004",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (4)",
+   "prompt": "Ngày 01/11/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 6 tháng, tổng 12 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 4000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 8000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-005",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (5)",
+   "prompt": "Ngày 01/11/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 24 tháng, tổng 480 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 40000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 440000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-006",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (6)",
+   "prompt": "Ngày 01/06/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 3 tháng, tổng 336 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 336000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-007",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (7)",
+   "prompt": "Ngày 01/02/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 24 tháng, tổng 648 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 297000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 351000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-008",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (8)",
+   "prompt": "Ngày 01/12/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 3 tháng, tổng 840 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 280000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 560000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-009",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (9)",
+   "prompt": "Ngày 01/12/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 12 tháng, tổng 840 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 70000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 770000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-09-010",
+   "topic": "nghiepvu",
+   "title": "Doanh thu nhận trước (10)",
+   "prompt": "Ngày 01/02/2026 doanh nghiệp nhận trước tiền cho thuê tài sản 3 tháng, tổng 480 triệu (chưa thuế), ghi nhận doanh thu theo thời gian.\nYêu cầu: doanh thu năm 2026, số còn trên TK doanh thu chờ phân bổ, số hiệu TK đó.",
+   "steps": [
+    {
+     "label": "Doanh thu năm 2026",
+     "answer": 480000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số còn chờ phân bổ cuối năm",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "TK doanh thu chờ phân bổ",
+     "answer": 3387,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nhận tiền: Nợ 112 / Có 3387 (và 3331); hằng tháng Nợ 3387 / Có 511.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-001",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (1)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 40.000 USD, đã ghi sổ theo tỷ giá 25.400 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.300 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 1012000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": -4000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 515,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-002",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (2)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 91.000 USD, đã ghi sổ theo tỷ giá 25.000 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.200 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 2293200000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": 18200000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 635,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-003",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (3)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 69.000 USD, đã ghi sổ theo tỷ giá 25.200 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.300 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 1745700000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": 6900000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 635,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-004",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (4)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 59.000 USD, đã ghi sổ theo tỷ giá 25.400 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.300 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 1492700000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": -5900000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 515,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-005",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (5)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 87.000 USD, đã ghi sổ theo tỷ giá 25.400 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.500 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 2218500000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": 8700000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 635,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-006",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (6)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 53.000 USD, đã ghi sổ theo tỷ giá 25.000 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 24.700 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 1309100000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": -15900000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 515,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-007",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (7)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 89.000 USD, đã ghi sổ theo tỷ giá 24.800 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.200 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 2242800000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": 35600000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 635,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-008",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (8)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 31.000 USD, đã ghi sổ theo tỷ giá 25.000 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 24.700 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 765700000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": -9300000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 515,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-009",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (9)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 51.000 USD, đã ghi sổ theo tỷ giá 24.800 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 24.600 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 1254600000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": -10200000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 515,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-10-010",
+   "topic": "nghiepvu",
+   "title": "Chênh lệch tỷ giá khi thanh toán nợ (10)",
+   "prompt": "Doanh nghiệp nợ nhà cung cấp 49.000 USD, đã ghi sổ theo tỷ giá 25.400 đ/USD. Khi thanh toán, tỷ giá chuyển khoản là 25.100 đ/USD.\nYêu cầu: số VND chi ra, chênh lệch tỷ giá (dương là lỗ, âm là lãi), TK ghi nhận.",
+   "steps": [
+    {
+     "label": "Số VND chi ra",
+     "answer": 1229900000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Chênh lệch (dương lỗ, âm lãi)",
+     "answer": -14700000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi nhận",
+     "answer": 515,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Lỗ tỷ giá ghi TK 635; lãi ghi TK 515.",
+   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-001",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (1)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 180 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 4.990 triệu; dở dang cuối kỳ 260 triệu. Hoàn thành nhập kho 13.900 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 4910000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 353237,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-002",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (2)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 120 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 2.700 triệu; dở dang cuối kỳ 260 triệu. Hoàn thành nhập kho 7.300 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 2560000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 350685,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-003",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (3)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 250 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 4.030 triệu; dở dang cuối kỳ 240 triệu. Hoàn thành nhập kho 4.500 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 4040000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 897778,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-004",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (4)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 110 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 420 triệu; dở dang cuối kỳ 190 triệu. Hoàn thành nhập kho 3.500 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 340000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 97143,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-005",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (5)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 100 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 1.900 triệu; dở dang cuối kỳ 30 triệu. Hoàn thành nhập kho 17.100 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 1970000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 115205,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-006",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (6)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 110 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 1.150 triệu; dở dang cuối kỳ 0 triệu. Hoàn thành nhập kho 15.300 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 1260000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 82353,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-007",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (7)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 100 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 2.270 triệu; dở dang cuối kỳ 340 triệu. Hoàn thành nhập kho 20.000 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 2030000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 101500,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-008",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (8)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 110 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 630 triệu; dở dang cuối kỳ 270 triệu. Hoàn thành nhập kho 2.000 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 470000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 235000,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-009",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (9)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 80 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 3.570 triệu; dở dang cuối kỳ 100 triệu. Hoàn thành nhập kho 3.800 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 3550000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 934211,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-11-010",
+   "topic": "nghiepvu",
+   "title": "Tính giá thành sản phẩm (10)",
+   "prompt": "Chi phí sản xuất dở dang đầu kỳ 0 triệu; chi phí sản xuất phát sinh trong kỳ (621, 622, 627) 1.380 triệu; dở dang cuối kỳ 240 triệu. Hoàn thành nhập kho 19.000 sản phẩm.\nYêu cầu: tổng giá thành, giá thành đơn vị (làm tròn đồng), định khoản nhập kho.",
+   "steps": [
+    {
+     "label": "Tổng giá thành",
+     "answer": 1140000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 60000,
+     "unit": "đ/sp",
+     "tol": 1
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 155,
+     "unit": "TK",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Có",
+     "answer": 154,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Tổng giá thành = DD đầu + CP phát sinh − DD cuối; Nợ 155 / Có 154.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-001",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (1)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 620 triệu, chiết khấu thương mại 2% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 20 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 627600000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-002",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (2)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 90 triệu, chiết khấu thương mại 5% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 20 triệu, lệ phí/thuế không hoàn lại 2% trên giá mua; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 107300000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-003",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (3)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 1.230 triệu, chiết khấu thương mại 2% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 30 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 1235400000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-004",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (4)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 1.110 triệu, chiết khấu thương mại 2% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 60 triệu, lệ phí/thuế không hoàn lại 2% trên giá mua; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 1170000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-005",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (5)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 870 triệu, chiết khấu thương mại 0% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 10 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 880000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-006",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (6)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 780 triệu, chiết khấu thương mại 2% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 40 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 804400000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-007",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (7)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 2.910 triệu, chiết khấu thương mại 2% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 10 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 2861800000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-008",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (8)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 930 triệu, chiết khấu thương mại 5% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 50 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 933500000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-009",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (9)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 2.450 triệu, chiết khấu thương mại 5% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 40 triệu, lệ phí/thuế không hoàn lại 2% trên giá mua; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 2416500000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-a-12-010",
+   "topic": "nghiepvu",
+   "title": "Xác định nguyên giá TSCĐ (10)",
+   "prompt": "Mua máy móc giá chưa thuế GTGT 460 triệu, chiết khấu thương mại 5% trên giá mua, chi phí vận chuyển lắp đặt chưa thuế 60 triệu; doanh nghiệp khấu trừ thuế GTGT.\nYêu cầu: nguyên giá TSCĐ và TK ghi Nợ.",
+   "steps": [
+    {
+     "label": "Nguyên giá TSCĐ",
+     "answer": 497000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "TK ghi Nợ",
+     "answer": 211,
+     "unit": "TK",
+     "tol": 0
+    }
+   ],
+   "solution": "Nguyên giá = giá mua − chiết khấu thương mại + chi phí trực tiếp + thuế không hoàn lại; không gồm thuế GTGT được khấu trừ.",
+   "ref": "VAS 03; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-001",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (1)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 19.260; giảm trừ 20; giá vốn 10.614; DT tài chính 50; CP tài chính 280; CP bán hàng 570; CP quản lý 540; thu nhập khác 10; chi phí khác 70.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 19240000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 8626000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 7286000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -60000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 7226000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-002",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (2)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 14.660; giảm trừ 90; giá vốn 9.279; DT tài chính 160; CP tài chính 260; CP bán hàng 330; CP quản lý 820; thu nhập khác 50; chi phí khác 50.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 14570000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 5291000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 4041000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 4041000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-003",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (3)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 16.380; giảm trừ 250; giá vốn 9.230; DT tài chính 130; CP tài chính 260; CP bán hàng 530; CP quản lý 180; thu nhập khác 30; chi phí khác 50.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 16130000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 6900000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 6060000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -20000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 6040000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-004",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (4)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 17.650; giảm trừ 60; giá vốn 12.908; DT tài chính 140; CP tài chính 90; CP bán hàng 150; CP quản lý 1.030; thu nhập khác 80; chi phí khác 20.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 17590000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 4682000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 3552000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": 60000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 3612000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-005",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (5)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 19.040; giảm trừ 240; giá vốn 11.896; DT tài chính 200; CP tài chính 60; CP bán hàng 390; CP quản lý 810; thu nhập khác 80; chi phí khác 0.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 18800000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 6904000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 5844000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": 80000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 5924000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-006",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (6)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 6.740; giảm trừ 20; giá vốn 3.372; DT tài chính 120; CP tài chính 60; CP bán hàng 710; CP quản lý 210; thu nhập khác 20; chi phí khác 30.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 6720000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 3348000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 2488000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -10000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 2478000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-007",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (7)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 18.930; giảm trừ 130; giá vốn 10.545; DT tài chính 150; CP tài chính 60; CP bán hàng 530; CP quản lý 480; thu nhập khác 90; chi phí khác 20.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 18800000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 8255000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 7335000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": 70000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 7405000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-008",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (8)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 19.370; giảm trừ 20; giá vốn 12.800; DT tài chính 120; CP tài chính 180; CP bán hàng 230; CP quản lý 1.030; thu nhập khác 10; chi phí khác 20.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 19350000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 6550000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 5230000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -10000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 5220000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-009",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (9)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 1.580; giảm trừ 290; giá vốn 957; DT tài chính 150; CP tài chính 80; CP bán hàng 60; CP quản lý 1.110; thu nhập khác 40; chi phí khác 60.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 1290000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 333000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": -767000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -20000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": -787000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-010",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (10)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 2.210; giảm trừ 220; giá vốn 1.037; DT tài chính 20; CP tài chính 300; CP bán hàng 840; CP quản lý 280; thu nhập khác 40; chi phí khác 80.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 1990000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 953000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": -447000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -40000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": -487000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-011",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (11)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 10.450; giảm trừ 300; giá vốn 5.492; DT tài chính 20; CP tài chính 30; CP bán hàng 180; CP quản lý 1.010; thu nhập khác 90; chi phí khác 10.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 10150000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 4658000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 3458000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": 80000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 3538000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-012",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (12)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 18.960; giảm trừ 50; giá vốn 11.205; DT tài chính 10; CP tài chính 150; CP bán hàng 20; CP quản lý 320; thu nhập khác 40; chi phí khác 70.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 18910000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 7705000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 7225000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -30000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 7195000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-013",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (13)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 3.450; giảm trừ 190; giá vốn 2.156; DT tài chính 50; CP tài chính 140; CP bán hàng 470; CP quản lý 470; thu nhập khác 60; chi phí khác 50.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 3260000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 1104000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 74000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": 10000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 84000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-014",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (14)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 14.600; giảm trừ 210; giá vốn 8.963; DT tài chính 40; CP tài chính 190; CP bán hàng 100; CP quản lý 90; thu nhập khác 30; chi phí khác 80.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 14390000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 5427000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 5087000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -50000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 5037000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-01-015",
+   "topic": "bctc",
+   "title": "Lập báo cáo kết quả kinh doanh (15)",
+   "prompt": "Số liệu năm (triệu đồng): doanh thu bán hàng 4.160; giảm trừ 200; giá vốn 1.982; DT tài chính 10; CP tài chính 150; CP bán hàng 630; CP quản lý 710; thu nhập khác 0; chi phí khác 10.\nYêu cầu (nhập theo đồng): doanh thu thuần, lợi nhuận gộp, LN thuần HĐKD, lợi nhuận khác, LN kế toán trước thuế.",
+   "steps": [
+    {
+     "label": "Doanh thu thuần",
+     "answer": 3960000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận gộp",
+     "answer": 1978000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN thuần từ HĐKD",
+     "answer": 498000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "Lợi nhuận khác",
+     "answer": -10000000,
+     "unit": "đồng",
+     "tol": 0
+    },
+    {
+     "label": "LN kế toán trước thuế",
+     "answer": 488000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "DTT = DT − giảm trừ; LN gộp = DTT − giá vốn; LN thuần = LN gộp + DTTC − CPTC − CPBH − CPQL; LN khác = TN khác − CP khác.",
+   "ref": "Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-001",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (1)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 1.790; khấu hao 40; trích lập dự phòng 60; phải thu giảm 130; hàng tồn kho giảm 180; phải trả (không gồm lãi vay, thuế) tăng 160. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 2360000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-002",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (2)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 2.070; khấu hao 350; trích lập dự phòng 100; phải thu giảm 280; hàng tồn kho tăng 200; phải trả (không gồm lãi vay, thuế) giảm 90. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 2510000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-003",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (3)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 1.520; khấu hao 500; trích lập dự phòng 10; phải thu tăng 100; hàng tồn kho giảm 210; phải trả (không gồm lãi vay, thuế) giảm 290. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 1850000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-004",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (4)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 100; khấu hao 150; trích lập dự phòng 30; phải thu giảm 20; hàng tồn kho giảm 250; phải trả (không gồm lãi vay, thuế) giảm 170. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 380000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-005",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (5)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 1.900; khấu hao 50; trích lập dự phòng 80; phải thu tăng 110; hàng tồn kho tăng 140; phải trả (không gồm lãi vay, thuế) giảm 120. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 1660000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-006",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (6)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 1.840; khấu hao 360; trích lập dự phòng 30; phải thu giảm 160; hàng tồn kho tăng 10; phải trả (không gồm lãi vay, thuế) tăng 270. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 2650000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-007",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (7)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 840; khấu hao 340; trích lập dự phòng 100; phải thu tăng 170; hàng tồn kho giảm 190; phải trả (không gồm lãi vay, thuế) tăng 160. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 1460000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-008",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (8)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 610; khấu hao 230; trích lập dự phòng 60; phải thu tăng 100; hàng tồn kho giảm 240; phải trả (không gồm lãi vay, thuế) tăng 40. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 1080000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-009",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (9)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 1.980; khấu hao 490; trích lập dự phòng 70; phải thu giảm 220; hàng tồn kho giảm 110; phải trả (không gồm lãi vay, thuế) tăng 260. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 3130000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-010",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (10)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 2.680; khấu hao 110; trích lập dự phòng 60; phải thu tăng 250; hàng tồn kho tăng 40; phải trả (không gồm lãi vay, thuế) tăng 210. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 2770000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-011",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (11)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 590; khấu hao 480; trích lập dự phòng 70; phải thu giảm 60; hàng tồn kho tăng 300; phải trả (không gồm lãi vay, thuế) giảm 60. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 840000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-012",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (12)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 790; khấu hao 490; trích lập dự phòng 20; phải thu giảm 50; hàng tồn kho tăng 20; phải trả (không gồm lãi vay, thuế) giảm 210. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 1120000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-013",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (13)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 2.130; khấu hao 160; trích lập dự phòng 40; phải thu giảm 180; hàng tồn kho tăng 40; phải trả (không gồm lãi vay, thuế) tăng 30. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 2500000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-014",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (14)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 2.340; khấu hao 270; trích lập dự phòng 100; phải thu giảm 90; hàng tồn kho giảm 160; phải trả (không gồm lãi vay, thuế) tăng 30. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 2990000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
+  },
+  {
+   "id": "bt-b-02-015",
+   "topic": "bctc",
+   "title": "Lưu chuyển tiền tệ gián tiếp (15)",
+   "prompt": "Lập LCTT theo phương pháp gián tiếp (triệu đồng): lợi nhuận trước thuế 200; khấu hao 20; trích lập dự phòng 50; phải thu tăng 140; hàng tồn kho giảm 190; phải trả (không gồm lãi vay, thuế) tăng 260. Bỏ qua các yếu tố khác.\nYêu cầu (theo đồng): lưu chuyển tiền thuần từ hoạt động kinh doanh.",
+   "steps": [
+    {
+     "label": "LCTT thuần từ HĐKD",
+     "answer": 580000000,
+     "unit": "đồng",
+     "tol": 0
+    }
+   ],
+   "solution": "Cộng khấu hao, dự phòng; trừ tăng phải thu và tồn kho; cộng tăng phải trả (giảm thì ngược lại).",
+   "ref": "VAS 24; Thông tư 99/2025/TT-BTC"
   }
  ]
 }

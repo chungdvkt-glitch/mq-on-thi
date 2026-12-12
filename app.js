@@ -2,7 +2,7 @@
    Nội dung nằm trong data/: catalog.json liệt kê kỳ thi → môn → file gói câu hỏi.
    Thêm chứng chỉ mới = thêm 1 mục trong catalog.json + các file môn, không sửa code. */
 'use strict';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const STORE_KEY = 'mqonthi.v1';
 const DAY = 86400000;
 const SRS_DAYS = [0, 1, 2, 4, 8, 16, 32];
@@ -48,6 +48,7 @@ function mastery(p, sid, tid) {
   const qs = byTopic(p.questions, tid), cs = byTopic(p.cards, tid);
   let good = 0, tot = qs.length + cs.length;
   qs.forEach(q => { const l = S.qlog[uid(sid, 'q', q.id)]; if (l && l.last) good++; });
+  const xs = byTopic(p.exercises, tid); tot += xs.length; xs.forEach(x => { const l = S.exLog[uid(sid, 'x', x.id)]; if (l && l.last === 1) good++; });
   cs.forEach(c => { const s = S.srs[uid(sid, 'c', c.id)]; if (s && s.box >= 3) good++; });
   return pct(good, tot);
 }
@@ -221,29 +222,39 @@ function exCard(ex, vals, reveal) {
   const steps = ex.steps.map((s, i) => {
     let mark = '';
     if (reveal) { const ok = checkStep(s, vals[i]); mark = ok ? `<span class="badge green">Đúng</span>` : `<span class="badge">Đáp án: ${fmtNum(s.answer)}</span>`; }
-    return `<label for="st${i}">${esc(s.label)} ${s.unit ? '(' + esc(s.unit) + ')' : ''}</label><input id="st${i}" inputmode="decimal" value="${esc(vals[i] ?? '')}" ${reveal ? 'disabled' : ''} placeholder="Nhập số, ví dụ 1.250.000">${mark}`;
+    const ph = s.unit === 'TK' ? 'Số hiệu tài khoản, ví dụ 152' : s.unit === '%' ? 'Số %, ví dụ 17' : 'Nhập số, ví dụ 1.250.000';
+    return `<label for="st${i}">${esc(s.label)} ${s.unit ? '(' + esc(s.unit) + ')' : ''}</label><div class="row" style="gap:6px"><input id="st${i}" inputmode="decimal" value="${esc(vals[i] ?? '')}" ${reveal ? 'disabled' : ''} placeholder="${ph}">${reveal || s.unit === 'TK' ? '' : `<button class="btn pm" data-pm="${i}" type="button" aria-label="Đổi dấu âm dương" style="min-width:44px;padding:8px">±</button>`}</div>${mark}`;
   }).join('');
   return `<div class="card"><h3>${esc(ex.title)}</h3><div class="pre">${esc(ex.prompt)}</div>${ex.review ? '<span class="badge">Cần duyệt lại</span>' : ''}${steps}${reveal ? `<div class="explain pre">${esc(ex.solution || '')}${ex.ref ? `<div class="ref">Căn cứ: ${esc(ex.ref)}</div>` : ''}</div>` : ''}</div>`;
 }
 const parseNum = v => { if (v == null) return NaN; const s = String(v).trim().replace(/\s/g, ''); if (!s) return NaN; const t = /,\d{1,2}$/.test(s) ? s.replace(/\./g, '').replace(',', '.') : s.replace(/[.,](?=\d{3}(\D|$))/g, '').replace(',', '.'); return Number(t); };
 const checkStep = (s, v) => { const n = parseNum(v); return !isNaN(n) && Math.abs(n - s.answer) <= (s.tol ?? Math.max(1, Math.abs(s.answer) * 0.001)); };
 function scoreEx(ex, vals) { const ok = ex.steps.filter((s, i) => checkStep(s, vals[i])).length; return ok / ex.steps.length; }
+function bindPM() { document.querySelectorAll('[data-pm]').forEach(b => b.onclick = () => { const el = $('#st' + b.dataset.pm); const v = el.value.trim(); el.value = v.startsWith('-') ? v.slice(1) : '-' + v; }); }
+const EX_BATCH = 10;
 route(/^\/ex\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
   const p = await pack(sid); setTitle('Bài tập');
-  const list = byTopic(p.exercises, tid); let i = 0;
-  if (!list.length) { view('<p class="muted">Chưa có bài tập cho chuyên đề này.</p>'); return; }
+  const all = byTopic(p.exercises, tid);
+  if (!all.length) { view('<p class="muted">Chưa có bài tập cho chuyên đề này.</p>'); return; }
+  const fresh = all.filter(e => !S.exLog[uid(sid, 'x', e.id)]), weak = all.filter(e => { const l = S.exLog[uid(sid, 'x', e.id)]; return l && l.last < 1; });
+  let list = [], i = 0, score = 0;
+  const newBatch = () => { const f = all.filter(e => !S.exLog[uid(sid, 'x', e.id)]); const w = all.filter(e => { const l = S.exLog[uid(sid, 'x', e.id)]; return l && l.last < 1; }); list = shuffle(w).slice(0, 3).concat(shuffle(f)).slice(0, EX_BATCH); if (list.length < EX_BATCH) list = list.concat(shuffle(all.filter(e => !list.includes(e)))).slice(0, EX_BATCH); i = 0; score = 0; };
+  function intro() {
+    view(`<div class="card"><h3>${esc(topicName(p, tid))}</h3><p>${all.length} bài · đã làm ${all.length - fresh.length} · chưa đúng hết ${weak.length}</p><p class="small muted">Mỗi lượt ${EX_BATCH} bài ngẫu nhiên, ưu tiên bài chưa làm và bài làm sai. Số âm bấm nút ±.</p><button class="btn primary block" id="go">Bắt đầu lượt ${EX_BATCH} bài</button></div>`);
+    $('#go').onclick = () => { newBatch(); draw(); };
+  }
   function draw(vals = [], reveal = false) {
-    if (i >= list.length) { view(`<div class="card center"><h3>Đã làm hết bài tập</h3><a class="btn primary" href="#/s/${sid}/${tid}">Xong</a></div>`); return; }
+    if (i >= list.length) { view(`<div class="card center"><h3>Xong lượt: ${score}/${list.length} bài đúng hoàn toàn</h3><div class="btn-row"><button class="btn primary" id="more">Làm tiếp ${EX_BATCH} bài</button><a class="btn" href="#/s/${sid}/${tid}">Xong</a></div></div>`); $('#more').onclick = () => { newBatch(); draw(); }; return; }
     const ex = list[i];
     view(`<div class="small muted">Bài ${i + 1}/${list.length}</div>` + exCard(ex, vals, reveal) + `<div class="err" id="er"></div>` + (reveal ? `<div class="btn-row"><button class="btn" id="redo">Làm lại</button><button class="btn primary" id="next">Bài tiếp</button></div>` : `<button class="btn primary block" id="chk">Chấm bài</button>`));
-    if (!reveal) $('#chk').onclick = () => {
+    if (!reveal) { bindPM(); $('#chk').onclick = () => {
       const v = ex.steps.map((_, k) => $('#st' + k).value);
       if (v.some(x => !String(x).trim())) { $('#er').textContent = 'Hãy điền đủ các ô trước khi chấm'; return; }
-      const sc = scoreEx(ex, v), k = uid(sid, 'x', ex.id); S.exLog[k] = { best: Math.max(sc, (S.exLog[k] || {}).best || 0), last: sc }; bumpToday(); save(); draw(v, true);
-    };
+      const sc = scoreEx(ex, v), k = uid(sid, 'x', ex.id); S.exLog[k] = { best: Math.max(sc, (S.exLog[k] || {}).best || 0), last: sc }; if (sc === 1) score++; bumpToday(); save(); draw(v, true);
+    }; }
     else { $('#redo').onclick = () => draw(); $('#next').onclick = () => { i++; draw(); }; }
   }
-  draw();
+  intro();
 });
 
 /* ---------- 6. thi thử ---------- */
@@ -276,7 +287,7 @@ function startExam(sid, s, qs, exs, minutes, ptsMcq, ptsEx, pass) {
     view(`<div class="row"><b>${esc(s.name)}</b><span class="timer" id="tm">${fmt(left())}</span></div><div class="qnav">${nav}</div>` +
       (it.t === 'q' ? qCard(it.q, it.a, false, `Câu ${cur + 1}/${qs.length}`) : exCard(it.e, it.v, false)) +
       `<div class="btn-row"><button class="btn" id="prev">Câu trước</button><button class="btn gold" id="flag">${it.flag ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại'}</button><button class="btn" id="nxt">Câu sau</button></div><button class="btn primary block" style="margin-top:10px" id="submit">Nộp bài</button>`);
-    if (it.t === 'q') document.querySelectorAll('.opt').forEach(b => b.onclick = () => { it.a = +b.dataset.i; draw(); });
+    if (it.t === 'q') document.querySelectorAll('.opt').forEach(b => b.onclick = () => { it.a = +b.dataset.i; draw(); }); else bindPM();
     document.querySelectorAll('.qnav button').forEach(b => b.onclick = () => { saveInputs(); cur = +b.dataset.k; draw(); });
     $('#prev').onclick = () => { saveInputs(); if (cur > 0) cur--; draw(); };
     $('#nxt').onclick = () => { saveInputs(); if (cur < items.length - 1) cur++; draw(); };
