@@ -1,0 +1,41 @@
+# MQ Ôn Thi
+
+App ôn thi chứng chỉ chạy offline (PWA) trên iPhone, iPad, laptop. Kế toán Minh Quân.
+
+## Cài lên máy
+- iPhone/iPad: mở link bằng Safari → nút Chia sẻ → "Thêm vào MH chính".
+- Laptop: mở bằng Chrome/Edge → biểu tượng cài đặt trên thanh địa chỉ.
+- Mở 1 lần khi có mạng để tải nội dung; sau đó dùng offline.
+
+## Cấu trúc
+```
+index.html, app.css, app.js   khung app (không cần sửa khi thêm chứng chỉ)
+sw.js                          lưu offline
+data/catalog.json              danh sách kỳ thi → môn → file nội dung, cấu hình đề thi thử
+data/<ky-thi>/<mon>.json       gói nội dung từng môn
+```
+
+## Thêm chứng chỉ mới (ví dụ Kế toán viên)
+1. Tạo thư mục `data/ke-toan-vien/` và các file môn theo mẫu bên dưới.
+2. Thêm 1 mục vào `exams` trong `data/catalog.json`.
+3. Đẩy lên GitHub. App tự tải nội dung mới khi có mạng; chọn kỳ thi trong Cài đặt.
+
+Mẫu file môn:
+```json
+{
+  "id": "thue", "name": "Tên môn",
+  "topics": [{"id": "gtgt", "name": "Thuế GTGT"}],
+  "notes":     [{"id": "n1", "topic": "gtgt", "title": "...", "body": "...", "ref": "Điều ..."}],
+  "cards":     [{"id": "c1", "topic": "gtgt", "front": "Câu hỏi", "back": "Đáp án", "ref": "..."}],
+  "questions": [{"id": "q1", "topic": "gtgt", "q": "...", "options": ["A","B","C","D"], "answer": 1, "explain": "...", "ref": "...", "review": true}],
+  "exercises": [{"id": "x1", "topic": "gtgt", "title": "...", "prompt": "...", "steps": [{"label": "Thuế phải nộp", "answer": 80000000, "unit": "đồng"}], "solution": "...", "ref": "..."}]
+}
+```
+- `answer` là vị trí đáp án đúng, đếm từ 0 (A = 0, B = 1…).
+- `review: true` hiện nhãn "Cần duyệt lại".
+- Không đổi `id` của câu đã có, vì tiến độ học gắn theo `id`.
+
+Cấu hình đề thi thử trong `catalog.json`: `minutes`, `pass`, `mcq.count`, `mcq.points`, `exercises.count`, `exercises.points`, `weights` (tỷ trọng câu theo chuyên đề).
+
+## Dữ liệu cá nhân
+Tiến độ lưu trong trình duyệt của từng máy (localStorage), không gửi đi đâu. Dùng Cài đặt → Xuất/Nhập sao lưu để chuyển giữa các máy.

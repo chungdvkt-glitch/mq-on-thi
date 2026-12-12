@@ -1,0 +1,25 @@
+/* Service worker: lưu toàn bộ app và nội dung vào máy để chạy offline.
+   Có mạng: lấy bản mới nhất rồi cập nhật bộ nhớ đệm. Mất mạng: dùng bản đã lưu. */
+const CACHE = 'mqonthi-v1';
+const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'data/catalog.json'];
+async function cacheData(cache) {
+  try {
+    const r = await fetch('data/catalog.json', { cache: 'no-cache' }); if (!r.ok) return;
+    await cache.put('data/catalog.json', r.clone());
+    const cat = await r.json();
+    const files = cat.exams.flatMap(e => e.subjects.map(s => s.file));
+    await Promise.all(files.map(f => fetch(f, { cache: 'no-cache' }).then(x => x.ok && cache.put(f, x)).catch(() => {})));
+  } catch (e) {}
+}
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(async c => { await c.addAll(SHELL); await cacheData(c); }).then(() => self.skipWaiting())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('message', e => { if (e.data === 'refresh') caches.open(CACHE).then(cacheData); });
+self.addEventListener('fetch', e => {
+  const req = e.request; if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  e.respondWith(caches.open(CACHE).then(async cache => {
+    const hit = await cache.match(req, { ignoreSearch: true });
+    const net = fetch(req).then(r => { if (r.ok) cache.put(req, r.clone()); return r; }).catch(() => null);
+    if (hit) { e.waitUntil(net); return hit; }
+    return (await net) || (await cache.match('index.html')) || new Response('Offline', { status: 503 });
+  }));
+});

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MQ Ôn Thi</title>
+<meta name="theme-color" content="#1e5a37">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="MQ Ôn Thi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn" id="btnBack" aria-label="Quay lại">&#8592;</button>
+  <div class="brand"><span class="logo">MQ</span><span id="title">MQ Ôn Thi</span></div>
+  <button class="icon-btn" id="btnSettings" aria-label="Cài đặt">&#9881;</button>
+</header>
+<main id="app" tabindex="-1"><p class="muted center">Đang tải…</p></main>
+<nav class="tabbar">
+  <a href="#/" data-tab="home">Trang chủ</a>
+  <a href="#/wrong" data-tab="wrong">Câu sai</a>
+  <a href="#/stats" data-tab="stats">Tiến độ</a>
+  <a href="#/settings" data-tab="settings">Cài đặt</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
