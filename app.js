@@ -2,7 +2,7 @@
    Nội dung nằm trong data/: catalog.json liệt kê kỳ thi → môn → file gói câu hỏi.
    Thêm chứng chỉ mới = thêm 1 mục trong catalog.json + các file môn, không sửa code. */
 'use strict';
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0';
 const STORE_KEY = 'mqonthi.v1';
 const DAY = 86400000;
 const SRS_DAYS = [0, 1, 2, 4, 8, 16, 32];
@@ -250,7 +250,7 @@ route(/^\/ex\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
     if (!reveal) { bindPM(); $('#chk').onclick = () => {
       const v = ex.steps.map((_, k) => $('#st' + k).value);
       if (v.some(x => !String(x).trim())) { $('#er').textContent = 'Hãy điền đủ các ô trước khi chấm'; return; }
-      const sc = scoreEx(ex, v), k = uid(sid, 'x', ex.id); S.exLog[k] = { best: Math.max(sc, (S.exLog[k] || {}).best || 0), last: sc }; if (sc === 1) score++; bumpToday(); save(); draw(v, true);
+      const sc = scoreEx(ex, v), k = uid(sid, 'x', ex.id); { const p = S.exLog[k] || {}; S.exLog[k] = { best: Math.max(sc, p.best || 0), last: sc, n: (p.n || 0) + 1, ok: (p.ok || 0) + (sc === 1 ? 1 : 0) }; } if (sc === 1) score++; bumpToday(); save(); draw(v, true);
     }; }
     else { $('#redo').onclick = () => draw(); $('#next').onclick = () => { i++; draw(); }; }
   }
@@ -297,7 +297,7 @@ function startExam(sid, s, qs, exs, minutes, ptsMcq, ptsEx, pass) {
   function finish() {
     clearInterval(timer); cleanup = null;
     let ok = 0; qs.forEach((q, k) => { const r = items[k].a === q.answer; if (r) ok++; recordQ(sid, q, r); });
-    let exScore = 0; exs.forEach((e, k) => { const sc = scoreEx(e, items[qs.length + k].v); exScore += sc; const key = uid(sid, 'x', e.id); S.exLog[key] = { best: Math.max(sc, (S.exLog[key] || {}).best || 0), last: sc }; });
+    let exScore = 0; exs.forEach((e, k) => { const sc = scoreEx(e, items[qs.length + k].v); exScore += sc; const key = uid(sid, 'x', e.id); { const p = S.exLog[key] || {}; S.exLog[key] = { best: Math.max(sc, p.best || 0), last: sc, n: (p.n || 0) + 1, ok: (p.ok || 0) + (sc === 1 ? 1 : 0) }; } });
     const total = Math.round((qs.length ? ok / qs.length * ptsMcq : 0) + (exs.length ? exScore / exs.length * ptsEx : 0) + (!qs.length ? ptsMcq : 0) * 0);
     S.exams.push({ exam: S.examId, sid, at: Date.now(), score: total, mcq: ok + '/' + qs.length, minutes }); save();
     const review = items.map((x, k) => x.t === 'q' ? qCard(x.q, x.a, true, `Câu ${k + 1}`) : exCard(x.e, x.v, true)).join('');
