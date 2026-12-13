@@ -454,25 +454,26 @@ def k6(r):
 gen(T, "khac", "bt-k", [k1, k2, k3, k4, k5, k6], 18)
 
 # ---------------- HỘ KINH DOANH ----------------
-HKR = "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15"
+HKR = "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16"
 HK_CASES = [("phân phối, cung cấp hàng hóa", 1, 0.5), ("dịch vụ, xây dựng không bao thầu nguyên vật liệu", 5, 2), ("sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu", 3, 1.5), ("hoạt động kinh doanh khác", 2, 1)]
 def h1(r):
-    name, g, c = r.choice(HK_CASES); dt = pick(r, 600, 3000, 10)
-    p = f"Hộ kinh doanh ngành {name} có doanh thu năm {tr(dt)} (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT {vn(g,1)}%, TNCN {vn(c,1)}% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng."
-    steps = [("Thuế GTGT", round(dt * g / 100 * M), None), ("Thuế TNCN", round(dt * c / 100 * M), None), ("Tổng thuế", round(dt * (g + c) / 100 * M), None)]
-    return "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu", p, steps, "Thuế = doanh thu × tỷ lệ % từng loại thuế.", HKR, True
+    name, g, c = r.choice(HK_CASES); dt = pick(r, 1010, 3000, 10)
+    p = f"Hộ kinh doanh ngành {name} có doanh thu năm {tr(dt)} (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT {vn(g,1)}%, TNCN {vn(c,1)}%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng."
+    tn = (dt - 1000) * c / 100
+    steps = [("Thuế GTGT", round(dt * g / 100 * M), None), ("Thuế TNCN", round(tn * M), None), ("Tổng thuế", round((dt * g / 100 + tn) * M), None)]
+    return "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu", p, steps, f"• GTGT tính trên toàn bộ doanh thu: {vn(dt)} × {vn(g,1)}%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: ({vn(dt)} − 1.000) × {vn(c,1)}% = {vn(tn,2)} triệu.", HKR, True
 
 def h2(r):
-    a, b = r.sample(HK_CASES, 2); da, dbb = pick(r, 200, 1500, 10), pick(r, 200, 1500, 10)
-    g = da * a[1] / 100 + dbb * b[1] / 100; c = da * a[2] / 100 + dbb * b[2] / 100
-    p = f"Hộ kinh doanh có hai hoạt động: {a[0]} doanh thu {tr(da)}; {b[0]} doanh thu {tr(dbb)}. Tỷ lệ cho trong đề: hoạt động 1 GTGT {vn(a[1],1)}%, TNCN {vn(a[2],1)}%; hoạt động 2 GTGT {vn(b[1],1)}%, TNCN {vn(b[2],1)}%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN."
-    steps = [("Tổng thuế GTGT", round(g * M), None), ("Tổng thuế TNCN", round(c * M), None)]
-    return "Hộ kinh doanh nhiều ngành nghề", p, steps, "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.", HKR, True
+    a, b = r.sample(HK_CASES, 2); da, dbb = pick(r, 600, 1500, 10), pick(r, 600, 1500, 10)
+    g = da * a[1] / 100 + dbb * b[1] / 100
+    p = f"Hộ kinh doanh có hai hoạt động: {a[0]} doanh thu {tr(da)}; {b[0]} doanh thu {tr(dbb)} (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 {vn(a[1],1)}%, hoạt động 2 {vn(b[1],1)}%.\nYêu cầu: tổng thuế GTGT."
+    steps = [("Tổng thuế GTGT", round(g * M), None)]
+    return "Hộ kinh doanh nhiều ngành nghề", p, steps, "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.", HKR, True
 
 def h3(r):
-    ts, dt = r.choice([(5, 2), (5, 2)]), pick(r, 600, 5000, 10)
-    p = f"Cá nhân cho thuê nhà có doanh thu cho thuê năm {tr(dt)}. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN."
-    steps = [("Thuế GTGT", round(dt * 0.05 * M), None), ("Thuế TNCN", round(dt * 0.05 * M), None)]
-    return "Cá nhân cho thuê tài sản", p, steps, "Thuế = doanh thu cho thuê × tỷ lệ.", HKR, True
+    ts, dt = r.choice([(5, 2), (5, 2)]), pick(r, 1010, 5000, 10)
+    p = f"Cá nhân cho thuê nhà có doanh thu cho thuê năm {tr(dt)} (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN."
+    steps = [("Thuế GTGT", round(dt * 0.05 * M), None), ("Thuế TNCN", round((dt - 1000) * 0.05 * M), None)]
+    return "Cá nhân cho thuê tài sản", p, steps, f"• GTGT = {vn(dt)} × 5% (toàn bộ doanh thu).\n• TNCN = ({vn(dt)} − 1.000) × 5% (trừ 1 tỷ đồng/năm).", HKR, True
 
 gen(T, "hkd", "bt-h", [h1, h2, h3], 35)

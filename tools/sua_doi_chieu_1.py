@@ -181,3 +181,9 @@ S("luatkt-l62-4", ref="Khoản 8 Điều 1 Luật 62/2026/QH16 (sửa Điều 57
 S("luatkt-l62-5", ref="Khoản 8 Điều 1 Luật 62/2026/QH16 (sửa Điều 57 Luật Kế toán)")
 S("luatkt-l62-6", ref="Khoản 4 Điều 1 Luật 62/2026/QH16")
 S("luatkt-l62-7", ref="Khoản 1 Điều 2 Luật 62/2026/QH16 (sửa khoản 1 Điều 23 Luật Kiểm toán độc lập)")
+
+# ---------- Anh Chung phát hiện 13/12/2026: ngưỡng HKD là 1 tỷ ----------
+S("gtgt-d1g-9",
+  explain="Hộ, cá nhân kinh doanh có doanh thu năm từ mức Chính phủ quy định trở xuống không chịu thuế GTGT. Mức hiện hành là từ 01 tỷ đồng/năm trở xuống (Luật 09/2026/QH16 giao Chính phủ quy định; NĐ 68/2026 sửa đổi bởi NĐ 141/2026 nâng từ 500 triệu lên 1 tỷ).",
+  ref="Luật 09/2026/QH16; khoản 1 Điều 3 NĐ 68/2026/NĐ-CP (sđ bởi khoản 1 Điều 1 NĐ 141/2026/NĐ-CP)")
+SN(T, "notes", "n26", "Hộ, cá nhân có doanh thu năm từ ngưỡng không chịu thuế trở xuống không phải nộp thuế GTGT, TNCN.", "Hộ, cá nhân có doanh thu năm từ 1 tỷ đồng trở xuống không chịu thuế GTGT, không phải nộp thuế TNCN (NĐ 68/2026 sđ bởi NĐ 141/2026). Trên 1 tỷ: GTGT tính trên toàn bộ doanh thu, TNCN tính trên phần doanh thu vượt 1 tỷ.")

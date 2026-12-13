@@ -218,7 +218,7 @@
    "id": "n26",
    "topic": "hkd",
    "title": "Hộ, cá nhân kinh doanh (điểm chính)",
-   "body": "• Từ 2026 bỏ thuế khoán; hộ kinh doanh tự khai, tự nộp.\n• Hộ, cá nhân có doanh thu năm từ ngưỡng không chịu thuế trở xuống không phải nộp thuế GTGT, TNCN.\n• Hộ có doanh thu năm trên 1 tỷ đồng phải áp dụng hóa đơn điện tử có mã hoặc khởi tạo từ máy tính tiền (NĐ 254/2026).\n• Cá nhân kinh doanh trên sàn TMĐT có chức năng thanh toán: sàn khấu trừ, nộp thay.\n• Mã số thuế của hộ là số định danh cá nhân của chủ hộ.",
+   "body": "• Từ 2026 bỏ thuế khoán; hộ kinh doanh tự khai, tự nộp.\n• Hộ, cá nhân có doanh thu năm từ 1 tỷ đồng trở xuống không chịu thuế GTGT, không phải nộp thuế TNCN (NĐ 68/2026 sđ bởi NĐ 141/2026). Trên 1 tỷ: GTGT tính trên toàn bộ doanh thu, TNCN tính trên phần doanh thu vượt 1 tỷ.\n• Hộ có doanh thu năm trên 1 tỷ đồng phải áp dụng hóa đơn điện tử có mã hoặc khởi tạo từ máy tính tiền (NĐ 254/2026).\n• Cá nhân kinh doanh trên sàn TMĐT có chức năng thanh toán: sàn khấu trừ, nộp thay.\n• Mã số thuế của hộ là số định danh cá nhân của chủ hộ.",
    "ref": "Luật QLT 108/2025; NĐ 254/2026; văn bản hướng dẫn hộ kinh doanh",
    "review": true
   },
@@ -1580,9 +1580,9 @@
     "Không phải đăng ký thuế"
    ],
    "answer": 1,
-   "explain": "Hộ, cá nhân có doanh thu năm từ mức Chính phủ quy định trở xuống thuộc đối tượng không chịu thuế GTGT (mức hiện hành 500 triệu đồng/năm).",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC",
-   "review": true
+   "explain": "Hộ, cá nhân kinh doanh có doanh thu năm từ mức Chính phủ quy định trở xuống không chịu thuế GTGT. Mức hiện hành là từ 01 tỷ đồng/năm trở xuống (Luật 09/2026/QH16 giao Chính phủ quy định; NĐ 68/2026 sửa đổi bởi NĐ 141/2026 nâng từ 500 triệu lên 1 tỷ).",
+   "ref": "Luật 09/2026/QH16; khoản 1 Điều 3 NĐ 68/2026/NĐ-CP (sđ bởi khoản 1 Điều 1 NĐ 141/2026/NĐ-CP)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-10",
@@ -20827,794 +20827,243 @@
    "id": "bt-h-01-001",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (1)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.070 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.480 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 103500000,
+     "answer": 124000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 41400000,
+     "answer": 29600000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 144900000,
+     "answer": 153600000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.480 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.480 − 1.000) × 2,0% = 29,60 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-002",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (2)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.860 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.380 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 143000000,
+     "answer": 69000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 57200000,
+     "answer": 7600000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 200200000,
+     "answer": 76600000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.380 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.380 − 1.000) × 2,0% = 7,60 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-003",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (3)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.820 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.150 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 91000000,
+     "answer": 23000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 36400000,
+     "answer": 1500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 127400000,
+     "answer": 24500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.150 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.150 − 1.000) × 1,0% = 1,50 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-004",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (4)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.810 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.150 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 28100000,
+     "answer": 57500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 14050000,
+     "answer": 3000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 42150000,
+     "answer": 60500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.150 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.150 − 1.000) × 2,0% = 3,00 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-005",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (5)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 740 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.380 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 37000000,
+     "answer": 119000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 14800000,
+     "answer": 27600000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 51800000,
+     "answer": 146600000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.380 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.380 − 1.000) × 2,0% = 27,60 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-006",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (6)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.970 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.770 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 98500000,
+     "answer": 35400000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 39400000,
+     "answer": 7700000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 137900000,
+     "answer": 43100000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.770 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.770 − 1.000) × 1,0% = 7,70 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-007",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (7)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.360 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.870 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 27200000,
+     "answer": 37400000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 13600000,
+     "answer": 8700000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 40800000,
+     "answer": 46100000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.870 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.870 − 1.000) × 1,0% = 8,70 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-008",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (8)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.790 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.280 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 55800000,
+     "answer": 22800000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 27900000,
+     "answer": 6400000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 83700000,
+     "answer": 29200000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.280 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.280 − 1.000) × 0,5% = 6,40 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-009",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (9)",
-   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 2.870 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 86100000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 43050000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 129150000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-010",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (10)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.870 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 18700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 9350000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 28050000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-011",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (11)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.690 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 84500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 33800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 118300000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-012",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (12)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.710 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 85500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 34200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 119700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-013",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (13)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.030 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 20300000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 10150000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 30450000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-014",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (14)",
-   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 1.660 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 49800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 24900000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 74700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-015",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (15)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.020 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 20200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 10100000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 30300000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-016",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (16)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.190 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 43800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 21900000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 65700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-017",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (17)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.480 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 14800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 7400000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 22200000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-018",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (18)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.660 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 83000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 33200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 116200000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-019",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (19)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.510 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 50200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 25100000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 75300000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-020",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (20)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 930 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 9300000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 4650000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 13950000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-021",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (21)",
-   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 2.890 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 86700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 43350000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 130050000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-022",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (22)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.950 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 29500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 14750000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 44250000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-023",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (23)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.100 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.100 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
      "answer": 105000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 42000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 147000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-024",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (24)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.290 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 12900000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 6450000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 19350000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-025",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (25)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.520 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 25200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 12600000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 37800000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-026",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (26)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 700 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 14000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 7000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 21000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-027",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (27)",
-   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 1.400 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 42000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 21000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 63000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-028",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (28)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.200 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 44000000,
      "unit": "đồng",
      "tol": 2
     },
@@ -21626,136 +21075,397 @@
     },
     {
      "label": "Tổng thuế",
-     "answer": 66000000,
+     "answer": 127000000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.100 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.100 − 1.000) × 2,0% = 22,00 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
-   "id": "bt-h-01-029",
+   "id": "bt-h-01-010",
    "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (29)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 790 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (10)",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.120 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 7900000,
+     "answer": 106000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 3950000,
+     "answer": 22400000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 11850000,
+     "answer": 128400000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.120 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.120 − 1.000) × 2,0% = 22,40 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
-   "id": "bt-h-01-030",
+   "id": "bt-h-01-011",
    "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (30)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.780 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (11)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.440 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 27800000,
+     "answer": 24400000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 13900000,
+     "answer": 7200000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 41700000,
+     "answer": 31600000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.440 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.440 − 1.000) × 0,5% = 7,20 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
-   "id": "bt-h-01-031",
+   "id": "bt-h-01-012",
    "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (31)",
-   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 1.770 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (12)",
+   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 2.070 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 53100000,
+     "answer": 62100000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 26550000,
+     "answer": 16050000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 79650000,
+     "answer": 78150000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.070 × 3,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.070 − 1.000) × 1,5% = 16,05 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
-   "id": "bt-h-01-032",
+   "id": "bt-h-01-013",
    "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (32)",
-   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 650 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (13)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.430 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 32500000,
+     "answer": 24300000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 13000000,
+     "answer": 7150000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 45500000,
+     "answer": 31450000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.430 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.430 − 1.000) × 0,5% = 7,15 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
-   "id": "bt-h-01-033",
+   "id": "bt-h-01-014",
    "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (33)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.220 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (14)",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.600 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 52000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 16000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 68000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.600 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.600 − 1.000) × 1,0% = 16,00 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-015",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (15)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.890 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 18900000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 4450000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 23350000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.890 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.890 − 1.000) × 0,5% = 4,45 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-016",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (16)",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.070 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 103500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 21400000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 124900000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.070 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.070 − 1.000) × 2,0% = 21,40 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-017",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (17)",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.920 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 58400000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 19200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 77600000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.920 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.920 − 1.000) × 1,0% = 19,20 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-018",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (18)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.340 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 13400000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 1700000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 15100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.340 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.340 − 1.000) × 0,5% = 1,70 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-019",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (19)",
+   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 1.300 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 39000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 4500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 43500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.300 × 3,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.300 − 1.000) × 1,5% = 4,50 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-020",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (20)",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 2.510 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 125500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 30200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 155700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.510 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.510 − 1.000) × 2,0% = 30,20 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-021",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (21)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.700 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 17000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 3500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 20500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.700 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.700 − 1.000) × 0,5% = 3,50 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-022",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (22)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.930 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 29300000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 9650000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 38950000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.930 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.930 − 1.000) × 0,5% = 9,65 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-023",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (23)",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.110 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
@@ -21765,30 +21475,1479 @@
     },
     {
      "label": "Thuế TNCN",
-     "answer": 11100000,
+     "answer": 1100000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Tổng thuế",
-     "answer": 33300000,
+     "answer": 23300000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.110 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.110 − 1.000) × 1,0% = 1,10 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-024",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (24)",
+   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 1.810 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 54300000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 12150000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 66450000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.810 × 3,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.810 − 1.000) × 1,5% = 12,15 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-025",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (25)",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.610 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 52200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 16100000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 68300000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.610 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.610 − 1.000) × 1,0% = 16,10 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-026",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (26)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.200 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 12000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 1000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 13000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.200 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.200 − 1.000) × 0,5% = 1,00 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-027",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (27)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.620 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 26200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 8100000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 34300000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.620 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.620 − 1.000) × 0,5% = 8,10 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-028",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (28)",
+   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 2.180 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 65400000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 17700000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 83100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.180 × 3,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.180 − 1.000) × 1,5% = 17,70 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-029",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (29)",
+   "prompt": "Hộ kinh doanh ngành dịch vụ, xây dựng không bao thầu nguyên vật liệu có doanh thu năm 1.060 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 5,0%, TNCN 2,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 53000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 1200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 54200000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.060 × 5,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.060 − 1.000) × 2,0% = 1,20 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-030",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (30)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.630 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 26300000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 8150000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 34450000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.630 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.630 − 1.000) × 0,5% = 8,15 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-031",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (31)",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.660 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 33200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 6600000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 39800000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.660 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.660 − 1.000) × 1,0% = 6,60 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-032",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (32)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.980 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 29800000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 9900000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 39700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.980 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.980 − 1.000) × 0,5% = 9,90 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-033",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (33)",
+   "prompt": "Hộ kinh doanh ngành sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu có doanh thu năm 2.060 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 3,0%, TNCN 1,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 61800000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 15900000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 77700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.060 × 3,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.060 − 1.000) × 1,5% = 15,90 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-01-034",
    "topic": "hkd",
    "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (34)",
-   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 1.250 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "prompt": "Hộ kinh doanh ngành hoạt động kinh doanh khác có doanh thu năm 2.790 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 2,0%, TNCN 1,0%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 25000000,
+     "answer": 55800000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 17900000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 73700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 2.790 × 2,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (2.790 − 1.000) × 1,0% = 17,90 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-01-035",
+   "topic": "hkd",
+   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (35)",
+   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 1.060 triệu (trên ngưỡng 1 tỷ đồng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5%.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 10600000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 300000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế",
+     "answer": 10900000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT tính trên toàn bộ doanh thu: 1.060 × 1,0%.\n• TNCN tính trên phần doanh thu vượt 1 tỷ đồng: (1.060 − 1.000) × 0,5% = 0,30 triệu.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-001",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (1)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.380 triệu; phân phối, cung cấp hàng hóa doanh thu 1.340 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 54800000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-002",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (2)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.270 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 600 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 30700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-003",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (3)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 730 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.000 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 37300000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-004",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (4)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.370 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.220 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 102100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-005",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (5)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 660 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.310 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 45900000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-006",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (6)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 1.310 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 910 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 71700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-007",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (7)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 780 triệu; phân phối, cung cấp hàng hóa doanh thu 820 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 47200000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-008",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (8)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 1.460 triệu; phân phối, cung cấp hàng hóa doanh thu 1.460 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 43800000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-009",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (9)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.400 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.160 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 100000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-010",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (10)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.130 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.490 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 56000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-011",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (11)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.340 triệu; phân phối, cung cấp hàng hóa doanh thu 1.030 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 50500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-012",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (12)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 770 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.320 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 78100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-013",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (13)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 620 triệu; hoạt động kinh doanh khác doanh thu 1.020 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 26600000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-014",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (14)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 650 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 910 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 58500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-015",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (15)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.110 triệu; hoạt động kinh doanh khác doanh thu 1.450 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 84500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-016",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (16)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 770 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 830 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 32600000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-017",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (17)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 980 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 830 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 44500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-018",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (18)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.100 triệu; hoạt động kinh doanh khác doanh thu 1.470 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 40400000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-019",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (19)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.380 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 720 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 35400000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-020",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (20)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 980 triệu; hoạt động kinh doanh khác doanh thu 1.200 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 73000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-021",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (21)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 1.490 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 690 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 64300000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-022",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (22)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 820 triệu; phân phối, cung cấp hàng hóa doanh thu 1.350 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 38100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-023",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (23)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 740 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.500 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 97200000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-024",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (24)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.430 triệu; hoạt động kinh doanh khác doanh thu 1.420 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 42700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-025",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (25)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 630 triệu; phân phối, cung cấp hàng hóa doanh thu 880 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 27700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-026",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (26)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 730 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.440 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 79700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-027",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (27)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.000 triệu; phân phối, cung cấp hàng hóa doanh thu 620 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 56200000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-028",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (28)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 650 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.480 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 93500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-029",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (29)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 800 triệu; hoạt động kinh doanh khác doanh thu 1.450 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 1,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 37000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-030",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (30)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 640 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 670 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 3,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 52700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-031",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (31)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 610 triệu; hoạt động kinh doanh khác doanh thu 960 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 2,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 49700000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-032",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (32)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 1.480 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.350 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 5,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 97100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-033",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (33)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.250 triệu; phân phối, cung cấp hàng hóa doanh thu 970 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 72200000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-034",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (34)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.040 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 740 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 5,0%, hoạt động 2 3,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 74200000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-02-035",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh nhiều ngành nghề (35)",
+   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 730 triệu; phân phối, cung cấp hàng hóa doanh thu 1.500 triệu (tổng doanh thu trên ngưỡng 1 tỷ đồng). Tỷ lệ GTGT cho trong đề: hoạt động 1 2,0%, hoạt động 2 1,0%.\nYêu cầu: tổng thuế GTGT.",
+   "steps": [
+    {
+     "label": "Tổng thuế GTGT",
+     "answer": 29600000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Thuế GTGT tính riêng theo từng nhóm ngành trên toàn bộ doanh thu rồi cộng lại.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-001",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (1)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.380 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 69000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 19000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 1.380 × 5% (toàn bộ doanh thu).\n• TNCN = (1.380 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-002",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (2)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.490 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 174500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 124500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 3.490 × 5% (toàn bộ doanh thu).\n• TNCN = (3.490 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-003",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (3)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.060 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 203000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 153000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 4.060 × 5% (toàn bộ doanh thu).\n• TNCN = (4.060 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-004",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (4)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.660 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 133000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 83000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.660 × 5% (toàn bộ doanh thu).\n• TNCN = (2.660 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-005",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (5)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.190 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 209500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 159500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 4.190 × 5% (toàn bộ doanh thu).\n• TNCN = (4.190 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-006",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (6)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.430 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 221500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 171500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 4.430 × 5% (toàn bộ doanh thu).\n• TNCN = (4.430 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-007",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (7)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.670 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 133500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 83500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.670 × 5% (toàn bộ doanh thu).\n• TNCN = (2.670 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-008",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (8)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.810 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 90500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 40500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 1.810 × 5% (toàn bộ doanh thu).\n• TNCN = (1.810 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-009",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (9)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.130 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 156500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 106500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 3.130 × 5% (toàn bộ doanh thu).\n• TNCN = (3.130 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-010",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (10)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.380 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 119000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 69000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.380 × 5% (toàn bộ doanh thu).\n• TNCN = (2.380 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-011",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (11)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.770 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 88500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 38500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 1.770 × 5% (toàn bộ doanh thu).\n• TNCN = (1.770 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-012",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (12)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.850 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 92500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 42500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 1.850 × 5% (toàn bộ doanh thu).\n• TNCN = (1.850 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-013",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (13)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.170 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 158500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 108500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 3.170 × 5% (toàn bộ doanh thu).\n• TNCN = (3.170 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-014",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (14)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.230 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 211500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 161500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 4.230 × 5% (toàn bộ doanh thu).\n• TNCN = (4.230 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-015",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (15)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.340 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 117000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 67000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.340 × 5% (toàn bộ doanh thu).\n• TNCN = (2.340 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-016",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (16)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.110 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 155500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 105500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 3.110 × 5% (toàn bộ doanh thu).\n• TNCN = (3.110 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-017",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (17)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.830 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 91500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 41500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 1.830 × 5% (toàn bộ doanh thu).\n• TNCN = (1.830 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-018",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (18)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.640 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 132000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 82000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.640 × 5% (toàn bộ doanh thu).\n• TNCN = (2.640 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-019",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (19)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.690 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 234500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 184500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 4.690 × 5% (toàn bộ doanh thu).\n• TNCN = (4.690 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-020",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (20)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.150 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 107500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 57500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.150 × 5% (toàn bộ doanh thu).\n• TNCN = (2.150 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-021",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (21)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.090 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 104500000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 54500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 2.090 × 5% (toàn bộ doanh thu).\n• TNCN = (2.090 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-022",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (22)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.200 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 210000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN",
+     "answer": 160000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 4.200 × 5% (toàn bộ doanh thu).\n• TNCN = (4.200 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
+   "review": true
+  },
+  {
+   "id": "bt-h-03-023",
+   "topic": "hkd",
+   "title": "Cá nhân cho thuê tài sản (23)",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.250 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 62500000,
      "unit": "đồng",
      "tol": 2
     },
@@ -21797,1655 +22956,286 @@
      "answer": 12500000,
      "unit": "đồng",
      "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 37500000,
-     "unit": "đồng",
-     "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-01-035",
-   "topic": "hkd",
-   "title": "Thuế hộ kinh doanh theo tỷ lệ trên doanh thu (35)",
-   "prompt": "Hộ kinh doanh ngành phân phối, cung cấp hàng hóa có doanh thu năm 2.570 triệu (trên ngưỡng không chịu thuế). Áp dụng tỷ lệ cho trong đề: GTGT 1,0%, TNCN 0,5% trên doanh thu.\nYêu cầu: thuế GTGT, thuế TNCN và tổng.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 25700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 12850000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế",
-     "answer": 38550000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu × tỷ lệ % từng loại thuế.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-001",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (1)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 430 triệu; phân phối, cung cấp hàng hóa doanh thu 210 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 15000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 7500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-002",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (2)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 460 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.000 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 34600000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 17300000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-003",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (3)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.440 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 270 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 56700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 27000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-004",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (4)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.470 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.040 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 45900000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 22950000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-005",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (5)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 250 triệu; phân phối, cung cấp hàng hóa doanh thu 560 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 18100000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 7800000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-006",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (6)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 200 triệu; hoạt động kinh doanh khác doanh thu 1.070 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 31400000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 14700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-007",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (7)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.330 triệu; hoạt động kinh doanh khác doanh thu 330 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 46500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 23250000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-008",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (8)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 990 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 610 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 2,0%, TNCN 1,0%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 38100000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 19050000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-009",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (9)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 550 triệu; phân phối, cung cấp hàng hóa doanh thu 360 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 20100000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 10050000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-010",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (10)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.040 triệu; phân phối, cung cấp hàng hóa doanh thu 1.280 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 64800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 27200000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-011",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (11)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 830 triệu; phân phối, cung cấp hàng hóa doanh thu 560 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 2,0%, TNCN 1,0%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 22200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 11100000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-012",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (12)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 210 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 550 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 33800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 14150000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-013",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (13)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 970 triệu; hoạt động kinh doanh khác doanh thu 670 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 61900000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 26100000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-014",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (14)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.200 triệu; hoạt động kinh doanh khác doanh thu 210 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 16200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 8100000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-015",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (15)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.170 triệu; hoạt động kinh doanh khác doanh thu 960 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 30900000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 15450000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-016",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (16)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 1.140 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 390 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 2,0%, TNCN 1,0%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 42300000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 19200000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-017",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (17)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 650 triệu; phân phối, cung cấp hàng hóa doanh thu 990 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 29400000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 14700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-018",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (18)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 440 triệu; phân phối, cung cấp hàng hóa doanh thu 740 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 2,0%, TNCN 1,0%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 16200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 8100000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-019",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (19)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 260 triệu; phân phối, cung cấp hàng hóa doanh thu 760 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 15400000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 7700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-020",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (20)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 460 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 660 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 42800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 19100000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-021",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (21)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 240 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 940 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 49400000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 20000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-022",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (22)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 430 triệu; phân phối, cung cấp hàng hóa doanh thu 370 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 16600000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 8300000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-023",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (23)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 900 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 920 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 72600000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 31800000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-024",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (24)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 810 triệu; hoạt động kinh doanh khác doanh thu 1.320 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 34500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 17250000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-025",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (25)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.300 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.200 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 73000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 30500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-026",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (26)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 950 triệu; phân phối, cung cấp hàng hóa doanh thu 680 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 54300000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 22400000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-027",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (27)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.470 triệu; phân phối, cung cấp hàng hóa doanh thu 260 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 46700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 23350000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-028",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (28)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 670 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 1.000 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 36700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 18350000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-029",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (29)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.260 triệu; hoạt động kinh doanh khác doanh thu 450 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 72000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 29700000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-030",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (30)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 1.290 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 1.010 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 63400000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 26650000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-031",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (31)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 740 triệu; phân phối, cung cấp hàng hóa doanh thu 260 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 3,0%, TNCN 1,5%; hoạt động 2 GTGT 1,0%, TNCN 0,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 24800000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 12400000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-032",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (32)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 940 triệu; sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu doanh thu 440 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 5,0%, TNCN 2,0%; hoạt động 2 GTGT 3,0%, TNCN 1,5%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 60200000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 25400000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-033",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (33)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 310 triệu; hoạt động kinh doanh khác doanh thu 1.330 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 29700000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 14850000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-034",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (34)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: hoạt động kinh doanh khác doanh thu 1.450 triệu; dịch vụ, xây dựng không bao thầu nguyên vật liệu doanh thu 420 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 2,0%, TNCN 1,0%; hoạt động 2 GTGT 5,0%, TNCN 2,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 50000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 22900000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-02-035",
-   "topic": "hkd",
-   "title": "Hộ kinh doanh nhiều ngành nghề (35)",
-   "prompt": "Hộ kinh doanh có hai hoạt động: phân phối, cung cấp hàng hóa doanh thu 760 triệu; hoạt động kinh doanh khác doanh thu 920 triệu. Tỷ lệ cho trong đề: hoạt động 1 GTGT 1,0%, TNCN 0,5%; hoạt động 2 GTGT 2,0%, TNCN 1,0%.\nYêu cầu: tổng thuế GTGT và tổng thuế TNCN.",
-   "steps": [
-    {
-     "label": "Tổng thuế GTGT",
-     "answer": 26000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Tổng thuế TNCN",
-     "answer": 13000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Khai, tính riêng theo từng nhóm ngành rồi cộng lại.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-001",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (1)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 970 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 48500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 48500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-002",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (2)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.080 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 154000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 154000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-003",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (3)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.650 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 182500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 182500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-004",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (4)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.250 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 112500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 112500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-005",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (5)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.780 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 189000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 189000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-006",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (6)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.020 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 201000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 201000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-007",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (7)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.260 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 113000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 113000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-008",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (8)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.400 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 70000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 70000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-009",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (9)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.960 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 248000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 248000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-010",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (10)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.840 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 142000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 142000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-011",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (11)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 640 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 32000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 32000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-012",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (12)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.120 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 206000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 206000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-013",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (13)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.960 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 248000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 248000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-014",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (14)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.780 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 189000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 189000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-015",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (15)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.760 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 138000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 138000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-016",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (16)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.820 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 191000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 191000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-017",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (17)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.930 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 96500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 96500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-018",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (18)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.700 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 135000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 135000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-019",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (19)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.420 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 71000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 71000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-020",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (20)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.230 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 111500000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 111500000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-021",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (21)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.280 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 214000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 214000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-022",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (22)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.740 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 87000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 87000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
-   "review": true
-  },
-  {
-   "id": "bt-h-03-023",
-   "topic": "hkd",
-   "title": "Cá nhân cho thuê tài sản (23)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.680 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
-   "steps": [
-    {
-     "label": "Thuế GTGT",
-     "answer": 84000000,
-     "unit": "đồng",
-     "tol": 2
-    },
-    {
-     "label": "Thuế TNCN",
-     "answer": 84000000,
-     "unit": "đồng",
-     "tol": 2
-    }
-   ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 1.250 × 5% (toàn bộ doanh thu).\n• TNCN = (1.250 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-024",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (24)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.790 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.090 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 189500000,
+     "answer": 104500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 189500000,
+     "answer": 54500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 2.090 × 5% (toàn bộ doanh thu).\n• TNCN = (2.090 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-025",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (25)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 840 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.490 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 42000000,
+     "answer": 224500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 42000000,
+     "answer": 174500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 4.490 × 5% (toàn bộ doanh thu).\n• TNCN = (4.490 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-026",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (26)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.680 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.810 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 84000000,
+     "answer": 240500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 84000000,
+     "answer": 190500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 4.810 × 5% (toàn bộ doanh thu).\n• TNCN = (4.810 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-027",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (27)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.080 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.260 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 204000000,
+     "answer": 113000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 204000000,
+     "answer": 63000000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 2.260 × 5% (toàn bộ doanh thu).\n• TNCN = (2.260 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-028",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (28)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.400 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.180 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 220000000,
+     "answer": 109000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 220000000,
+     "answer": 59000000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 2.180 × 5% (toàn bộ doanh thu).\n• TNCN = (2.180 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-029",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (29)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.850 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.250 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 92500000,
+     "answer": 162500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 92500000,
+     "answer": 112500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 3.250 × 5% (toàn bộ doanh thu).\n• TNCN = (3.250 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-030",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (30)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.770 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.170 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 88500000,
+     "answer": 108500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 88500000,
+     "answer": 58500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 2.170 × 5% (toàn bộ doanh thu).\n• TNCN = (2.170 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-031",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (31)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.840 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.320 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 142000000,
+     "answer": 216000000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 142000000,
+     "answer": 166000000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 4.320 × 5% (toàn bộ doanh thu).\n• TNCN = (4.320 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-032",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (32)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.760 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.070 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 88000000,
+     "answer": 153500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 88000000,
+     "answer": 103500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 3.070 × 5% (toàn bộ doanh thu).\n• TNCN = (3.070 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-033",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (33)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 3.910 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.890 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 195500000,
+     "answer": 144500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 195500000,
+     "answer": 94500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 2.890 × 5% (toàn bộ doanh thu).\n• TNCN = (2.890 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-034",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (34)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 2.660 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.250 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 133000000,
+     "answer": 212500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 133000000,
+     "answer": 162500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 4.250 × 5% (toàn bộ doanh thu).\n• TNCN = (4.250 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   },
   {
    "id": "bt-h-03-035",
    "topic": "hkd",
    "title": "Cá nhân cho thuê tài sản (35)",
-   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 4.680 triệu. Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5% trên doanh thu.\nYêu cầu: thuế GTGT và thuế TNCN.",
+   "prompt": "Cá nhân cho thuê nhà có doanh thu cho thuê năm 1.670 triệu (trên ngưỡng 1 tỷ đồng). Áp dụng tỷ lệ cho trong đề: GTGT 5%, TNCN 5%.\nYêu cầu: thuế GTGT và thuế TNCN.",
    "steps": [
     {
      "label": "Thuế GTGT",
-     "answer": 234000000,
+     "answer": 83500000,
      "unit": "đồng",
      "tol": 2
     },
     {
      "label": "Thuế TNCN",
-     "answer": 234000000,
+     "answer": 33500000,
      "unit": "đồng",
      "tol": 2
     }
    ],
-   "solution": "Thuế = doanh thu cho thuê × tỷ lệ.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15; Luật QLT 108/2025/QH15",
+   "solution": "• GTGT = 1.670 × 5% (toàn bộ doanh thu).\n• TNCN = (1.670 − 1.000) × 5% (trừ 1 tỷ đồng/năm).",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ bởi NĐ 141/2026/NĐ-CP); Luật 09/2026/QH16",
    "review": true
   }
  ]
