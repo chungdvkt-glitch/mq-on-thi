@@ -160,3 +160,14 @@ SN(K, "notes", "n14", "Doanh nghiệp tư nhân, công ty hợp danh: nộp BCTC
 SN(K, "notes", "n15", "Phương pháp ghi bổ sung", "Phương pháp ghi điều chỉnh (trước gọi là ghi bổ sung)")
 SN(K, "notes", "n15", "ghi số âm hoặc ghi bổ sung", "ghi số âm hoặc ghi điều chỉnh")
 SN(K, "cards", "c27", "Cải chính; ghi số âm; ghi bổ sung.", "Cải chính; ghi số âm; ghi điều chỉnh (trước gọi là ghi bổ sung).")
+
+# ---------- Đợt 2 (sau khi nạp thêm nguồn) ----------
+S("gtgt-d1g-34",
+  q="Theo Nghị quyết 204/2025/QH15 (giảm thuế suất GTGT từ 10% xuống 8%, áp dụng từ 01/7/2025 đến hết 31/12/2026), hàng hóa, dịch vụ nào sau đây KHÔNG được giảm?",
+  options=["Dịch vụ ăn uống", "Dịch vụ viễn thông", "Dịch vụ vận tải hành khách", "Đồ dùng gia đình"],
+  answer="B",
+  explain="NQ 204/2025/QH15 không giảm thuế cho viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, sản phẩm kim loại, khai khoáng (trừ than) và hàng chịu TTĐB (trừ xăng). Nghị quyết không loại trừ riêng nhóm công nghệ thông tin. Lưu ý: chính sách hết hiệu lực sau 31/12/2026, cần kiểm tra lại trước kỳ thi.",
+  ref="Khoản 1 Điều 1 NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP")
+S("tndn-d2d-16", ref="Khoản 3 Điều 16 NĐ 255/2026/NĐ-CP (thay NĐ 132/2020/NĐ-CP)")
+for _c in ("nguyentac-q7", "nghiepvu-q20", "luatkt-q32", "luatkt-d3l-3", "luatkt-d3l-8"):
+    S(_c)

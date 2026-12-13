@@ -663,7 +663,8 @@
    ],
    "answer": 1,
    "explain": "Phải đồng thời: nguyên giá từ 30 triệu và thời gian sử dụng trên 1 năm. Phần mềm là TSCĐ vô hình.",
-   "ref": "VAS 03; TT 45/2013"
+   "ref": "VAS 03; TT 45/2013",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q8",
@@ -845,7 +846,8 @@
    ],
    "answer": 1,
    "explain": "BHXH 17,5% + BHYT 3% + BHTN 1% = 21,5%. Con số 23,5% là khi cộng thêm kinh phí công đoàn 2%, đây là bẫy hay gặp.",
-   "ref": "Luật BHXH 41/2024/QH15"
+   "ref": "Luật BHXH 41/2024/QH15",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q21",
@@ -1015,7 +1017,8 @@
    ],
    "answer": 1,
    "explain": "Thời hạn lưu trữ tính từ ngày kết thúc kỳ kế toán năm.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q33",
@@ -1519,7 +1522,8 @@
    ],
    "answer": 1,
    "explain": "Phải dịch các nội dung chủ yếu theo quy định của Bộ Tài chính sang tiếng Việt.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3l-4",
@@ -1590,7 +1594,7 @@
    "answer": 1,
    "explain": "DN siêu nhỏ được bố trí phụ trách kế toán mà không bắt buộc kế toán trưởng.",
    "ref": "NĐ 174/2016/NĐ-CP",
-   "review": true
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3l-9",

@@ -1930,17 +1930,17 @@
   {
    "id": "d1g-34",
    "topic": "gtgt",
-   "q": "Mức thuế suất 10% đang được giảm còn 8% theo nghị quyết của Quốc hội. Hàng hóa nào sau đây KHÔNG được giảm?",
+   "q": "Theo Nghị quyết 204/2025/QH15 (giảm thuế suất GTGT từ 10% xuống 8%, áp dụng từ 01/7/2025 đến hết 31/12/2026), hàng hóa, dịch vụ nào sau đây KHÔNG được giảm?",
    "options": [
     "Dịch vụ ăn uống",
-    "Dịch vụ viễn thông, công nghệ thông tin",
+    "Dịch vụ viễn thông",
     "Dịch vụ vận tải hành khách",
     "Đồ dùng gia đình"
    ],
    "answer": 1,
-   "explain": "Viễn thông, công nghệ thông tin, tài chính ngân hàng, chứng khoán, bảo hiểm, kinh doanh BĐS, kim loại, khai khoáng, hàng chịu TTĐB (trừ xăng) không được giảm.",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC",
-   "review": true
+   "explain": "NQ 204/2025/QH15 không giảm thuế cho viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, sản phẩm kim loại, khai khoáng (trừ than) và hàng chịu TTĐB (trừ xăng). Nghị quyết không loại trừ riêng nhóm công nghệ thông tin. Lưu ý: chính sách hết hiệu lực sau 31/12/2026, cần kiểm tra lại trước kỳ thi.",
+   "ref": "Khoản 1 Điều 1 NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-35",
@@ -2768,8 +2768,8 @@
    ],
    "answer": 1,
    "explain": "Chi phí lãi vay của DN có giao dịch liên kết được trừ không quá 30% EBITDA; phần vượt được chuyển sang kỳ sau tối đa 5 năm.",
-   "ref": "NĐ 132/2020/NĐ-CP (sđ NĐ 20/2025/NĐ-CP)",
-   "review": true
+   "ref": "Khoản 3 Điều 16 NĐ 255/2026/NĐ-CP (thay NĐ 132/2020/NĐ-CP)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-17",
