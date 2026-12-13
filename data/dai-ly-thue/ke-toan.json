@@ -43,8 +43,8 @@
    "id": "n3",
    "topic": "luatkt",
    "title": "Hành vi bị nghiêm cấm",
-   "body": "• Giả mạo, khai man, thỏa thuận hoặc ép buộc người khác giả mạo, khai man, tẩy xóa tài liệu kế toán.\n• Cố ý, thỏa thuận hoặc ép buộc người khác cung cấp, xác nhận thông tin, số liệu kế toán sai sự thật.\n• Để ngoài sổ kế toán tài sản, nợ phải trả.\n• Hủy bỏ hoặc cố ý làm hư hỏng tài liệu kế toán trước thời hạn lưu trữ.\n• Lập hai hệ thống sổ kế toán tài chính trở lên hoặc cung cấp hai loại BCTC khác nhau cùng kỳ.\n• Người có trách nhiệm quản lý, điều hành kiêm làm kế toán, thủ kho, thủ quỹ (trừ DN tư nhân, hộ kinh doanh…).",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "body": "• Giả mạo, khai man, thỏa thuận hoặc ép buộc người khác giả mạo, khai man, tẩy xóa tài liệu kế toán.\n• Cố ý, thỏa thuận hoặc ép buộc người khác cung cấp, xác nhận thông tin, số liệu kế toán sai sự thật.\n• Để ngoài sổ kế toán tài sản, nợ phải trả.\n• Hủy bỏ hoặc cố ý làm hư hỏng tài liệu kế toán trước thời hạn lưu trữ.\n• Lập hai hệ thống sổ kế toán tài chính trở lên hoặc cung cấp hai loại BCTC khác nhau cùng kỳ.\n• Người có trách nhiệm quản lý, điều hành kiêm làm kế toán, thủ kho, thủ quỹ (trừ DN tư nhân, công ty TNHH do một cá nhân làm chủ sở hữu và DN siêu nhỏ theo NĐ 174/2016).",
+   "ref": "Khoản 7 Điều 13 Luật Kế toán (VBHN 41/VBHN-VPQH); khoản 3 Điều 19 NĐ 174/2016/NĐ-CP"
   },
   {
    "id": "n4",
@@ -57,15 +57,15 @@
    "id": "n5",
    "topic": "nguyentac",
    "title": "Hàng tồn kho (VAS 02)",
-   "body": "• Tính theo giá gốc; nếu giá trị thuần có thể thực hiện thấp hơn thì tính theo giá trị thuần (lập dự phòng).\n• Giá gốc gồm: chi phí mua, chi phí chế biến, chi phí liên quan trực tiếp khác.\n• Phương pháp tính giá xuất: thực tế đích danh; bình quân gia quyền; nhập trước xuất trước (FIFO). Không còn phương pháp nhập sau xuất trước (LIFO).",
-   "ref": "VAS 02 – Hàng tồn kho"
+   "body": "• Tính theo giá gốc; nếu giá trị thuần có thể thực hiện thấp hơn thì tính theo giá trị thuần (lập dự phòng).\n• Giá gốc gồm: chi phí mua, chi phí chế biến, chi phí liên quan trực tiếp khác.\n• Phương pháp tính giá xuất: thực tế đích danh; bình quân gia quyền; nhập trước xuất trước (FIFO). Chế độ kế toán TT 99/2025 không cho phép phương pháp nhập sau xuất trước (LIFO).",
+   "ref": "VAS 02 – Hàng tồn kho; khoản 9 nguyên tắc kế toán hàng tồn kho, Phụ lục II TT 99/2025/TT-BTC"
   },
   {
    "id": "n6",
    "topic": "nguyentac",
    "title": "Tiêu chuẩn TSCĐ hữu hình",
-   "body": "Đồng thời thỏa mãn:\n1. Chắc chắn thu được lợi ích kinh tế trong tương lai.\n2. Thời gian sử dụng trên 01 năm.\n3. Nguyên giá từ 30 triệu đồng trở lên và xác định tin cậy.\nTài sản không đủ tiêu chuẩn hạch toán là công cụ dụng cụ, phân bổ qua TK 242 tối đa 3 năm.",
-   "ref": "VAS 03; TT 45/2013/TT-BTC (sđ TT 147/2016, TT 28/2017)"
+   "body": "Đồng thời thỏa mãn:\n1. Chắc chắn thu được lợi ích kinh tế trong tương lai.\n2. Thời gian sử dụng trên 01 năm.\n3. Nguyên giá từ 30 triệu đồng trở lên và xác định tin cậy.\nTài sản không đủ tiêu chuẩn hạch toán là công cụ dụng cụ, phân bổ dần vào chi phí qua TK 242 theo thời gian sử dụng ước tính.",
+   "ref": "VAS 03; Điều 3 TT 45/2013/TT-BTC (sđ, bs); TK 242 Phụ lục II TT 99/2025/TT-BTC"
   },
   {
    "id": "n7",
@@ -677,8 +677,9 @@
     "Nhập sau xuất trước"
    ],
    "answer": 3,
-   "explain": "LIFO không còn được áp dụng.",
-   "ref": "VAS 02"
+   "explain": "Theo chế độ kế toán TT 99/2025, phương pháp nhập sau, xuất trước (LIFO) không còn được áp dụng (VAS 02 vẫn liệt kê nhưng chế độ kế toán không cho phép).",
+   "ref": "Khoản 9 nguyên tắc kế toán hàng tồn kho, Phụ lục II TT 99/2025/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q9",
@@ -936,7 +937,7 @@
   {
    "id": "q27",
    "topic": "luatkt",
-   "q": "Công ty cổ phần (không phải doanh nghiệp tư nhân, công ty hợp danh) phải nộp báo cáo tài chính năm chậm nhất:",
+   "q": "Công ty cổ phần phải nộp báo cáo tài chính năm chậm nhất:",
    "options": [
     "30 ngày kể từ ngày kết thúc kỳ kế toán năm",
     "45 ngày",
@@ -944,8 +945,9 @@
     "120 ngày"
    ],
    "answer": 2,
-   "explain": "Doanh nghiệp khác nộp chậm nhất 90 ngày; DN tư nhân và công ty hợp danh 30 ngày.",
-   "ref": "Thông tư 99/2025/TT-BTC"
+   "explain": "Theo TT 99/2025/TT-BTC, doanh nghiệp nộp BCTC năm chậm nhất 90 ngày kể từ ngày kết thúc kỳ kế toán năm (bỏ mốc 30 ngày riêng cho DNTN, công ty hợp danh của chế độ cũ).",
+   "ref": "Điều 25 TT 99/2025/TT-BTC; khoản 3 Điều 29 Luật Kế toán (VBHN 41/VBHN-VPQH)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q28",
@@ -1502,13 +1504,14 @@
    "q": "Chữ viết sử dụng trong kế toán là:",
    "options": [
     "Tiếng Anh",
-    "Tiếng Việt; trường hợp phải dùng tiếng nước ngoài thì dùng đồng thời tiếng Việt và tiếng nước ngoài",
+    "Tiếng Việt; trường hợp phải dùng tiếng nước ngoài trên báo cáo tài chính tại Việt Nam thì dùng đồng thời tiếng Việt và tiếng nước ngoài",
     "Tùy chọn",
     "Tiếng Việt không dấu"
    ],
    "answer": 1,
-   "explain": "Chữ viết là tiếng Việt; nếu dùng tiếng nước ngoài thì kèm tiếng Việt.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "explain": "Chữ viết trong kế toán là tiếng Việt; khi phải dùng tiếng nước ngoài trên BCTC tại Việt Nam thì dùng đồng thời tiếng Việt và tiếng nước ngoài.",
+   "ref": "Khoản 1 Điều 11 Luật Kế toán (VBHN 41/VBHN-VPQH)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3l-3",
@@ -1521,8 +1524,8 @@
     "Công chứng"
    ],
    "answer": 1,
-   "explain": "Phải dịch các nội dung chủ yếu theo quy định của Bộ Tài chính sang tiếng Việt.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP",
+   "explain": "Chứng từ bằng tiếng nước ngoài phải dịch các nội dung chủ yếu (nội dung bắt buộc của chứng từ theo khoản 1 Điều 16 Luật Kế toán) sang tiếng Việt.",
+   "ref": "Khoản 5 Điều 5 NĐ 174/2016/NĐ-CP; khoản 1 Điều 16 Luật Kế toán",
    "checked": "NotebookLM 13/12/2026"
   },
   {
@@ -1559,13 +1562,14 @@
    "q": "Tài liệu kế toán bị tạm giữ, tịch thu thì:",
    "options": [
     "Không cần thủ tục gì",
-    "Phải lập biên bản ghi rõ loại, số lượng tài liệu và chữ ký của người thu giữ và đơn vị",
+    "Phải lập biên bản giao nhận ghi rõ lý do, loại, số lượng, kỳ kế toán của tài liệu, kèm bản sao chụp tài liệu có ký xác nhận",
     "Kế toán tự lập lại",
     "Báo cơ quan thuế"
    ],
    "answer": 1,
-   "explain": "Cơ quan có thẩm quyền tạm giữ, tịch thu phải lập biên bản.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "explain": "Khi tài liệu kế toán bị tạm giữ, tịch thu phải lập biên bản giao nhận ghi rõ lý do, loại, số lượng, kỳ kế toán, kèm bản sao chụp tài liệu có ký xác nhận.",
+   "ref": "Khoản 2 Điều 41 Luật Kế toán (VBHN 41/VBHN-VPQH); khoản 2 Điều 7 NĐ 174/2016/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3l-7",
@@ -2605,8 +2609,9 @@
     "Nợ 131 / Có 521"
    ],
    "answer": 0,
-   "explain": "Hàng bán bị trả lại: Nợ 5213, Nợ 33311 / Có 131.",
-   "ref": "Thông tư 99/2025/TT-BTC"
+   "explain": "Hàng bán bị trả lại: Nợ 521 (DN tự mở chi tiết nếu cần), Nợ 3331 / Có 131. TT 99/2025 không quy định tài khoản cấp 2 của TK 521.",
+   "ref": "Danh mục hệ thống tài khoản và TK 521, Phụ lục II TT 99/2025/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3n-28",
@@ -3475,8 +3480,9 @@
     "Kéo dài 18 tháng"
    ],
    "answer": 1,
-   "explain": "Kỳ đầu dưới 90 ngày được cộng vào kỳ kế toán năm tiếp theo, tổng không quá 15 tháng.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "explain": "Kỳ kế toán đầu tiên ngắn (không quá 03 kỳ kế toán tháng liên tiếp) được cộng vào kỳ kế toán năm tiếp theo, tổng không quá 15 tháng.",
+   "ref": "Khoản 4 Điều 12 Luật Kế toán (sđ, bs bởi Luật 56/2024/QH15)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-1",

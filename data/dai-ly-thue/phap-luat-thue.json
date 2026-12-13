@@ -41,8 +41,8 @@
    "id": "n1",
    "topic": "qlt",
    "title": "Khung văn bản quản lý thuế mới",
-   "body": "• Luật Quản lý thuế 108/2025/QH15 hiệu lực 01/07/2026, thay Luật 38/2019/QH14.\n• Riêng quy định khai thuế TMĐT và hóa đơn điện tử của hộ, cá nhân kinh doanh hiệu lực sớm từ 01/01/2026.\n• NĐ 252/2026/NĐ-CP thay NĐ 126/2020, NĐ 91/2022.\n• TT 89/2026/TT-BTC (thủ tục, mẫu biểu, thay TT 80/2021); TT 90/2026/TT-BTC (đăng ký thuế, thay TT 86/2024).",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
+   "body": "• Luật Quản lý thuế 108/2025/QH15 hiệu lực 01/07/2026, thay Luật 38/2019/QH14.\n• Riêng Điều 13 (khai, tính, khấu trừ thuế của hộ, cá nhân kinh doanh) và Điều 26 (hóa đơn điện tử) có hiệu lực sớm từ 01/01/2026.\n• NĐ 252/2026/NĐ-CP thay NĐ 126/2020, NĐ 91/2022.\n• TT 89/2026/TT-BTC (thủ tục, mẫu biểu, thay TT 80/2021); TT 90/2026/TT-BTC (đăng ký thuế, thay TT 86/2024).",
+   "ref": "Khoản 1, 2 Điều 52 Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
   },
   {
    "id": "n2",
@@ -90,15 +90,15 @@
    "id": "n8",
    "topic": "qlt",
    "title": "Khai bổ sung",
-   "body": "Được khai bổ sung trong 05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, nhưng trước khi cơ quan thuế công bố quyết định thanh tra, kiểm tra tại trụ sở NNT.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
+   "body": "Được khai bổ sung trong 05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, nhưng trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra.",
+   "ref": "Khoản 5 Điều 12 Luật Quản lý thuế 108/2025/QH15"
   },
   {
    "id": "n9",
    "topic": "hoadon",
    "title": "Thời điểm lập hóa đơn",
    "body": "• Bán hàng hóa: thời điểm chuyển giao quyền sở hữu, quyền sử dụng, không phân biệt đã thu tiền hay chưa.\n• Xuất khẩu: chậm nhất ngày làm việc tiếp theo kể từ ngày thông quan.\n• Dịch vụ: khi hoàn thành cung cấp dịch vụ; nếu thu tiền trước hoặc trong khi cung cấp thì lập khi thu tiền (trừ tiền đặt cọc).\n• Xây dựng, lắp đặt: khi nghiệm thu, bàn giao công trình, hạng mục, khối lượng hoàn thành.\n• Bán lẻ xăng dầu: khi kết thúc từng lần bán.\n• Dịch vụ cần đối soát (viễn thông, ngân hàng…): khi hoàn thành đối soát, chậm nhất ngày 07 tháng sau.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+   "ref": "Điều 9 NĐ 254/2026/NĐ-CP"
   },
   {
    "id": "n10",
@@ -112,21 +112,21 @@
    "topic": "hoadon",
    "title": "Xử lý hóa đơn có sai sót",
    "body": "• Sai tên, địa chỉ người mua nhưng đúng MST và đúng số tiền: thông báo người mua, gửi Mẫu 04/SS-HĐĐT, không phải lập lại hóa đơn.\n• Sai MST, số lượng, đơn giá, thuế suất, tiền thuế…: lập hóa đơn điều chỉnh (ghi dương hoặc âm) hoặc hóa đơn thay thế, ghi rõ điều chỉnh/thay thế cho hóa đơn số… ngày….\n• Trả lại hàng: người bán lập hóa đơn điều chỉnh (hoặc người mua lập hóa đơn trả lại nếu có thỏa thuận).",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+   "ref": "Khoản 1, 5, 6 Điều 10 TT 91/2026/TT-BTC"
   },
   {
    "id": "n12",
    "topic": "hoadon",
    "title": "Trường hợp không phải lập hóa đơn",
-   "body": "• Góp vốn bằng tài sản; điều chuyển tài sản nội bộ, khi chia, tách, sáp nhập, chuyển đổi loại hình.\n• Hàng hóa, dịch vụ tiêu dùng nội bộ để tiếp tục sản xuất kinh doanh.\n• Khoản thu không gắn với bán hàng: bồi thường, tiền thưởng, thu hộ, chi hộ.\n• Máy móc cho mượn không thu tiền.",
-   "ref": "Điều 7 NĐ 254/2026/NĐ-CP"
+   "body": "• Góp vốn bằng tài sản; điều chuyển tài sản nội bộ, khi chia, tách, sáp nhập, chuyển đổi loại hình.\n• Hàng hóa, dịch vụ tiêu dùng nội bộ để tiếp tục sản xuất kinh doanh.\n• Khoản thu không gắn với bán hàng: bồi thường, tiền thưởng, thu hộ, chi hộ.\n• Máy móc, thiết bị là TSCĐ cho mượn để phục vụ gia công hàng hóa, không thu tiền, không chuyển quyền sở hữu.",
+   "ref": "Khoản 7 Điều 7 NĐ 254/2026/NĐ-CP"
   },
   {
    "id": "n13",
    "topic": "gtgt",
    "title": "Thuế suất GTGT",
-   "body": "• 0%: hàng hóa, dịch vụ xuất khẩu; vận tải quốc tế. Không áp dụng 0% cho: chuyển giao công nghệ, quyền SHTT ra nước ngoài; cấp tín dụng; chuyển nhượng vốn; thuốc lá, rượu, bia NK rồi XK; xăng dầu NK rồi bán vào khu phi thuế quan; ô tô bán vào khu phi thuế quan…\n• Điều kiện 0%: hợp đồng; chứng từ thanh toán không dùng tiền mặt; tờ khai hải quan (hàng hóa).\n• 5%: nước sạch, phân bón, thiết bị y tế, thuốc chữa bệnh, sách, đồ chơi trẻ em, nhà ở xã hội…\n• 10%: còn lại. Không xác định được thì tính theo mức cao nhất.\n• Giảm 2% (10% còn 8%) theo nghị quyết của Quốc hội trong thời hạn áp dụng.",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+   "body": "• 0%: hàng hóa, dịch vụ xuất khẩu; vận tải quốc tế. Không áp dụng 0% cho: chuyển giao công nghệ, quyền SHTT ra nước ngoài; cấp tín dụng; chuyển nhượng vốn; thuốc lá, rượu, bia NK rồi XK; xăng, dầu mua tại nội địa bán cho cơ sở kinh doanh trong khu phi thuế quan; ô tô bán vào khu phi thuế quan…\n• Điều kiện 0%: hợp đồng; chứng từ thanh toán không dùng tiền mặt; tờ khai hải quan (hàng hóa).\n• 5%: nước sạch, phân bón, thiết bị y tế, thuốc chữa bệnh, sách, đồ chơi trẻ em, nhà ở xã hội…\n• 10%: còn lại. Không xác định được thì tính theo mức cao nhất.\n• Giảm 2% (10% còn 8%) theo NQ 204/2025/QH15 trong thời hạn áp dụng.",
+   "ref": "Điểm d khoản 1 Điều 9 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); điểm i khoản 4 Điều 17 NĐ hướng dẫn (VBHN 18/VBHN-BTC); khoản 1 Điều 1 NQ 204/2025/QH15"
   },
   {
    "id": "n14",
@@ -188,23 +188,22 @@
    "id": "n22",
    "topic": "tndn",
    "title": "Thu nhập miễn thuế tiêu biểu",
-   "body": "• Trồng trọt, chăn nuôi, chế biến nông, thủy sản ở địa bàn đặc biệt khó khăn.\n• Thực hiện hợp đồng nghiên cứu khoa học, đổi mới sáng tạo, chuyển đổi số (tối đa 3 năm).\n• Thu nhập được chia từ góp vốn trong nước sau khi bên nhận góp vốn đã nộp thuế TNDN.\n• Doanh nghiệp sử dụng lao động là người khuyết tật, sau cai nghiện… theo điều kiện.\n• Chính sách miễn thuế với doanh nghiệp, hộ có tổng doanh thu năm từ 1 tỷ đồng trở xuống theo quy định.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "body": "• Trồng trọt, chăn nuôi, chế biến nông, thủy sản ở địa bàn đặc biệt khó khăn.\n• Thực hiện hợp đồng nghiên cứu khoa học, đổi mới sáng tạo, chuyển đổi số (tối đa 3 năm).\n• Thu nhập được chia từ góp vốn trong nước sau khi bên nhận góp vốn đã nộp thuế TNDN.\n• Doanh nghiệp sử dụng lao động là người khuyết tật, sau cai nghiện… theo điều kiện.\n• Doanh nghiệp, tổ chức có tổng doanh thu năm từ 01 tỷ đồng trở xuống được miễn thuế TNDN (không áp dụng cho hộ kinh doanh).",
+   "ref": "Khoản 1 Điều 2, khoản 14a Điều 4 Luật Thuế TNDN (VBHN 113/VBHN-VPQH); khoản 15 Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19, sđ NĐ 141/2026)"
   },
   {
    "id": "n23",
    "topic": "tncn",
    "title": "Cá nhân cư trú",
-   "body": "Đáp ứng một trong hai điều kiện:\n1. Có mặt tại Việt Nam từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục kể từ ngày đầu tiên có mặt (ngày đến và ngày đi tính là 01 ngày).\n2. Có nơi ở thường xuyên: nơi đăng ký thường trú, hoặc nhà thuê để ở với tổng thời hạn hợp đồng thuê từ 183 ngày trở lên trong năm.\nCó nơi ở thường xuyên nhưng có mặt dưới 183 ngày: nếu chứng minh là cư trú nước khác thì là không cư trú; không chứng minh được thì là cư trú.\nCư trú chịu thuế trên thu nhập toàn cầu; không cư trú chỉ chịu thuế thu nhập phát sinh tại Việt Nam.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
+   "body": "Đáp ứng một trong hai điều kiện:\n1. Có mặt tại Việt Nam từ 183 ngày trở lên trong năm dương lịch hoặc 12 tháng liên tục kể từ ngày đầu tiên có mặt (ngày đến tính 01 ngày, ngày đi tính 01 ngày; nhập cảnh và xuất cảnh trong cùng một ngày thì tính chung 01 ngày).\n2. Có nơi ở thường xuyên: nơi đăng ký thường trú, hoặc nhà thuê để ở với tổng thời hạn hợp đồng thuê từ 183 ngày trở lên trong năm.\nCó nơi ở thường xuyên nhưng có mặt dưới 183 ngày: nếu chứng minh là cư trú nước khác thì là không cư trú; không chứng minh được thì là cư trú.\nCư trú chịu thuế trên thu nhập toàn cầu; không cư trú chỉ chịu thuế thu nhập phát sinh tại Việt Nam.",
+   "ref": "Khoản 1 Điều 4 NĐ 253/2026/NĐ-CP; Luật Thuế TNCN 109/2025/QH15"
   },
   {
    "id": "n24",
    "topic": "tncn",
    "title": "Giảm trừ gia cảnh và biểu thuế lũy tiến",
    "body": "• Giảm trừ bản thân: 15,5 triệu đồng/tháng; mỗi người phụ thuộc: 6,2 triệu đồng/tháng (áp dụng từ kỳ tính thuế 2026).\n• Biểu thuế lũy tiến từng phần 5 bậc (thu nhập tính thuế/tháng):\n  – Đến 10 triệu: 5%\n  – Trên 10 đến 30 triệu: 10%\n  – Trên 30 đến 60 triệu: 20%\n  – Trên 60 đến 100 triệu: 30%\n  – Trên 100 triệu: 35%",
-   "ref": "Điều 9, Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
+   "ref": "Điều 9, khoản 1 Điều 10, khoản 2 Điều 29 Luật Thuế TNCN 109/2025/QH15 (VBHN 112/VBHN-VPQH)"
   },
   {
    "id": "n25",
@@ -235,8 +234,8 @@
    "id": "c1",
    "topic": "qlt",
    "front": "Luật Quản lý thuế 108/2025/QH15 có hiệu lực từ ngày nào?",
-   "back": "01/07/2026. Riêng khai thuế TMĐT và hóa đơn điện tử của hộ, cá nhân kinh doanh áp dụng từ 01/01/2026.",
-   "ref": "Luật 108/2025/QH15"
+   "back": "01/07/2026. Riêng Điều 13 (khai, tính, khấu trừ thuế của hộ, cá nhân kinh doanh) và Điều 26 (hóa đơn điện tử) áp dụng từ 01/01/2026.",
+   "ref": "Khoản 1, 2 Điều 52 Luật Quản lý thuế 108/2025/QH15"
   },
   {
    "id": "c2",
@@ -270,8 +269,8 @@
    "id": "c6",
    "topic": "qlt",
    "front": "Thời hạn khai bổ sung hồ sơ khai thuế?",
-   "back": "05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót (trước khi công bố quyết định thanh tra, kiểm tra tại trụ sở).",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
+   "back": "05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra.",
+   "ref": "Khoản 5 Điều 12 Luật Quản lý thuế 108/2025/QH15"
   },
   {
    "id": "c7",
@@ -348,21 +347,21 @@
    "topic": "hoadon",
    "front": "Thời điểm lập hóa đơn khi cung cấp dịch vụ có thu tiền trước?",
    "back": "Thời điểm thu tiền (không tính tiền đặt cọc bảo đảm thực hiện hợp đồng).",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+   "ref": "Khoản 2 Điều 9 NĐ 254/2026/NĐ-CP"
   },
   {
    "id": "c18",
    "topic": "hoadon",
    "front": "Thời điểm lập hóa đơn hoạt động xây dựng, lắp đặt?",
    "back": "Thời điểm nghiệm thu, bàn giao công trình, hạng mục, khối lượng hoàn thành, không phân biệt đã thu tiền hay chưa.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+   "ref": "Điểm c khoản 4 Điều 9 NĐ 254/2026/NĐ-CP"
   },
   {
    "id": "c19",
    "topic": "hoadon",
    "front": "Hóa đơn xuất khẩu lập chậm nhất khi nào?",
    "back": "Chậm nhất ngày làm việc tiếp theo kể từ ngày thông quan.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+   "ref": "Khoản 1 Điều 9 NĐ 254/2026/NĐ-CP"
   },
   {
    "id": "c20",
@@ -529,15 +528,15 @@
    "id": "c43",
    "topic": "tncn",
    "front": "Ngày đến và ngày đi tính bao nhiêu ngày cư trú?",
-   "back": "Tính chung là 01 ngày.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
+   "back": "Ngày đến tính 01 ngày, ngày đi tính 01 ngày; nhập cảnh và xuất cảnh trong cùng một ngày thì tính chung 01 ngày.",
+   "ref": "Khoản 1 Điều 4 NĐ 253/2026/NĐ-CP"
   },
   {
    "id": "c44",
    "topic": "tncn",
    "front": "Mức giảm trừ gia cảnh từ kỳ tính thuế 2026?",
    "back": "Bản thân 15,5 triệu đồng/tháng; người phụ thuộc 6,2 triệu đồng/tháng.",
-   "ref": "Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
+   "ref": "Khoản 1 Điều 10, khoản 2 Điều 29 Luật Thuế TNCN 109/2025/QH15 (VBHN 112/VBHN-VPQH)"
   },
   {
    "id": "c45",
@@ -694,8 +693,9 @@
     "10 năm"
    ],
    "answer": 2,
-   "explain": "Thời hạn khai bổ sung là 05 năm kể từ ngày hết hạn nộp hồ sơ của kỳ có sai sót, trước khi có quyết định thanh tra, kiểm tra tại trụ sở.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP"
+   "explain": "Thời hạn khai bổ sung là 05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, nhưng trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra.",
+   "ref": "Khoản 5 Điều 12 Luật Quản lý thuế 108/2025/QH15",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q8",
@@ -1353,7 +1353,8 @@
    ],
    "answer": 2,
    "explain": "Từ kỳ tính thuế 2026: bản thân 15,5 triệu, người phụ thuộc 6,2 triệu đồng/tháng.",
-   "ref": "Điều 10 Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
+   "ref": "Khoản 1 Điều 10, khoản 2 Điều 29 Luật Thuế TNCN 109/2025/QH15 (VBHN 112/VBHN-VPQH)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q55",
@@ -1454,7 +1455,8 @@
    ],
    "answer": 1,
    "explain": "Bên Việt Nam khấu trừ và nộp thay trước khi thanh toán.",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC"
+   "ref": "Khoản 2 Điều 2 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC); điểm a khoản 1 Điều 7 TT 20/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-1",
@@ -2023,11 +2025,12 @@
     "Bắt buộc có chữ ký số của người bán",
     "Không bắt buộc có chữ ký số, vẫn được dùng làm chứng từ kế toán",
     "Chỉ dùng cho hộ kinh doanh",
-    "Không có mã của cơ quan thuế"
+    "Phải in ra giấy mới có giá trị"
    ],
    "answer": 1,
-   "explain": "HĐĐT từ máy tính tiền có mã của cơ quan thuế, không bắt buộc chữ ký số và được chấp nhận để hạch toán chi phí.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+   "explain": "HĐĐT khởi tạo từ máy tính tiền (có thể có mã, không có mã của cơ quan thuế hoặc là dữ liệu điện tử theo quy định) không bắt buộc chữ ký số và được dùng làm chứng từ kế toán.",
+   "ref": "Khoản 3 Điều 3, khoản 9 Điều 8 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1h-2",
@@ -2141,7 +2144,7 @@
    ],
    "answer": 1,
    "explain": "Sai tên, địa chỉ (không sai MST, số tiền, thuế suất, tiền thuế, hàng hóa): gửi Mẫu 04/SS-HĐĐT, không phải lập lại hóa đơn. Sai MST, hàng hóa, số tiền, thuế suất, tiền thuế thì lập hóa đơn điều chỉnh hoặc thay thế.",
-   "ref": "NĐ 254/2026/NĐ-CP",
+   "ref": "Điểm a, b khoản 1 Điều 10 và Phụ lục III TT 91/2026/TT-BTC",
    "checked": "NotebookLM 13/12/2026"
   },
   {
@@ -2492,12 +2495,12 @@
    "q": "Hồ sơ đề nghị hoàn thuế thuộc diện hoàn trước, kiểm tra sau được giải quyết trong thời hạn:",
    "options": [
     "03 ngày làm việc",
-    "06 ngày làm việc kể từ ngày cơ quan thuế thông báo chấp nhận hồ sơ hoàn thuế",
+    "06 ngày làm việc kể từ ngày cơ quan thuế thông báo tiếp nhận hồ sơ hoàn thuế",
     "15 ngày",
     "40 ngày"
    ],
    "answer": 1,
-   "explain": "Hoàn trước, kiểm tra sau: chậm nhất 06 ngày làm việc kể từ ngày cơ quan thuế có thông báo chấp nhận hồ sơ (không tính từ ngày nhận đủ hồ sơ).",
+   "explain": "Hoàn trước, kiểm tra sau: chậm nhất 06 ngày làm việc kể từ ngày cơ quan thuế có thông báo tiếp nhận hồ sơ hoàn thuế.",
    "ref": "Điểm a khoản 2 Điều 31 NĐ 252/2026/NĐ-CP",
    "checked": "NotebookLM 13/12/2026"
   },
@@ -2612,8 +2615,9 @@
     "Giá vốn cộng lãi"
    ],
    "answer": 1,
-   "explain": "Bán trả góp: tính theo giá bán trả một lần; lãi trả chậm là doanh thu tài chính theo kỳ.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC"
+   "explain": "Bán trả góp, trả chậm: doanh thu tính theo giá bán trả tiền một lần, không gồm lãi; tiền lãi trả góp, trả chậm được tính vào thu nhập khác.",
+   "ref": "Điểm b khoản 3 Điều 8, điểm g1 khoản 3 Điều 3 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-6",
@@ -2767,7 +2771,7 @@
     "Không giới hạn"
    ],
    "answer": 1,
-   "explain": "Chi phí lãi vay của DN có giao dịch liên kết được trừ không quá 30% EBITDA; phần vượt được chuyển sang kỳ sau tối đa 5 năm.",
+   "explain": "Chi phí lãi vay của DN có giao dịch liên kết được trừ không quá 30% EBITDA (NĐ 255/2026 thay NĐ 132/2020).",
    "ref": "Khoản 3 Điều 16 NĐ 255/2026/NĐ-CP (thay NĐ 132/2020/NĐ-CP)",
    "checked": "NotebookLM 13/12/2026"
   },
@@ -2910,7 +2914,8 @@
    ],
    "answer": 1,
    "explain": "Tạm nộp TNDN quý chậm nhất ngày cuối cùng tháng đầu quý sau.",
-   "ref": "Điều 24 NĐ 252/2026/NĐ-CP"
+   "ref": "Khoản 1, 2 Điều 24 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-27",
@@ -3096,8 +3101,9 @@
     "Chịu thuế 50%"
    ],
    "answer": 1,
-   "explain": "Phần chênh lệch cao hơn của tiền lương làm đêm, thêm giờ được miễn thuế.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC"
+   "explain": "Tiền lương làm việc ban đêm, làm thêm giờ được trả theo quy định của Bộ luật Lao động được miễn thuế TNCN (khoản 8 Điều 4 Luật Thuế TNCN 2025); không còn cách tính riêng phần chênh lệch như quy định cũ.",
+   "ref": "Khoản 8 Điều 4 Luật Thuế TNCN (VBHN 112/VBHN-VPQH); khoản 1, 3 Điều 26 NĐ 253/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2p-2",
@@ -3480,7 +3486,7 @@
    ],
    "answer": 1,
    "explain": "Doanh thu tính thuế theo phương pháp tỷ lệ trên doanh thu là tổng số tiền bán hàng hóa, dịch vụ, bao gồm các khoản phụ thu, phí thu thêm mà cơ sở kinh doanh được hưởng.",
-   "ref": "Điều 12 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ 68/2026/NĐ-CP",
+   "ref": "Điểm a2, c khoản 2 Điều 12 Luật Thuế GTGT (VBHN 114/VBHN-VPQH)",
    "checked": "NotebookLM 13/12/2026"
   },
   {
