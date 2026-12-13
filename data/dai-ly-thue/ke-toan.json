@@ -93,14 +93,14 @@
    "topic": "nghiepvu",
    "title": "Trích theo lương 2026 (lao động Việt Nam)",
    "body": "Người sử dụng lao động đóng bảo hiểm 21,5%:\n• BHXH 17,5% (hưu trí, tử tuất 14%; ốm đau, thai sản 3%; tai nạn lao động, bệnh nghề nghiệp 0,5%)\n• BHYT 3%\n• BHTN 1%\nNgoài bảo hiểm, doanh nghiệp đóng kinh phí công đoàn 2% → tổng tính vào chi phí 23,5%.\nNgười lao động đóng 10,5%: BHXH (hưu trí, tử tuất) 8%; BHYT 1,5%; BHTN 1%.\nBút toán: Nợ 622, 627, 641, 642 / Có 338 (phần DN); Nợ 334 / Có 338 (phần NLĐ).",
-   "ref": "Luật BHXH 41/2024/QH15; Luật BHYT; Luật Việc làm; Luật Công đoàn 2024"
+   "ref": "Điều 32, 33, 34 Luật BHXH 41/2024/QH15; điểm b khoản 1 Điều 29 Luật Công đoàn 50/2024/QH15; TK 338 Phụ lục II TT 99/2025/TT-BTC"
   },
   {
    "id": "n11",
    "topic": "nghiepvu",
    "title": "Dự phòng nợ phải thu khó đòi",
    "body": "Mức trích theo thời gian quá hạn:\n• Từ 6 tháng đến dưới 1 năm: 30%.\n• Từ 1 năm đến dưới 2 năm: 50%.\n• Từ 2 năm đến dưới 3 năm: 70%.\n• Từ 3 năm trở lên: 100%.\nHạch toán: Nợ 642 / Có 2293.",
-   "ref": "TT 48/2019/TT-BTC; Thông tư 99/2025/TT-BTC"
+   "ref": "Điểm a khoản 2 Điều 6 TT 48/2019/TT-BTC (sđ TT 24/2022/TT-BTC); TK 229 Phụ lục II TT 99/2025/TT-BTC"
   },
   {
    "id": "n12",
@@ -113,8 +113,8 @@
    "id": "n13",
    "topic": "bctc",
    "title": "Cấu trúc báo cáo kết quả kinh doanh",
-   "body": "Doanh thu thuần = Doanh thu − Các khoản giảm trừ.\nLợi nhuận gộp = Doanh thu thuần − Giá vốn.\nLợi nhuận thuần từ HĐKD = LN gộp + DT tài chính − CP tài chính − CP bán hàng − CP quản lý DN.\nLợi nhuận khác = Thu nhập khác − Chi phí khác.\nLN trước thuế = LN thuần HĐKD + LN khác.\nLN sau thuế = LN trước thuế − Chi phí thuế TNDN.",
-   "ref": "Thông tư 99/2025/TT-BTC"
+   "body": "Doanh thu thuần = Doanh thu − Các khoản giảm trừ.\nLợi nhuận gộp = Doanh thu thuần − Giá vốn.\nLợi nhuận thuần từ HĐKD = LN gộp + Lãi/lỗ bán, thanh lý BĐS đầu tư + DT tài chính − CP tài chính − CP bán hàng − CP quản lý DN.\nLợi nhuận khác = Thu nhập khác − Chi phí khác.\nLN trước thuế = LN thuần HĐKD + LN khác.\nLN sau thuế = LN trước thuế − Chi phí thuế TNDN.",
+   "ref": "Mẫu số B 02 - DN, Phụ lục IV và mục 3.12 Phần C TT 99/2025/TT-BTC"
   },
   {
    "id": "n14",
@@ -127,15 +127,15 @@
    "id": "n15",
    "topic": "luatkt",
    "title": "Sửa chữa sổ kế toán",
-   "body": "• Phương pháp cải chính (gạch một đường thẳng chỗ sai, ghi số đúng phía trên, có chữ ký kế toán trưởng): sai sót trong diễn giải hoặc số liệu không liên quan quan hệ đối ứng tài khoản, phát hiện trước khi báo cáo.\n• Phương pháp ghi số âm (ghi đỏ): ghi sai quan hệ đối ứng, hoặc ghi số tiền lớn hơn số đúng, phát hiện sau khi đã cộng sổ hoặc báo cáo.\n• Phương pháp ghi điều chỉnh (trước gọi là ghi bổ sung): ghi đúng quan hệ đối ứng nhưng số tiền ghi nhỏ hơn số đúng hoặc bỏ sót.\n• Sổ trên máy vi tính: sửa trực tiếp trước khi khóa sổ; sau khi in, khóa sổ thì dùng ghi số âm hoặc ghi điều chỉnh.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "body": "• Phương pháp cải chính (gạch một đường thẳng chỗ sai, ghi số đúng phía trên, có chữ ký kế toán trưởng): sai sót trong diễn giải hoặc số liệu không liên quan quan hệ đối ứng tài khoản, phát hiện trước khi báo cáo.\n• Phương pháp ghi số âm (ghi đỏ): ghi sai quan hệ đối ứng, hoặc ghi số tiền lớn hơn số đúng, phát hiện sau khi đã cộng sổ hoặc báo cáo.\n• Phương pháp ghi điều chỉnh (trước gọi là ghi bổ sung): ghi đúng quan hệ đối ứng nhưng số tiền ghi nhỏ hơn số đúng hoặc bỏ sót.\n• Sổ kế toán ghi bằng phương tiện điện tử: sửa theo phương pháp ghi điều chỉnh (hoặc ghi số âm), không sửa trực tiếp làm mất dấu vết.",
+   "ref": "Điểm c khoản 1, khoản 4 Điều 27 Luật Kế toán (VBHN 41/VBHN-VPQH); điểm b khoản 1 Điều 28 TT 99/2025/TT-BTC"
   },
   {
    "id": "n16",
    "topic": "luatkt",
    "title": "Người không được làm kế toán",
-   "body": "• Người chưa thành niên; người bị hạn chế hoặc mất năng lực hành vi dân sự.\n• Người đang bị cấm hành nghề, cấm làm kế toán; người đang bị truy cứu trách nhiệm hình sự, chấp hành hình phạt tù.\n• Bố, mẹ, vợ, chồng, con, anh, chị, em ruột của người đại diện theo pháp luật, giám đốc, kế toán trưởng, người phụ trách mua sắm tài sản; thủ kho, thủ quỹ, người mua bán tài sản (trừ DN tư nhân, công ty TNHH do một cá nhân làm chủ sở hữu và một số trường hợp khác).",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "body": "• Người chưa thành niên; người bị hạn chế hoặc mất năng lực hành vi dân sự.\n• Người đang bị cấm hành nghề, cấm làm kế toán; người đang bị truy cứu trách nhiệm hình sự, chấp hành hình phạt tù.\n• Bố, mẹ, vợ, chồng, con, anh, chị, em ruột của người đại diện theo pháp luật, người đứng đầu, giám đốc, tổng giám đốc, cấp phó phụ trách tài chính – kế toán, kế toán trưởng; thủ kho, thủ quỹ, người mua bán tài sản (trừ DN tư nhân, công ty TNHH do một cá nhân làm chủ sở hữu và một số trường hợp khác).",
+   "ref": "Khoản 3, 4 Điều 52 Luật Kế toán (VBHN 41/VBHN-VPQH); khoản 2, 3 Điều 19 NĐ 174/2016/NĐ-CP"
   },
   {
    "id": "n17",
@@ -162,8 +162,8 @@
    "id": "n20",
    "topic": "nguyentac",
    "title": "Chênh lệch tỷ giá và chi phí đi vay",
-   "body": "• Chênh lệch tỷ giá đã thực hiện trong kỳ: lãi ghi TK 515, lỗ ghi TK 635.\n• Đánh giá lại khoản mục tiền tệ gốc ngoại tệ cuối kỳ: qua TK 413 rồi kết chuyển sang 515 hoặc 635.\n• Chi phí đi vay liên quan trực tiếp đến đầu tư xây dựng, sản xuất tài sản dở dang (thời gian trên 12 tháng) được vốn hóa vào giá trị tài sản; các trường hợp khác ghi chi phí tài chính.",
-   "ref": "VAS 10; VAS 16; Thông tư 99/2025/TT-BTC"
+   "body": "• Chênh lệch tỷ giá đã thực hiện trong kỳ: lãi ghi TK 515, lỗ ghi TK 635.\n• Đánh giá lại khoản mục tiền tệ gốc ngoại tệ cuối kỳ: ghi thẳng TK 515 (lãi) hoặc TK 635 (lỗ); TK 413 chỉ dùng cho trường hợp đặc thù (DN nhà nước).\n• Chi phí đi vay liên quan trực tiếp đến đầu tư xây dựng, sản xuất tài sản dở dang (thời gian trên 12 tháng) được vốn hóa vào giá trị tài sản; các trường hợp khác ghi chi phí tài chính.",
+   "ref": "VAS 10; VAS 16; TK 413 Phụ lục II TT 99/2025/TT-BTC"
   },
   {
    "id": "n21",
@@ -327,7 +327,7 @@
    "topic": "nghiepvu",
    "front": "Mức trích dự phòng nợ quá hạn từ 1 năm đến dưới 2 năm?",
    "back": "50%.",
-   "ref": "TT 48/2019/TT-BTC"
+   "ref": "Điểm a khoản 2 Điều 6 TT 48/2019/TT-BTC (sđ TT 24/2022/TT-BTC)"
   },
   {
    "id": "c20",
@@ -361,15 +361,15 @@
    "id": "c24",
    "topic": "bctc",
    "front": "Công thức lợi nhuận thuần từ hoạt động kinh doanh?",
-   "back": "LN gộp + DT tài chính − CP tài chính − CP bán hàng − CP quản lý DN.",
-   "ref": "Thông tư 99/2025/TT-BTC"
+   "back": "LN gộp + Lãi/lỗ bán, thanh lý BĐS đầu tư + DT tài chính − CP tài chính − CP bán hàng − CP quản lý DN.",
+   "ref": "Mẫu số B 02 - DN, Phụ lục IV TT 99/2025/TT-BTC"
   },
   {
    "id": "c25",
    "topic": "luatkt",
    "front": "Thời hạn nộp BCTC năm của công ty TNHH, cổ phần?",
-   "back": "Chậm nhất 90 ngày kể từ ngày kết thúc kỳ kế toán năm (DN tư nhân, công ty hợp danh: 30 ngày).",
-   "ref": "Thông tư 99/2025/TT-BTC"
+   "back": "Chậm nhất 90 ngày kể từ ngày kết thúc kỳ kế toán năm (TT 99/2025 bỏ mốc 30 ngày riêng cho DN tư nhân, công ty hợp danh).",
+   "ref": "Điều 25 TT 99/2025/TT-BTC"
   },
   {
    "id": "c26",
@@ -819,7 +819,8 @@
    ],
    "answer": 1,
    "explain": "Quá hạn từ 6 tháng đến dưới 1 năm: 30%.",
-   "ref": "TT 48/2019/TT-BTC"
+   "ref": "Điểm a khoản 2 Điều 6 TT 48/2019/TT-BTC (sđ TT 24/2022/TT-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q19",
@@ -847,7 +848,7 @@
    ],
    "answer": 1,
    "explain": "BHXH 17,5% + BHYT 3% + BHTN 1% = 21,5%. Con số 23,5% là khi cộng thêm kinh phí công đoàn 2%, đây là bẫy hay gặp.",
-   "ref": "Luật BHXH 41/2024/QH15",
+   "ref": "Điều 32, 33, 34 Luật BHXH 41/2024/QH15; điểm b khoản 1 Điều 29 Luật Công đoàn 50/2024/QH15",
    "checked": "NotebookLM 13/12/2026"
   },
   {
@@ -3116,7 +3117,8 @@
    ],
    "answer": 1,
    "explain": "Từ 1 năm đến dưới 2 năm: 50%.",
-   "ref": "TT 48/2019/TT-BTC"
+   "ref": "Điểm a khoản 2 Điều 6 TT 48/2019/TT-BTC (sđ TT 24/2022/TT-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d5-7",
@@ -3130,7 +3132,8 @@
    ],
    "answer": 3,
    "explain": "Từ 3 năm trở lên: 100%.",
-   "ref": "TT 48/2019/TT-BTC"
+   "ref": "Điểm a khoản 2 Điều 6 TT 48/2019/TT-BTC (sđ TT 24/2022/TT-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d5-8",
@@ -3186,7 +3189,8 @@
    ],
    "answer": 0,
    "explain": "8.000.000 × 21,5% = 1.720.000 đồng (chưa gồm KPCĐ 2%).",
-   "ref": "Luật BHXH 41/2024/QH15"
+   "ref": "Điều 32, 33, 34 Luật BHXH 41/2024/QH15; điểm b khoản 1 Điều 29 Luật Công đoàn 50/2024/QH15",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d5-12",

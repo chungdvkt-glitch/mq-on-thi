@@ -69,8 +69,8 @@
    "id": "n5",
    "topic": "qlt",
    "title": "Đại lý thuế",
-   "body": "• Doanh nghiệp có tối thiểu 02 người có chứng chỉ hành nghề dịch vụ làm thủ tục về thuế, làm việc toàn thời gian.\n• Dịch vụ: đăng ký, khai, nộp, quyết toán thuế; miễn, giảm, hoàn thuế thay NNT; tư vấn thuế; dịch vụ kế toán.\n• Điểm mới: được cung cấp dịch vụ kế toán cho doanh nghiệp siêu nhỏ, hộ và cá nhân kinh doanh khi có ít nhất 01 người có chứng chỉ kế toán viên (Điều 70a Luật Kế toán bổ sung).\n• TT 109/2026/TT-BTC thay TT 10/2021: chuyển từ thi cấp chứng chỉ sang đánh giá năng lực do tổ chức xã hội nghề nghiệp thực hiện.",
-   "ref": "Điều 40, 51 Luật 108/2025; Điều 64 NĐ 252/2026; TT 109/2026/TT-BTC"
+   "body": "• Doanh nghiệp có tối thiểu 02 người làm việc toàn thời gian đáp ứng tiêu chuẩn chuyên môn về thuế (đạt đánh giá năng lực nghiệp vụ và cập nhật kiến thức theo TT 109/2026, hoặc có chứng chỉ hành nghề cấp trước đây được chuyển tiếp).\n• Dịch vụ: đăng ký, khai, nộp, quyết toán thuế; miễn, giảm, hoàn thuế thay NNT; tư vấn thuế; dịch vụ kế toán.\n• Điểm mới: được cung cấp dịch vụ kế toán cho doanh nghiệp siêu nhỏ, hộ và cá nhân kinh doanh khi có ít nhất 01 người có chứng chỉ kế toán viên (Điều 70a Luật Kế toán bổ sung).\n• TT 109/2026/TT-BTC thay TT 10/2021: chuyển từ thi cấp chứng chỉ sang đánh giá năng lực do tổ chức xã hội nghề nghiệp thực hiện.",
+   "ref": "Khoản 5 Điều 40, Điều 51 Luật Quản lý thuế 108/2025/QH15; Điều 64 NĐ 252/2026/NĐ-CP; Điều 8, 16, 17 TT 109/2026/TT-BTC"
   },
   {
    "id": "n6",
@@ -573,7 +573,7 @@
    "topic": "hkd",
    "front": "Mã số thuế của hộ kinh doanh?",
    "back": "Số định danh cá nhân của chủ hộ.",
-   "ref": "TT 90/2026/TT-BTC"
+   "ref": "Khoản 1 Điều 11 Luật Quản lý thuế 108/2025/QH15; khoản 4 Điều 24, khoản 2 Điều 37 TT 90/2026/TT-BTC"
   },
   {
    "id": "c50",
@@ -671,7 +671,7 @@
   {
    "id": "q6",
    "topic": "qlt",
-   "q": "Doanh nghiệp kinh doanh dịch vụ làm thủ tục về thuế phải có tối thiểu bao nhiêu người có chứng chỉ hành nghề làm việc toàn thời gian?",
+   "q": "Đại lý thuế (doanh nghiệp kinh doanh dịch vụ làm thủ tục về thuế) phải có tối thiểu bao nhiêu người làm việc toàn thời gian đáp ứng tiêu chuẩn chuyên môn về thuế?",
    "options": [
     "01 người",
     "02 người",
@@ -679,8 +679,9 @@
     "05 người"
    ],
    "answer": 1,
-   "explain": "Tối thiểu 02 người có chứng chỉ, làm việc toàn thời gian.",
-   "ref": "Luật QLT; NĐ 252/2026/NĐ-CP"
+   "explain": "Tối thiểu 02 người làm việc toàn thời gian đáp ứng tiêu chuẩn chuyên môn: đạt đánh giá năng lực nghiệp vụ chuyên môn về thuế và cập nhật kiến thức theo TT 109/2026 (chứng chỉ hành nghề cấp trước đây được chuyển tiếp).",
+   "ref": "Khoản 5 Điều 40 Luật Quản lý thuế 108/2025/QH15; Điều 64 NĐ 252/2026/NĐ-CP; Điều 8, 16, 17 TT 109/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q7",
