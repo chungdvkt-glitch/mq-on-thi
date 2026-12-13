@@ -1,6 +1,6 @@
 /* Service worker: lưu toàn bộ app và nội dung vào máy để chạy offline.
    Có mạng: lấy bản mới nhất rồi cập nhật bộ nhớ đệm. Mất mạng: dùng bản đã lưu. */
-const CACHE = 'mqonthi-v12';
+const CACHE = 'mqonthi-v13';
 const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'data/catalog.json'];
 async function cacheData(cache) {
   try {

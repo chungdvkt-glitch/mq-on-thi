@@ -8,7 +8,7 @@ OUT = sys.argv[1]
 os.makedirs(os.path.join(OUT, "dai-ly-thue"), exist_ok=True)
 
 def pack(sid, name, topics):
-    return {"id": sid, "name": name, "version": "2026.12.12", "topics": [{"id": a, "name": b} for a, b in topics],
+    return {"id": sid, "name": name, "version": "2026.12.14", "topics": [{"id": a, "name": b} for a, b in topics],
             "notes": [], "cards": [], "questions": [], "exercises": []}
 
 def mk(p):
