@@ -120,14 +120,14 @@
    "id": "n14",
    "topic": "luatkt",
    "title": "Nộp và công khai báo cáo tài chính năm",
-   "body": "• Doanh nghiệp tư nhân, công ty hợp danh: nộp BCTC năm chậm nhất 30 ngày kể từ ngày kết thúc kỳ kế toán năm.\n• Doanh nghiệp khác: chậm nhất 90 ngày.\n• Công khai BCTC năm trong 120 ngày kể từ ngày kết thúc kỳ kế toán năm.\n• BCTC của đơn vị thuộc diện phải kiểm toán phải kèm báo cáo kiểm toán khi nộp và công khai.",
+   "body": "• Theo TT 99/2025: BCTC năm nộp chậm nhất 90 ngày kể từ ngày kết thúc kỳ kế toán năm (bỏ mốc 30 ngày riêng cho DNTN, công ty hợp danh).\n• Doanh nghiệp khác: chậm nhất 90 ngày.\n• Công khai BCTC năm trong 120 ngày kể từ ngày kết thúc kỳ kế toán năm.\n• BCTC của đơn vị thuộc diện phải kiểm toán phải kèm báo cáo kiểm toán khi nộp và công khai.",
    "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP; Thông tư 99/2025/TT-BTC"
   },
   {
    "id": "n15",
    "topic": "luatkt",
    "title": "Sửa chữa sổ kế toán",
-   "body": "• Phương pháp cải chính (gạch một đường thẳng chỗ sai, ghi số đúng phía trên, có chữ ký kế toán trưởng): sai sót trong diễn giải hoặc số liệu không liên quan quan hệ đối ứng tài khoản, phát hiện trước khi báo cáo.\n• Phương pháp ghi số âm (ghi đỏ): ghi sai quan hệ đối ứng, hoặc ghi số tiền lớn hơn số đúng, phát hiện sau khi đã cộng sổ hoặc báo cáo.\n• Phương pháp ghi bổ sung: ghi đúng quan hệ đối ứng nhưng số tiền ghi nhỏ hơn số đúng hoặc bỏ sót.\n• Sổ trên máy vi tính: sửa trực tiếp trước khi khóa sổ; sau khi in, khóa sổ thì dùng ghi số âm hoặc ghi bổ sung.",
+   "body": "• Phương pháp cải chính (gạch một đường thẳng chỗ sai, ghi số đúng phía trên, có chữ ký kế toán trưởng): sai sót trong diễn giải hoặc số liệu không liên quan quan hệ đối ứng tài khoản, phát hiện trước khi báo cáo.\n• Phương pháp ghi số âm (ghi đỏ): ghi sai quan hệ đối ứng, hoặc ghi số tiền lớn hơn số đúng, phát hiện sau khi đã cộng sổ hoặc báo cáo.\n• Phương pháp ghi điều chỉnh (trước gọi là ghi bổ sung): ghi đúng quan hệ đối ứng nhưng số tiền ghi nhỏ hơn số đúng hoặc bỏ sót.\n• Sổ trên máy vi tính: sửa trực tiếp trước khi khóa sổ; sau khi in, khóa sổ thì dùng ghi số âm hoặc ghi điều chỉnh.",
    "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
   },
   {
@@ -382,7 +382,7 @@
    "id": "c27",
    "topic": "luatkt",
    "front": "Ba phương pháp sửa chữa sổ kế toán?",
-   "back": "Cải chính; ghi số âm; ghi bổ sung.",
+   "back": "Cải chính; ghi số âm; ghi điều chỉnh (trước gọi là ghi bổ sung).",
    "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
   },
   {
@@ -952,12 +952,13 @@
    "options": [
     "30 ngày kể từ ngày kết thúc kỳ kế toán năm",
     "60 ngày",
-    "90 ngày",
+    "90 ngày kể từ ngày kết thúc kỳ kế toán năm",
     "120 ngày"
    ],
-   "answer": 0,
-   "explain": "DN tư nhân và công ty hợp danh: 30 ngày.",
-   "ref": "Thông tư 99/2025/TT-BTC"
+   "answer": 2,
+   "explain": "Theo TT 99/2025/TT-BTC, BCTC năm nộp chậm nhất 90 ngày kể từ ngày kết thúc kỳ kế toán năm (bỏ mốc 30 ngày riêng cho DNTN, công ty hợp danh của chế độ cũ).",
+   "ref": "Điều 25 TT 99/2025/TT-BTC; khoản 3 Điều 29 Luật Kế toán",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q29",
@@ -994,12 +995,13 @@
    "options": [
     "Cải chính",
     "Ghi số âm",
-    "Ghi bổ sung",
+    "Ghi điều chỉnh: lập chứng từ điều chỉnh và ghi thêm số chênh lệch cho đúng",
     "Không cần sửa"
    ],
    "answer": 2,
-   "explain": "Ghi thiếu số tiền với quan hệ đối ứng đúng thì ghi bổ sung phần chênh lệch.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "explain": "Ghi đúng tài khoản nhưng số tiền nhỏ hơn thực tế: lập chứng từ điều chỉnh và ghi thêm số chênh lệch (Luật Kế toán gọi là ghi điều chỉnh, trước đây quen gọi là ghi bổ sung).",
+   "ref": "Điểm c khoản 1 Điều 27 Luật Kế toán (VBHN 41/VBHN-VPQH)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q32",
@@ -1596,13 +1598,14 @@
    "q": "Đơn vị kế toán được thuê dịch vụ làm kế toán trưởng khi:",
    "options": [
     "Không được thuê",
-    "Thuê doanh nghiệp dịch vụ kế toán hoặc cá nhân có chứng chỉ hành nghề dịch vụ kế toán đủ điều kiện",
+    "Thuê doanh nghiệp dịch vụ kế toán, hoặc cá nhân có giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán (kèm chứng chỉ bồi dưỡng kế toán trưởng)",
     "Chỉ thuê người nhà",
-    "Chỉ khi có giấy phép riêng"
+    "Chỉ khi có giấy phép riêng của Bộ Tài chính"
    ],
    "answer": 1,
-   "explain": "Được thuê dịch vụ làm kế toán trưởng theo quy định.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP"
+   "explain": "Đơn vị được ký hợp đồng thuê tổ chức, cá nhân kinh doanh dịch vụ kế toán làm kế toán trưởng. Theo Luật 62/2026/QH16, cá nhân cung cấp dịch vụ làm kế toán trưởng phải có giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán và chứng chỉ bồi dưỡng kế toán trưởng.",
+   "ref": "Luật 62/2026/QH16 sửa đổi Luật Kế toán",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3l-10",
@@ -2073,13 +2076,14 @@
    "q": "Theo VAS 18, tài sản tiềm tàng được:",
    "options": [
     "Ghi nhận ngay",
-    "Không ghi nhận; thuyết minh khi có khả năng chắc chắn thu được lợi ích",
+    "Không ghi nhận; chỉ thuyết minh khi có khả năng thu được lợi ích kinh tế (gần như chắc chắn thì ghi nhận tài sản)",
     "Ghi vào thu nhập khác",
     "Ghi giảm nợ"
    ],
    "answer": 1,
-   "explain": "Tài sản tiềm tàng không ghi nhận trên BCTC.",
-   "ref": "VAS 18"
+   "explain": "VAS 18: không ghi nhận tài sản tiềm tàng; trình bày thuyết minh khi có khả năng thu được lợi ích kinh tế. Khi gần như chắc chắn thu được lợi ích thì tài sản đó không còn là tiềm tàng và được ghi nhận.",
+   "ref": "VAS 18",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3v-26",
@@ -3206,7 +3210,7 @@
   {
    "id": "d5-14",
    "topic": "nghiepvu",
-   "q": "Nợ phải trả 5.000 USD ghi sổ 25.200 đ/USD, cuối năm đánh giá lại theo tỷ giá bán 25.500 đ/USD. Chênh lệch tỷ giá là:",
+   "q": "Nợ phải trả 5.000 USD ghi sổ 25.200 đ/USD. Cuối năm đánh giá lại theo tỷ giá chuyển khoản trung bình của ngân hàng thương mại nơi doanh nghiệp thường xuyên giao dịch là 25.500 đ/USD. Chênh lệch tỷ giá là:",
    "options": [
     "Lãi 1,5 triệu",
     "Lỗ 1,5 triệu",
@@ -3214,8 +3218,9 @@
     "Không phát sinh"
    ],
    "answer": 1,
-   "explain": "Nợ phải trả tăng 5.000 × 300 = 1.500.000 đồng, là lỗ tỷ giá.",
-   "ref": "VAS 10; Thông tư 99/2025/TT-BTC"
+   "explain": "Theo TT 99/2025, nợ phải trả gốc ngoại tệ đánh giá lại theo tỷ giá chuyển khoản trung bình của NHTM (không theo tỷ giá bán). Nợ phải trả tăng 5.000 × 300 = 1.500.000 đồng, là lỗ tỷ giá.",
+   "ref": "TT 99/2025/TT-BTC, Phụ lục II, nguyên tắc kế toán nợ phải trả",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d5-15",

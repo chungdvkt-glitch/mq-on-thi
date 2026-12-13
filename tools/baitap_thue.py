@@ -270,9 +270,9 @@ def p3(r):
 
 def p4(r):
     tn = r.choice([1.5, 1.9, 2, 2.5, 3, 4.8, 5, 8, 12, 20, 35]); cam = r.choice([False, False, True])
-    k = 0 if (tn < 2 or cam) else tn * 0.1
+    k = 0 if (tn < 5 or cam) else tn * 0.1
     p = f"Công ty trả thù lao cho cộng tác viên không ký hợp đồng lao động {vn(tn,1)} triệu đồng/lần." + (" Cá nhân đã nộp bản cam kết hợp lệ (chỉ có thu nhập vãng lai dưới mức phải nộp thuế)." if cam else "") + "\nYêu cầu: số thuế TNCN công ty phải khấu trừ."
-    return "Khấu trừ 10% thu nhập vãng lai", p, [("Số thuế khấu trừ", round(k * M), None)], "Khấu trừ 10% khi trả từ 2 triệu đồng/lần trở lên; có cam kết hợp lệ thì tạm không khấu trừ.", R_TNCN, True
+    return "Khấu trừ 10% thu nhập vãng lai", p, [("Số thuế khấu trừ", round(k * M), None)], "Khấu trừ 10% khi trả từ 05 triệu đồng/lần trở lên (NĐ 253/2026); dưới 05 triệu không khấu trừ; có cam kết hợp lệ thì tạm không khấu trừ.", R_TNCN, True
 
 def p5(r):
     ct = pick(r, 1, 900, 1)

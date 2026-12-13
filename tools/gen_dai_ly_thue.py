@@ -506,6 +506,10 @@ for _f in sorted(glob.glob(os.path.join(HERE, "ketoan_dot*.py"))):
     exec(open(_f, encoding="utf-8").read())
 exec(open(os.path.join(HERE, "baitap_ketoan.py"), encoding="utf-8").read())
 
+# Sửa sau các lần đối chiếu NotebookLM: tools/sua_doi_chieu_*.py
+for _f in sorted(glob.glob(os.path.join(HERE, "sua_doi_chieu_*.py"))):
+    exec(open(_f, encoding="utf-8").read())
+
 for _p in (T, K):
     for _x in _p["exercises"]:
         for _s in _x["steps"]:
