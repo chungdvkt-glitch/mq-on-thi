@@ -1425,8 +1425,8 @@
    ],
    "answer": 1,
    "explain": "Từ 2026 bỏ thuế khoán, chuyển sang tự khai, tự nộp.",
-   "ref": "Luật QLT 108/2025",
-   "review": true
+   "ref": "Khoản 3 Điều 13, khoản 4 và 5 Điều 17 NĐ 68/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "q60",
@@ -1495,9 +1495,9 @@
     "Không phải kê khai"
    ],
    "answer": 1,
-   "explain": "Ở khâu kinh doanh thương mại, bán cho đối tượng không phải doanh nghiệp, HTX thì áp dụng thuế suất 5%.",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC",
-   "review": true
+   "explain": "Sản phẩm trồng trọt chưa chế biến ở khâu kinh doanh thương mại: bán cho DN, HTX thì không phải kê khai, tính nộp thuế; bán cho đối tượng khác thì DN, HTX nộp thuế theo phương pháp khấu trừ áp dụng thuế suất 5%, nộp theo phương pháp trực tiếp thì tính 1% trên doanh thu.",
+   "ref": "Điểm d khoản 2 Điều 9 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); điểm b, c khoản 1b Điều 4 và khoản 3 Điều 19 NĐ hướng dẫn (VBHN 18/VBHN-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-4",
@@ -1821,9 +1821,9 @@
     "Được hoàn thuế"
    ],
    "answer": 1,
-   "explain": "Chứng từ thanh toán không dùng tiền mặt phải từ tài khoản của người mua (doanh nghiệp) hoặc theo các trường hợp được chấp nhận như ủy quyền, bù trừ có thỏa thuận.",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC",
-   "review": true
+   "explain": "Chứng từ thanh toán không dùng tiền mặt phải từ tài khoản của người mua (doanh nghiệp). Trường hợp DN ủy quyền cho cá nhân là người lao động thanh toán thì phải thực hiện theo quy chế tài chính/quy chế nội bộ và DN thanh toán lại cho cá nhân bằng hình thức không dùng tiền mặt. Không có ủy quyền, không có quy chế thì không đủ điều kiện khấu trừ.",
+   "ref": "Điểm b khoản 2 Điều 14 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); Điều 26 (điểm i khoản 2) NĐ hướng dẫn (VBHN 18/VBHN-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-27",
@@ -1836,9 +1836,9 @@
     "Được hoàn ngay"
    ],
    "answer": 1,
-   "explain": "Hàng hóa bị tổn thất do thiên tai, hỏa hoạn, mất trộm không được bồi thường thì thuế đầu vào vẫn được khấu trừ.",
-   "ref": "Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ hướng dẫn (VBHN 18/VBHN-BTC); TT 69/2025/TT-BTC",
-   "review": true
+   "explain": "Thuế GTGT đầu vào của hàng hóa, dịch vụ chịu thuế bị tổn thất không được bồi thường được khấu trừ, với điều kiện có đầy đủ hồ sơ, tài liệu chứng minh tổn thất.",
+   "ref": "Điểm a khoản 1 Điều 14 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); khoản 1 Điều 23 NĐ hướng dẫn (VBHN 18/VBHN-BTC)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-28",
@@ -1909,8 +1909,8 @@
    ],
    "answer": 0,
    "explain": "Doanh thu năm trước trên 50 tỷ đồng khai theo tháng; từ 50 tỷ trở xuống được khai theo quý.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "ref": "Điểm a, điểm b.1.1 khoản 1 Điều 19 TT 89/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-33",
@@ -1923,9 +1923,9 @@
     "Từng lần phát sinh"
    ],
    "answer": 1,
-   "explain": "NNT mới bắt đầu hoạt động được khai theo quý; sau 12 tháng căn cứ doanh thu năm trước để xác định khai tháng hay quý.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "explain": "NNT mới bắt đầu hoạt động được lựa chọn khai theo quý; sau đó căn cứ doanh thu năm trước liền kề để xác định khai tháng hay quý. Nếu doanh thu năm mới bắt đầu hoạt động trên 50 tỷ đồng (kể cả chưa đủ 12 tháng) thì khai theo tháng từ năm dương lịch liền kề tiếp theo.",
+   "ref": "Điểm b.1.2 khoản 1 Điều 19 TT 89/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1g-34",
@@ -2098,8 +2098,8 @@
    ],
    "answer": 1,
    "explain": "Người mua là cá nhân không kinh doanh thì không bắt buộc thể hiện mã số thuế người mua.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
-   "review": true
+   "ref": "Điểm d khoản 1 Điều 10 và Phụ lục NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1h-7",
@@ -2170,8 +2170,8 @@
    ],
    "answer": 1,
    "explain": "DN rủi ro cao về thuế phải dùng hóa đơn có mã của cơ quan thuế.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
-   "review": true
+   "ref": "Điểm a, b khoản 1 Điều 6 NĐ 254/2026/NĐ-CP; khoản 2 Điều 11 TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1h-12",
@@ -2269,8 +2269,8 @@
    ],
    "answer": 1,
    "explain": "Hóa đơn thương mại dùng cho hoạt động xuất khẩu.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
-   "review": true
+   "ref": "Khoản 3 Điều 8 NĐ 254/2026/NĐ-CP; mục 1 Phụ lục I TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1h-19",
@@ -2298,8 +2298,8 @@
    ],
    "answer": 1,
    "explain": "Xây dựng, lắp đặt lập hóa đơn khi nghiệm thu, bàn giao, không phụ thuộc thời điểm thu tiền.",
-   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
-   "review": true
+   "ref": "Điểm c khoản 4 Điều 9 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1h-21",
@@ -2383,8 +2383,8 @@
    ],
    "answer": 1,
    "explain": "Thực hiện theo văn bản hướng dẫn, quyết định của cơ quan có thẩm quyền thì không bị phạt, không tính tiền chậm nộp.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "ref": "Điểm o khoản 1 Điều 37 Luật QLT 108/2025/QH15; điểm c khoản 3 Điều 26 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1q-5",
@@ -2426,8 +2426,8 @@
    ],
    "answer": 1,
    "explain": "Thủ trưởng cơ quan quản lý thuế quản lý trực tiếp quyết định khoanh nợ.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "ref": "Khoản 2 Điều 20 Luật QLT 108/2025/QH15; khoản 5 Điều 34 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1q-8",
@@ -2483,8 +2483,8 @@
    ],
    "answer": 1,
    "explain": "Đăng ký thay đổi thông tin trong 10 ngày làm việc kể từ ngày phát sinh thay đổi.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "ref": "Điểm e.1 khoản 3 Điều 6 NĐ 252/2026/NĐ-CP (hướng dẫn Điều 10 Luật QLT 108/2025/QH15)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d1q-12",
@@ -2542,8 +2542,8 @@
    ],
    "answer": 1,
    "explain": "Trong thời gian tạm ngừng kinh doanh, NNT không phải nộp hồ sơ khai thuế, trừ trường hợp không trọn tháng, quý, năm hoặc phải quyết toán.",
-   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
-   "review": true
+   "ref": "Điểm c.1 khoản 1 Điều 7 và khoản 4 Điều 11 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-1",
@@ -2725,8 +2725,8 @@
    ],
    "answer": 2,
    "explain": "Thu nhập chuyển nhượng BĐS áp dụng thuế suất 20%.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "ref": "Khoản 1 Điều 10, điểm a khoản 3 Điều 18 Luật Thuế TNDN 67/2025/QH15; khoản 4, 5 Điều 16 NĐ 320/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-14",
@@ -2881,8 +2881,8 @@
    ],
    "answer": 1,
    "explain": "Thời gian miễn, giảm tính liên tục từ năm đầu tiên có thu nhập chịu thuế; nếu 3 năm đầu từ khi có doanh thu không có thu nhập chịu thuế thì tính từ năm thứ tư.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "ref": "Khoản 1, 4 Điều 14 Luật Thuế TNDN 67/2025/QH15; khoản 1, 4 Điều 20 NĐ 320/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-25",
@@ -2924,8 +2924,8 @@
    ],
    "answer": 1,
    "explain": "80% × 1.000 = 800; tạm nộp 700, thiếu 100 triệu so với mức 80% bị tính tiền chậm nộp từ ngày hết hạn tạm nộp quý 4.",
-   "ref": "Điều 24 NĐ 252/2026/NĐ-CP",
-   "review": true
+   "ref": "Điểm a, b khoản 3 Điều 24 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-28",
@@ -2953,8 +2953,8 @@
    ],
    "answer": 0,
    "explain": "Luật mới cho phép trừ một số khoản chi chưa tương ứng doanh thu như chi phí dự thầu không trúng, nghiên cứu thị trường không thành công… theo điều kiện.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "ref": "Điểm b9 khoản 1 Điều 9 Luật Thuế TNDN 67/2025/QH15; điểm i1, i2 khoản 2 Điều 9 NĐ 320/2025/NĐ-CP; điểm a, b khoản 9 Điều 3 TT 20/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-30",
@@ -2982,13 +2982,13 @@
    ],
    "answer": 1,
    "explain": "Thù lao cho sáng lập viên không trực tiếp điều hành không được trừ.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "ref": "Điểm h khoản 2 Điều 9 Luật Thuế TNDN 67/2025/QH15; điểm d khoản 8 Điều 10 NĐ 320/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-32",
    "topic": "tndn",
-   "q": "Chênh lệch tỷ giá do đánh giá lại số dư cuối năm các khoản mục tiền tệ có gốc ngoại tệ (trừ khoản phải thu, phải trả) phát sinh lỗ:",
+   "q": "Lỗ chênh lệch tỷ giá do đánh giá lại cuối năm số dư tiền mặt, tiền gửi, tiền đang chuyển và các khoản nợ phải thu có gốc ngoại tệ:",
    "options": [
     "Được trừ",
     "Không được tính vào chi phí được trừ",
@@ -2996,9 +2996,9 @@
     "Được chuyển lỗ"
    ],
    "answer": 1,
-   "explain": "Lỗ chênh lệch tỷ giá do đánh giá lại số dư tiền, tương đương tiền cuối năm không được trừ; lãi tương ứng không tính vào thu nhập.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "explain": "Lỗ chênh lệch tỷ giá do đánh giá lại cuối năm số dư tiền mặt, tiền gửi, tiền đang chuyển và nợ phải thu có gốc ngoại tệ không được tính vào chi phí được trừ; lãi tương ứng không tính vào thu nhập chịu thuế. Riêng chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả có gốc ngoại tệ thì được tính vào thu nhập/chi phí.",
+   "ref": "Điểm h3 khoản 3 Điều 3 và khoản 16 Điều 10 NĐ 320/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-33",
@@ -3012,8 +3012,8 @@
    ],
    "answer": 1,
    "explain": "Lỗ từ chuyển nhượng BĐS, dự án được bù trừ với thu nhập SXKD (không bù với thu nhập đang hưởng ưu đãi) theo quy định hiện hành.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026); TT 20/2026/TT-BTC",
-   "review": true
+   "ref": "Khoản 3, 4 Điều 7 Luật Thuế TNDN 67/2025/QH15; khoản 3, 4 Điều 6 NĐ 320/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2d-34",
@@ -3251,8 +3251,8 @@
    ],
    "answer": 1,
    "explain": "Con dưới 18 tuổi (tính đủ theo tháng) được đăng ký là người phụ thuộc.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điểm a khoản 4 Điều 10 Luật Thuế TNCN (VBHN 112/VBHN-VPQH); điểm a khoản 2 Điều 47, điểm a, b khoản 2 Điều 48 NĐ 253/2026/NĐ-CP; khoản 1 Điều 4 TT 87/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2p-13",
@@ -3280,8 +3280,8 @@
    ],
    "answer": 1,
    "explain": "Ủy quyền quyết toán khi ký HĐLĐ từ 3 tháng trở lên và đáp ứng điều kiện về thu nhập vãng lai theo quy định.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "ref": "Điều 6 Luật Thuế TNCN (VBHN 112/VBHN-VPQH); điểm b khoản 1, khoản 2, 3 Điều 51 NĐ 253/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2p-15",
@@ -3420,9 +3420,9 @@
     "Bị phạt"
    ],
    "answer": 1,
-   "explain": "Cá nhân đủ điều kiện làm cam kết (mẫu 08) hoặc trực tiếp quyết toán để được hoàn.",
-   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
-   "review": true
+   "explain": "Cá nhân chỉ có một nguồn thu nhập vãng lai, ước tính tổng thu nhập sau giảm trừ chưa đến mức phải nộp thuế thì làm cam kết theo mẫu ban hành kèm văn bản hướng dẫn quản lý thuế để tổ chức trả thu nhập tạm thời chưa khấu trừ; nếu đã bị khấu trừ thì trực tiếp quyết toán để được hoàn.",
+   "ref": "Khoản 2 Điều 50 và điểm b khoản 2 Điều 68 NĐ 253/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2k-1",
@@ -3436,8 +3436,8 @@
    ],
    "answer": 1,
    "explain": "Bỏ thuế khoán từ năm 2026.",
-   "ref": "Luật QLT 108/2025/QH15; NQ 198/2025/QH15",
-   "review": true
+   "ref": "Khoản 3 Điều 13, khoản 4 và 5 Điều 17 NĐ 68/2026/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2k-2",
@@ -3450,9 +3450,9 @@
     "Chỉ nộp TNCN"
    ],
    "answer": 1,
-   "explain": "Dưới ngưỡng không nộp GTGT, TNCN nhưng vẫn kê khai, thông báo doanh thu theo quy định.",
-   "ref": "Luật Thuế GTGT; Luật Thuế TNCN 109/2025/QH15",
-   "review": true
+   "explain": "Hộ, cá nhân kinh doanh có doanh thu năm từ 01 tỷ đồng trở xuống không phải nộp thuế GTGT, TNCN nhưng vẫn phải thực hiện khai, thông báo doanh thu theo quy định.",
+   "ref": "Khoản 1 Điều 3, khoản 1 Điều 4, điểm a khoản 1 Điều 8 NĐ 68/2026/NĐ-CP (sđ khoản 1 Điều 1 NĐ 141/2026/NĐ-CP); điểm a khoản 1 Điều 4 TT 18/2026/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2k-3",
@@ -3495,8 +3495,8 @@
    ],
    "answer": 2,
    "explain": "Dịch vụ, xây dựng không bao thầu NVL: 5% GTGT.",
-   "ref": "Luật Thuế GTGT",
-   "review": true
+   "ref": "Điểm a2, b2 khoản 2 Điều 12 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); Điều 5 và mục 2 Phụ lục I TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2k-6",
@@ -3510,8 +3510,8 @@
    ],
    "answer": 0,
    "explain": "Phân phối, cung cấp hàng hóa: 1% GTGT.",
-   "ref": "Luật Thuế GTGT",
-   "review": true
+   "ref": "Điểm a2, b1 khoản 2 Điều 12 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); Điều 5 và mục 1 Phụ lục I TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d2k-7",
@@ -3780,8 +3780,8 @@
    ],
    "answer": 1,
    "explain": "Nghị quyết 198/2025/QH15 bãi bỏ lệ phí môn bài từ 01/01/2026.",
-   "ref": "NQ 198/2025/QH15",
-   "review": true
+   "ref": "Khoản 7 Điều 10 NQ 198/2025/QH15; Điều 6 NĐ 362/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d4k-12",
@@ -3824,8 +3824,8 @@
    ],
    "answer": 1,
    "explain": "Hàng tạm nhập tái xuất được miễn thuế theo điều kiện luật định.",
-   "ref": "Luật Thuế xuất khẩu, thuế nhập khẩu 2016",
-   "review": true
+   "ref": "Khoản 9 Điều 16 Luật Thuế xuất khẩu, thuế nhập khẩu 107/2016/QH13",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d4k-15",
@@ -3839,8 +3839,8 @@
    ],
    "answer": 1,
    "explain": "Giá tính thuế dịch vụ là giá chưa có GTGT và chưa có TTĐB.",
-   "ref": "Luật Thuế TTĐB 66/2025/QH15 và văn bản hướng dẫn",
-   "review": true
+   "ref": "Khoản 1, điểm e khoản 1 Điều 6 Luật Thuế TTĐB 66/2025/QH15 (VBHN 111/VBHN-VPQH); khoản 5 Điều 5 NĐ 360/2025/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d4t-1",

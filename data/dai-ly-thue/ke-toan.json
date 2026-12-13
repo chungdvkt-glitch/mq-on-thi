@@ -1721,8 +1721,8 @@
    ],
    "answer": 2,
    "explain": "Luật Kế toán không quy định con dấu là nội dung bắt buộc của mọi chứng từ.",
-   "ref": "Luật Kế toán 88/2015/QH13 (sđ, bs); NĐ 174/2016/NĐ-CP",
-   "review": true
+   "ref": "Khoản 1 Điều 16 Luật Kế toán 88/2015/QH13 (VBHN 41/VBHN-VPQH); khoản 1, 2 Điều 5 NĐ 174/2016/NĐ-CP",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3l-18",
@@ -2213,8 +2213,8 @@
    ],
    "answer": 1,
    "explain": "Phân bổ dần không quá 10 năm.",
-   "ref": "VAS 11; TT 202/2014/TT-BTC",
-   "review": true
+   "ref": "VAS 11 – Hợp nhất kinh doanh, đoạn 53",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3v-35",
@@ -2793,17 +2793,17 @@
   {
    "id": "d3b-3",
    "topic": "bctc",
-   "q": "Doanh nghiệp nhà nước, doanh nghiệp niêm yết phải lập báo cáo tài chính giữa niên độ theo kỳ:",
+   "q": "Theo Thông tư 99/2025/TT-BTC, việc lập báo cáo tài chính giữa niên độ (quý, bán niên) của doanh nghiệp:",
    "options": [
-    "Năm",
-    "Quý (và bán niên đối với một số đối tượng)",
-    "Tháng",
-    "Không phải lập"
+    "Bắt buộc với mọi doanh nghiệp, dạng đầy đủ",
+    "Thực hiện theo pháp luật có liên quan hoặc yêu cầu quản lý; nếu pháp luật đó không quy định cụ thể loại BCTC giữa niên độ thì DN được chọn dạng đầy đủ hoặc tóm lược",
+    "Chỉ được lập dạng tóm lược",
+    "Không được lập"
    ],
    "answer": 1,
-   "explain": "DN nhà nước, DN niêm yết lập BCTC giữa niên độ dạng đầy đủ theo quý.",
-   "ref": "Thông tư 99/2025/TT-BTC",
-   "review": true
+   "explain": "TT 99/2025 không tự quy định đối tượng bắt buộc lập BCTC giữa niên độ: DN lập BCTC giữa niên độ (quý, bán niên) theo pháp luật có liên quan (như DN nhà nước, DN niêm yết) hoặc theo yêu cầu quản lý. Nếu pháp luật đó không quy định cụ thể loại BCTC giữa niên độ thì DN được lựa chọn dạng đầy đủ hoặc tóm lược.",
+   "ref": "Khoản 2 Điều 15, khoản 1 Điều 16 TT 99/2025/TT-BTC",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "d3b-4",
