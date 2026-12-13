@@ -120,9 +120,9 @@ S("ntnn-d2n-7",
 
 # ---------- Kế toán ----------
 S("luatkt-d3l-9",
-  options=["Không được thuê", "Thuê doanh nghiệp dịch vụ kế toán, hoặc cá nhân có giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán (kèm chứng chỉ bồi dưỡng kế toán trưởng)", "Chỉ thuê người nhà", "Chỉ khi có giấy phép riêng của Bộ Tài chính"],
+  options=["Không được thuê", "Thuê doanh nghiệp dịch vụ kế toán, hoặc cá nhân kinh doanh dịch vụ kế toán đáp ứng tiêu chuẩn làm kế toán trưởng theo Luật 62/2026/QH16", "Chỉ thuê người nhà", "Chỉ khi có giấy phép riêng của Bộ Tài chính"],
   answer="B",
-  explain="Đơn vị được ký hợp đồng thuê tổ chức, cá nhân kinh doanh dịch vụ kế toán làm kế toán trưởng. Theo Luật 62/2026/QH16, cá nhân cung cấp dịch vụ làm kế toán trưởng phải có giấy chứng nhận đủ điều kiện kinh doanh dịch vụ kế toán và chứng chỉ bồi dưỡng kế toán trưởng.",
+  explain="Đơn vị được ký hợp đồng thuê tổ chức, cá nhân kinh doanh dịch vụ kế toán làm kế toán trưởng. Luật 62/2026/QH16 (hiệu lực 01/3/2027) chuyển dịch vụ kế toán từ tiền kiểm sang hậu kiểm và quy định 3 loại cá nhân cung cấp dịch vụ kế toán; khái niệm “chứng chỉ hành nghề dịch vụ kế toán” cũ không còn dùng.",
   ref="Luật 62/2026/QH16 sửa đổi Luật Kế toán")
 S("luatkt-q28",
   options=["30 ngày kể từ ngày kết thúc kỳ kế toán năm", "60 ngày", "90 ngày kể từ ngày kết thúc kỳ kế toán năm", "120 ngày"],
