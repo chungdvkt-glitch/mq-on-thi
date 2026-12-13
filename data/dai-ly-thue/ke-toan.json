@@ -1608,7 +1608,7 @@
    ],
    "answer": 1,
    "explain": "Đơn vị được ký hợp đồng thuê tổ chức, cá nhân kinh doanh dịch vụ kế toán làm kế toán trưởng. Luật 62/2026/QH16 (hiệu lực 01/3/2027) chuyển dịch vụ kế toán từ tiền kiểm sang hậu kiểm và quy định 3 loại cá nhân cung cấp dịch vụ kế toán; khái niệm “chứng chỉ hành nghề dịch vụ kế toán” cũ không còn dùng.",
-   "ref": "Luật 62/2026/QH16 sửa đổi Luật Kế toán",
+   "ref": "Luật 62/2026/QH16: khoản 7 Điều 1 (sửa khoản 1 Điều 56), khoản 2 Điều 1 (bổ sung khoản 20 Điều 3 Luật Kế toán)",
    "checked": "NotebookLM 13/12/2026"
   },
   {
@@ -3490,7 +3490,8 @@
    ],
    "answer": 2,
    "explain": "Thông qua 21/11/2026, hiệu lực 01/3/2027.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập"
+   "ref": "Khoản 1 Điều 3 Luật 62/2026/QH16",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-2",
@@ -3504,8 +3505,8 @@
    ],
    "answer": 1,
    "explain": "Luật 62/2026 bãi bỏ điều kiện kinh doanh và tiền kiểm.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
-   "review": true
+   "ref": "Luật 62/2026/QH16: khoản 15 Điều 1 (bãi bỏ Điều 58, 60-66), khoản 10, khoản 14 Điều 1",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-3",
@@ -3519,8 +3520,8 @@
    ],
    "answer": 3,
    "explain": "Ba loại: cá nhân tự ký hợp đồng; cá nhân được tổ chức phân công; chủ hộ kinh doanh hoặc thành viên được phân công.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
-   "review": true
+   "ref": "Luật 62/2026/QH16: khoản 2 Điều 1 (bổ sung khoản 19 Điều 3), khoản 11 Điều 1 (sửa Điều 68)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-4",
@@ -3534,8 +3535,8 @@
    ],
    "answer": 1,
    "explain": "Ba điều kiện theo Luật 62/2026.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
-   "review": true
+   "ref": "Khoản 8 Điều 1 Luật 62/2026/QH16 (sửa Điều 57 Luật Kế toán)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-5",
@@ -3549,8 +3550,8 @@
    ],
    "answer": 1,
    "explain": "Ghi sổ không ký BCTC chỉ cần đáp ứng tiêu chuẩn người làm kế toán; ký BCTC phải có chứng chỉ chuyên môn.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
-   "review": true
+   "ref": "Khoản 8 Điều 1 Luật 62/2026/QH16 (sửa Điều 57 Luật Kế toán)",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-6",
@@ -3564,8 +3565,8 @@
    ],
    "answer": 1,
    "explain": "Luật 62/2026 nghiêm cấm cho thuê, mượn chứng chỉ, mạo danh.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
-   "review": true
+   "ref": "Khoản 4 Điều 1 Luật 62/2026/QH16",
+   "checked": "NotebookLM 13/12/2026"
   },
   {
    "id": "l62-7",
@@ -3579,8 +3580,8 @@
    ],
    "answer": 2,
    "explain": "Rút từ 30 ngày xuống 10 ngày làm việc; cấp lại, điều chỉnh 5 ngày làm việc.",
-   "ref": "Luật 62/2026/QH16 sửa đổi, bổ sung Luật Kế toán và Luật Kiểm toán độc lập",
-   "review": true
+   "ref": "Khoản 1 Điều 2 Luật 62/2026/QH16 (sửa khoản 1 Điều 23 Luật Kiểm toán độc lập)",
+   "checked": "NotebookLM 13/12/2026"
   }
  ],
  "exercises": [

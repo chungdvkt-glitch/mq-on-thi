@@ -171,3 +171,13 @@ S("gtgt-d1g-34",
 S("tndn-d2d-16", ref="Khoản 3 Điều 16 NĐ 255/2026/NĐ-CP (thay NĐ 132/2020/NĐ-CP)")
 for _c in ("nguyentac-q7", "nghiepvu-q20", "luatkt-q32", "luatkt-d3l-3", "luatkt-d3l-8"):
     S(_c)
+
+# ---------- Đợt 3: đã nạp toàn văn Luật 62/2026/QH16 ----------
+S("luatkt-d3l-9", ref="Luật 62/2026/QH16: khoản 7 Điều 1 (sửa khoản 1 Điều 56), khoản 2 Điều 1 (bổ sung khoản 20 Điều 3 Luật Kế toán)")
+S("luatkt-l62-1", ref="Khoản 1 Điều 3 Luật 62/2026/QH16")
+S("luatkt-l62-2", ref="Luật 62/2026/QH16: khoản 15 Điều 1 (bãi bỏ Điều 58, 60-66), khoản 10, khoản 14 Điều 1")
+S("luatkt-l62-3", ref="Luật 62/2026/QH16: khoản 2 Điều 1 (bổ sung khoản 19 Điều 3), khoản 11 Điều 1 (sửa Điều 68)")
+S("luatkt-l62-4", ref="Khoản 8 Điều 1 Luật 62/2026/QH16 (sửa Điều 57 Luật Kế toán)")
+S("luatkt-l62-5", ref="Khoản 8 Điều 1 Luật 62/2026/QH16 (sửa Điều 57 Luật Kế toán)")
+S("luatkt-l62-6", ref="Khoản 4 Điều 1 Luật 62/2026/QH16")
+S("luatkt-l62-7", ref="Khoản 1 Điều 2 Luật 62/2026/QH16 (sửa khoản 1 Điều 23 Luật Kiểm toán độc lập)")
