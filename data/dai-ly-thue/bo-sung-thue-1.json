@@ -1,0 +1,412 @@
+{
+ "questions": [
+  {
+   "topic": "hkd",
+   "q": "Theo Luật 09/2026/QH16, mức doanh thu năm mà cá nhân cư trú có hoạt động sản xuất, kinh doanh không phải nộp thuế TNCN do ai quy định?",
+   "options": [
+    "Quốc hội",
+    "Chính phủ",
+    "Bộ Tài chính",
+    "Cục Thuế"
+   ],
+   "answer": 1,
+   "explain": "Luật 09/2026 sửa khoản 1 Điều 7 Luật Thuế TNCN: Chính phủ quy định mức doanh thu năm căn cứ chỉ số kinh tế vĩ mô, khả năng cân đối ngân sách.",
+   "ref": "Điều 1 Luật 09/2026/QH16",
+   "id": "bs1t-1"
+  },
+  {
+   "topic": "hkd",
+   "q": "Các quy định tại Điều 1, 2, 3 Luật 09/2026/QH16 (ngưỡng doanh thu miễn thuế) có hiệu lực từ ngày nào?",
+   "options": [
+    "Ngày thông qua 24/4/2026",
+    "01/01/2026",
+    "01/7/2026",
+    "01/01/2027"
+   ],
+   "answer": 1,
+   "explain": "Khoản 2 Điều 5: các điều 1, 2, 3 có hiệu lực từ 01/01/2026; các quy định còn lại có hiệu lực từ ngày thông qua.",
+   "ref": "Điều 5 Luật 09/2026/QH16",
+   "id": "bs1t-2"
+  },
+  {
+   "topic": "hkd",
+   "q": "Hộ kinh doanh có doanh thu năm trên 01 tỷ đồng phải sử dụng loại hóa đơn nào?",
+   "options": [
+    "Hóa đơn giấy đặt in",
+    "Hóa đơn điện tử (có mã của cơ quan thuế hoặc khởi tạo từ máy tính tiền)",
+    "Không phải dùng hóa đơn",
+    "Hóa đơn bán lẻ tự in"
+   ],
+   "answer": 1,
+   "explain": "NĐ 141/2026 sửa khoản 5 Điều 8 NĐ 68/2026: hộ, cá nhân kinh doanh doanh thu năm trên 1 tỷ phải áp dụng hóa đơn điện tử.",
+   "ref": "NĐ 141/2026/NĐ-CP; Điều 8 NĐ 68/2026/NĐ-CP",
+   "review": true,
+   "id": "bs1t-3"
+  },
+  {
+   "topic": "tndn",
+   "q": "Doanh nghiệp có tổng doanh thu năm từ bao nhiêu trở xuống được miễn thuế TNDN từ kỳ tính thuế 2026?",
+   "options": [
+    "500 triệu đồng",
+    "01 tỷ đồng",
+    "03 tỷ đồng",
+    "50 tỷ đồng"
+   ],
+   "answer": 1,
+   "explain": "NĐ 141/2026 bổ sung khoản 15 Điều 4 NĐ 320/2025: thu nhập của doanh nghiệp có tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN (thực hiện khoản 14a Điều 4 Luật TNDN do Luật 09/2026 bổ sung).",
+   "ref": "Điều 2 NĐ 141/2026/NĐ-CP; khoản 14a Điều 4 Luật 67/2025/QH15",
+   "id": "bs1t-4"
+  },
+  {
+   "topic": "tndn",
+   "q": "Trường hợp nào KHÔNG được áp dụng miễn thuế TNDN theo ngưỡng doanh thu năm 1 tỷ đồng?",
+   "options": [
+    "Doanh nghiệp mới thành lập",
+    "Công ty con hoặc doanh nghiệp có quan hệ liên kết mà bên liên kết không đáp ứng điều kiện miễn thuế",
+    "Doanh nghiệp có lỗ năm trước",
+    "Doanh nghiệp kinh doanh thương mại"
+   ],
+   "answer": 1,
+   "explain": "Quy định miễn thuế không áp dụng với công ty con hoặc doanh nghiệp có quan hệ liên kết mà bên liên kết không đáp ứng điều kiện.",
+   "ref": "NĐ 141/2026/NĐ-CP",
+   "id": "bs1t-5"
+  },
+  {
+   "topic": "tndn",
+   "q": "Doanh nghiệp đã tạm nộp thuế TNDN quý I/2026 nhưng dự kiến tổng doanh thu năm 2026 từ 1 tỷ đồng trở xuống thì xử lý thế nào?",
+   "options": [
+    "Tiếp tục tạm nộp các quý sau, quyết toán mới được hoàn",
+    "Không phải tạm nộp các quý tiếp theo; số đã nộp được bù trừ hoặc hoàn trả",
+    "Nộp phạt vì tạm nộp sai",
+    "Chuyển số đã nộp sang thuế GTGT"
+   ],
+   "answer": 1,
+   "explain": "NĐ 141/2026: không phải tạm nộp các quý tiếp theo, được bù trừ, hoàn trả, hoàn trả kiêm bù trừ số đã nộp.",
+   "ref": "NĐ 141/2026/NĐ-CP",
+   "id": "bs1t-6"
+  },
+  {
+   "topic": "tndn",
+   "q": "Doanh nghiệp có tổng doanh thu năm trước liền kề không quá 3 tỷ đồng (không thuộc trường hợp loại trừ) áp dụng thuế suất TNDN bao nhiêu?",
+   "options": [
+    "10%",
+    "15%",
+    "17%",
+    "20%"
+   ],
+   "answer": 1,
+   "explain": "Điều 10 Luật TNDN 67/2025: 15% với doanh nghiệp doanh thu năm không quá 3 tỷ; 17% với trên 3 tỷ đến không quá 50 tỷ.",
+   "ref": "Điều 10 Luật 67/2025/QH15",
+   "id": "bs1t-7"
+  },
+  {
+   "topic": "tndn",
+   "q": "Từ 15/12/2025, khoản chi mua hàng hóa, dịch vụ từng lần từ bao nhiêu trở lên phải có chứng từ thanh toán không dùng tiền mặt mới được trừ khi tính thuế TNDN?",
+   "options": [
+    "2 triệu đồng",
+    "5 triệu đồng",
+    "10 triệu đồng",
+    "20 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "Điểm c khoản 1 Điều 9 NĐ 320/2025: ngưỡng 5 triệu đồng (trước đây 20 triệu).",
+   "ref": "Điều 9 NĐ 320/2025/NĐ-CP",
+   "id": "bs1t-8"
+  },
+  {
+   "topic": "tndn",
+   "q": "Chi phí khấu hao ô tô chở người từ 9 chỗ trở xuống (không dùng cho kinh doanh vận tải, du lịch, khách sạn) được trừ tương ứng nguyên giá tối đa:",
+   "options": [
+    "1 tỷ đồng",
+    "1,6 tỷ đồng",
+    "2 tỷ đồng",
+    "Toàn bộ nguyên giá"
+   ],
+   "answer": 1,
+   "explain": "Phần khấu hao tương ứng nguyên giá vượt 1,6 tỷ đồng/xe không được trừ.",
+   "ref": "NĐ 320/2025/NĐ-CP",
+   "id": "bs1t-9"
+  },
+  {
+   "topic": "tndn",
+   "q": "Luật Thuế TNDN 67/2025/QH15 có hiệu lực và được áp dụng như thế nào?",
+   "options": [
+    "Hiệu lực 01/7/2025, áp dụng từ kỳ tính thuế 2026",
+    "Hiệu lực 01/10/2025, áp dụng từ kỳ tính thuế năm 2025",
+    "Hiệu lực 01/01/2026, áp dụng từ kỳ tính thuế 2026",
+    "Hiệu lực 15/12/2025, áp dụng từ kỳ tính thuế 2025"
+   ],
+   "answer": 1,
+   "explain": "Luật có hiệu lực từ 01/10/2025 và áp dụng từ kỳ tính thuế TNDN năm 2025.",
+   "ref": "Luật 67/2025/QH15",
+   "id": "bs1t-10"
+  },
+  {
+   "topic": "tndn",
+   "q": "Khoản tiền phạt nào sau đây được tính vào chi phí được trừ khi tính thuế TNDN?",
+   "options": [
+    "Phạt vi phạm hành chính về thuế",
+    "Phạt vi phạm giao thông của xe công ty",
+    "Phạt vi phạm hợp đồng kinh tế",
+    "Tiền chậm nộp thuế"
+   ],
+   "answer": 2,
+   "explain": "Phạt vi phạm hành chính, tiền chậm nộp không được trừ; phạt vi phạm hợp đồng có chứng từ được trừ.",
+   "ref": "NĐ 320/2025/NĐ-CP",
+   "id": "bs1t-11"
+  },
+  {
+   "topic": "gtgt",
+   "q": "Hàng hóa, dịch vụ mua vào từ bao nhiêu trở lên phải có chứng từ thanh toán không dùng tiền mặt mới được khấu trừ thuế GTGT đầu vào?",
+   "options": [
+    "5 triệu đồng",
+    "10 triệu đồng",
+    "20 triệu đồng",
+    "50 triệu đồng"
+   ],
+   "answer": 0,
+   "explain": "Luật Thuế GTGT 48/2024 hạ ngưỡng từ 20 triệu xuống 5 triệu đồng.",
+   "ref": "Điều 14 Luật 48/2024/QH15",
+   "id": "bs1t-12"
+  },
+  {
+   "topic": "gtgt",
+   "q": "Thuế GTGT đầu vào của ô tô chở người từ 9 chỗ trở xuống (không dùng kinh doanh vận tải, du lịch, khách sạn) được khấu trừ tương ứng phần nguyên giá:",
+   "options": [
+    "Đến 1 tỷ đồng",
+    "Đến 1,6 tỷ đồng",
+    "Đến 2 tỷ đồng",
+    "Toàn bộ"
+   ],
+   "answer": 1,
+   "explain": "Phần thuế đầu vào tương ứng nguyên giá vượt 1,6 tỷ đồng không được khấu trừ.",
+   "ref": "NĐ 181/2025/NĐ-CP",
+   "id": "bs1t-13"
+  },
+  {
+   "topic": "gtgt",
+   "q": "Doanh nghiệp kinh doanh vàng, bạc, đá quý tính thuế GTGT theo phương pháp nào?",
+   "options": [
+    "Khấu trừ",
+    "Trực tiếp trên GTGT (giá trị gia tăng × 10%)",
+    "Trực tiếp trên doanh thu × 1%",
+    "Không chịu thuế"
+   ],
+   "answer": 1,
+   "explain": "Hoạt động mua bán, chế tác vàng, bạc, đá quý áp dụng phương pháp tính trực tiếp trên giá trị gia tăng.",
+   "ref": "Điều 13 Luật 48/2024/QH15",
+   "id": "bs1t-14"
+  },
+  {
+   "topic": "tncn",
+   "q": "Biểu thuế lũy tiến từng phần áp dụng cho thu nhập từ tiền lương, tiền công từ năm 2026 có các mức thuế suất:",
+   "options": [
+    "5-10-15-20-25-30-35%",
+    "5-10-20-30-35%",
+    "5-15-25-30-35%",
+    "10-20-30%"
+   ],
+   "answer": 1,
+   "explain": "Luật TNCN 109/2025: biểu 5 bậc 5%, 10%, 20%, 30%, 35% với ngưỡng 10/30/60/100 triệu đồng/tháng.",
+   "ref": "Điều 9 Luật 109/2025/QH15",
+   "id": "bs1t-15"
+  },
+  {
+   "topic": "tncn",
+   "q": "Cá nhân cư trú có thu nhập tính thuế từ tiền lương tháng 40 triệu đồng thì thuế TNCN tháng là:",
+   "options": [
+    "4 triệu đồng",
+    "4,5 triệu đồng",
+    "5,5 triệu đồng",
+    "6 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "10 × 5% + 20 × 10% + 10 × 20% = 0,5 + 2 + 2 = 4,5 triệu đồng.",
+   "ref": "Điều 9 Luật 109/2025/QH15",
+   "id": "bs1t-16"
+  },
+  {
+   "topic": "tncn",
+   "q": "Khoản nào sau đây được miễn thuế TNCN?",
+   "options": [
+    "Toàn bộ tiền lương làm thêm giờ",
+    "Phần tiền lương làm thêm giờ, làm đêm cao hơn tiền lương làm việc bình thường",
+    "Tiền thưởng Tết",
+    "Phụ cấp điện thoại vượt mức"
+   ],
+   "answer": 1,
+   "explain": "Chỉ phần chênh lệch cao hơn tiền lương làm việc ban ngày, trong giờ được miễn.",
+   "ref": "Luật 109/2025/QH15",
+   "id": "bs1t-17"
+  },
+  {
+   "topic": "khac",
+   "q": "Theo Luật 09/2026/QH16, xe ô tô chở người chạy bằng pin từ 10 đến dưới 16 chỗ chịu thuế suất TTĐB từ 01/01/2026 là:",
+   "options": [
+    "1%",
+    "2%",
+    "4%",
+    "7%"
+   ],
+   "answer": 1,
+   "explain": "Biểu thuế sửa đổi: từ 01/01/2026 là 2%, từ 01/01/2031 là 7%.",
+   "ref": "Điều 4 Luật 09/2026/QH16",
+   "id": "bs1t-18"
+  },
+  {
+   "topic": "khac",
+   "q": "Theo Luật 09/2026/QH16, xe ô tô chở người chạy bằng pin từ 16 đến dưới 24 chỗ chịu thuế suất TTĐB từ 01/01/2026 là:",
+   "options": [
+    "1%",
+    "2%",
+    "4%",
+    "7%"
+   ],
+   "answer": 0,
+   "explain": "Từ 01/01/2026 là 1%, từ 01/01/2031 là 4%.",
+   "ref": "Điều 4 Luật 09/2026/QH16",
+   "id": "bs1t-19"
+  },
+  {
+   "topic": "tndn",
+   "q": "Doanh nghiệp có thu nhập tính thuế năm 2026 là 2.000 triệu đồng, doanh thu năm trước 40 tỷ đồng, không thuộc trường hợp loại trừ. Thuế TNDN phải nộp là:",
+   "options": [
+    "300 triệu",
+    "340 triệu",
+    "400 triệu",
+    "200 triệu"
+   ],
+   "answer": 1,
+   "explain": "Doanh thu trên 3 tỷ đến 50 tỷ áp dụng 17%: 2.000 × 17% = 340 triệu.",
+   "ref": "Điều 10 Luật 67/2025/QH15",
+   "id": "bs1t-20"
+  },
+  {
+   "topic": "tndn",
+   "q": "Doanh nghiệp có lợi nhuận kế toán 1.000 triệu, chi phí không được trừ 150 triệu, cổ tức nhận từ công ty trong nước 100 triệu, lỗ năm trước còn được chuyển 50 triệu. Thu nhập tính thuế là:",
+   "options": [
+    "1.000 triệu",
+    "1.050 triệu",
+    "1.100 triệu",
+    "1.200 triệu"
+   ],
+   "answer": 0,
+   "explain": "1.000 + 150 − 100 (miễn thuế) − 50 (lỗ) = 1.000 triệu.",
+   "ref": "Luật 67/2025/QH15",
+   "id": "bs1t-21"
+  },
+  {
+   "topic": "tndn",
+   "q": "Doanh nghiệp quyết toán thuế TNDN năm phải nộp 1.000 triệu, đã tạm nộp 4 quý 700 triệu. Phần tạm nộp còn thiếu so với mức tối thiểu phải tính tiền chậm nộp là:",
+   "options": [
+    "0",
+    "100 triệu",
+    "300 triệu",
+    "200 triệu"
+   ],
+   "answer": 1,
+   "explain": "Tổng tạm nộp 4 quý không thấp hơn 80% số quyết toán: 80% × 1.000 = 800; thiếu 100 triệu tính tiền chậm nộp từ hạn nộp quý 4.",
+   "ref": "Luật Quản lý thuế 108/2025/QH15; NĐ 252/2026/NĐ-CP",
+   "review": true,
+   "id": "bs1t-22"
+  },
+  {
+   "topic": "gtgt",
+   "q": "Doanh nghiệp kinh doanh vàng mua vào 2.600 triệu, bán ra 3.000 triệu trong tháng. Thuế GTGT phải nộp theo phương pháp trực tiếp trên GTGT là:",
+   "options": [
+    "30 triệu",
+    "40 triệu",
+    "300 triệu",
+    "26 triệu"
+   ],
+   "answer": 1,
+   "explain": "GTGT = 3.000 − 2.600 = 400; thuế = 400 × 10% = 40 triệu.",
+   "ref": "Điều 13 Luật 48/2024/QH15",
+   "id": "bs1t-23"
+  },
+  {
+   "topic": "gtgt",
+   "q": "Doanh nghiệp mua ô tô 5 chỗ dùng cho quản lý giá chưa thuế 2.000 triệu, thuế GTGT 10%. Thuế GTGT đầu vào được khấu trừ là:",
+   "options": [
+    "200 triệu",
+    "160 triệu",
+    "100 triệu",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "Chỉ khấu trừ tương ứng nguyên giá 1.600 triệu: 1.600 × 10% = 160 triệu.",
+   "ref": "NĐ 181/2025/NĐ-CP",
+   "id": "bs1t-24"
+  },
+  {
+   "topic": "gtgt",
+   "q": "Doanh nghiệp có doanh thu chịu thuế 700 triệu, doanh thu không chịu thuế 300 triệu, thuế GTGT đầu vào dùng chung 50 triệu. Số được khấu trừ là:",
+   "options": [
+    "50 triệu",
+    "35 triệu",
+    "15 triệu",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "50 × 700/1.000 = 35 triệu.",
+   "ref": "NĐ 181/2025/NĐ-CP",
+   "id": "bs1t-25"
+  },
+  {
+   "topic": "tncn",
+   "q": "Cá nhân cư trú có lương tháng 30 triệu đồng, bảo hiểm bắt buộc 3,15 triệu, đăng ký 1 người phụ thuộc. Thuế TNCN tháng là:",
+   "options": [
+    "0,2575 triệu",
+    "0,515 triệu",
+    "1,15 triệu",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "Thu nhập tính thuế = 30 − 15,5 − 6,2 − 3,15 = 5,15; thuế = 5,15 × 5% = 0,2575 triệu.",
+   "ref": "Luật 109/2025/QH15; NQ 110/2025/UBTVQH15",
+   "id": "bs1t-26"
+  },
+  {
+   "topic": "tncn",
+   "q": "Thu nhập tính thuế năm từ tiền lương khi quyết toán là 124,6 triệu đồng (biểu năm: đến 120 triệu 5%, trên 120 đến 360 triệu 10%). Thuế TNCN năm là:",
+   "options": [
+    "6 triệu",
+    "6,46 triệu",
+    "12,46 triệu",
+    "6,23 triệu"
+   ],
+   "answer": 1,
+   "explain": "120 × 5% + 4,6 × 10% = 6 + 0,46 = 6,46 triệu.",
+   "ref": "Điều 9 Luật 109/2025/QH15",
+   "id": "bs1t-27"
+  },
+  {
+   "topic": "khac",
+   "q": "Cơ sở sản xuất bán bia giá chưa GTGT 330.000 đồng/thùng, thuế suất TTĐB 65%, không có thuế BVMT. Thuế TTĐB một thùng là:",
+   "options": [
+    "214.500 đồng",
+    "130.000 đồng",
+    "200.000 đồng",
+    "165.000 đồng"
+   ],
+   "answer": 1,
+   "explain": "Giá tính TTĐB = 330.000 / 1,65 = 200.000; thuế = 200.000 × 65% = 130.000 đồng.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15",
+   "id": "bs1t-28"
+  },
+  {
+   "topic": "hkd",
+   "q": "Hộ kinh doanh có doanh thu năm 900 triệu đồng năm 2026. Nghĩa vụ thuế GTGT, TNCN là:",
+   "options": [
+    "Nộp GTGT 1% trên 900 triệu",
+    "Nộp TNCN 0,5% trên 900 triệu",
+    "Không phải nộp thuế GTGT và TNCN",
+    "Nộp cả hai trên phần vượt 500 triệu"
+   ],
+   "answer": 2,
+   "explain": "Doanh thu năm từ 1 tỷ đồng trở xuống không phải nộp GTGT, TNCN (NĐ 141/2026).",
+   "ref": "NĐ 141/2026/NĐ-CP; NĐ 68/2026/NĐ-CP",
+   "id": "bs1t-29"
+  }
+ ]
+}

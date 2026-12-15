@@ -1,0 +1,312 @@
+{
+ "questions": [
+  {
+   "topic": "tt99",
+   "q": "Thông tư 99/2025/TT-BTC thay thế văn bản nào?",
+   "options": [
+    "Thông tư 133/2016/TT-BTC",
+    "Thông tư 200/2014/TT-BTC",
+    "Thông tư 132/2018/TT-BTC",
+    "Luật Kế toán 2015"
+   ],
+   "answer": 1,
+   "explain": "TT99 thay thế TT200/2014 (trừ một số nội dung về cổ phần hóa).",
+   "ref": "TT 99/2025/TT-BTC",
+   "id": "bs1k-1"
+  },
+  {
+   "topic": "tt99",
+   "q": "Hệ thống tài khoản theo Thông tư 99/2025 có bao nhiêu tài khoản cấp 1?",
+   "options": [
+    "66",
+    "71",
+    "76",
+    "80"
+   ],
+   "answer": 1,
+   "explain": "71 tài khoản cấp 1, ít hơn TT200 năm tài khoản.",
+   "ref": "Phụ lục II TT 99/2025/TT-BTC",
+   "id": "bs1k-2"
+  },
+  {
+   "topic": "tt99",
+   "q": "Theo Thông tư 99/2025, tài khoản 112 có tên là:",
+   "options": [
+    "Tiền gửi ngân hàng",
+    "Tiền gửi không kỳ hạn",
+    "Tiền đang chuyển",
+    "Tương đương tiền"
+   ],
+   "answer": 1,
+   "explain": "TK 112 đổi tên thành \"Tiền gửi không kỳ hạn\".",
+   "ref": "Phụ lục II TT 99/2025/TT-BTC",
+   "id": "bs1k-3"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Khoản chênh lệch giữa giá bán trả góp và giá bán trả ngay khi bán hàng trả góp được ghi nhận ban đầu vào:",
+   "options": [
+    "Doanh thu bán hàng",
+    "Doanh thu hoạt động tài chính ngay",
+    "Doanh thu chưa thực hiện (TK 3387)",
+    "Thu nhập khác"
+   ],
+   "answer": 2,
+   "explain": "Lãi trả góp ghi Có 3387, sau đó phân bổ dần vào doanh thu tài chính theo kỳ thu tiền.",
+   "ref": "TT 99/2025/TT-BTC; VAS 14",
+   "id": "bs1k-4"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Khi thanh lý TSCĐ, giá trị còn lại của TSCĐ được ghi vào:",
+   "options": [
+    "Nợ TK 632",
+    "Nợ TK 811",
+    "Nợ TK 642",
+    "Có TK 711"
+   ],
+   "answer": 1,
+   "explain": "Nợ 214 (hao mòn), Nợ 811 (giá trị còn lại) / Có 211 (nguyên giá).",
+   "ref": "TT 99/2025/TT-BTC",
+   "id": "bs1k-5"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Vật tư thiếu khi kiểm kê chưa xác định được nguyên nhân được ghi:",
+   "options": [
+    "Nợ TK 632",
+    "Nợ TK 1381 (tài sản thiếu chờ xử lý)",
+    "Nợ TK 811",
+    "Nợ TK 334"
+   ],
+   "answer": 1,
+   "explain": "Ghi Nợ 1381 chờ xử lý; khi có quyết định mới kết chuyển vào 334, 1388, 632…",
+   "ref": "TT 99/2025/TT-BTC",
+   "id": "bs1k-6"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Chênh lệch tỷ giá do đánh giá lại khoản mục tiền tệ có gốc ngoại tệ cuối kỳ được phản ánh qua TK 413, sau đó:",
+   "options": [
+    "Giữ nguyên trên TK 413",
+    "Kết chuyển vào doanh thu tài chính (515) hoặc chi phí tài chính (635)",
+    "Kết chuyển vào vốn chủ sở hữu",
+    "Kết chuyển vào 711/811"
+   ],
+   "answer": 1,
+   "explain": "Số dư 413 do đánh giá lại cuối kỳ được kết chuyển sang 515 hoặc 635 (doanh nghiệp không trong giai đoạn trước hoạt động).",
+   "ref": "VAS 10; TT 99/2025/TT-BTC",
+   "id": "bs1k-7"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Thanh toán nợ phải trả bằng ngoại tệ: bên Nợ TK 331 ghi theo tỷ giá nào?",
+   "options": [
+    "Tỷ giá giao dịch thực tế ngày thanh toán",
+    "Tỷ giá ghi sổ thực tế đích danh của khoản nợ",
+    "Tỷ giá bình quân năm",
+    "Tỷ giá Ngân hàng Nhà nước"
+   ],
+   "answer": 1,
+   "explain": "Nợ 331 theo tỷ giá ghi sổ đích danh; Có 112 theo tỷ giá ghi sổ bình quân; chênh lệch ghi 515 hoặc 635.",
+   "ref": "VAS 10; TT 99/2025/TT-BTC",
+   "id": "bs1k-8"
+  },
+  {
+   "topic": "nguyentac",
+   "q": "Chi phí thuế TNDN trên Báo cáo kết quả kinh doanh bằng:",
+   "options": [
+    "Chỉ thuế TNDN hiện hành",
+    "Thuế TNDN hiện hành cộng (trừ) thuế TNDN hoãn lại",
+    "Thuế TNDN đã tạm nộp",
+    "Thuế TNDN hoãn lại"
+   ],
+   "answer": 1,
+   "explain": "Chi phí thuế TNDN = chi phí thuế hiện hành (8211) + chi phí thuế hoãn lại (8212).",
+   "ref": "VAS 17",
+   "id": "bs1k-9"
+  },
+  {
+   "topic": "nguyentac",
+   "q": "Chi phí đi vay liên quan trực tiếp đến đầu tư xây dựng tài sản dở dang (thời gian trên 12 tháng) được:",
+   "options": [
+    "Luôn ghi vào chi phí tài chính",
+    "Vốn hóa vào giá trị tài sản khi đủ điều kiện",
+    "Ghi giảm vốn chủ sở hữu",
+    "Ghi vào chi phí khác"
+   ],
+   "answer": 1,
+   "explain": "VAS 16: chi phí đi vay đủ điều kiện được vốn hóa vào giá trị tài sản dở dang.",
+   "ref": "VAS 16",
+   "id": "bs1k-10"
+  },
+  {
+   "topic": "bctc",
+   "q": "Dự phòng phải thu khó đòi được trình bày trên Bảng cân đối kế toán:",
+   "options": [
+    "Bên nguồn vốn",
+    "Số âm, giảm trừ khoản phải thu",
+    "Không trình bày",
+    "Trong thuyết minh, không lên bảng"
+   ],
+   "answer": 1,
+   "explain": "Ghi số âm (trong ngoặc đơn) ngay dưới khoản phải thu liên quan.",
+   "ref": "TT 99/2025/TT-BTC",
+   "id": "bs1k-11"
+  },
+  {
+   "topic": "bctc",
+   "q": "Theo phương pháp gián tiếp, khoản tăng hàng tồn kho trong kỳ được điều chỉnh thế nào trên lưu chuyển tiền từ hoạt động kinh doanh?",
+   "options": [
+    "Cộng vào",
+    "Trừ đi",
+    "Không điều chỉnh",
+    "Đưa vào hoạt động đầu tư"
+   ],
+   "answer": 1,
+   "explain": "Tăng tài sản lưu động (phải thu, hàng tồn kho) làm giảm tiền nên trừ đi.",
+   "ref": "Mẫu B03 TT 99/2025/TT-BTC; VAS 24",
+   "id": "bs1k-12"
+  },
+  {
+   "topic": "bctc",
+   "q": "Theo phương pháp gián tiếp, lãi từ thanh lý TSCĐ được điều chỉnh thế nào khi tính lưu chuyển tiền từ hoạt động kinh doanh?",
+   "options": [
+    "Cộng vào",
+    "Trừ đi vì thuộc hoạt động đầu tư",
+    "Giữ nguyên",
+    "Đưa vào hoạt động tài chính"
+   ],
+   "answer": 1,
+   "explain": "Lãi từ hoạt động đầu tư được trừ khỏi lợi nhuận; tiền thu thanh lý trình bày ở hoạt động đầu tư.",
+   "ref": "VAS 24",
+   "id": "bs1k-13"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Phương pháp hệ số tính giá thành áp dụng khi:",
+   "options": [
+    "Mỗi quy trình chỉ tạo một sản phẩm",
+    "Một quy trình đồng thời tạo nhiều sản phẩm có hệ số quy đổi",
+    "Sản xuất theo đơn đặt hàng",
+    "Có sản phẩm phụ"
+   ],
+   "answer": 1,
+   "explain": "Quy đổi sản lượng các sản phẩm ra sản phẩm chuẩn theo hệ số rồi phân bổ chi phí.",
+   "ref": "Chế độ kế toán doanh nghiệp",
+   "id": "bs1k-14"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Đánh giá sản phẩm dở dang theo chi phí nguyên vật liệu trực tiếp thì chi phí nhân công và sản xuất chung:",
+   "options": [
+    "Phân bổ cho dở dang theo tỷ lệ",
+    "Tính hết cho sản phẩm hoàn thành",
+    "Không tính vào giá thành",
+    "Phân bổ 50%"
+   ],
+   "answer": 1,
+   "explain": "Dở dang chỉ gánh chi phí NVL trực tiếp; chi phí chế biến tính hết cho thành phẩm.",
+   "ref": "Chế độ kế toán doanh nghiệp",
+   "id": "bs1k-15"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Mua nguyên vật liệu giá chưa thuế 200 triệu, được chiết khấu thương mại 2% trừ ngay trên hóa đơn, chi phí vận chuyển 5 triệu. Giá nhập kho nguyên vật liệu là:",
+   "options": [
+    "205 triệu",
+    "201 triệu",
+    "196 triệu",
+    "200 triệu"
+   ],
+   "answer": 1,
+   "explain": "200 × 98% + 5 = 201 triệu.",
+   "ref": "VAS 02",
+   "id": "bs1k-16"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Sản xuất đồng thời A (hệ số 1) và B (hệ số 1,5) với tổng chi phí 1.680 triệu, hoàn thành 1.000 A và 400 B, không có dở dang. Giá thành đơn vị B là:",
+   "options": [
+    "1,05 triệu",
+    "1,2 triệu",
+    "1,575 triệu",
+    "1,68 triệu"
+   ],
+   "answer": 2,
+   "explain": "Sản phẩm chuẩn 1.600; giá thành chuẩn 1,05; B = 1,05 × 1,5 = 1,575 triệu.",
+   "ref": "Chế độ kế toán doanh nghiệp",
+   "id": "bs1k-17"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Dở dang đầu kỳ (NVL) 100, phát sinh NVL 900, nhân công 300, sản xuất chung 200; hoàn thành 800 sản phẩm, dở dang 200 sản phẩm, đánh giá dở dang theo NVL trực tiếp. Tổng giá thành là:",
+   "options": [
+    "1.500",
+    "1.300",
+    "1.200",
+    "1.250"
+   ],
+   "answer": 1,
+   "explain": "Dở dang cuối = 1.000/1.000 × 200 = 200; giá thành = 100 + 1.400 − 200 = 1.300.",
+   "ref": "Chế độ kế toán doanh nghiệp",
+   "id": "bs1k-18"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "TSCĐ nguyên giá 300, hao mòn 270, bán thu 40 chưa thuế, chi phí thanh lý 2. Lãi (lỗ) thanh lý là:",
+   "options": [
+    "Lãi 10",
+    "Lãi 8",
+    "Lỗ 22",
+    "Lãi 40"
+   ],
+   "answer": 1,
+   "explain": "Thu nhập 40 − giá trị còn lại 30 − chi phí 2 = 8.",
+   "ref": "TT 99/2025/TT-BTC",
+   "id": "bs1k-19"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Máy nguyên giá 600: kế toán khấu hao 150/năm, thuế khấu hao 100/năm, thuế suất 20%. Tài sản thuế TNDN hoãn lại ghi nhận năm đầu là:",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "50"
+   ],
+   "answer": 0,
+   "explain": "Chênh lệch tạm thời được khấu trừ 50 × 20% = 10.",
+   "ref": "VAS 17",
+   "id": "bs1k-20"
+  },
+  {
+   "topic": "bctc",
+   "q": "Lợi nhuận trước thuế 800, khấu hao 120, tăng dự phòng 20, lãi thanh lý TSCĐ 30, chi phí lãi vay 40. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động (phương pháp gián tiếp) là:",
+   "options": [
+    "910",
+    "950",
+    "990",
+    "880"
+   ],
+   "answer": 1,
+   "explain": "800 + 120 + 20 − 30 + 40 = 950.",
+   "ref": "Mẫu B03 TT 99/2025/TT-BTC",
+   "id": "bs1k-21"
+  },
+  {
+   "topic": "nghiepvu",
+   "q": "Nợ phải trả 20.000 USD ghi sổ tỷ giá 25.100; khi trả, tiền gửi ngoại tệ xuất theo tỷ giá ghi sổ bình quân 25.200. Chênh lệch tỷ giá là:",
+   "options": [
+    "Lãi 2 triệu ghi 515",
+    "Lỗ 2 triệu ghi 635",
+    "Lỗ 4 triệu ghi 635",
+    "Không phát sinh"
+   ],
+   "answer": 1,
+   "explain": "Nợ 331: 502; Có 1122: 504; chênh lệch 2 triệu ghi Nợ 635.",
+   "ref": "VAS 10",
+   "id": "bs1k-22"
+  }
+ ]
+}

@@ -1,0 +1,1071 @@
+{
+"title": "Lịch học ôn thi Đại lý thuế 2027",
+"start": "2026-12-16",
+"weekend": [
+0
+],
+"holidays": [
+"2027-01-01",
+"2027-02-04",
+"2027-02-05",
+"2027-02-06",
+"2027-02-08",
+"2027-02-09",
+"2027-02-10",
+"2027-02-11",
+"2027-04-30",
+"2027-05-01"
+],
+"slots": [
+"08:00–09:45 Lý thuyết (đọc văn bản, chép tay)",
+"10:00–11:30 Bài tập",
+"13:30–15:00 Môn còn lại",
+"15:00–16:00 Ôn trên app"
+],
+"sessions": [
+{
+"phase": "Nền tảng",
+"do": [
+"HĐĐT: thời điểm lập, nội dung hóa đơn (NĐ 123, NĐ 70/2025)",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Luật KT: đối tượng, nguyên tắc, chứng từ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"HĐĐT: sai sót, thay thế, điều chỉnh; xử phạt hóa đơn",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Luật KT: sổ, BCTC, kiểm tra, lưu trữ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"QLT 108/2025: đăng ký thuế",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Luật KT: người làm kế toán, KTT, dịch vụ kế toán",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"QLT: khai thuế, kỳ khai, hạn nộp",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"TT99: điểm mới, hệ thống TK so với TT200",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"QLT: nộp thuế, tiền chậm nộp, khai bổ sung",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"TT99: chứng từ, sổ, quy chế nội bộ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"QLT: hoàn thuế, miễn giảm, xóa nợ",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"VAS 01 chuẩn mực chung",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"QLT: kiểm tra, thanh tra, cưỡng chế",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Tiền, phải thu, dự phòng nợ khó đòi",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Xử phạt vi phạm hành chính về thuế",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Ngoại tệ, chênh lệch tỷ giá (VAS 10)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: đối tượng không chịu thuế",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Đánh giá lại khoản mục tiền tệ cuối kỳ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: giá tính thuế các trường hợp",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"HTK VAS 02: giá gốc",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: thuế suất 0/5/10%, giảm còn 8%",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"HTK: phương pháp xuất kho, dự phòng giảm giá",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: điều kiện khấu trừ đầu vào",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"HTK: kiểm kê thừa thiếu",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: phương pháp trực tiếp",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"TSCĐ hữu hình VAS 03",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: hoàn thuế GTGT",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"TSCĐ vô hình VAS 04",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: bài tổng hợp 1",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Khấu hao, sửa chữa, thanh lý, trao đổi TSCĐ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"GTGT: bài tổng hợp 2 + tờ khai 01/GTGT",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BĐS đầu tư VAS 05",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: người nộp thuế, thu nhập miễn thuế",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Thuê tài sản VAS 06",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: doanh thu, thời điểm xác định",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Chứng khoán kinh doanh, đầu tư nắm giữ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: chi phí được trừ",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Đầu tư công ty con, liên kết (VAS 07, 08)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: chi phí không được trừ",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Nợ phải trả, vay, chi phí đi vay (VAS 16)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: thuế suất 15/17/20%, ưu đãi",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Dự phòng phải trả (VAS 18)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: chuyển lỗ, quỹ KH&CN",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Doanh thu VAS 14",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: tạm nộp quý, quyết toán, tờ khai 03",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Bán trả góp, đại lý, chiết khấu, giảm giá",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: giao dịch liên kết, lãi vay 30% EBITDA",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Hợp đồng xây dựng VAS 15",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNDN: bài tổng hợp",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Giá thành: tập hợp chi phí",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNCN: cư trú, thu nhập chịu thuế",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Giá thành: đánh giá sản phẩm dở dang",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNCN: tiền lương, khoản miễn, giảm trừ gia cảnh",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Giá thành: hệ số, tỷ lệ, sản phẩm phụ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNCN: biểu 5 bậc, khấu trừ, quyết toán năm",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Giá thành: bài tổng hợp",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNCN: đầu tư vốn, chứng khoán, bất động sản",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Kế toán thuế GTGT, TNDN hiện hành",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNCN: trúng thưởng, thừa kế, quà tặng",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Thuế TNDN hoãn lại VAS 17 (1)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"TNCN: bài tổng hợp",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Thuế TNDN hoãn lại VAS 17 (2)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Hộ, cá nhân kinh doanh (bỏ thuế khoán từ 2026)",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Vốn chủ sở hữu, phân phối lợi nhuận",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Thuế nhà thầu nước ngoài",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Sai sót, chính sách kế toán (VAS 29)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Thuế TTĐB (Luật 66/2025)",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"Sự kiện sau ngày kết thúc kỳ (VAS 23)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Thuế XNK, BVMT, tài nguyên",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BCTC TT99: Bảng cân đối kế toán (1)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Phí, lệ phí: môn bài, trước bạ",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BCTC: Bảng cân đối kế toán (2)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Ôn vòng 1: QLT + hóa đơn + GTGT",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BCTC: Báo cáo kết quả kinh doanh",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Ôn vòng 1: TNDN",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BCTC: Lưu chuyển tiền tệ (1)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Ôn vòng 1: TNCN + thuế khác",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BCTC: Lưu chuyển tiền tệ (2)",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Nền tảng",
+"do": [
+"Thi thử môn Thuế giữa kỳ (150 phút)",
+"Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
+"BCTC: Thuyết minh, thi thử Kế toán giữa kỳ",
+"40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: nhập khẩu, ô tô, xuất khẩu (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản 10 NV: mua bán, hàng tồn kho (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: phân bổ đầu vào, khai bổ sung (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: TSCĐ, BĐS đầu tư, thuê (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: khuyến mại, biếu tặng, trả góp, đại lý (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: đầu tư tài chính, tỷ giá, vay (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: hoàn thuế + tờ khai 01/GTGT (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Giá thành: dở dang, hệ số, tỷ lệ (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chi phí không được trừ (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Thuế TNDN hoãn lại + sai sót VAS 29 (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: doanh thu, thu nhập khác, miễn thuế (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập BCĐKT, BCKQKD từ số dư (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chuyển lỗ, ưu đãi, thuế suất (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập lưu chuyển tiền tệ (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: quyết toán + tờ khai 03/TNDN (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Doanh thu: trả góp, đại lý, hợp đồng xây dựng (lượt 1)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN: tiền lương, quyết toán năm (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản 10 NV: mua bán, hàng tồn kho (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN, TTĐB, nhà thầu: bài nhỏ (lượt 1)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: TSCĐ, BĐS đầu tư, thuê (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: nhập khẩu, ô tô, xuất khẩu (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: đầu tư tài chính, tỷ giá, vay (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: phân bổ đầu vào, khai bổ sung (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Giá thành: dở dang, hệ số, tỷ lệ (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: khuyến mại, biếu tặng, trả góp, đại lý (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Thuế TNDN hoãn lại + sai sót VAS 29 (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: hoàn thuế + tờ khai 01/GTGT (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập BCĐKT, BCKQKD từ số dư (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chi phí không được trừ (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập lưu chuyển tiền tệ (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: doanh thu, thu nhập khác, miễn thuế (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Doanh thu: trả góp, đại lý, hợp đồng xây dựng (lượt 2)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chuyển lỗ, ưu đãi, thuế suất (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản 10 NV: mua bán, hàng tồn kho (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: quyết toán + tờ khai 03/TNDN (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: TSCĐ, BĐS đầu tư, thuê (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN: tiền lương, quyết toán năm (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: đầu tư tài chính, tỷ giá, vay (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN, TTĐB, nhà thầu: bài nhỏ (lượt 2)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Giá thành: dở dang, hệ số, tỷ lệ (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: nhập khẩu, ô tô, xuất khẩu (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Thuế TNDN hoãn lại + sai sót VAS 29 (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: phân bổ đầu vào, khai bổ sung (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập BCĐKT, BCKQKD từ số dư (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: khuyến mại, biếu tặng, trả góp, đại lý (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập lưu chuyển tiền tệ (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: hoàn thuế + tờ khai 01/GTGT (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Doanh thu: trả góp, đại lý, hợp đồng xây dựng (lượt 3)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chi phí không được trừ (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản 10 NV: mua bán, hàng tồn kho (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: doanh thu, thu nhập khác, miễn thuế (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: TSCĐ, BĐS đầu tư, thuê (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chuyển lỗ, ưu đãi, thuế suất (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: đầu tư tài chính, tỷ giá, vay (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: quyết toán + tờ khai 03/TNDN (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Giá thành: dở dang, hệ số, tỷ lệ (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN: tiền lương, quyết toán năm (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Thuế TNDN hoãn lại + sai sót VAS 29 (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN, TTĐB, nhà thầu: bài nhỏ (lượt 3)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập BCĐKT, BCKQKD từ số dư (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: nhập khẩu, ô tô, xuất khẩu (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập lưu chuyển tiền tệ (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: phân bổ đầu vào, khai bổ sung (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Doanh thu: trả góp, đại lý, hợp đồng xây dựng (lượt 4)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: khuyến mại, biếu tặng, trả góp, đại lý (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản 10 NV: mua bán, hàng tồn kho (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: GTGT: hoàn thuế + tờ khai 01/GTGT (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: TSCĐ, BĐS đầu tư, thuê (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chi phí không được trừ (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Định khoản: đầu tư tài chính, tỷ giá, vay (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: doanh thu, thu nhập khác, miễn thuế (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Giá thành: dở dang, hệ số, tỷ lệ (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: chuyển lỗ, ưu đãi, thuế suất (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Thuế TNDN hoãn lại + sai sót VAS 29 (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNDN: quyết toán + tờ khai 03/TNDN (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập BCĐKT, BCKQKD từ số dư (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN: tiền lương, quyết toán năm (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Lập lưu chuyển tiền tệ (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Bài tập chuyên đề",
+"do": [
+"Tự luận thuế: TNCN, TTĐB, nhà thầu: bài nhỏ (lượt 4)",
+"Chữa theo barem, ghi sổ bẫy; làm lại 1 bài cũ không nhìn lời giải",
+"Kế toán: Doanh thu: trả góp, đại lý, hợp đồng xây dựng (lượt 5)",
+"Ôn thi tổng hợp trên app (đề ngẫu nhiên)"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2017: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2017: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2018: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2018: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2019: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2019: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2020: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2020: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2021: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2021: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2022: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2022: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2023: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2023: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế 2024: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán 2024: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế tự soạn 1: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán tự soạn 1: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế tự soạn 2: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán tự soạn 2: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế tự soạn 3: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán tự soạn 3: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế tự soạn 4: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán tự soạn 4: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Thuế tự soạn 5: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Giải đề",
+"do": [
+"Đề Kế toán tự soạn 5: làm 150 phút (8:00–10:30)",
+"10:30–11:30 chữa đề theo barem, cập nhật luật mới",
+"Ôn lại lý thuyết các câu sai trong đề",
+"Ôn thi tổng hợp trên app hoặc trắc nghiệm chuyên đề yếu"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn phần yếu Thuế theo sổ bẫy",
+"Làm lại bài tự luận điểm thấp",
+"Ôn phần yếu Kế toán theo sổ bẫy",
+"Ôn thi tổng hợp trên app"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn phần yếu Thuế theo sổ bẫy",
+"Làm lại bài tự luận điểm thấp",
+"Ôn phần yếu Kế toán theo sổ bẫy",
+"Ôn thi tổng hợp trên app"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn phần yếu Thuế theo sổ bẫy",
+"Làm lại bài tự luận điểm thấp",
+"Ôn phần yếu Kế toán theo sổ bẫy",
+"Ôn thi tổng hợp trên app"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn phần yếu Thuế theo sổ bẫy",
+"Làm lại bài tự luận điểm thấp",
+"Ôn phần yếu Kế toán theo sổ bẫy",
+"Ôn thi tổng hợp trên app"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn phần yếu Thuế theo sổ bẫy",
+"Làm lại bài tự luận điểm thấp",
+"Ôn phần yếu Kế toán theo sổ bẫy",
+"Ôn thi tổng hợp trên app"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn phần yếu Thuế theo sổ bẫy",
+"Làm lại bài tự luận điểm thấp",
+"Ôn phần yếu Kế toán theo sổ bẫy",
+"Ôn thi tổng hợp trên app"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Thi thử Thuế trên app đủ 150 phút",
+"Chữa bài",
+"Đọc tóm tắt TNDN, GTGT",
+"Sổ câu sai"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Thi thử Kế toán trên app đủ 150 phút",
+"Chữa bài",
+"Đọc tóm tắt BCTC, VAS 17",
+"Sổ câu sai"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Đọc tóm tắt điều luật Thuế",
+"Xem lại sổ bẫy",
+"Đọc tóm tắt Kế toán",
+"Nghỉ sớm"
+]
+},
+{
+"phase": "Nước rút",
+"do": [
+"Ôn nhẹ, chuẩn bị giấy tờ dự thi, máy tính cầm tay",
+"",
+"",
+"Nghỉ ngơi"
+]
+}
+]
+}

@@ -10,6 +10,8 @@ App ôn thi chứng chỉ chạy offline (PWA) trên iPhone, iPad, laptop. Kế 
 ## Cấu trúc
 ```
 index.html, app.css, app.js   khung app (không cần sửa khi thêm chứng chỉ)
+essay.js                       tab Luyện đề: Ôn thi tổng hợp (đề ngẫu nhiên, không lặp) + Bài tự luận chấm barem
+plan.js                        tab Lịch học: buổi học hôm nay trên trang chủ, nút "Hôm nay bận" dời lịch
 sw.js                          lưu offline
 data/catalog.json              danh sách kỳ thi → môn → file nội dung, cấu hình đề thi thử
 data/<ky-thi>/<mon>.json       gói nội dung từng môn
@@ -44,3 +46,9 @@ Tiến độ lưu trong trình duyệt của từng máy (localStorage), không 
 Gói Đại lý thuế được sinh từ `tools/gen_dai_ly_thue.py` (kèm `tools/ketoan_bosung.py`):
 `python3 tools/gen_dai_ly_thue.py data`. Thêm câu mới vào cuối mỗi phần để giữ nguyên `id` câu cũ.
 Mỗi lần cập nhật nội dung, tăng tên bộ nhớ đệm `CACHE` trong `sw.js` và đẩy lên cả nhánh `main` lẫn `gh-pages`.
+
+## Bài tự luận, ôn thi tổng hợp, lịch học
+- Bài tự luận: file `data/<ky-thi>/tu-luan-<mon>.json`, khai trong `catalog.json` ở trường `essays` của môn. Mỗi bài: `id, title, points, minutes, unit, prompt, lines[{label, answer, pts, explain, tol?}], solution, ref, review?`. Tổng `pts` các dòng bằng `points`.
+- Ôn thi tổng hợp dùng chung ngân hàng trắc nghiệm, bài tự luận và bài tính toán ngắn; `exam.essayPoints` là số điểm tự luận theo thang đề (mặc định 7). Câu đã gặp được ghi lại trên máy, chỉ lặp khi đã dùng hết.
+- Lịch học: file khai ở trường `plan` của kỳ thi: `start, weekend, holidays, slots, sessions[{phase, do[4 ca]}]`. Ngày học tự tính, bỏ chủ nhật, ngày lễ và ngày bận anh đánh dấu trong app.
+- Câu đã thuộc (đúng từ 3 lần, lần gần nhất đúng, tỷ lệ đúng từ 75%) được bỏ khỏi đề tổng hợp, lượt ôn bổ sung và trắc nghiệm chuyên đề; nếu số câu còn lại không đủ thì app lấy lại cả câu đã thuộc.

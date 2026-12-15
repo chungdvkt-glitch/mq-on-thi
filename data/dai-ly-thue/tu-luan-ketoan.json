@@ -1,0 +1,325 @@
+{
+ "essays": [
+  {
+   "id": "tl-dk-01",
+   "title": "Định khoản tổng hợp 10 nghiệp vụ",
+   "points": 4,
+   "minutes": 55,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Công ty G nộp GTGT theo phương pháp khấu trừ, thuế suất 10%. Quý 2/2026:\n1. Mua nguyên vật liệu giá chưa thuế 200, được chiết khấu thương mại 2% trừ ngay trên hóa đơn, chưa trả tiền. Chi phí vận chuyển 5 chưa thuế, thuế GTGT 10%, trả tiền mặt.\n2. Nhập khẩu hàng hóa giá CIF 10.000 USD, tỷ giá giao dịch 25.000 đ/USD, chưa trả người bán. Thuế nhập khẩu 10%, thuế GTGT hàng nhập khẩu 10%, đã nộp bằng chuyển khoản.\n3. Bán hàng trả góp: giá bán trả ngay chưa thuế 100, thuế GTGT 10; tổng giá trả góp 125. Khách trả ngay 35 bằng chuyển khoản. Giá vốn 70.\n4. Khách hàng trả nợ 110 trước hạn, được chiết khấu thanh toán 1%, đã nhận chuyển khoản.\n5. Thanh lý TSCĐ nguyên giá 300, hao mòn lũy kế 270. Bán thu 40 chưa thuế, thuế GTGT 10%, thu chuyển khoản. Chi phí thanh lý 2 trả tiền mặt.\n6. Kiểm kê thiếu nguyên vật liệu 6 chưa rõ nguyên nhân. Sau đó quyết định: thủ kho bồi thường 50% trừ lương, phần còn lại tính vào giá vốn.\n7. Khoản phải thu 80 quá hạn từ 1 năm đến dưới 2 năm. Số dư dự phòng của khoản này đầu kỳ 15.\n8. Xuất công cụ dụng cụ 24 dùng cho bộ phận bán hàng, phân bổ 12 tháng; phân bổ tháng đầu.\n9. Cuối kỳ đánh giá lại 5.000 USD tiền gửi: tỷ giá ghi sổ 25.000, tỷ giá mua chuyển khoản cuối kỳ 25.400.\n10. Vay ngắn hạn 500 mua TSCĐ hữu hình giá 480 chưa thuế, thuế GTGT 48; phần chênh lệch trả bằng chuyển khoản.\nYêu cầu: định khoản các nghiệp vụ. Trên app: nhập số tiền của từng dòng định khoản được hỏi.",
+   "lines": [
+    {
+     "label": "NV1 – Nợ TK 152",
+     "answer": 201,
+     "pts": 0.4,
+     "explain": "196 sau chiết khấu + 5 vận chuyển"
+    },
+    {
+     "label": "NV1 – Có TK 331",
+     "answer": 215.6,
+     "pts": 0.2,
+     "explain": "196 + 19,6 thuế"
+    },
+    {
+     "label": "NV2 – Nợ TK 156",
+     "answer": 275,
+     "pts": 0.4,
+     "explain": "250 + 25 thuế nhập khẩu"
+    },
+    {
+     "label": "NV2 – Nợ TK 133 (thuế GTGT hàng nhập khẩu)",
+     "answer": 27.5,
+     "pts": 0.2,
+     "explain": "Có 33312: 275 × 10%"
+    },
+    {
+     "label": "NV3 – Có TK 3387 (lãi trả góp)",
+     "answer": 15,
+     "pts": 0.3,
+     "explain": "125 − 100 − 10"
+    },
+    {
+     "label": "NV3 – Có TK 511",
+     "answer": 100,
+     "pts": 0.2
+    },
+    {
+     "label": "NV4 – Nợ TK 635 (chiết khấu thanh toán)",
+     "answer": 1.1,
+     "pts": 0.3
+    },
+    {
+     "label": "NV5 – Tổng Nợ TK 811",
+     "answer": 32,
+     "pts": 0.4,
+     "explain": "Giá trị còn lại 30 + chi phí thanh lý 2"
+    },
+    {
+     "label": "NV6 – Nợ TK 632 khi xử lý thiếu",
+     "answer": 3,
+     "pts": 0.2,
+     "explain": "Nợ 334: 3, Nợ 632: 3 / Có 1381: 6"
+    },
+    {
+     "label": "NV7 – Trích thêm dự phòng (Nợ 642 / Có 2293)",
+     "answer": 25,
+     "pts": 0.4,
+     "explain": "80 × 50% = 40 − 15 đã có"
+    },
+    {
+     "label": "NV8 – Phân bổ tháng đầu (Nợ 641 / Có 242)",
+     "answer": 2,
+     "pts": 0.3
+    },
+    {
+     "label": "NV9 – Lãi chênh lệch tỷ giá kết chuyển Có TK 515",
+     "answer": 2,
+     "pts": 0.4,
+     "explain": "5.000 × 400 đ"
+    },
+    {
+     "label": "NV10 – Có TK 112",
+     "answer": 28,
+     "pts": 0.3,
+     "explain": "528 − 500 vay"
+    }
+   ],
+   "solution": "1. Nợ 152: 201; Nợ 133: 20,1 / Có 331: 215,6; Có 111: 5,5.\n2. Nợ 156: 275 / Có 331: 250; Có 3333: 25. Nợ 133 / Có 33312: 27,5. Nộp thuế: Nợ 3333: 25, Nợ 33312: 27,5 / Có 112: 52,5.\n3. Nợ 131: 125 / Có 511: 100; Có 33311: 10; Có 3387: 15. Nợ 112 / Có 131: 35. Nợ 632 / Có 156: 70.\n4. Nợ 112: 108,9; Nợ 635: 1,1 / Có 131: 110.\n5. Nợ 214: 270; Nợ 811: 30 / Có 211: 300. Nợ 112: 44 / Có 711: 40; Có 33311: 4. Nợ 811 / Có 111: 2.\n6. Nợ 1381 / Có 152: 6. Nợ 334: 3; Nợ 632: 3 / Có 1381: 6.\n7. Nợ 642 / Có 2293: 25.\n8. Nợ 242 / Có 153: 24. Nợ 641 / Có 242: 2.\n9. Nợ 1122 / Có 413: 2; kết chuyển Nợ 413 / Có 515: 2.\n10. Nợ 211: 480; Nợ 133: 48 / Có 341: 500; Có 112: 28.\nGhi chú: đối chiếu số hiệu tài khoản và mức trích dự phòng theo TT 99/2025/TT-BTC và quy định hiện hành.",
+   "ref": "TT 99/2025/TT-BTC; VAS 02, 03, 10, 14"
+  },
+  {
+   "id": "tl-gt-01",
+   "title": "Tính giá thành theo phương pháp hệ số",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "prompt": "Phân xưởng sản xuất đồng thời sản phẩm A (hệ số 1,0) và B (hệ số 1,5) từ một quy trình. Chi phí tháng: nguyên vật liệu trực tiếp 840, nhân công trực tiếp 420, sản xuất chung 420. Hoàn thành 1.000 A và 400 B, không có dở dang đầu và cuối kỳ.\nYêu cầu: tính tổng giá thành và giá thành đơn vị từng sản phẩm.",
+   "lines": [
+    {
+     "label": "Tổng số sản phẩm chuẩn",
+     "answer": 1600,
+     "pts": 0.4,
+     "explain": "1.000 × 1 + 400 × 1,5"
+    },
+    {
+     "label": "Giá thành đơn vị sản phẩm chuẩn",
+     "answer": 1.05,
+     "pts": 0.4,
+     "explain": "1.680 / 1.600"
+    },
+    {
+     "label": "Tổng giá thành A",
+     "answer": 1050,
+     "pts": 0.4
+    },
+    {
+     "label": "Tổng giá thành B",
+     "answer": 630,
+     "pts": 0.4,
+     "explain": "600 sản phẩm chuẩn × 1,05"
+    },
+    {
+     "label": "Giá thành đơn vị B",
+     "answer": 1.575,
+     "pts": 0.4,
+     "explain": "630 / 400"
+    }
+   ],
+   "solution": "Sản phẩm chuẩn 1.600; giá thành đơn vị chuẩn 1,05 (NVL 0,525; NC 0,2625; SXC 0,2625).\nA: 1.050 (NVL 525, NC 262,5, SXC 262,5), đơn vị 1,05.\nB: 630 (NVL 315, NC 157,5, SXC 157,5), đơn vị 1,575.",
+   "ref": "Chế độ kế toán doanh nghiệp, phương pháp tính giá thành"
+  },
+  {
+   "id": "tl-hl-01",
+   "title": "Thuế TNDN hoãn lại (VAS 17)",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "prompt": "Đầu năm 2026 công ty mua máy nguyên giá 600. Kế toán khấu hao 4 năm (150/năm), cơ sở tính thuế khấu hao 6 năm (100/năm). Lợi nhuận kế toán trước thuế 2026 là 1.000, không có điều chỉnh nào khác. Thuế suất 20%.\nYêu cầu: tính thuế TNDN hiện hành, tài sản thuế hoãn lại năm 2026, chi phí thuế TNDN trên Báo cáo kết quả kinh doanh, số hoàn nhập mỗi năm 2030–2031.",
+   "lines": [
+    {
+     "label": "Thuế TNDN hiện hành (Nợ 8211 / Có 3334)",
+     "answer": 210,
+     "pts": 0.5,
+     "explain": "(1.000 + 50) × 20%"
+    },
+    {
+     "label": "Tài sản thuế hoãn lại ghi nhận (Nợ 243 / Có 8212)",
+     "answer": 10,
+     "pts": 0.5,
+     "explain": "Chênh lệch tạm thời được khấu trừ 50 × 20%"
+    },
+    {
+     "label": "Chi phí thuế TNDN trên BCKQKD",
+     "answer": 200,
+     "pts": 0.5,
+     "explain": "210 − 10"
+    },
+    {
+     "label": "Hoàn nhập mỗi năm 2030–2031 (Nợ 8212 / Có 243)",
+     "answer": 20,
+     "pts": 0.5,
+     "explain": "Thuế vẫn trừ 100/năm khi kế toán đã hết khấu hao: 100 × 20%"
+    }
+   ],
+   "solution": "Nợ 8211 / Có 3334: 210. Nợ 243 / Có 8212: 10. Chi phí thuế TNDN = 200 (= 1.000 × 20%).\nNăm 2030 và 2031: Nợ 8212 / Có 243: 20 mỗi năm.",
+   "ref": "VAS 17"
+  },
+  {
+   "id": "tl-ss-01",
+   "title": "Điều chỉnh sai sót trọng yếu năm trước (VAS 29)",
+   "points": 1.5,
+   "minutes": 15,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 3/2026, sau khi đã nộp BCTC 2025, công ty phát hiện năm 2025 bỏ sót chi phí khấu hao TSCĐ bộ phận quản lý 100. Sai sót trọng yếu; khoản chi phí này được trừ khi tính thuế TNDN; thuế suất 20%.\nYêu cầu: bút toán điều chỉnh năm 2026.",
+   "lines": [
+    {
+     "label": "Nợ TK 4211 (LNST chưa phân phối năm trước)",
+     "answer": 80,
+     "pts": 0.5
+    },
+    {
+     "label": "Nợ TK 3334 (thuế TNDN giảm)",
+     "answer": 20,
+     "pts": 0.5
+    },
+    {
+     "label": "Có TK 214",
+     "answer": 100,
+     "pts": 0.5
+    }
+   ],
+   "solution": "Điều chỉnh hồi tố, không ghi vào chi phí 2026: Nợ 4211: 80, Nợ 3334: 20 / Có 214: 100. Điều chỉnh số liệu so sánh năm 2025 trên BCTC 2026 và thuyết minh sai sót. Song song, khai bổ sung quyết toán TNDN 2025 để giảm thuế 20.",
+   "ref": "VAS 29"
+  },
+  {
+   "id": "tl-ts-01",
+   "title": "TSCĐ: nguyên giá, khấu hao, trao đổi, sửa chữa lớn",
+   "points": 3,
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Công ty R nộp GTGT khấu trừ, năm 2026:\n1. Đầu năm mua máy giá chưa thuế 600, chi phí lắp đặt chạy thử 20 (thuế GTGT 10% các khoản), trả chuyển khoản. Khấu hao đường thẳng 5 năm, đưa vào dùng ngay.\n2. Trao đổi một TSCĐ (nguyên giá 300, hao mòn 180) lấy TSCĐ khác không tương tự, giá trị hợp lý của tài sản đem đi 150.\n3. Cho thuê bất động sản đầu tư thu tiền thuê năm 60 (chưa thuế).\n4. Chi sửa chữa lớn văn phòng 48, phân bổ 2 năm.\nYêu cầu: tính các số liệu sau.",
+   "lines": [
+    {
+     "label": "Nguyên giá máy mới",
+     "answer": 620,
+     "pts": 0.5,
+     "explain": "600 + 20"
+    },
+    {
+     "label": "Khấu hao máy năm 2026",
+     "answer": 124,
+     "pts": 0.5,
+     "explain": "620 / 5"
+    },
+    {
+     "label": "Thu nhập khác khi trao đổi (Có 711)",
+     "answer": 150,
+     "pts": 0.5
+    },
+    {
+     "label": "Giá trị còn lại ghi Nợ 811 khi trao đổi",
+     "answer": 120,
+     "pts": 0.5,
+     "explain": "300 − 180"
+    },
+    {
+     "label": "Doanh thu cho thuê BĐS đầu tư (Có 511)",
+     "answer": 60,
+     "pts": 0.5
+    },
+    {
+     "label": "Chi phí sửa chữa phân bổ năm 2026",
+     "answer": 24,
+     "pts": 0.5,
+     "explain": "48 / 2"
+    }
+   ],
+   "solution": "1. Nợ 211: 620; Nợ 133: 62 / Có 112: 682. Khấu hao: Nợ 642 (hoặc 627) / Có 214: 124.\n2. Nợ 214: 180; Nợ 811: 120 / Có 211: 300. Nợ 131 / Có 711: 150 (và thuế GTGT nếu có); nhận tài sản mới ghi Nợ 211 / Có 131.\n3. Nợ 112 / Có 511 (doanh thu kinh doanh BĐS đầu tư): 60, Có 33311 nếu chịu thuế.\n4. Nợ 242 / Có 112: 48; phân bổ Nợ 642 / Có 242: 24.",
+   "ref": "VAS 03, 05; TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "tl-gt-02",
+   "title": "Giá thành: đánh giá dở dang theo NVL trực tiếp",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "prompt": "Phân xưởng sản xuất sản phẩm X. Dở dang đầu kỳ (chỉ gồm NVL trực tiếp) 100. Chi phí phát sinh trong kỳ: NVL trực tiếp 900, nhân công trực tiếp 300, sản xuất chung 200. Hoàn thành 800 sản phẩm, dở dang cuối kỳ 200 sản phẩm. NVL bỏ vào từ đầu quy trình, đánh giá dở dang theo chi phí NVL trực tiếp.\nYêu cầu: tính chi phí dở dang cuối kỳ, tổng giá thành và giá thành đơn vị.",
+   "lines": [
+    {
+     "label": "Chi phí dở dang cuối kỳ",
+     "answer": 200,
+     "pts": 0.7,
+     "explain": "(100 + 900) / (800 + 200) × 200"
+    },
+    {
+     "label": "Tổng giá thành",
+     "answer": 1300,
+     "pts": 0.7,
+     "explain": "100 + 1.400 − 200"
+    },
+    {
+     "label": "Giá thành đơn vị",
+     "answer": 1.625,
+     "pts": 0.6,
+     "explain": "1.300 / 800"
+    }
+   ],
+   "solution": "Dở dang cuối = 1.000/1.000 × 200 = 200. Tổng giá thành = 100 + (900 + 300 + 200) − 200 = 1.300. Đơn vị = 1,625.",
+   "ref": "Chế độ kế toán doanh nghiệp"
+  },
+  {
+   "id": "tl-tg-01",
+   "title": "Ngoại tệ: mua chịu và thanh toán nợ phải trả",
+   "points": 1.5,
+   "minutes": 15,
+   "unit": "triệu đồng",
+   "prompt": "Công ty S mua hàng nhập kho trị giá 20.000 USD chưa thanh toán, tỷ giá giao dịch thực tế 25.100 đ/USD. Sau đó thanh toán toàn bộ bằng tiền gửi ngoại tệ, tỷ giá ghi sổ bình quân của tài khoản ngoại tệ 25.200 đ/USD.\nYêu cầu: xác định các số liệu bút toán.",
+   "lines": [
+    {
+     "label": "Có TK 331 khi mua hàng",
+     "answer": 502,
+     "pts": 0.5,
+     "explain": "20.000 × 25.100"
+    },
+    {
+     "label": "Có TK 1122 khi thanh toán",
+     "answer": 504,
+     "pts": 0.5,
+     "explain": "20.000 × 25.200"
+    },
+    {
+     "label": "Chênh lệch tỷ giá ghi Nợ TK 635",
+     "answer": 2,
+     "pts": 0.5
+    }
+   ],
+   "solution": "Mua: Nợ 156 / Có 331: 502. Trả: Nợ 331: 502 (tỷ giá ghi sổ đích danh); Nợ 635: 2 / Có 1122: 504 (tỷ giá ghi sổ bình quân).",
+   "ref": "VAS 10; TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "tl-lctt-01",
+   "title": "Lưu chuyển tiền từ hoạt động kinh doanh (gián tiếp)",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "prompt": "Số liệu năm 2026 của công ty T: lợi nhuận trước thuế 800; khấu hao TSCĐ 120; dự phòng tăng 20; lãi thanh lý TSCĐ 30; chi phí lãi vay 40 (đã trả trong năm 40); phải thu tăng 90; hàng tồn kho tăng 60; phải trả người bán tăng 50; thuế TNDN đã nộp 150.\nYêu cầu: lập phần lưu chuyển tiền từ hoạt động kinh doanh theo phương pháp gián tiếp.",
+   "lines": [
+    {
+     "label": "Lợi nhuận từ HĐKD trước thay đổi vốn lưu động",
+     "answer": 950,
+     "pts": 0.8,
+     "explain": "800 + 120 + 20 − 30 + 40"
+    },
+    {
+     "label": "Lưu chuyển tiền thuần từ hoạt động kinh doanh",
+     "answer": 660,
+     "pts": 1.2,
+     "explain": "950 − 90 − 60 + 50 − 40 − 150"
+    }
+   ],
+   "solution": "Lợi nhuận trước thay đổi vốn lưu động = 800 + 120 + 20 − 30 + 40 = 950. Trừ tăng phải thu 90, tăng tồn kho 60; cộng tăng phải trả 50; trừ lãi vay đã trả 40, thuế TNDN đã nộp 150 → 660.",
+   "ref": "VAS 24; Mẫu B03 TT 99/2025/TT-BTC"
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "essays": [
+  {
+   "id": "tl-gtgt-01",
+   "title": "GTGT tháng: nhập khẩu, ô tô, xuất khẩu, khuyến mại",
+   "points": 3.5,
+   "minutes": 50,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Công ty A kinh doanh thiết bị, nộp thuế GTGT theo phương pháp khấu trừ, khai theo tháng. Tháng 3/2026:\n1. Nhập khẩu 500 sản phẩm, giá CIF 2/sp. Thuế nhập khẩu 10%, thuế GTGT 10%, đã nộp khi thông quan.\n2. Mua ô tô 7 chỗ dùng cho quản lý, giá chưa thuế 2.200, thuế GTGT 10%, chuyển khoản.\n3. Mua văn phòng phẩm giá chưa thuế 4 (tổng thanh toán 4,4), trả tiền mặt, có hóa đơn GTGT 10%.\n4. Thuê sửa chữa kho giá chưa thuế 30, thuế GTGT 10%, trả tiền mặt.\n5. Bán trong nước 300 sản phẩm, giá chưa thuế 4/sp, thuế suất 10%.\n6. Xuất khẩu 100 sản phẩm, giá FOB 5/sp, đủ hồ sơ hưởng 0%.\n7. Khuyến mại 10 sản phẩm theo chương trình thực hiện đúng pháp luật thương mại.\n8. Biếu tặng đối tác 5 sản phẩm; giá bán sản phẩm cùng loại 4/sp.\n9. Doanh thu dịch vụ vận chuyển 50 (chưa thuế), thuộc diện giảm thuế GTGT còn 8%.\n10. Thuế GTGT còn được khấu trừ tháng 2 chuyển sang: 30.\nYêu cầu: xác định thuế GTGT từng nghiệp vụ và số thuế phải nộp hoặc còn được khấu trừ tháng 3/2026.",
+   "lines": [
+    {
+     "label": "NV1 – Thuế GTGT hàng nhập khẩu được khấu trừ",
+     "answer": 110,
+     "pts": 0.5,
+     "explain": "(1.000 + 100 thuế NK) × 10%"
+    },
+    {
+     "label": "NV2 – Thuế GTGT ô tô được khấu trừ",
+     "answer": 160,
+     "pts": 0.5,
+     "explain": "Ô tô ≤ 9 chỗ chỉ khấu trừ phần nguyên giá đến 1,6 tỷ: 1.600 × 10%"
+    },
+    {
+     "label": "NV3 – Thuế GTGT văn phòng phẩm được khấu trừ",
+     "answer": 0.4,
+     "pts": 0.3,
+     "explain": "Dưới 5 triệu, trả tiền mặt vẫn được khấu trừ"
+    },
+    {
+     "label": "NV4 – Thuế GTGT sửa chữa kho được khấu trừ",
+     "answer": 0,
+     "pts": 0.3,
+     "explain": "Từ 5 triệu trả tiền mặt: không được khấu trừ 3"
+    },
+    {
+     "label": "NV5 – Thuế GTGT đầu ra bán trong nước",
+     "answer": 120,
+     "pts": 0.3,
+     "explain": "300 × 4 × 10%"
+    },
+    {
+     "label": "NV6 – Thuế GTGT đầu ra xuất khẩu",
+     "answer": 0,
+     "pts": 0.3,
+     "explain": "Thuế suất 0%"
+    },
+    {
+     "label": "NV7 – Thuế GTGT đầu ra hàng khuyến mại",
+     "answer": 0,
+     "pts": 0.3,
+     "explain": "Khuyến mại đúng luật thương mại: giá tính thuế bằng 0"
+    },
+    {
+     "label": "NV8 – Thuế GTGT đầu ra hàng biếu tặng",
+     "answer": 2,
+     "pts": 0.3,
+     "explain": "Tính theo giá hàng cùng loại: 5 × 4 × 10%"
+    },
+    {
+     "label": "NV9 – Thuế GTGT đầu ra dịch vụ vận chuyển",
+     "answer": 4,
+     "pts": 0.3,
+     "explain": "50 × 8%"
+    },
+    {
+     "label": "Tổng thuế GTGT đầu ra",
+     "answer": 126,
+     "pts": 0.2
+    },
+    {
+     "label": "Thuế còn được khấu trừ chuyển kỳ sau",
+     "answer": 174.4,
+     "pts": 0.2,
+     "explain": "126 − 270,4 − 30 = −174,4"
+    }
+   ],
+   "solution": "Đầu vào được khấu trừ = 110 + 160 + 0,4 = 270,4. Đầu ra = 120 + 2 + 4 = 126.\nThuế phải nộp = 126 − 270,4 − 30 = −174,4: không phát sinh số phải nộp, còn được khấu trừ 174,4 chuyển tháng 4.\nTờ khai 01/GTGT: thuế kỳ trước chuyển sang 30; đầu vào được khấu trừ 270,4; doanh thu 0% 500; doanh thu 10% 1.220 (gồm 20 biếu tặng); doanh thu 8% 50; thuế đầu ra 126; còn được khấu trừ chuyển kỳ sau 174,4.\nGhi chú: mức 8% áp dụng đến 31/12/2026 theo NQ 204/2025/QH15, kiểm tra lại khi thi năm 2027.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15; NĐ 181/2025/NĐ-CP; NQ 204/2025/QH15"
+  },
+  {
+   "id": "tl-gtgt-02",
+   "title": "GTGT: phân bổ đầu vào dùng chung và khai bổ sung",
+   "points": 3.5,
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Công ty B vừa bán thiết bị (thuế suất 10%) vừa dạy nghề (không chịu thuế GTGT), khai theo tháng. Tháng 4/2026:\n1. Doanh thu bán thiết bị 600 (chưa thuế); học phí dạy nghề 400.\n2. Thuế GTGT đầu vào dùng riêng cho bán thiết bị: 35 (hóa đơn hợp lệ, đã chuyển khoản).\n3. Thuế GTGT đầu vào dùng riêng cho dạy nghề: 5.\n4. Thuế GTGT đầu vào dùng chung (thuê nhà, điện): 20, không hạch toán riêng được.\n5. Ngày 20/5/2026 công ty tự phát hiện hóa đơn bán thiết bị tháng 2/2026 trị giá 100 (chưa thuế) bị bỏ sót, chưa kê khai. Cơ quan thuế chưa kiểm tra. Công ty khai bổ sung và nộp tiền cùng ngày.\nYêu cầu: (a) tính thuế GTGT phải nộp tháng 4; (b) xử lý sai sót tháng 2: số thuế khai bổ sung, số ngày chậm nộp, tiền chậm nộp, có bị phạt khai sai không.",
+   "lines": [
+    {
+     "label": "Thuế GTGT đầu ra tháng 4",
+     "answer": 60,
+     "pts": 0.5,
+     "explain": "600 × 10%"
+    },
+    {
+     "label": "Đầu vào dùng chung được khấu trừ",
+     "answer": 12,
+     "pts": 0.75,
+     "explain": "20 × 600 / 1.000 (phân bổ theo tỷ lệ doanh thu chịu thuế)"
+    },
+    {
+     "label": "Tổng đầu vào được khấu trừ",
+     "answer": 47,
+     "pts": 0.5,
+     "explain": "35 + 12; phần 5 riêng dạy nghề và 8 phần chung không được khấu trừ, tính vào chi phí"
+    },
+    {
+     "label": "Thuế GTGT phải nộp tháng 4",
+     "answer": 13,
+     "pts": 0.5
+    },
+    {
+     "label": "Thuế khai bổ sung tháng 2",
+     "answer": 10,
+     "pts": 0.5,
+     "explain": "100 × 10%, khai bổ sung vào hồ sơ tháng 2"
+    },
+    {
+     "label": "Số ngày chậm nộp",
+     "answer": 61,
+     "pts": 0.25,
+     "tol": 0,
+     "explain": "Hạn nộp tháng 2 là 20/3; tính từ 21/3 đến 20/5"
+    },
+    {
+     "label": "Tiền chậm nộp",
+     "answer": 0.183,
+     "pts": 0.5,
+     "explain": "10 × 0,03% × 61"
+    }
+   ],
+   "solution": "(a) Đầu ra 60; đầu vào được khấu trừ 35 + 20 × 600/1.000 = 47; thuế phải nộp 13.\n(b) Thuế khai thiếu 10, khai bổ sung hồ sơ tháng 2/2026. Chậm 61 ngày (21/3 – 20/5). Tiền chậm nộp = 10 × 0,03% × 61 = 0,183 (183.000 đồng). Tự phát hiện, khai bổ sung trước khi cơ quan thuế kiểm tra nên không bị phạt khai sai, chỉ nộp tiền chậm nộp.\nGhi chú: mức 0,03%/ngày cần đối chiếu Luật Quản lý thuế 108/2025/QH15.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15; Luật Quản lý thuế 108/2025/QH15"
+  },
+  {
+   "id": "tl-tndn-01",
+   "title": "Quyết toán thuế TNDN năm",
+   "points": 3.5,
+   "minutes": 50,
+   "unit": "triệu đồng",
+   "prompt": "Công ty TNHH một thành viên C (chủ sở hữu là ông D, đồng thời làm giám đốc), kinh doanh thương mại, doanh thu năm 2025 là 80 tỷ. Năm 2026 lợi nhuận kế toán trước thuế 5.000. Tài liệu bổ sung:\n1. Thu nhập khác có cổ tức 300 được chia từ công ty cổ phần trong nước (bên chia đã nộp TNDN).\n2. Xe ô tô 4 chỗ dùng cho quản lý, nguyên giá 2.400, khấu hao đều 10 năm, đã trích 240 trong năm.\n3. Chi phúc lợi cho người lao động 900; tiền lương bình quân tháng thực hiện trong năm 600.\n4. Tiền phạt vi phạm hành chính về thuế 50; tiền phạt vi phạm hợp đồng trả cho khách hàng 70.\n5. Một lô hàng mua trị giá 200 có hóa đơn nhưng trả bằng tiền mặt, hàng đã bán hết trong năm.\n6. Chi tài trợ xây trường học 100, có đủ hồ sơ theo quy định.\n7. Tiền lương của ông D (chủ sở hữu, giám đốc) hạch toán vào chi phí 360.\n8. Lỗ năm 2023 còn được chuyển 400.\n9. Đã tạm nộp thuế TNDN 4 quý năm 2026: 800.\nYêu cầu: tính thuế TNDN phải nộp năm 2026, số phải nộp thêm, số tạm nộp còn thiếu so với mức tối thiểu 80%.",
+   "lines": [
+    {
+     "label": "Khấu hao xe không được trừ (điều chỉnh tăng)",
+     "answer": 80,
+     "pts": 0.4,
+     "explain": "240 − 1.600/10"
+    },
+    {
+     "label": "Chi phúc lợi vượt mức (điều chỉnh tăng)",
+     "answer": 300,
+     "pts": 0.4,
+     "explain": "Vượt 1 tháng lương bình quân: 900 − 600"
+    },
+    {
+     "label": "Tiền phạt không được trừ",
+     "answer": 50,
+     "pts": 0.3,
+     "explain": "Phạt hành chính không được trừ; phạt vi phạm hợp đồng được trừ"
+    },
+    {
+     "label": "Chi mua hàng trả tiền mặt không được trừ",
+     "answer": 200,
+     "pts": 0.3,
+     "explain": "Từ 5 triệu phải có chứng từ thanh toán không dùng tiền mặt (NĐ 320/2025)"
+    },
+    {
+     "label": "Lương chủ sở hữu không được trừ",
+     "answer": 360,
+     "pts": 0.3,
+     "explain": "Công ty TNHH một thành viên do cá nhân làm chủ"
+    },
+    {
+     "label": "Thu nhập chịu thuế",
+     "answer": 5990,
+     "pts": 0.3,
+     "explain": "5.000 + 80 + 300 + 50 + 200 + 360"
+    },
+    {
+     "label": "Thu nhập miễn thuế",
+     "answer": 300,
+     "pts": 0.3,
+     "explain": "Cổ tức đã chịu TNDN"
+    },
+    {
+     "label": "Thu nhập tính thuế",
+     "answer": 5290,
+     "pts": 0.3,
+     "explain": "5.990 − 300 − 400 lỗ chuyển"
+    },
+    {
+     "label": "Thuế suất áp dụng (%)",
+     "answer": 20,
+     "pts": 0.2,
+     "tol": 0,
+     "explain": "Doanh thu năm trước 80 tỷ > 50 tỷ"
+    },
+    {
+     "label": "Thuế TNDN phải nộp năm",
+     "answer": 1058,
+     "pts": 0.3
+    },
+    {
+     "label": "Số phải nộp thêm khi quyết toán",
+     "answer": 258,
+     "pts": 0.2,
+     "explain": "1.058 − 800"
+    },
+    {
+     "label": "Tạm nộp còn thiếu so với 80%",
+     "answer": 46.4,
+     "pts": 0.2,
+     "explain": "80% × 1.058 = 846,4 − 800"
+    }
+   ],
+   "solution": "Thu nhập chịu thuế = 5.000 + 80 + 300 + 50 + 200 + 360 = 5.990. Thu nhập tính thuế = 5.990 − 300 − 400 = 5.290.\nThuế suất 20% (doanh thu năm trước trên 50 tỷ) → thuế 1.058; phải nộp thêm 258.\nTạm nộp tối thiểu 80% × 1.058 = 846,4; thiếu 46,4 chịu tiền chậm nộp từ ngày hết hạn nộp thuế quý 4 (đối chiếu Luật QLT 108/2025).\nNếu doanh thu năm 2025 chỉ 40 tỷ và không thuộc trường hợp loại trừ: thuế suất 17%, thuế = 899,3.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "tl-tncn-01",
+   "title": "TNCN tiền lương, cổ tức, lãi cho vay",
+   "points": 2,
+   "minutes": 25,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Bà E là cá nhân cư trú, tháng 6/2026 nhận: lương theo hợp đồng 45; tiền làm thêm giờ 6, trong đó phần tiền lương giờ làm việc bình thường là 2; bữa trưa do công ty tự nấu. Lương đóng bảo hiểm bắt buộc 30, người lao động đóng 10,5%. Bà E đăng ký 2 người phụ thuộc. Trong tháng bà còn nhận cổ tức 100 và lãi cho doanh nghiệp vay 150.\nYêu cầu: tính thuế TNCN công ty khấu trừ tháng 6 và thuế trên cổ tức, lãi cho vay.",
+   "lines": [
+    {
+     "label": "Thu nhập chịu thuế từ tiền lương",
+     "answer": 47,
+     "pts": 0.4,
+     "explain": "45 + 6 − 4 phần làm thêm giờ được miễn; bữa ăn tự nấu không tính"
+    },
+    {
+     "label": "Giảm trừ gia cảnh",
+     "answer": 27.9,
+     "pts": 0.3,
+     "explain": "15,5 + 2 × 6,2"
+    },
+    {
+     "label": "Bảo hiểm bắt buộc được trừ",
+     "answer": 3.15,
+     "pts": 0.3,
+     "explain": "30 × 10,5%"
+    },
+    {
+     "label": "Thu nhập tính thuế",
+     "answer": 15.95,
+     "pts": 0.3
+    },
+    {
+     "label": "Thuế TNCN tiền lương",
+     "answer": 1.095,
+     "pts": 0.4,
+     "explain": "10 × 5% + 5,95 × 10% (biểu 5 bậc)"
+    },
+    {
+     "label": "Thuế trên cổ tức",
+     "answer": 5,
+     "pts": 0.15,
+     "explain": "100 × 5%"
+    },
+    {
+     "label": "Thuế trên lãi cho vay",
+     "answer": 7.5,
+     "pts": 0.15,
+     "explain": "150 × 5%"
+    }
+   ],
+   "solution": "Thu nhập chịu thuế 47; giảm trừ 27,9 + bảo hiểm 3,15; thu nhập tính thuế 15,95.\nThuế = 10 × 5% + 5,95 × 10% = 1,095.\nCổ tức 5; lãi cho vay 7,5 (thuế suất đầu tư vốn 5%, đối chiếu Luật TNCN 109/2025).",
+   "ref": "Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
+  },
+  {
+   "id": "tl-ttdb-01",
+   "title": "TTĐB và GTGT hàng sản xuất trong nước",
+   "points": 1.5,
+   "minutes": 15,
+   "unit": "triệu đồng",
+   "prompt": "Cơ sở F sản xuất bia, tháng 5/2026 bán 10.000 thùng, giá bán chưa có thuế GTGT 0,33/thùng (330.000 đồng). Thuế suất TTĐB giả định 65%, thuế GTGT 10%, không có thuế BVMT.\nYêu cầu: tính giá tính thuế TTĐB một thùng, thuế TTĐB và thuế GTGT đầu ra.",
+   "lines": [
+    {
+     "label": "Giá tính thuế TTĐB một thùng",
+     "answer": 0.2,
+     "pts": 0.5,
+     "explain": "0,33 / (1 + 65%)"
+    },
+    {
+     "label": "Thuế TTĐB phải nộp",
+     "answer": 1300,
+     "pts": 0.5,
+     "explain": "0,2 × 65% × 10.000"
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 330,
+     "pts": 0.5,
+     "explain": "0,33 × 10% × 10.000 (giá tính GTGT đã gồm TTĐB)"
+    }
+   ],
+   "solution": "Giá tính TTĐB = 0,33 / 1,65 = 0,2/thùng. TTĐB = 1.300. GTGT đầu ra = 330.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15"
+  },
+  {
+   "id": "tl-tndn-02",
+   "title": "TNDN doanh nghiệp nhỏ: thuế suất 15%, lỗ hết hạn",
+   "points": 3.5,
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Công ty H (không có quan hệ liên kết) có tổng doanh thu năm 2025 là 2.500 triệu, năm 2026 là 2.800 triệu. Năm 2026 lợi nhuận kế toán trước thuế 600. Tài liệu bổ sung:\n1. Chi phí tiếp khách không có hóa đơn, chứng từ hợp lệ 40.\n2. Thuê dịch vụ sửa chữa 12, có hóa đơn nhưng trả bằng tiền mặt một lần.\n3. Khấu hao căn hộ cho giám đốc ở, không dùng cho sản xuất kinh doanh 30.\n4. Lãi tiền gửi ngân hàng 25 (đã hạch toán vào doanh thu tài chính).\n5. Lỗ năm 2020 chưa chuyển hết 100; lỗ năm 2024 còn được chuyển 50.\nYêu cầu: xác định các khoản điều chỉnh, lỗ được chuyển, thu nhập tính thuế, thuế suất và thuế TNDN năm 2026.",
+   "lines": [
+    {
+     "label": "Tổng điều chỉnh tăng chi phí không được trừ",
+     "answer": 82,
+     "pts": 0.8,
+     "explain": "40 + 12 + 30; lãi tiền gửi vẫn chịu thuế, không điều chỉnh"
+    },
+    {
+     "label": "Lỗ được chuyển vào năm 2026",
+     "answer": 50,
+     "pts": 0.6,
+     "explain": "Lỗ 2020 đã quá 5 năm (2021–2025) nên không được chuyển; chỉ chuyển lỗ 2024"
+    },
+    {
+     "label": "Thu nhập tính thuế",
+     "answer": 632,
+     "pts": 0.6,
+     "explain": "600 + 82 − 50"
+    },
+    {
+     "label": "Thuế suất áp dụng (%)",
+     "answer": 15,
+     "pts": 0.6,
+     "explain": "Doanh thu năm trước 2.500 triệu, không quá 3 tỷ",
+     "tol": 0
+    },
+    {
+     "label": "Thuế TNDN phải nộp",
+     "answer": 94.8,
+     "pts": 0.9,
+     "explain": "632 × 15%"
+    }
+   ],
+   "solution": "Điều chỉnh tăng 82 (40 không chứng từ + 12 chi từ 5 triệu trả tiền mặt + 30 khấu hao tài sản không phục vụ SXKD). Lỗ 2020 hết thời hạn 5 năm; chỉ chuyển lỗ 2024 là 50. Thu nhập tính thuế = 600 + 82 − 50 = 632. Doanh thu năm 2026 trên 1 tỷ nên không thuộc diện miễn; doanh thu năm trước không quá 3 tỷ nên thuế suất 15%. Thuế = 94,8.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP; NĐ 141/2026/NĐ-CP"
+  },
+  {
+   "id": "tl-hkd-01",
+   "title": "Hộ kinh doanh: thuế GTGT, TNCN theo tỷ lệ trên doanh thu",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Hộ kinh doanh K bán buôn, bán lẻ hàng hóa (tỷ lệ GTGT 1%, TNCN 0,5%), doanh thu năm 2026 là 1.500 triệu, nộp thuế theo phương pháp tỷ lệ trên doanh thu. Ngưỡng doanh thu không phải nộp thuế là 1 tỷ đồng/năm.\nYêu cầu: tính thuế GTGT và thuế TNCN năm 2026.",
+   "lines": [
+    {
+     "label": "Thuế GTGT phải nộp",
+     "answer": 15,
+     "pts": 0.8,
+     "explain": "Doanh thu vượt ngưỡng nên tính GTGT trên toàn bộ doanh thu: 1.500 × 1%"
+    },
+    {
+     "label": "Doanh thu tính thuế TNCN",
+     "answer": 500,
+     "pts": 0.6,
+     "explain": "Phần doanh thu vượt ngưỡng: 1.500 − 1.000"
+    },
+    {
+     "label": "Thuế TNCN phải nộp",
+     "answer": 2.5,
+     "pts": 0.6,
+     "explain": "500 × 0,5%"
+    }
+   ],
+   "solution": "GTGT = 1.500 × 1% = 15. TNCN chỉ tính trên phần doanh thu vượt 1 tỷ: (1.500 − 1.000) × 0,5% = 2,5. Ghi chú: đối chiếu cách tính phần vượt ngưỡng với NĐ 68/2026 và NĐ 141/2026 bản hiện hành.",
+   "ref": "NĐ 68/2026/NĐ-CP; NĐ 141/2026/NĐ-CP; Luật 09/2026/QH16"
+  },
+  {
+   "id": "tl-tncn-02",
+   "title": "Quyết toán thuế TNCN năm: hoàn hay nộp thêm",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "prompt": "Ông M là cá nhân cư trú, năm 2026 có tổng thu nhập chịu thuế từ tiền lương 420, bảo hiểm bắt buộc đã đóng 30, có 1 người phụ thuộc đủ 12 tháng, đóng góp từ thiện qua tổ chức được phép 5. Công ty đã khấu trừ trong năm 8.\nBiểu thuế năm: đến 120 triệu 5%; trên 120 đến 360 triệu 10%.\nYêu cầu: tính giảm trừ gia cảnh, thu nhập tính thuế, thuế TNCN năm và số được hoàn.",
+   "lines": [
+    {
+     "label": "Giảm trừ gia cảnh năm",
+     "answer": 260.4,
+     "pts": 0.5,
+     "explain": "15,5 × 12 + 6,2 × 12 = 186 + 74,4"
+    },
+    {
+     "label": "Thu nhập tính thuế năm",
+     "answer": 124.6,
+     "pts": 0.5,
+     "explain": "420 − 260,4 − 30 − 5"
+    },
+    {
+     "label": "Thuế TNCN năm",
+     "answer": 6.46,
+     "pts": 0.5,
+     "explain": "120 × 5% + 4,6 × 10%"
+    },
+    {
+     "label": "Số thuế được hoàn",
+     "answer": 1.54,
+     "pts": 0.5,
+     "explain": "8 − 6,46"
+    }
+   ],
+   "solution": "Giảm trừ 260,4; thu nhập tính thuế 124,6; thuế năm 6,46; đã khấu trừ 8 nên được hoàn (hoặc bù trừ kỳ sau) 1,54.",
+   "ref": "Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
+  },
+  {
+   "id": "tl-nk-01",
+   "title": "Nhập khẩu ô tô: TTĐB, GTGT khâu nhập khẩu và bán ra",
+   "points": 2,
+   "minutes": 20,
+   "unit": "triệu đồng",
+   "review": true,
+   "prompt": "Công ty P nhập khẩu 10 ô tô chở người 7 chỗ, giá CIF 500/xe. Thuế suất thuế nhập khẩu 50%, thuế TTĐB 35% (giả định), thuế GTGT 10%. Trong tháng bán 8 xe, giá bán chưa thuế GTGT 1.400/xe. Không xét TTĐB khâu bán ra.\nYêu cầu: tính thuế TTĐB và GTGT khâu nhập khẩu (10 xe), thuế GTGT đầu ra và thuế GTGT phải nộp trong tháng.",
+   "lines": [
+    {
+     "label": "Thuế TTĐB khâu nhập khẩu",
+     "answer": 2625,
+     "pts": 0.5,
+     "explain": "(5.000 + 2.500 thuế NK) × 35%"
+    },
+    {
+     "label": "Thuế GTGT khâu nhập khẩu",
+     "answer": 1012.5,
+     "pts": 0.5,
+     "explain": "(5.000 + 2.500 + 2.625) × 10%"
+    },
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 1120,
+     "pts": 0.5,
+     "explain": "8 × 1.400 × 10%"
+    },
+    {
+     "label": "Thuế GTGT phải nộp trong tháng",
+     "answer": 107.5,
+     "pts": 0.5,
+     "explain": "1.120 − 1.012,5 (đầu vào được khấu trừ toàn bộ khi mua để bán)"
+    }
+   ],
+   "solution": "Giá tính TTĐB nhập khẩu = CIF + thuế NK = 7.500 → TTĐB 2.625. Giá tính GTGT nhập khẩu = 10.125 → GTGT 1.012,5 (được khấu trừ). Đầu ra 1.120; phải nộp 107,5. Ghi chú: thuế suất TTĐB là giả định, xem biểu thuế Luật 66/2025 khi làm đề thật.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15; Luật Thuế GTGT 48/2024/QH15"
+  },
+  {
+   "id": "tl-gtgt-03",
+   "title": "GTGT phương pháp trực tiếp: kinh doanh vàng bạc",
+   "points": 1.5,
+   "minutes": 10,
+   "unit": "triệu đồng",
+   "prompt": "Doanh nghiệp Q kinh doanh vàng trang sức, tháng 7/2026 bán ra 3.000, giá vốn vàng mua vào tương ứng 2.600 (có chứng từ hợp lệ).\nYêu cầu: tính giá trị gia tăng và thuế GTGT phải nộp.",
+   "lines": [
+    {
+     "label": "Giá trị gia tăng",
+     "answer": 400,
+     "pts": 0.75,
+     "explain": "3.000 − 2.600"
+    },
+    {
+     "label": "Thuế GTGT phải nộp",
+     "answer": 40,
+     "pts": 0.75,
+     "explain": "400 × 10%"
+    }
+   ],
+   "solution": "Phương pháp trực tiếp trên GTGT: (3.000 − 2.600) × 10% = 40.",
+   "ref": "Điều 13 Luật Thuế GTGT 48/2024/QH15"
+  }
+ ]
+}
