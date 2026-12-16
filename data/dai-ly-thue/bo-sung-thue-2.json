@@ -1,0 +1,252 @@
+{
+ "questions": [
+  {
+   "id": "bs2t-1",
+   "topic": "hoadon",
+   "q": "Từ 01/7/2026, văn bản quy định về hóa đơn, chứng từ thay thế Nghị định 123/2020/NĐ-CP và Nghị định 70/2025/NĐ-CP là:",
+   "options": [
+    "NĐ 252/2026/NĐ-CP",
+    "NĐ 254/2026/NĐ-CP",
+    "NĐ 291/2026/NĐ-CP",
+    "NĐ 181/2025/NĐ-CP"
+   ],
+   "answer": 1,
+   "explain": "NĐ 254/2026/NĐ-CP (ban hành 30/6/2026, hiệu lực 01/7/2026) thay NĐ 123/2020 và NĐ 70/2025; TT 91/2026/TT-BTC hướng dẫn.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+  },
+  {
+   "id": "bs2t-2",
+   "topic": "hoadon",
+   "q": "Thông tư hướng dẫn về hóa đơn, chứng từ có hiệu lực từ 01/7/2026, thay Thông tư 32/2025/TT-BTC là:",
+   "options": [
+    "TT 89/2026/TT-BTC",
+    "TT 87/2026/TT-BTC",
+    "TT 91/2026/TT-BTC",
+    "TT 20/2026/TT-BTC"
+   ],
+   "answer": 2,
+   "explain": "TT 91/2026/TT-BTC hướng dẫn NĐ 254/2026.",
+   "ref": "TT 91/2026/TT-BTC"
+  },
+  {
+   "id": "bs2t-3",
+   "topic": "qlt",
+   "q": "Nghị định quy định chi tiết Luật Quản lý thuế 108/2025/QH15, thay Nghị định 126/2020/NĐ-CP là:",
+   "options": [
+    "NĐ 252/2026/NĐ-CP",
+    "NĐ 253/2026/NĐ-CP",
+    "NĐ 254/2026/NĐ-CP",
+    "NĐ 255/2026/NĐ-CP"
+   ],
+   "answer": 0,
+   "explain": "NĐ 252/2026/NĐ-CP hiệu lực 01/7/2026.",
+   "ref": "NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2t-4",
+   "topic": "qlt",
+   "q": "Thông tư hướng dẫn thủ tục, hồ sơ khai thuế thay Thông tư 80/2021/TT-BTC và bãi bỏ Thông tư 103/2014/TT-BTC từ 01/7/2026 là:",
+   "options": [
+    "TT 69/2025/TT-BTC",
+    "TT 89/2026/TT-BTC",
+    "TT 90/2026/TT-BTC",
+    "TT 91/2026/TT-BTC"
+   ],
+   "answer": 1,
+   "explain": "TT 89/2026/TT-BTC; phần thủ tục thuế nhà thầu được đưa vào thông tư này.",
+   "ref": "TT 89/2026/TT-BTC"
+  },
+  {
+   "id": "bs2t-5",
+   "topic": "qlt",
+   "q": "Theo Luật Quản lý thuế 108/2025/QH15, mức tính tiền chậm nộp là:",
+   "options": [
+    "0,02%/ngày",
+    "0,03%/ngày",
+    "0,05%/ngày",
+    "0,07%/ngày"
+   ],
+   "answer": 1,
+   "explain": "0,03%/ngày trên số tiền thuế chậm nộp.",
+   "ref": "Luật QLT 108/2025/QH15"
+  },
+  {
+   "id": "bs2t-6",
+   "topic": "tndn",
+   "q": "Theo NĐ 398/2026/NĐ-CP, doanh nghiệp được giảm 30% số thuế TNDN phải nộp của kỳ tính thuế 2026, 2027 khi tổng doanh thu năm:",
+   "options": [
+    "Không quá 3 tỷ đồng",
+    "Không quá 10 tỷ đồng",
+    "Không quá 50 tỷ đồng",
+    "Không quá 200 tỷ đồng"
+   ],
+   "answer": 1,
+   "explain": "Giảm 30% cho DN có doanh thu không quá 10 tỷ đồng (thi hành NQ 43/2026/QH16).",
+   "ref": "NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2t-7",
+   "topic": "tndn",
+   "q": "Doanh nghiệp doanh thu năm 2026 là 6 tỷ đồng, thuế TNDN tính theo thuế suất 17% là 170 triệu. Số thuế còn phải nộp sau khi giảm theo NĐ 398/2026 là:",
+   "options": [
+    "170 triệu",
+    "119 triệu",
+    "51 triệu",
+    "85 triệu"
+   ],
+   "answer": 1,
+   "explain": "170 × (1 − 30%) = 119 triệu.",
+   "ref": "NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2t-8",
+   "topic": "hkd",
+   "q": "Hộ kinh doanh doanh thu năm 2026 là 2 tỷ đồng, thuế TNCN theo tỷ lệ tính được 10 triệu. Theo NĐ 398/2026, thuế TNCN còn phải nộp là:",
+   "options": [
+    "10 triệu",
+    "7 triệu",
+    "3 triệu",
+    "0 đồng"
+   ],
+   "answer": 1,
+   "explain": "Doanh thu không quá 10 tỷ: giảm 30% → 7 triệu. Thuế GTGT không được giảm.",
+   "ref": "NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2t-9",
+   "topic": "tncn",
+   "q": "Thông tư hướng dẫn thuế TNCN có hiệu lực từ 01/7/2026, thay Thông tư 111/2013/TT-BTC là:",
+   "options": [
+    "TT 87/2026/TT-BTC",
+    "TT 80/2021/TT-BTC",
+    "TT 92/2015/TT-BTC",
+    "TT 18/2026/TT-BTC"
+   ],
+   "answer": 0,
+   "explain": "TT 87/2026/TT-BTC hướng dẫn Luật TNCN 109/2025 và NĐ 253/2026.",
+   "ref": "TT 87/2026/TT-BTC; NĐ 253/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2t-10",
+   "topic": "hoadon",
+   "q": "Nghị định 291/2026/NĐ-CP có nội dung chính là:",
+   "options": [
+    "Thay thế hoàn toàn NĐ 125/2020",
+    "Sửa đổi, bổ sung NĐ 125/2020 về xử phạt vi phạm hành chính về thuế, hóa đơn",
+    "Quy định về hóa đơn điện tử",
+    "Hướng dẫn thuế nhà thầu"
+   ],
+   "answer": 1,
+   "explain": "NĐ 291/2026 (21/7/2026) sửa đổi NĐ 125/2020 (đã sđ bởi NĐ 102/2021, 310/2025); bổ sung Điều 19a phạt hành vi không cung cấp thông tin, tối đa 100 triệu.",
+   "ref": "NĐ 291/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2t-11",
+   "topic": "gtgt",
+   "q": "Mức giảm thuế suất GTGT còn 8% theo NQ 204/2025/QH15 áp dụng đến:",
+   "options": [
+    "30/6/2026",
+    "31/12/2026",
+    "30/6/2027",
+    "31/12/2027"
+   ],
+   "answer": 1,
+   "explain": "Đến hết 31/12/2026; theo dõi văn bản gia hạn (nếu có) trước kỳ thi.",
+   "ref": "NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP"
+  },
+  {
+   "id": "bs2t-12",
+   "topic": "tndn",
+   "q": "Doanh nghiệp có tổng doanh thu năm 2026 là 12 tỷ đồng. Theo NĐ 398/2026, doanh nghiệp:",
+   "options": [
+    "Được giảm 30% thuế TNDN",
+    "Được giảm 50% thuế TNDN",
+    "Không thuộc diện giảm",
+    "Được miễn thuế TNDN"
+   ],
+   "answer": 2,
+   "explain": "Chỉ DN có doanh thu không quá 10 tỷ được giảm 30%.",
+   "ref": "NĐ 398/2026/NĐ-CP"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "bs2x-1",
+   "topic": "tndn",
+   "title": "Giảm 30% thuế TNDN (NĐ 398/2026)",
+   "prompt": "Công ty M năm 2026 có tổng doanh thu 4.200 triệu, thu nhập tính thuế 900 triệu (không ưu đãi).\nYêu cầu: thuế TNDN theo thuế suất, số được giảm, số còn phải nộp.",
+   "steps": [
+    {
+     "label": "Thuế TNDN theo thuế suất",
+     "answer": 153000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Số được giảm 30%",
+     "answer": 45900000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế còn phải nộp",
+     "answer": 107100000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• Doanh thu trên 3 tỷ đến 50 tỷ: 17% × 900 = 153.\n• Doanh thu ≤ 10 tỷ: giảm 30% × 153 = 45,9.\n• Còn phải nộp 107,1 triệu.",
+   "ref": "Luật 67/2025/QH15; NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2x-2",
+   "topic": "hkd",
+   "title": "HKD: thuế TNCN sau giảm 30%",
+   "prompt": "Hộ kinh doanh dịch vụ ăn uống (tỷ lệ GTGT 3%, TNCN 1,5%), doanh thu năm 2026 là 3.000 triệu.\nYêu cầu: thuế GTGT, thuế TNCN theo tỷ lệ (trên phần vượt 1 tỷ), thuế TNCN còn phải nộp sau giảm 30%.",
+   "steps": [
+    {
+     "label": "Thuế GTGT",
+     "answer": 90000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN theo tỷ lệ",
+     "answer": 30000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN còn phải nộp",
+     "answer": 21000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• GTGT = 3.000 × 3% = 90.\n• TNCN = (3.000 − 1.000) × 1,5% = 30.\n• Giảm 30% → 21 triệu. GTGT không giảm.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026); NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "bs2x-3",
+   "topic": "qlt",
+   "title": "Tiền chậm nộp theo Luật QLT 108/2025",
+   "prompt": "Thuế GTGT tháng 8/2026 phải nộp 250 triệu, hạn nộp 20/9/2026, doanh nghiệp nộp ngày 10/10/2026.\nYêu cầu: số ngày chậm nộp (tính từ ngày tiếp theo ngày hết hạn đến ngày nộp) và tiền chậm nộp.",
+   "steps": [
+    {
+     "label": "Số ngày chậm nộp",
+     "answer": 20,
+     "unit": "ngày",
+     "tol": 0
+    },
+    {
+     "label": "Tiền chậm nộp",
+     "answer": 1500000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "• 21/9 → 10/10 = 20 ngày.\n• 250.000.000 × 0,03% × 20 = 1.500.000 đồng.",
+   "ref": "Luật QLT 108/2025/QH15"
+  }
+ ]
+}

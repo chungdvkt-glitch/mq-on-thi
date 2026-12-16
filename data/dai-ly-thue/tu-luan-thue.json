@@ -75,7 +75,7 @@
      "explain": "126 − 270,4 − 30 = −174,4"
     }
    ],
-   "solution": "Đầu vào được khấu trừ = 110 + 160 + 0,4 = 270,4. Đầu ra = 120 + 2 + 4 = 126.\nThuế phải nộp = 126 − 270,4 − 30 = −174,4: không phát sinh số phải nộp, còn được khấu trừ 174,4 chuyển tháng 4.\nTờ khai 01/GTGT: thuế kỳ trước chuyển sang 30; đầu vào được khấu trừ 270,4; doanh thu 0% 500; doanh thu 10% 1.220 (gồm 20 biếu tặng); doanh thu 8% 50; thuế đầu ra 126; còn được khấu trừ chuyển kỳ sau 174,4.\nGhi chú: mức 8% áp dụng đến 31/12/2026 theo NQ 204/2025/QH15, kiểm tra lại khi thi năm 2027.",
+   "solution": "Đầu vào được khấu trừ = 110 + 160 + 0,4 = 270,4. Đầu ra = 120 + 2 + 4 = 126.\nThuế phải nộp = 126 − 270,4 − 30 = −174,4: không phát sinh số phải nộp, còn được khấu trừ 174,4 chuyển tháng 4.\nTờ khai 01/GTGT: thuế kỳ trước chuyển sang 30; đầu vào được khấu trừ 270,4; doanh thu 0% 500; doanh thu 10% 1.220 (gồm 20 biếu tặng); doanh thu 8% 50; thuế đầu ra 126; còn được khấu trừ chuyển kỳ sau 174,4.\nGhi chú: mức 8% áp dụng đến 31/12/2026 theo NQ 204/2025/QH15, kiểm tra lại khi thi năm 2027. Lưu ý: mức giảm còn 8% theo NQ 204/2025 chỉ áp dụng đến hết 31/12/2026; từ 2027 nếu không được gia hạn thì áp 10%.",
    "ref": "Luật Thuế GTGT 48/2024/QH15; NĐ 181/2025/NĐ-CP; NQ 204/2025/QH15"
   },
   {
@@ -214,7 +214,7 @@
      "explain": "80% × 1.058 = 846,4 − 800"
     }
    ],
-   "solution": "Thu nhập chịu thuế = 5.000 + 80 + 300 + 50 + 200 + 360 = 5.990. Thu nhập tính thuế = 5.990 − 300 − 400 = 5.290.\nThuế suất 20% (doanh thu năm trước trên 50 tỷ) → thuế 1.058; phải nộp thêm 258.\nTạm nộp tối thiểu 80% × 1.058 = 846,4; thiếu 46,4 chịu tiền chậm nộp từ ngày hết hạn nộp thuế quý 4 (đối chiếu Luật QLT 108/2025).\nNếu doanh thu năm 2025 chỉ 40 tỷ và không thuộc trường hợp loại trừ: thuế suất 17%, thuế = 899,3.",
+   "solution": "Thu nhập chịu thuế = 5.000 + 80 + 300 + 50 + 200 + 360 = 5.990. Thu nhập tính thuế = 5.990 − 300 − 400 = 5.290.\nThuế suất 20% (doanh thu năm trước trên 50 tỷ) → thuế 1.058; phải nộp thêm 258.\nTạm nộp tối thiểu 80% × 1.058 = 846,4; thiếu 46,4 chịu tiền chậm nộp từ ngày hết hạn nộp thuế quý 4 (đối chiếu Luật QLT 108/2025).\nNếu doanh thu năm 2025 chỉ 40 tỷ và không thuộc trường hợp loại trừ: thuế suất 17%, thuế = 899,3. Doanh nghiệp có doanh thu trên 10 tỷ nên không thuộc diện giảm 30% theo NĐ 398/2026.",
    "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP"
   },
   {
@@ -308,7 +308,7 @@
    "minutes": 40,
    "unit": "triệu đồng",
    "review": true,
-   "prompt": "Công ty H (không có quan hệ liên kết) có tổng doanh thu năm 2025 là 2.500 triệu, năm 2026 là 2.800 triệu. Năm 2026 lợi nhuận kế toán trước thuế 600. Tài liệu bổ sung:\n1. Chi phí tiếp khách không có hóa đơn, chứng từ hợp lệ 40.\n2. Thuê dịch vụ sửa chữa 12, có hóa đơn nhưng trả bằng tiền mặt một lần.\n3. Khấu hao căn hộ cho giám đốc ở, không dùng cho sản xuất kinh doanh 30.\n4. Lãi tiền gửi ngân hàng 25 (đã hạch toán vào doanh thu tài chính).\n5. Lỗ năm 2020 chưa chuyển hết 100; lỗ năm 2024 còn được chuyển 50.\nYêu cầu: xác định các khoản điều chỉnh, lỗ được chuyển, thu nhập tính thuế, thuế suất và thuế TNDN năm 2026.",
+   "prompt": "Công ty H (không có quan hệ liên kết) có tổng doanh thu năm 2025 là 2.500 triệu, năm 2026 là 2.800 triệu. Năm 2026 lợi nhuận kế toán trước thuế 600. Tài liệu bổ sung:\n1. Chi phí tiếp khách không có hóa đơn, chứng từ hợp lệ 40.\n2. Thuê dịch vụ sửa chữa 12, có hóa đơn nhưng trả bằng tiền mặt một lần.\n3. Khấu hao căn hộ cho giám đốc ở, không dùng cho sản xuất kinh doanh 30.\n4. Lãi tiền gửi ngân hàng 25 (đã hạch toán vào doanh thu tài chính).\n5. Lỗ năm 2020 chưa chuyển hết 100; lỗ năm 2024 còn được chuyển 50.\nYêu cầu: xác định các khoản điều chỉnh, lỗ được chuyển, thu nhập tính thuế, thuế suất, thuế TNDN, số được giảm theo NĐ 398/2026 và thuế còn phải nộp năm 2026.",
    "lines": [
     {
      "label": "Tổng điều chỉnh tăng chi phí không được trừ",
@@ -336,14 +336,26 @@
      "tol": 0
     },
     {
-     "label": "Thuế TNDN phải nộp",
+     "label": "Thuế TNDN tính theo thuế suất",
      "answer": 94.8,
-     "pts": 0.9,
+     "pts": 0.5,
      "explain": "632 × 15%"
+    },
+    {
+     "label": "Thuế TNDN được giảm 30% (NĐ 398/2026)",
+     "answer": 28.44,
+     "pts": 0.2,
+     "explain": "Doanh thu 2026 = 2.800 triệu ≤ 10 tỷ: giảm 30% × 94,8"
+    },
+    {
+     "label": "Thuế TNDN còn phải nộp",
+     "answer": 66.36,
+     "pts": 0.2,
+     "explain": "94,8 − 28,44"
     }
    ],
-   "solution": "Điều chỉnh tăng 82 (40 không chứng từ + 12 chi từ 5 triệu trả tiền mặt + 30 khấu hao tài sản không phục vụ SXKD). Lỗ 2020 hết thời hạn 5 năm; chỉ chuyển lỗ 2024 là 50. Thu nhập tính thuế = 600 + 82 − 50 = 632. Doanh thu năm 2026 trên 1 tỷ nên không thuộc diện miễn; doanh thu năm trước không quá 3 tỷ nên thuế suất 15%. Thuế = 94,8.",
-   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP; NĐ 141/2026/NĐ-CP"
+   "solution": "Điều chỉnh tăng 82 (40 không chứng từ + 12 chi từ 5 triệu trả tiền mặt + 30 khấu hao tài sản không phục vụ SXKD). Lỗ 2020 hết thời hạn 5 năm; chỉ chuyển lỗ 2024 là 50. Thu nhập tính thuế = 600 + 82 − 50 = 632. Doanh thu năm 2026 trên 1 tỷ nên không thuộc diện miễn; doanh thu năm trước không quá 3 tỷ nên thuế suất 15%. Thuế = 94,8. Năm 2026 doanh thu 2.800 triệu không quá 10 tỷ nên được giảm 30% số thuế TNDN phải nộp theo NĐ 398/2026/NĐ-CP (thi hành NQ 43/2026/QH16): giảm 28,44; còn phải nộp 66,36.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP; NĐ 141/2026/NĐ-CP; NĐ 398/2026/NĐ-CP"
   },
   {
    "id": "tl-hkd-01",
@@ -352,7 +364,7 @@
    "minutes": 20,
    "unit": "triệu đồng",
    "review": true,
-   "prompt": "Hộ kinh doanh K bán buôn, bán lẻ hàng hóa (tỷ lệ GTGT 1%, TNCN 0,5%), doanh thu năm 2026 là 1.500 triệu, nộp thuế theo phương pháp tỷ lệ trên doanh thu. Ngưỡng doanh thu không phải nộp thuế là 1 tỷ đồng/năm.\nYêu cầu: tính thuế GTGT và thuế TNCN năm 2026.",
+   "prompt": "Hộ kinh doanh K bán buôn, bán lẻ hàng hóa (tỷ lệ GTGT 1%, TNCN 0,5%), doanh thu năm 2026 là 1.500 triệu, nộp thuế theo phương pháp tỷ lệ trên doanh thu. Ngưỡng doanh thu không phải nộp thuế là 1 tỷ đồng/năm.\nYêu cầu: tính thuế GTGT và thuế TNCN năm 2026 (kể cả số TNCN còn phải nộp sau khi giảm theo NĐ 398/2026).",
    "lines": [
     {
      "label": "Thuế GTGT phải nộp",
@@ -367,14 +379,20 @@
      "explain": "Phần doanh thu vượt ngưỡng: 1.500 − 1.000"
     },
     {
-     "label": "Thuế TNCN phải nộp",
+     "label": "Thuế TNCN tính theo tỷ lệ",
      "answer": 2.5,
-     "pts": 0.6,
+     "pts": 0.4,
      "explain": "500 × 0,5%"
+    },
+    {
+     "label": "Thuế TNCN còn phải nộp sau giảm 30% (NĐ 398/2026)",
+     "answer": 1.75,
+     "pts": 0.2,
+     "explain": "2,5 × (1 − 30%); doanh thu ≤ 10 tỷ, năm 2026"
     }
    ],
-   "solution": "GTGT = 1.500 × 1% = 15. TNCN chỉ tính trên phần doanh thu vượt 1 tỷ: (1.500 − 1.000) × 0,5% = 2,5. Ghi chú: đối chiếu cách tính phần vượt ngưỡng với NĐ 68/2026 và NĐ 141/2026 bản hiện hành.",
-   "ref": "NĐ 68/2026/NĐ-CP; NĐ 141/2026/NĐ-CP; Luật 09/2026/QH16"
+   "solution": "GTGT = 1.500 × 1% = 15. TNCN chỉ tính trên phần doanh thu vượt 1 tỷ: (1.500 − 1.000) × 0,5% = 2,5. Ghi chú: đối chiếu cách tính phần vượt ngưỡng với NĐ 68/2026 và NĐ 141/2026 bản hiện hành. Hộ có doanh thu không quá 10 tỷ được giảm 30% số thuế TNCN phải nộp năm 2026–2027 (NĐ 398/2026): còn phải nộp 1,75. Thuế GTGT không được giảm.",
+   "ref": "NĐ 68/2026/NĐ-CP; NĐ 141/2026/NĐ-CP; Luật 09/2026/QH16; NĐ 398/2026/NĐ-CP"
   },
   {
    "id": "tl-tncn-02",
@@ -472,6 +490,49 @@
    ],
    "solution": "Phương pháp trực tiếp trên GTGT: (3.000 − 2.600) × 10% = 40.",
    "ref": "Điều 13 Luật Thuế GTGT 48/2024/QH15"
+  },
+  {
+   "id": "tl-tong-01",
+   "title": "Tổng hợp 2026: TNDN giảm 30% và tạm nộp 80%",
+   "points": 3,
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty P (không ưu đãi, không có quan hệ liên kết), năm 2026: tổng doanh thu 8.500 triệu; lợi nhuận kế toán trước thuế 1.150.\n1. Chi phí phạt vi phạm hành chính về thuế 20.\n2. Chi mua văn phòng phẩm 30 có hóa đơn, trả tiền mặt một lần.\n3. Tổng 4 quý đã tạm nộp thuế TNDN 100.\nYêu cầu: thu nhập tính thuế, thuế TNDN theo thuế suất, thuế TNDN sau giảm theo NĐ 398/2026, mức tạm nộp tối thiểu 80% (tính trên số thuế sau giảm), phần thiếu bị tính tiền chậm nộp.",
+   "lines": [
+    {
+     "label": "Thu nhập tính thuế",
+     "answer": 1200,
+     "pts": 0.6,
+     "explain": "1.150 + 20 + 30"
+    },
+    {
+     "label": "Thuế TNDN theo thuế suất 17%",
+     "answer": 204,
+     "pts": 0.6,
+     "explain": "Doanh thu trên 3 tỷ đến 50 tỷ: 1.200 × 17%"
+    },
+    {
+     "label": "Thuế TNDN sau giảm 30%",
+     "answer": 142.8,
+     "pts": 0.6,
+     "explain": "Doanh thu 8,5 tỷ ≤ 10 tỷ: 204 × 70%"
+    },
+    {
+     "label": "Mức tạm nộp tối thiểu 80%",
+     "answer": 114.24,
+     "pts": 0.6,
+     "explain": "142,8 × 80%"
+    },
+    {
+     "label": "Phần thiếu bị tính tiền chậm nộp",
+     "answer": 14.24,
+     "pts": 0.6,
+     "explain": "114,24 − 100"
+    }
+   ],
+   "solution": "Loại chi phí phạt 20 và chi từ 5 triệu trả tiền mặt 30 → TNTT 1.200. Thuế 17% = 204; giảm 30% theo NĐ 398/2026 → 142,8. Tạm nộp 4 quý không được thấp hơn 80% số phải nộp theo quyết toán: 114,24; đã nộp 100 nên thiếu 14,24 bị tính tiền chậm nộp 0,03%/ngày từ sau hạn tạm nộp quý 4. Ghi chú: cách xác định 80% trên số thuế trước hay sau giảm cần đối chiếu hướng dẫn NĐ 398/2026.",
+   "ref": "Luật 67/2025/QH15; NĐ 320/2025/NĐ-CP; NĐ 252/2026/NĐ-CP; NĐ 398/2026/NĐ-CP; Luật QLT 108/2025/QH15",
+   "review": true
   }
  ]
 }
