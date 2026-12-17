@@ -1,5 +1,5 @@
 {
- "updated": "16/12/2026 (bản 10 – cập nhật văn bản 2026)",
+ "updated": "17/12/2026 (bản 11 – NĐ 441/2026 sửa NĐ 320/2025 về TNDN)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -16,7 +16,8 @@
      "essays": "data/dai-ly-thue/tu-luan-thue.json",
      "extra": [
       "data/dai-ly-thue/bo-sung-thue-1.json",
-      "data/dai-ly-thue/bo-sung-thue-2.json"
+      "data/dai-ly-thue/bo-sung-thue-2.json",
+      "data/dai-ly-thue/bo-sung-thue-3.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {

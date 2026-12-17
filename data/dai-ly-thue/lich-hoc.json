@@ -188,7 +188,7 @@
   {
    "phase": "Nền tảng",
    "do": [
-    "TNDN: chi phí được trừ (NĐ 320/2025; TT 20/2026)",
+    "TNDN: chi phí được trừ (NĐ 320/2025 sđ NĐ 441/2026: Bảng kê, tiền mặt theo ngày, ngoại lệ địa bàn khó khăn; TT 20/2026)",
     "Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
     "Đầu tư công ty con, liên kết (VAS 07, 08)",
     "40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
@@ -206,7 +206,7 @@
   {
    "phase": "Nền tảng",
    "do": [
-    "TNDN: thuế suất 15/17/20%, ưu đãi; giảm 30% năm 2026–2027 cho DN doanh thu ≤10 tỷ (NĐ 398/2026)",
+    "TNDN: thuế suất 15/17/20%, ưu đãi (NĐ 441/2026: công nghệ chiến lược, CNC nhóm 1 10%/25 năm; SX sản phẩm CNC 17%/10 năm); giảm 30% năm 2026–2027 cho DN doanh thu ≤10 tỷ (NĐ 398/2026)",
     "Bài tập, tình huống thuế cùng chuyên đề (app mục 5 + tài liệu)",
     "Dự phòng phải trả (VAS 18)",
     "40 câu trắc nghiệm + thẻ đến hạn; ghi sổ bẫy"
@@ -1068,5 +1068,5 @@
    ]
   }
  ],
- "legalAsOf": "16/12/2026"
+ "legalAsOf": "17/12/2026"
 }
