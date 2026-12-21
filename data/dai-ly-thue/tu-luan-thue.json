@@ -223,14 +223,13 @@
    "points": 2,
    "minutes": 25,
    "unit": "triệu đồng",
-   "review": true,
-   "prompt": "Bà E là cá nhân cư trú, tháng 6/2026 nhận: lương theo hợp đồng 45; tiền làm thêm giờ 6, trong đó phần tiền lương giờ làm việc bình thường là 2; bữa trưa do công ty tự nấu. Lương đóng bảo hiểm bắt buộc 30, người lao động đóng 10,5%. Bà E đăng ký 2 người phụ thuộc. Trong tháng bà còn nhận cổ tức 100 và lãi cho doanh nghiệp vay 150.\nYêu cầu: tính thuế TNCN công ty khấu trừ tháng 6 và thuế trên cổ tức, lãi cho vay.",
+   "prompt": "Bà E là cá nhân cư trú, tháng 6/2026 nhận: lương theo hợp đồng 45; tiền làm thêm giờ 6 (đúng mức, điều kiện của Bộ luật Lao động); bữa trưa do công ty tự nấu. Lương đóng bảo hiểm bắt buộc 30, người lao động đóng 10,5%. Bà E đăng ký 2 người phụ thuộc. Trong tháng bà còn nhận cổ tức 100 và lãi cho doanh nghiệp vay 150.\nYêu cầu: tính thuế TNCN công ty khấu trừ tháng 6 và thuế trên cổ tức, lãi cho vay.",
    "lines": [
     {
      "label": "Thu nhập chịu thuế từ tiền lương",
-     "answer": 47,
+     "answer": 45,
      "pts": 0.4,
-     "explain": "45 + 6 − 4 phần làm thêm giờ được miễn; bữa ăn tự nấu không tính"
+     "explain": "Tiền làm thêm giờ 6 đúng quy định được miễn toàn bộ; bữa ăn tự nấu không tính"
     },
     {
      "label": "Giảm trừ gia cảnh",
@@ -246,14 +245,15 @@
     },
     {
      "label": "Thu nhập tính thuế",
-     "answer": 15.95,
-     "pts": 0.3
+     "answer": 13.95,
+     "pts": 0.3,
+     "explain": "45 − 27,9 − 3,15"
     },
     {
      "label": "Thuế TNCN tiền lương",
-     "answer": 1.095,
+     "answer": 0.895,
      "pts": 0.4,
-     "explain": "10 × 5% + 5,95 × 10% (biểu 5 bậc)"
+     "explain": "10 × 5% + 3,95 × 10% (biểu 5 bậc)"
     },
     {
      "label": "Thuế trên cổ tức",
@@ -268,8 +268,8 @@
      "explain": "150 × 5%"
     }
    ],
-   "solution": "Thu nhập chịu thuế 47; giảm trừ 27,9 + bảo hiểm 3,15; thu nhập tính thuế 15,95.\nThuế = 10 × 5% + 5,95 × 10% = 1,095.\nCổ tức 5; lãi cho vay 7,5 (thuế suất đầu tư vốn 5%, đối chiếu Luật TNCN 109/2025).",
-   "ref": "Luật Thuế TNCN 109/2025/QH15; NQ 110/2025/UBTVQH15"
+   "solution": "Thu nhập chịu thuế 45 (tiền làm thêm giờ 6 được miễn toàn bộ); giảm trừ 27,9 + bảo hiểm 3,15; thu nhập tính thuế 13,95.\nThuế = 10 × 5% + 3,95 × 10% = 0,895.\nCổ tức 5; lãi cho vay 7,5 (thuế suất đầu tư vốn 5%).",
+   "ref": "Điều 9, 10, 12 Luật Thuế TNCN 109/2025/QH15 (VBHN 112/VBHN-VPQH); Điều 26 NĐ 253/2026/NĐ-CP"
   },
   {
    "id": "tl-ttdb-01",
@@ -569,6 +569,72 @@
    ],
    "solution": "DN công nghệ cao nhóm 1 thuộc điểm e1 khoản 2 Điều 18: thuế suất 10% trong 25 năm (khoản 1a Điều 19), miễn 4 năm, giảm 50% 9 năm (điểm a khoản 1 Điều 20). Văn bản xác nhận cấp sau thời điểm có doanh thu, thu nhập nên thuế suất ưu đãi và miễn, giảm đều tính từ năm cấp 2027: miễn 2027–2030; giảm 2031–2039; thuế suất 10% đến hết 2051. Từ 2052 áp dụng thuế suất 20%. Thuế: 0; 300; 800; 2.000.",
    "ref": "Khoản 2 Điều 18; khoản 1a, khoản 7 Điều 19; khoản 1, 4 Điều 20 NĐ 320/2025/NĐ-CP (sđ NĐ 441/2026/NĐ-CP)"
+  },
+  {
+   "id": "tl-nguong-01",
+   "title": "TNCN: tổng hợp các ngưỡng miễn, giảm trừ trong năm",
+   "points": 3,
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Năm 2026, bà H là cá nhân cư trú, làm việc đủ 12 tháng tại một công ty:\n1. Lương 45/tháng; tiền ăn trưa bằng tiền 1,7/tháng; tiền làm thêm giờ cả năm 30 (đúng quy định).\n2. Bảo hiểm bắt buộc cả năm 50; tự đóng quỹ hưu trí tự nguyện 4/tháng.\n3. Có 1 con 10 tuổi đã đăng ký phụ thuộc; mẹ 70 tuổi có thu nhập 4/tháng.\n4. Chi khám chữa bệnh 30, học phí cho con 20 (đủ điều kiện, chứng từ).\n5. Tháng 8 trúng thưởng 70; tháng 9 bán căn nhà duy nhất đã sở hữu 3 năm, giá 2.500; tháng 11 nhận quà tặng của bạn là ô tô trị giá 320.\nYêu cầu: xác định thuế TNCN từ tiền lương cả năm và thuế của từng khoản thu nhập khác.",
+   "lines": [
+    {
+     "label": "Thu nhập chịu thuế từ tiền lương",
+     "answer": 546,
+     "pts": 0.5,
+     "explain": "(45 + 0,5 tiền ăn vượt 1,2) × 12; làm thêm giờ miễn toàn bộ"
+    },
+    {
+     "label": "Giảm trừ gia cảnh",
+     "answer": 260.4,
+     "pts": 0.4,
+     "explain": "186 + 74,4; mẹ có thu nhập trên 3 triệu/tháng nên không tính"
+    },
+    {
+     "label": "Hưu trí tự nguyện được trừ",
+     "answer": 36,
+     "pts": 0.3,
+     "explain": "Tối đa 3 triệu/tháng × 12"
+    },
+    {
+     "label": "Giảm trừ y tế và giáo dục",
+     "answer": 43,
+     "pts": 0.3,
+     "explain": "23 (tối đa) + 20"
+    },
+    {
+     "label": "Thu nhập tính thuế năm",
+     "answer": 156.6,
+     "pts": 0.4,
+     "explain": "546 − 260,4 − 50 − 36 − 43"
+    },
+    {
+     "label": "Thuế TNCN từ tiền lương",
+     "answer": 9.66,
+     "pts": 0.4,
+     "explain": "120 × 5% + 36,6 × 10%"
+    },
+    {
+     "label": "Thuế trúng thưởng",
+     "answer": 5,
+     "pts": 0.2,
+     "explain": "(70 − 20) × 10%"
+    },
+    {
+     "label": "Thuế bán nhà duy nhất",
+     "answer": 0,
+     "pts": 0.2,
+     "explain": "Miễn: nhà duy nhất, sở hữu từ 183 ngày, bán toàn bộ"
+    },
+    {
+     "label": "Thuế quà tặng ô tô",
+     "answer": 30,
+     "pts": 0.3,
+     "explain": "(320 − 20) × 10%; chỉ BĐS giữa người thân mới được miễn"
+    }
+   ],
+   "solution": "Tiền lương: 546 − 260,4 − 50 − 36 − 43 = 156,6; thuế năm = 6 + 3,66 = 9,66.\nTrúng thưởng 5; bán nhà duy nhất được miễn; quà tặng ô tô 30.\nBà H phải tự quyết toán vì có giảm trừ y tế, giáo dục.",
+   "ref": "Điều 9, 10, 15, 18 Luật Thuế TNCN 109/2025/QH15 (VBHN 112/VBHN-VPQH); Điều 8, 19, 26, 46, 47, 49, 51 NĐ 253/2026/NĐ-CP; Điều 3 TT 87/2026/TT-BTC"
   }
  ]
 }

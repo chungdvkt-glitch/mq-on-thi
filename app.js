@@ -132,7 +132,7 @@ route(/^\/s\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
 /* ---------- 1. tóm tắt ---------- */
 route(/^\/notes\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
   const p = await pack(sid); setTitle('Tóm tắt');
-  const list = byTopic(p.notes, tid);
+  const all = byTopic(p.notes, tid), list = all.filter(n => n.pin).concat(all.filter(n => !n.pin)); // bảng ngưỡng hiện trước
   view(`<h1>${esc(topicName(p, tid))}</h1>` + (list.map(n => `<div class="card"><h3>${esc(n.title)}</h3><div class="pre">${esc(n.body)}</div>${n.ref ? `<div class="ref">Căn cứ: ${esc(n.ref)}</div>` : ''}${n.review ? '<div class="ref"><span class="badge">Cần duyệt lại</span></div>' : ''}</div>`).join('') || '<p class="muted">Chưa có nội dung.</p>'));
   bumpToday(0); save();
 });
