@@ -1,5 +1,5 @@
 {
- "updated": "22/12/2026 (bản 13 – Tóm tắt đầy đủ từng sắc thuế, bài tự luận viết lời giải, thi thử theo sắc thuế không trùng câu)",
+ "updated": "23/12/2026 (bản 14 – thêm 659 câu trắc nghiệm thuế, tự cài thời gian ôn từng môn, giao diện 3D)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -19,7 +19,8 @@
       "data/dai-ly-thue/bo-sung-thue-2.json",
       "data/dai-ly-thue/bo-sung-thue-3.json",
       "data/dai-ly-thue/bo-sung-thue-4.json",
-      "data/dai-ly-thue/bo-sung-thue-5.json"
+      "data/dai-ly-thue/bo-sung-thue-5.json",
+      "data/dai-ly-thue/bo-sung-thue-6.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {

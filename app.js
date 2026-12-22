@@ -2,7 +2,7 @@
    Nội dung nằm trong data/: catalog.json liệt kê kỳ thi → môn → file gói câu hỏi.
    Thêm chứng chỉ mới = thêm 1 mục trong catalog.json + các file môn, không sửa code. */
 'use strict';
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.4.0';
 const STORE_KEY = 'mqonthi.v1';
 const DAY = 86400000;
 
@@ -63,10 +63,13 @@ async function render() {
   const tab = h === '/' ? 'home' : h.split('/')[1];
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   $('#btnBack').style.visibility = h === '/' ? 'hidden' : 'visible';
-  for (const [re, fn] of routes) { const m = h.match(re); if (m) { try { await fn(...m.slice(1).map(decodeURIComponent)); } catch (e) { console.error(e); view(`<div class="card"><b>Có lỗi</b><p class="muted">${esc(e.message)}</p><a class="btn" href="#/">Về trang chủ</a></div>`); } $('#app').focus({ preventScroll: true }); window.scrollTo(0, 0); return; } }
+  for (const [re, fn] of routes) { const m = h.match(re); if (m) { try { await fn(...m.slice(1).map(x => x && decodeURIComponent(x))); } catch (e) { console.error(e); view(`<div class="card"><b>Có lỗi</b><p class="muted">${esc(e.message)}</p><a class="btn" href="#/">Về trang chủ</a></div>`); } $('#app').focus({ preventScroll: true }); window.scrollTo(0, 0); return; } }
   location.hash = '#/';
 }
 const view = html => { $('#app').innerHTML = html; };
+/* khối biểu tượng nổi trên ô */
+const CHIP = { thue: '%', ketoan: 'Σ', wrong: '✕', stats: '↗', lich: '31', all: '★', qlt: 'QLT', hoadon: 'HĐ', gtgt: 'GTGT', tndn: 'DN', tncn: 'CN', hkd: 'HKD', ntnn: 'NT', khac: 'TTĐB', luatkt: 'Luật', nguyentac: 'VAS', tt99: '99', nghiepvu: 'N/C', bctc: 'BC' };
+const chip = k => `<span class="chip3" aria-hidden="true">${CHIP[k] || esc(k)}</span>`;
 const setTitle = t => { $('#title').textContent = t; };
 
 /* ---------- trang chủ ---------- */
@@ -76,20 +79,21 @@ route(/^\/$/, async () => {
   let subj = '';
   for (const s of ex.subjects) {
     const p = await pack(s.id), m = mastery(p, s.id);
-    subj += `<a class="tile" href="#/s/${s.id}"><div class="row"><b>${esc(s.name)}</b><span class="small muted">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div><small>${p.questions.length} câu trắc nghiệm · ${p.exercises.length} bài tập tình huống · bài tự luận</small></a>`;
+    subj += `<a class="tile" href="#/s/${s.id}">${chip(s.id)}<div class="row"><b>${esc(s.name)}</b><span class="small muted">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div><small>${p.questions.length} câu trắc nghiệm · ${p.exercises.length} bài tập tình huống · bài tự luận</small></a>`;
   }
   view(`
-  <div class="card hero">
-    <div class="small muted">${esc(ex.name)}</div>
+  <div class="card hero"><div class="coin" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b>MQ</b></div><div class="hero-t">
+    <div class="small">${esc(ex.name)}</div>
     ${dl !== null ? `<div class="big">${dl > 0 ? 'Còn ' + dl + ' ngày' : dl === 0 ? 'Hôm nay thi' : 'Đã qua ngày thi'}</div>` : `<div class="big">Chưa đặt ngày thi</div>`}
     <div class="small">Hôm nay đã làm ${done}/${S.dailyGoal} lượt</div>
     <div class="bar"><i style="width:${Math.min(100, pct(done, S.dailyGoal))}%"></i></div>
-  </div>
+  </div></div>
   <h2>Môn thi</h2><div class="grid">${subj}</div>
   <h2>Ôn nhanh</h2>
   <div class="grid">
-    <a class="tile" href="#/wrong"><b>Sổ câu sai</b><small>${wrongList().length} câu cần làm lại</small></a>
-    <a class="tile" href="#/stats"><b>Tiến độ</b><small>Theo chuyên đề, lịch sử thi thử</small></a>
+    <a class="tile" href="#/wrong">${chip('wrong')}<b>Sổ câu sai</b><small>${wrongList().length} câu cần làm lại</small></a>
+    <a class="tile" href="#/lich/cai-dat">${chip('lich')}<b>Thời gian ôn</b><small>Tự đặt ngày ôn từng môn</small></a>
+    <a class="tile" href="#/stats">${chip('stats')}<b>Tiến độ</b><small>Theo chuyên đề, lịch sử thi thử</small></a>
   </div>
   ${ex.note ? `<p class="small muted" style="margin-top:16px">${esc(ex.note)}</p>` : ''}`);
 });
@@ -98,12 +102,12 @@ route(/^\/$/, async () => {
 route(/^\/s\/([^/]+)$/, async sid => {
   const s = subjectMeta(sid), p = await pack(sid); setTitle(s.name);
   const t = s.exam || {};
-  let topics = `<a class="tile" href="#/s/${sid}/all"><div class="row"><b>Tất cả chuyên đề</b><span class="small muted">${mastery(p, sid)}%</span></div></a>`;
+  let topics = `<a class="tile" href="#/s/${sid}/all">${chip('all')}<div class="row"><b>Tất cả chuyên đề</b><span class="small muted">${mastery(p, sid)}%</span></div></a>`;
   for (const tp of p.topics) {
     const n = byTopic(p.questions, tp.id).length + byTopic(p.exercises, tp.id).length;
     if (!n && !byTopic(p.notes, tp.id).length) continue;
     const m = mastery(p, sid, tp.id);
-    topics += `<a class="tile" href="#/s/${sid}/${tp.id}"><div class="row"><b>${esc(tp.name)}</b><span class="small muted">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div></a>`;
+    topics += `<a class="tile" href="#/s/${sid}/${tp.id}">${chip(tp.id)}<div class="row"><b>${esc(tp.name)}</b><span class="small muted">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div></a>`;
   }
   view(`<div class="card"><h1>${esc(s.name)}</h1><p class="muted small">${esc(s.scope || '')}</p>
   <p class="small">Đề tổng hợp cả môn: ${t.minutes || '?'} phút · ${t.mcq?.count || 0} câu trắc nghiệm + tự luận · đạt từ ${t.pass || 50}/100. Muốn thi riêng một sắc thuế, chọn chuyên đề bên dưới rồi bấm Thi thử.</p>
@@ -115,7 +119,7 @@ route(/^\/s\/([^/]+)$/, async sid => {
 route(/^\/s\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
   const p = await pack(sid); setTitle(topicName(p, tid));
   const c = k => byTopic(p[k], tid).length, sum = await summary(sid), es = byTopic(await MQEssay.list(sid), tid).length;
-  const m = (href, name, desc, n) => `<a class="tile" href="${href}"${n ? '' : ' style="opacity:.5"'}><b>${name}</b><small>${desc}</small></a>`;
+  const m = (href, name, desc, n) => `<a class="tile" href="${href}"${n ? '' : ' style="opacity:.5"'}>${chip(name[0])}<b>${name}</b><small>${desc}</small></a>`;
   view(`<h1>${esc(topicName(p, tid))}</h1><div class="grid">
    ${m(`#/notes/${sid}/${tid}`, '1. Tóm tắt kiến thức', sum[tid] ? sum[tid].sections.length + ' mục: đối tượng, cách tính, thuế suất, thời hạn' : c('notes') + ' mục cần nhớ', c('notes'))}
    ${m(`#/quiz/${sid}/${tid}`, '2. Trắc nghiệm', c('questions') + ' câu, có giải thích', c('questions'))}
@@ -283,6 +287,7 @@ route(/^\/settings$/, async () => {
   <label for="dt">Ngày thi dự kiến</label><input id="dt" type="date" value="${esc(S.examDates[S.examId] || ex.examDate || '')}">
   <label for="goal">Mục tiêu mỗi ngày (lượt câu, bài)</label><input id="goal" type="number" min="5" max="500" value="${S.dailyGoal}"><div class="err" id="er"></div>
   <button class="btn primary block" style="margin-top:12px" id="sv">Lưu</button></div>
+  <a class="tile" href="#/lich/cai-dat" style="margin-bottom:14px">${chip('lich')}<b>Cài đặt thời gian ôn từng môn</b><small>Từ ngày, đến ngày cho môn Thuế, Kế toán, luyện đề</small></a>
   <div class="card"><h3>Sao lưu và chuyển máy</h3><p class="small muted">Tiến độ lưu riêng trên từng máy. Xuất file trên máy này rồi nhập ở máy kia (gửi qua Zalo, AirDrop).</p>
   <div class="btn-row"><button class="btn" id="exp">Xuất sao lưu</button><label class="btn" style="margin:0;color:var(--ink)">Nhập sao lưu<input type="file" id="imp" accept=".json,application/json" hidden></label></div></div>
   <div class="card"><h3>Thêm câu hỏi hàng loạt</h3><p class="small muted">Tải file mẫu, mở bằng Excel, điền rồi lưu dạng CSV UTF-8 và nhập lại. Cột loai: tn (trắc nghiệm). Cột dap_an: A/B/C/D.</p><p class="small">${topicsHelp.join('<br>')}</p>

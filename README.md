@@ -53,5 +53,6 @@ Mỗi lần cập nhật nội dung, tăng tên bộ nhớ đệm `CACHE` trong 
 - Thi thử theo chuyên đề: cấu hình `exam.topic` (`counts, minutes, mcqPoints, exercises, essays`). Muốn đề sau không trùng đề trước, mỗi chuyên đề phải có ít nhất 2 lần số câu của đề. Lịch sử đề: `S.examHist`.
 - Sửa nội dung bản 13: sửa file trong `tools/ban13/` rồi chạy `python3 tools/ban13/build.py`. Không đổi thứ tự câu đã có vì `id` đánh theo thứ tự; câu mới thêm vào cuối chuyên đề. Không chạy lại `gen_dai_ly_thue.py`.
 - Đã bỏ chức năng Thẻ ghi nhớ và Chép lại để nhớ; mảng `cards` trong dữ liệu không còn hiển thị.
-- Lịch học: file khai ở trường `plan` của kỳ thi: `start, weekend, holidays, slots, sessions[{phase, do[4 ca]}]`.
+- Lịch học (từ bản 14): file khai ở trường `plan`: `ranges` (khoảng ngày mặc định từng môn), `tracks` (`core`, `filler`, `tail`). App tự rải lộ trình vào số ngày học; người dùng đổi khoảng ngày ngay trong tab Lịch học. Sinh lại bằng `python3 tools/ban14/lich.py`.
+- Trắc nghiệm bản 14: `tools/ban14/cau1.txt`, `cau2.txt` (câu soạn), `tinh.py` (câu tính toán), chạy `python3 tools/ban14/build.py`. Câu mới thêm vào cuối. Không chạy lại `tools/ban13/build.py` sau bản 14.
 - Câu đã thuộc (đúng từ 3 lần, lần gần nhất đúng, tỷ lệ đúng từ 75%) được bỏ khỏi trắc nghiệm chuyên đề và ra sau trong đề thi thử.

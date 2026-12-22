@@ -23,13 +23,14 @@
 
   function planBlock(p) {
     if (!p || !window.MQPlan) return '<div class="card"><p class="muted">Kỳ thi này chưa có lịch học.</p></div>';
-    const ds = MQPlan.dates(p), done = MQPlan.state().done, t = MQPlan.iso(new Date());
+    const ds = MQPlan.dates(p), t = MQPlan.iso(new Date());
+    if (!ds.length) return '<div class="card"><p class="muted">Chưa đặt khoảng ngày ôn. Vào tab Lịch học để cài đặt.</p></div>';
     const ws = weekStart(t), we = addDays(ws, 6), ms = t.slice(0, 8) + '01';
     const me = MQPlan.iso(new Date(+t.slice(0, 4), +t.slice(5, 7), 0));
     function range(a, b) {
       const idx = ds.map((d, i) => [d, i]).filter(([d]) => d >= a && d <= b);
-      const due = idx.filter(([d]) => d <= t), ok = idx.filter(([, i]) => done[i + 1]);
-      return { all: idx.length, due: due.length, ok: ok.length, okDue: due.filter(([, i]) => done[i + 1]).length };
+      const due = idx.filter(([d]) => d <= t), ok = idx.filter(([, i]) => MQPlan.isDone(p, i));
+      return { all: idx.length, due: due.length, ok: ok.length, okDue: due.filter(([, i]) => MQPlan.isDone(p, i)).length };
     }
     const day = range(t, t), wk = range(ws, we), mo = range(ms, me), tot = range(ds[0], ds[ds.length - 1]);
     const late = tot.due - tot.okDue;
@@ -48,7 +49,7 @@
     if (scores.length < 2) return '';
     const W = 300, H = 70, n = scores.length, x = i => 10 + i * (W - 20) / (n - 1), y = v => H - 8 - v * (H - 16) / 100;
     const pts = scores.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
-    return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;margin:6px 0" aria-label="Điểm các lần gần nhất"><line x1="10" x2="${W - 10}" y1="${y(50)}" y2="${y(50)}" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="4 4"/><text x="${W - 10}" y="${y(50) - 3}" font-size="9" text-anchor="end" fill="currentColor" fill-opacity=".5">mức đạt 50</text><polyline fill="none" stroke="#1e5a37" stroke-width="2" points="${pts}"/>${scores.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${v >= 50 ? '#1e5a37' : '#c0392b'}"/>`).join('')}</svg>`;
+    return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;margin:6px 0" aria-label="Điểm các lần gần nhất"><line x1="10" x2="${W - 10}" y1="${y(50)}" y2="${y(50)}" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="4 4"/><text x="${W - 10}" y="${y(50) - 3}" font-size="9" text-anchor="end" fill="currentColor" fill-opacity=".5">mức đạt 50</text><polyline fill="none" style="stroke:var(--green-2)" stroke-width="2" points="${pts}"/>${scores.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${v >= 50 ? '#2e7d4f' : '#c0392b'}"/>`).join('')}</svg>`;
   }
   function scoreBlock() {
     const ex = S.exams.filter(e => e.exam === S.examId);
