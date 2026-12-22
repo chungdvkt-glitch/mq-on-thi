@@ -3368,6 +3368,1082 @@
    "points": 3.0,
    "solution": "a) Giá tính thuế TTĐB = giá bán chưa GTGT / (1 + thuế suất TTĐB) = 0,363 / 1,65 = 0,22 triệu đồng/thùng.\nBia trực tiếp xuất khẩu không chịu TTĐB. Bia biếu tặng tính thuế theo giá của hàng cùng loại.\nSố thùng chịu thuế = 20.000 + 100 = 20.100. TTĐB = 20.100 × 0,22 × 65% = 2.874,3 triệu đồng.\nb) Giá tính thuế = 1.300 / (1 + 30%) = 1.000. TTĐB = 300 triệu đồng.\nc) Tổng TTĐB = 2.874,3 + 300 = 3.174,3 triệu đồng.\nGTGT đầu ra: bia trong nước và biếu tặng 20.100 × 0,363 × 10% = 729,63; xuất khẩu 0%; karaoke 1.300 × 10% = 130. Tổng 859,63 triệu đồng.\nd) Từ 01/01/2027 thuế suất TTĐB của bia là 70%, sau đó tăng 5 điểm phần trăm mỗi năm đến 90% vào năm 2031.",
    "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); Luật Thuế GTGT (VBHN 114)"
+  },
+  {
+   "id": "tv15-tndn-01",
+   "topic": "tndn",
+   "title": "Xác định doanh thu tính thuế TNDN",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty A nộp thuế GTGT theo phương pháp khấu trừ. Năm 2026 có các nghiệp vụ (giá chưa thuế GTGT, trừ khi ghi khác):\n1. Bán hàng đã giao trong năm, doanh thu 5.200, thuế GTGT 520.\n2. Lô hàng 600 đã giao cho khách ngày 28/12/2026, khách trả tiền tháng 02/2027. Kế toán chưa ghi doanh thu.\n3. Bán trả góp một dây chuyền, đã giao trong năm: giá trả một lần 800, tổng tiền khách trả góp 920.\n4. Cho thuê kho từ 01/01/2026, thu trước tiền thuê 3 năm là 360.\n5. Nhận đặt cọc 200 của một hợp đồng bán hàng, chưa giao hàng.\n6. Dịch vụ sửa chữa hoàn thành ngày 20/12/2026, giá 150; tháng 01/2027 khách mới trả tiền.",
+   "asks": [
+    "a) Xác định doanh thu tính thuế TNDN năm 2026, biết Công ty chọn phân bổ tiền thuê kho theo số năm trả trước. Giải thích từng khoản.",
+    "b) Nếu Công ty chọn ghi một lần tiền thuê kho thì doanh thu năm 2026 là bao nhiêu?",
+    "c) Vì sao không cộng thuế GTGT 520 vào doanh thu? Trường hợp nào thì phải cộng?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Bán hàng 5.200, không gồm thuế GTGT",
+     "pts": 0.4,
+     "key": [
+      5200
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lô 600 đã giao trong năm: tính vào 2026 dù chưa thu tiền",
+     "pts": 0.5,
+     "key": [
+      600
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Trả góp: tính theo giá trả một lần 800, không gồm lãi 120",
+     "pts": 0.5,
+     "key": [
+      800
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Cho thuê trả trước, phân bổ: 360 / 3 = 120",
+     "pts": 0.4,
+     "key": [
+      120
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Đặt cọc 200: chưa phải doanh thu",
+     "pts": 0.3,
+     "key": [
+      "đặt cọc"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Dịch vụ hoàn thành 150: tính vào 2026",
+     "pts": 0.4,
+     "key": [
+      150
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tổng doanh thu 6.870",
+     "pts": 0.4,
+     "key": [
+      6870
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Ghi một lần: 6.870 − 120 + 360 = 7.110",
+     "pts": 0.5,
+     "key": [
+      7110
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phương pháp khấu trừ: doanh thu không gồm thuế GTGT",
+     "pts": 0.3,
+     "key": [
+      "khấu trừ"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phương pháp trực tiếp: doanh thu gồm cả thuế GTGT",
+     "pts": 0.3,
+     "key": [
+      "trực tiếp"
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) 1. Doanh thu bán hàng: 5.200 (giá chưa thuế GTGT).\n2. Thời điểm xác định doanh thu bán hàng là khi chuyển giao quyền sở hữu, quyền sử dụng hàng hóa, không phụ thuộc đã thu tiền: cộng 600.\n3. Bán trả góp: tính theo giá bán trả tiền một lần 800, không gồm tiền lãi trả góp 120.\n4. Cho thuê thu tiền trước nhiều năm, chọn phân bổ theo số năm trả trước: 360 / 3 = 120.\n5. Tiền đặt cọc bảo đảm thực hiện hợp đồng, chưa giao hàng: chưa phải doanh thu.\n6. Dịch vụ: thời điểm hoàn thành việc cung ứng, tháng 12/2026: 150.\nTổng = 5.200 + 600 + 800 + 120 + 150 = 6.870.\nb) Ghi một lần toàn bộ 360: 6.870 − 120 + 360 = 7.110.\nc) Doanh nghiệp nộp GTGT theo phương pháp khấu trừ thì doanh thu tính thuế TNDN không gồm thuế GTGT vì đó là khoản thu hộ ngân sách. Doanh nghiệp nộp GTGT theo phương pháp trực tiếp thì doanh thu gồm cả thuế GTGT.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-02",
+   "topic": "tndn",
+   "title": "Chuyển lỗ qua nhiều năm",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty B có kết quả từng năm (số âm là lỗ; số dương là thu nhập chịu thuế trừ thu nhập miễn thuế, trước khi chuyển lỗ):\n2020: −500; 2021: −300; 2022: 200; 2023: 100; 2024: −150; 2025: 400; 2026: 600.\nTổng doanh thu năm 2025 là 20 tỷ đồng, năm 2026 là 22 tỷ đồng. Công ty không có quan hệ liên kết, không được ưu đãi, không trích Quỹ KH&CN. Lỗ được chuyển theo thứ tự năm phát sinh trước chuyển trước.",
+   "asks": [
+    "a) Lập bảng theo dõi chuyển lỗ từ năm 2022 đến năm 2026.",
+    "b) Tính thu nhập tính thuế và thuế TNDN phải nộp năm 2026.",
+    "c) Giả sử năm 2025 thu nhập chỉ là 150 (không phải 400). Tính lại số lỗ hết hạn không được chuyển và thuế TNDN năm 2026."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Năm 2022 chuyển 200, năm 2023 chuyển 100 của lỗ 2020; lỗ 2020 còn 200",
+     "pts": 0.5,
+     "key": [
+      200,
+      100
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Năm 2025: chuyển 200 lỗ 2020 và 200 lỗ 2021; thu nhập tính thuế bằng 0",
+     "pts": 0.6,
+     "key": [
+      "2025",
+      200
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lỗ 2021 còn 100, được chuyển đến hết năm 2026",
+     "pts": 0.4,
+     "key": [
+      100,
+      "2026"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Lỗ chuyển năm 2026: 100 (của 2021) + 150 (của 2024) = 250",
+     "pts": 0.5,
+     "key": [
+      100,
+      150
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thu nhập tính thuế 600 − 250 = 350",
+     "pts": 0.4,
+     "key": [
+      350
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế suất 17% theo doanh thu 2025; thuế 59,5",
+     "pts": 0.5,
+     "key": [
+      59.5
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Không giảm 30% vì doanh thu 2026 trên 10 tỷ",
+     "pts": 0.2,
+     "key": [
+      "10 tỷ"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Lỗ 2020 còn 50 hết hạn sau năm 2025",
+     "pts": 0.5,
+     "key": [
+      50
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Năm 2026 chuyển 300 + 150 = 450; thu nhập tính thuế 150",
+     "pts": 0.4,
+     "key": [
+      450,
+      150
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thuế 150 × 17% = 25,5",
+     "pts": 0.4,
+     "key": [
+      25.5
+     ]
+    }
+   ],
+   "points": 4.4,
+   "solution": "Nguyên tắc: chuyển toàn bộ và liên tục, không quá 05 năm kể từ năm sau năm phát sinh lỗ. Lỗ 2020 chuyển đến hết 2025; lỗ 2021 đến hết 2026; lỗ 2024 đến hết 2029.\na) Năm 2022: thu nhập 200, chuyển 200 lỗ 2020; lỗ 2020 còn 300.\nNăm 2023: thu nhập 100, chuyển 100 lỗ 2020; lỗ 2020 còn 200.\nNăm 2024: lỗ thêm 150.\nNăm 2025: thu nhập 400, chuyển 200 lỗ 2020 (hết) và 200 lỗ 2021; lỗ 2021 còn 100. Thu nhập tính thuế = 0.\nNăm 2026: chuyển 100 lỗ 2021 và 150 lỗ 2024.\nb) Thu nhập tính thuế = 600 − 100 − 150 = 350. Doanh thu năm trước 20 tỷ nên thuế suất 17%: 350 × 17% = 59,5. Doanh thu năm 2026 trên 10 tỷ nên không được giảm 30%.\nc) Năm 2025 thu nhập 150: chuyển 150 lỗ 2020, còn 50 hết hạn 05 năm nên không được chuyển tiếp. Lỗ 2021 còn nguyên 300.\nNăm 2026: chuyển 300 + 150 = 450. Thu nhập tính thuế = 600 − 450 = 150. Thuế = 150 × 17% = 25,5.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-03",
+   "topic": "tndn",
+   "title": "Giao dịch liên kết và khống chế lãi vay 30% EBITDA",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty C có công ty mẹ ở Việt Nam nắm 60% vốn góp, trong năm 2026 có giao dịch mua bán và vay vốn với công ty mẹ. Tổng doanh thu năm 2025 là 55 tỷ đồng, năm 2026 là 60 tỷ đồng. Số liệu năm 2026:\n– Lợi nhuận thuần từ hoạt động kinh doanh: 3.000, bằng lợi nhuận kế toán trước thuế (không có thu nhập, chi phí khác).\n– Trong đó: chi phí lãi vay 2.400; lãi tiền gửi, lãi cho vay 200; khấu hao tài sản cố định 1.200.\n– Chi phí có 50 tiền phạt vi phạm hành chính.\n– Các giao dịch liên kết khác đã đúng giá giao dịch độc lập.",
+   "asks": [
+    "a) Vì sao Công ty C và công ty mẹ có quan hệ liên kết? Nêu ngưỡng vốn góp.",
+    "b) Tính lãi vay thuần, EBITDA, mức lãi vay tối đa được trừ và phần không được trừ.",
+    "c) Tính thuế TNDN phải nộp năm 2026. So sánh với trường hợp không có quan hệ liên kết.",
+    "d) Nêu thời hạn cung cấp Hồ sơ xác định giá giao dịch liên kết khi cơ quan thuế yêu cầu."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Một bên nắm trực tiếp hoặc gián tiếp ít nhất 25% vốn góp của bên kia; công ty mẹ nắm 60%",
+     "pts": 0.5,
+     "key": [
+      "25"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Lãi vay thuần 2.400 − 200 = 2.200",
+     "pts": 0.4,
+     "key": [
+      2200
+     ]
+    },
+    {
+     "a": 1,
+     "t": "EBITDA = 3.000 + 2.200 + 1.200 = 6.400",
+     "pts": 0.5,
+     "key": [
+      6400
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tối đa 30% × 6.400 = 1.920",
+     "pts": 0.4,
+     "key": [
+      1920
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Không được trừ 2.200 − 1.920 = 280",
+     "pts": 0.4,
+     "key": [
+      280
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thu nhập tính thuế 3.000 + 280 + 50 = 3.330",
+     "pts": 0.4,
+     "key": [
+      3330
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thuế 3.330 × 20% = 666",
+     "pts": 0.4,
+     "key": [
+      666
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không liên kết: 3.050 × 20% = 610, chênh 56",
+     "pts": 0.4,
+     "key": [
+      610,
+      56
+     ]
+    },
+    {
+     "a": 3,
+     "t": "30 ngày làm việc, gia hạn một lần 15 ngày làm việc",
+     "pts": 0.4,
+     "key": [
+      "30 ngày",
+      "15 ngày"
+     ]
+    }
+   ],
+   "points": 3.8,
+   "solution": "a) Hai bên có quan hệ liên kết khi một bên nắm giữ trực tiếp hoặc gián tiếp ít nhất 25% vốn góp của bên kia. Công ty mẹ nắm 60% nên thuộc trường hợp này.\nb) Lãi vay thuần = 2.400 − 200 = 2.200.\nEBITDA = lợi nhuận thuần từ hoạt động kinh doanh + lãi vay thuần + khấu hao = 3.000 + 2.200 + 1.200 = 6.400.\nLãi vay tối đa được trừ = 6.400 × 30% = 1.920. Không được trừ = 2.200 − 1.920 = 280.\nc) Thu nhập tính thuế = 3.000 + 280 (lãi vay vượt) + 50 (tiền phạt) = 3.330. Doanh thu năm trước trên 50 tỷ nên thuế suất 20%. Thuế = 666.\nNếu không có quan hệ liên kết thì không bị khống chế 30% EBITDA: thu nhập tính thuế = 3.050, thuế = 610. Chênh lệch 56 = 280 × 20%.\nd) Trong 30 ngày làm việc kể từ khi có yêu cầu của cơ quan thuế khi kiểm tra; có lý do chính đáng được gia hạn một lần không quá 15 ngày làm việc.",
+   "ref": "NĐ 255/2026/NĐ-CP; Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-04",
+   "topic": "tndn",
+   "title": "Trích lập và sử dụng Quỹ phát triển khoa học và công nghệ",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty D có tổng doanh thu mỗi năm trên 50 tỷ đồng, không được ưu đãi thuế, không có lỗ. Năm 2026 thu nhập tính thuế là 10.000, Công ty muốn trích Quỹ phát triển KH&CN mức tối đa.\nTrong thời hạn 5 năm kể từ khi trích, xét hai trường hợp độc lập:\n– Trường hợp 1: đã sử dụng 1.100 đúng mục đích.\n– Trường hợp 2: đã sử dụng 1.500 đúng mục đích.",
+   "asks": [
+    "a) Tính mức trích tối đa, thuế TNDN năm 2026 khi có trích và khi không trích Quỹ.",
+    "b) Với từng trường hợp, tính tỷ lệ sử dụng Quỹ và số thuế TNDN phải nộp lại (chưa kể tiền lãi).",
+    "c) Khoản chi nghiên cứu lấy từ nguồn Quỹ có được tính tiếp vào chi phí được trừ không? Vì sao?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Mức trích tối đa 20% × 10.000 = 2.000",
+     "pts": 0.5,
+     "key": [
+      2000
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Có trích: (10.000 − 2.000) × 20% = 1.600",
+     "pts": 0.5,
+     "key": [
+      1600
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Không trích: 10.000 × 20% = 2.000; giảm nộp 400",
+     "pts": 0.4,
+     "key": [
+      400
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Trường hợp 1: 1.100 / 2.000 = 55%, dưới 70%",
+     "pts": 0.5,
+     "key": [
+      55
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Phần không dùng 900 × 20% = 180 phải nộp lại, cộng tiền lãi",
+     "pts": 0.6,
+     "key": [
+      180
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Trường hợp 2: 1.500 / 2.000 = 75%, đạt mức 70% nên không phải nộp lại",
+     "pts": 0.5,
+     "key": [
+      75
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không, vì khoản trích Quỹ đã được trừ khi tính thuế; tính nữa là trừ hai lần",
+     "pts": 0.5,
+     "key": [
+      "không"
+     ]
+    }
+   ],
+   "points": 3.5,
+   "solution": "a) Mức trích tối đa = 20% thu nhập tính thuế = 2.000.\nCó trích: thuế = (10.000 − 2.000) × 20% = 1.600. Không trích: 10.000 × 20% = 2.000. Số thuế nộp ít hơn trong năm: 400.\nb) Trường hợp 1: tỷ lệ sử dụng = 1.100 / 2.000 = 55%, dưới 70%. Phải nộp ngân sách phần thuế TNDN tính trên số tiền đã trích mà không sử dụng: (2.000 − 1.100) × 20% = 180, và tiền lãi phát sinh từ số thuế này.\nTrường hợp 2: 1.500 / 2.000 = 75%, không dưới 70% nên không phải nộp lại thuế theo quy định này.\nc) Không. Khoản trích Quỹ đã được trừ khỏi thu nhập tính thuế, nên khoản chi lấy từ Quỹ không được tính vào chi phí được trừ nữa. Khoản chi nghiên cứu lấy từ nguồn khác của doanh nghiệp, đủ điều kiện, thì được tính vào chi phí được trừ.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-05",
+   "topic": "tndn",
+   "title": "Xác định thuế suất, miễn và giảm thuế của bốn công ty",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Số liệu năm 2026 của bốn công ty, không công ty nào được ưu đãi đầu tư:\n– Công ty M (độc lập): doanh thu năm 2025 là 2.900, năm 2026 là 4.500; thu nhập tính thuế 300.\n– Công ty N (độc lập): doanh thu năm 2025 là 3.200, năm 2026 là 10.500; thu nhập tính thuế từ kinh doanh 700 và từ chuyển nhượng bất động sản 500 (hạch toán riêng).\n– Công ty P (độc lập): doanh thu năm 2025 là 800, năm 2026 là 1.900; thu nhập tính thuế 120.\n– Công ty Q là công ty con của tập đoàn có doanh thu 500 tỷ đồng: doanh thu năm 2025 là 2.000, năm 2026 là 12.000; thu nhập tính thuế 200.",
+   "asks": [
+    "a) Nêu các mức thuế suất theo tổng doanh thu và năm lấy doanh thu để xét.",
+    "b) Tính thuế TNDN phải nộp của từng công ty, giải thích thuế suất và việc giảm 30%.",
+    "c) Chỉ ra điểm khác nhau giữa năm lấy doanh thu để xác định thuế suất và năm lấy doanh thu để xét giảm 30%."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Đến 1 tỷ miễn; trên 1 đến 3 tỷ 15%; trên 3 đến 50 tỷ 17%; trên 50 tỷ 20%, theo doanh thu năm trước liền kề",
+     "pts": 0.6,
+     "key": [
+      "15",
+      "17",
+      "20"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "M: 300 × 15% = 45; giảm 30% còn 31,5",
+     "pts": 0.6,
+     "key": [
+      31.5
+     ]
+    },
+    {
+     "a": 1,
+     "t": "N: kinh doanh 700 × 17% = 119",
+     "pts": 0.4,
+     "key": [
+      119
+     ]
+    },
+    {
+     "a": 1,
+     "t": "N: bất động sản 500 × 20% = 100; tổng 219; không giảm vì doanh thu 2026 trên 10 tỷ",
+     "pts": 0.6,
+     "key": [
+      219
+     ]
+    },
+    {
+     "a": 1,
+     "t": "P: miễn thuế vì doanh thu năm trước không quá 1 tỷ",
+     "pts": 0.5,
+     "key": [
+      "miễn"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Q: công ty con của bên không đủ điều kiện nên 20%: 40",
+     "pts": 0.5,
+     "key": [
+      40
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thuế suất: doanh thu năm trước liền kề (2025); giảm 30%: doanh thu của chính năm 2026 không quá 10 tỷ",
+     "pts": 0.5,
+     "key": [
+      "2025",
+      "2026"
+     ]
+    }
+   ],
+   "points": 3.7,
+   "solution": "a) Căn cứ tổng doanh thu của kỳ tính thuế năm trước liền kề: từ 1 tỷ trở xuống được miễn thuế; trên 1 đến 3 tỷ 15%; trên 3 đến 50 tỷ 17%; trên 50 tỷ 20%.\nb) M: doanh thu 2025 là 2,9 tỷ, thuế suất 15%: 300 × 15% = 45. Doanh thu 2026 là 4,5 tỷ, không quá 10 tỷ, giảm 30%: còn 31,5.\nN: doanh thu 2025 là 3,2 tỷ, thuế suất 17%: 700 × 17% = 119. Thu nhập chuyển nhượng bất động sản không áp dụng 17% mà 20%: 500 × 20% = 100. Tổng 219. Doanh thu 2026 là 10,5 tỷ, vượt 10 tỷ nên không giảm.\nP: doanh thu 2025 là 0,8 tỷ, độc lập: được miễn thuế.\nQ: là công ty con, bên liên kết không đáp ứng điều kiện doanh thu nên không áp dụng 15%, 17%: 200 × 20% = 40. Doanh thu 2026 là 12 tỷ nên không giảm.\nc) Thuế suất 15%, 17% và diện miễn xét theo doanh thu năm trước liền kề (2025). Giảm 30% theo NĐ 398/2026 xét theo doanh thu của chính kỳ tính thuế (2026), không quá 10 tỷ đồng.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "tv15-tndn-06",
+   "topic": "tndn",
+   "title": "Chi phí cho người lao động bị khống chế",
+   "minutes": 50,
+   "unit": "triệu đồng",
+   "prompt": "Công ty E có doanh thu năm 2025 là 70 tỷ đồng, năm 2026 là 75 tỷ đồng, 80 lao động làm đủ 12 tháng. Lợi nhuận kế toán trước thuế năm 2026 là 2.200. Quỹ tiền lương thực hiện trong năm 9.600. Kế toán đã hạch toán vào chi phí:\n1. Trích dự phòng tiền lương năm sau: 1.800.\n2. Chi phúc lợi (hiếu hỉ, nghỉ mát, hỗ trợ học tập): 1.000, đủ chứng từ.\n3. Trang phục: chi bằng tiền 6/người/năm và mua đồng phục 240 có hóa đơn, chuyển khoản.\n4. Mua bảo hiểm nhân thọ cho 10 quản lý, mỗi người 7/tháng, có ghi trong quy chế tài chính.\n5. Thù lao thành viên góp vốn sáng lập không tham gia điều hành: 120.\n6. Thưởng Tết đã gồm trong quỹ lương, có ghi trong quy chế thưởng, đã chi.",
+   "asks": [
+    "a) Xác định phần không được trừ của từng khoản, giải thích mức khống chế.",
+    "b) Tính thuế TNDN phải nộp năm 2026.",
+    "c) Đến hết 30/6/2027 Công ty mới dùng 1.500 của số dự phòng tiền lương được trừ. Xử lý phần còn lại thế nào?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Dự phòng lương tối đa 17% × 9.600 = 1.632; vượt 168",
+     "pts": 0.5,
+     "key": [
+      1632,
+      168
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Phúc lợi tối đa 1 tháng lương bình quân 800; vượt 200",
+     "pts": 0.5,
+     "key": [
+      800,
+      200
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Trang phục bằng tiền tối đa 5/người: vượt 80; hiện vật 240 được trừ hết",
+     "pts": 0.5,
+     "key": [
+      80
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Bảo hiểm nhân thọ tối đa 5/người/tháng: vượt 2 × 10 × 12 = 240",
+     "pts": 0.5,
+     "key": [
+      240
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Thù lao sáng lập viên không điều hành 120: không được trừ",
+     "pts": 0.4,
+     "key": [
+      120
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Thưởng ghi trong quy chế: được trừ",
+     "pts": 0.2,
+     "key": [
+      "quy chế"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng không được trừ 808; thu nhập tính thuế 3.008",
+     "pts": 0.5,
+     "key": [
+      808,
+      3008
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế 3.008 × 20% = 601,6",
+     "pts": 0.4,
+     "key": [
+      601.6
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Còn 1.632 − 1.500 = 132, giảm chi phí tiền lương năm 2027",
+     "pts": 0.5,
+     "key": [
+      132,
+      "2027"
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) 1. Dự phòng tiền lương được trích tối đa 17% quỹ lương thực hiện: 1.632. Không được trừ 1.800 − 1.632 = 168.\n2. Phúc lợi tối đa 1 tháng lương bình quân thực hiện: 9.600 / 12 = 800. Không được trừ 200.\n3. Trang phục bằng tiền tối đa 5 triệu đồng/người/năm: 80 × 5 = 400; đã chi 480; không được trừ 80. Trang phục bằng hiện vật có hóa đơn không bị khống chế: 240 được trừ.\n4. Bảo hiểm nhân thọ tối đa 5 triệu đồng/người/tháng: 10 × 5 × 12 = 600; đã chi 840; không được trừ 240.\n5. Thù lao của sáng lập viên không trực tiếp điều hành: không được trừ 120.\n6. Tiền thưởng có ghi trong quy chế và đã chi: được trừ.\nb) Tổng không được trừ = 168 + 200 + 80 + 240 + 120 = 808. Thu nhập tính thuế = 2.200 + 808 = 3.008. Doanh thu năm trước trên 50 tỷ nên thuế suất 20%: 601,6. Doanh thu năm 2026 trên 10 tỷ nên không giảm.\nc) Sau 06 tháng kể từ khi kết thúc kỳ tính thuế, số dự phòng chưa dùng hết 1.632 − 1.500 = 132 phải tính giảm chi phí tiền lương của năm 2027.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-07",
+   "topic": "tndn",
+   "title": "Thu nhập khác và chuyển nhượng vốn",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty F (độc lập) có doanh thu năm 2025 là 30 tỷ đồng, năm 2026 là 35 tỷ đồng. Năm 2026 thu nhập từ sản xuất, kinh doanh đã xác định đúng quy định là 1.800, chưa gồm các khoản:\n1. Thanh lý máy móc: thu 350 (chưa thuế GTGT), giá trị còn lại 290, chi phí thanh lý 10.\n2. Chuyển nhượng phần vốn góp tại công ty khác: giá bán 2.500, giá mua 1.700, chi phí chuyển nhượng 40.\n3. Lãi tiền gửi ngân hàng 90.\n4. Thu tiền phạt do khách vi phạm hợp đồng 60; Công ty bị khách khác phạt vi phạm hợp đồng 25.\n5. Khoản phải trả 70 không xác định được chủ nợ.\n6. Cổ tức 300 từ công ty trong nước đã nộp thuế TNDN.\n7. Thu được 45 nợ khó đòi đã xóa sổ.",
+   "asks": [
+    "a) Xác định khoản nào là thu nhập khác, thu nhập miễn thuế; tính từng khoản.",
+    "b) Tính thuế TNDN phải nộp năm 2026.",
+    "c) Vì sao thu nhập chuyển nhượng vốn phải tính riêng?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Thanh lý máy: 350 − 290 − 10 = 50",
+     "pts": 0.4,
+     "key": [
+      50
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Chuyển nhượng vốn: 2.500 − 1.700 − 40 = 760",
+     "pts": 0.5,
+     "key": [
+      760
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Phạt hợp đồng: bù trừ 60 − 25 = 35",
+     "pts": 0.4,
+     "key": [
+      35
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lãi tiền gửi 90, nợ không có chủ 70, nợ khó đòi thu được 45 đều là thu nhập khác",
+     "pts": 0.5,
+     "key": [
+      90,
+      70,
+      45
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Cổ tức 300: thu nhập miễn thuế",
+     "pts": 0.4,
+     "key": [
+      "miễn"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thu nhập áp dụng 17%: 1.800 + 290 = 2.090; thuế 355,3",
+     "pts": 0.6,
+     "key": [
+      355.3
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chuyển nhượng vốn: 760 × 20% = 152",
+     "pts": 0.4,
+     "key": [
+      152
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng thuế 507,3",
+     "pts": 0.4,
+     "key": [
+      507.3
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Mức 15%, 17% không áp dụng cho thu nhập chuyển nhượng vốn, bất động sản",
+     "pts": 0.4,
+     "key": [
+      "không áp dụng|không được áp dụng"
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) 1. Thanh lý tài sản: 350 − 290 − 10 = 50, thu nhập khác.\n2. Chuyển nhượng vốn: 2.500 − 1.700 − 40 = 760.\n3. Lãi tiền gửi 90, thu nhập khác.\n4. Tiền phạt hợp đồng thu được sau khi trừ tiền bị phạt: 60 − 25 = 35.\n5. Nợ phải trả không xác định được chủ nợ: 70, thu nhập khác.\n6. Cổ tức 300: thu nhập miễn thuế vì bên chia đã nộp thuế TNDN.\n7. Nợ khó đòi đã xóa nay thu được: 45, thu nhập khác.\nThu nhập khác (chưa kể chuyển nhượng vốn) = 50 + 90 + 35 + 70 + 45 = 290.\nb) Doanh thu năm trước 30 tỷ nên thuế suất 17%: (1.800 + 290) × 17% = 355,3.\nChuyển nhượng vốn: 760 × 20% = 152. Tổng thuế = 507,3. Doanh thu 2026 trên 10 tỷ nên không giảm 30%.\nc) Các mức thuế suất 15%, 17% không áp dụng cho thu nhập chuyển nhượng vốn, chuyển nhượng bất động sản. Phần này chịu thuế suất phổ thông 20% nên phải xác định riêng.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-08",
+   "topic": "tndn",
+   "title": "Hộ kinh doanh chuyển lên doanh nghiệp: miễn thuế 02 năm",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Hộ kinh doanh của bà H hoạt động liên tục 5 năm, ngày 01/7/2026 chuyển đổi thành Công ty TNHH H (độc lập, thuộc diện doanh nghiệp nhỏ). Số liệu của Công ty:\n– Doanh thu: năm 2026 là 1.500; năm 2027 là 2.600; năm 2028 là 2.800; năm 2029 là 3.500.\n– Kết quả (thu nhập chịu thuế, số âm là lỗ): năm 2026: −100; năm 2027: 400; năm 2028: −50; năm 2029: 600.\nCông ty chọn tính thuế theo thu nhập và hưởng ưu đãi miễn thuế của hộ kinh doanh chuyển đổi.",
+   "asks": [
+    "a) Nêu điều kiện và xác định các năm được miễn thuế.",
+    "b) Tính thuế TNDN phải nộp từng năm 2026 đến 2029.",
+    "c) Số thuế năm 2027 Công ty được lợi nhờ miễn là bao nhiêu (đã xét giảm 30% theo NĐ 398/2026)?",
+    "d) Nếu hộ kinh doanh mới hoạt động 8 tháng trước khi chuyển đổi thì sao?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Hộ hoạt động liên tục ít nhất 12 tháng trước khi chuyển đổi",
+     "pts": 0.4,
+     "key": [
+      "12 tháng"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Miễn 02 năm liên tục từ khi có thu nhập chịu thuế: 2027 và 2028",
+     "pts": 0.6,
+     "key": [
+      "2027",
+      "2028"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "2026 lỗ: không phải nộp; 2027 miễn; 2028 lỗ, vẫn tính là năm miễn thứ hai",
+     "pts": 0.5,
+     "key": [
+      "miễn"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "2029: chuyển lỗ 2028: 600 − 50 = 550",
+     "pts": 0.4,
+     "key": [
+      550
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế 2029: 550 × 15% = 82,5 (doanh thu 2028 là 2,8 tỷ)",
+     "pts": 0.5,
+     "key": [
+      82.5
+     ]
+    },
+    {
+     "a": 2,
+     "t": "2027: (400 − 100) × 15% = 45",
+     "pts": 0.4,
+     "key": [
+      45
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Giảm 30% còn 31,5: số thuế được miễn",
+     "pts": 0.4,
+     "key": [
+      31.5
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Không đủ điều kiện miễn 02 năm này vì chưa đủ 12 tháng",
+     "pts": 0.4,
+     "key": [
+      "12 tháng|không đủ"
+     ]
+    }
+   ],
+   "points": 3.6,
+   "solution": "a) Doanh nghiệp thành lập từ hộ kinh doanh, thuộc diện áp dụng thuế suất 15%, 17%, được miễn thuế 02 năm liên tục kể từ khi có thu nhập chịu thuế; hộ phải hoạt động liên tục ít nhất 12 tháng trước khi chuyển đổi. Bà H hoạt động 5 năm nên đủ. Năm đầu tiên có thu nhập chịu thuế là 2027, vậy miễn 2027 và 2028.\nb) 2026: lỗ 100, không phải nộp.\n2027: được miễn thuế.\n2028: lỗ 50, không phải nộp; thời gian miễn tính liên tục nên năm này vẫn là năm miễn thứ hai.\n2029: hết miễn. Lỗ 2026 (100) đã bù vào thu nhập 2027; lỗ 2028 chuyển 50. Thu nhập tính thuế = 550. Doanh thu năm 2028 là 2,8 tỷ nên thuế suất 15%. Thuế = 82,5. Giảm 30% chỉ áp dụng cho năm 2026, 2027.\nc) Nếu không được miễn, năm 2027: thu nhập tính thuế = 400 − 100 = 300; doanh thu năm 2026 là 1,5 tỷ nên thuế suất 15%: 45. Doanh thu 2027 không quá 10 tỷ nên giảm 30%, còn 31,5. Đây là số thuế được lợi.\nd) Hộ hoạt động chưa đủ 12 tháng liên tục nên Công ty không được miễn thuế 02 năm theo diện này.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "tv15-tndn-09",
+   "topic": "tndn",
+   "title": "Nộp thuế TNDN theo tỷ lệ % doanh thu",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty G (độc lập) có tổng doanh thu năm 2025 là 2.200. Năm 2026 doanh thu 2.400, gồm: bán hàng hóa 1.500; dịch vụ 700; cho thuê tài sản 200. Tỷ lệ % trên doanh thu: hàng hóa 0,3%; dịch vụ 1,5%; cho thuê tài sản 4%.",
+   "asks": [
+    "a) Công ty hạch toán được doanh thu nhưng không xác định được chi phí. Tính thuế TNDN phải nộp năm 2026 sau khi giảm theo NĐ 398/2026.",
+    "b) Nếu Công ty tổ chức sổ sách tốt và xác định được chi phí được trừ là 2.310 thì thuế phải nộp là bao nhiêu? Nếu chi phí là 2.200 thì sao?",
+    "c) Thu nhập tính thuế ở mức nào thì hai cách tính cho cùng số thuế? Rút ra nhận xét."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Hàng hóa 1.500 × 0,3% = 4,5",
+     "pts": 0.3,
+     "key": [
+      4.5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Dịch vụ 700 × 1,5% = 10,5",
+     "pts": 0.3,
+     "key": [
+      10.5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Cho thuê tài sản 200 × 4% = 8",
+     "pts": 0.3,
+     "key": [
+      8
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tổng 23; giảm 30% còn 16,1",
+     "pts": 0.6,
+     "key": [
+      23,
+      16.1
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chi phí 2.310: thu nhập 90 × 15% = 13,5; giảm còn 9,45",
+     "pts": 0.6,
+     "key": [
+      9.45
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chi phí 2.200: thu nhập 200 × 15% = 30; giảm còn 21",
+     "pts": 0.5,
+     "key": [
+      21
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Mức bằng nhau: 23 / 15% ≈ 153,33",
+     "pts": 0.5,
+     "key": [
+      153.33
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thu nhập thấp hơn mức này thì tính theo thu nhập có lợi hơn và ngược lại",
+     "pts": 0.4,
+     "key": [
+      "lợi"
+     ]
+    }
+   ],
+   "points": 3.5,
+   "solution": "a) Thuế theo tỷ lệ % doanh thu: hàng hóa 1.500 × 0,3% = 4,5; dịch vụ 700 × 1,5% = 10,5; cho thuê tài sản 200 × 4% = 8. Tổng = 23.\nDoanh thu năm 2026 không quá 10 tỷ nên giảm 30%: 23 × 70% = 16,1.\nb) Doanh thu năm trước 2,2 tỷ nên thuế suất 15%.\nChi phí 2.310: thu nhập 90; thuế 13,5; sau giảm 9,45.\nChi phí 2.200: thu nhập 200; thuế 30; sau giảm 21.\nc) Hai cách bằng nhau khi thu nhập × 15% = 23, tức thu nhập ≈ 153,33 (cả hai cùng giảm 30% nên không đổi điểm bằng nhau). Thu nhập thấp hơn 153,33 thì tính theo thu nhập có lợi hơn; cao hơn thì tính theo % doanh thu có lợi hơn.\nLưu ý: năm 2026 cách tính % doanh thu dùng cho trường hợp không xác định được chi phí. Từ kỳ tính thuế 2027, doanh nghiệp doanh thu không quá 10 tỷ được lựa chọn cách tính theo Luật 33/2026/QH16.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 398/2026/NĐ-CP; Luật 33/2026/QH16"
+  },
+  {
+   "id": "tv15-tndn-10",
+   "topic": "tndn",
+   "title": "Tạm nộp quý, quyết toán và tiền chậm nộp",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty K có thuế TNDN phải nộp theo quyết toán năm 2026 là 1.200. Trong năm đã tạm nộp đúng hạn: quý 1: 200; quý 2: 250; quý 3: 180; quý 4: 150. Hạn tạm nộp quý 4/2026 là 01/02/2027 (ngày 31/01 là Chủ nhật). Hạn nộp hồ sơ quyết toán là 31/3/2027.\nXét hai trường hợp độc lập:\n– Trường hợp 1: ngày 25/3/2027 nộp hồ sơ quyết toán và nộp đủ thuế còn thiếu.\n– Trường hợp 2: ngày 12/4/2027 mới nộp hồ sơ quyết toán và nộp đủ thuế còn thiếu, không có tình tiết tăng nặng, giảm nhẹ.",
+   "asks": [
+    "a) Tính số thuế còn phải nộp khi quyết toán và số tạm nộp thiếu so với mức tối thiểu.",
+    "b) Trường hợp 1: tính tiền chậm nộp.",
+    "c) Trường hợp 2: tính tiền chậm nộp và mức phạt chậm nộp hồ sơ khai thuế."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Đã tạm nộp 780; còn phải nộp 420",
+     "pts": 0.4,
+     "key": [
+      780,
+      420
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tối thiểu 80% × 1.200 = 960; thiếu 180",
+     "pts": 0.5,
+     "key": [
+      960,
+      180
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Số ngày chậm: từ 02/02 đến 24/3/2027 là 51 ngày",
+     "pts": 0.5,
+     "key": [
+      "51"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "180 × 0,03% × 51 = 2,754",
+     "pts": 0.5,
+     "key": [
+      2.754
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phần 180: từ 02/02 đến 11/4 là 69 ngày: 3,726",
+     "pts": 0.5,
+     "key": [
+      3.726
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phần 240: từ 01/4 đến 11/4 là 11 ngày: 0,792",
+     "pts": 0.5,
+     "key": [
+      0.792
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Tổng tiền chậm nộp 4,518",
+     "pts": 0.4,
+     "key": [
+      4.518
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Chậm nộp hồ sơ 12 ngày: khung 2–5 triệu, mức trung bình 3,5 triệu",
+     "pts": 0.5,
+     "key": [
+      3.5
+     ]
+    }
+   ],
+   "points": 3.8,
+   "solution": "a) Đã tạm nộp = 200 + 250 + 180 + 150 = 780. Còn phải nộp = 1.200 − 780 = 420.\nMức tạm nộp tối thiểu 80% = 960. Thiếu 960 − 780 = 180. Phần còn lại 420 − 180 = 240 được nộp trong hạn quyết toán mà không bị tính chậm nộp.\nb) Tiền chậm nộp tính trên 180, từ ngày tiếp theo hạn tạm nộp quý 4 (02/02/2027) đến ngày liền trước ngày nộp (24/3/2027): 27 + 24 = 51 ngày.\n180 × 0,03% × 51 = 2,754.\nc) Phần 180: từ 02/02 đến 11/4/2027: 27 + 31 + 11 = 69 ngày: 180 × 0,03% × 69 = 3,726.\nPhần 240 quá hạn quyết toán: từ 01/4 đến 11/4/2027: 11 ngày: 240 × 0,03% × 11 = 0,792.\nTổng tiền chậm nộp = 4,518.\nChậm nộp hồ sơ khai thuế 12 ngày (01/4 đến 12/4): khung phạt 2–5 triệu đồng với tổ chức; không có tình tiết tăng nặng, giảm nhẹ nên phạt mức trung bình 3,5 triệu đồng.",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15; Điều 10, 24 NĐ 252/2026/NĐ-CP; Điều 13 NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv15-tndn-11",
+   "topic": "tndn",
+   "title": "Khấu hao tài sản cố định được trừ và không được trừ",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Công ty L (thương mại, sản xuất; độc lập) có doanh thu năm 2025 là 18 tỷ đồng, năm 2026 là 20 tỷ đồng, lợi nhuận kế toán trước thuế năm 2026 là 1.500. Khấu hao đã hạch toán vào chi phí trong năm:\n1. Dây chuyền sản xuất 360; trong năm dừng 4 tháng để bảo trì rồi chạy lại.\n2. Máy không sử dụng cho sản xuất, kinh doanh cả năm: 120.\n3. Ô tô 7 chỗ của ban giám đốc, nguyên giá 2.400, khấu hao đều 8 năm: 300.\n4. Xe tải chở hàng, nguyên giá 1.900: 190.\n5. Nhà nghỉ giữa ca của công nhân tại nhà máy: 60.\n6. Phần khấu hao vượt mức quy định của nhà xưởng: 45.\n7. Thiết bị đã khấu hao hết nhưng vẫn trích: 30.",
+   "asks": [
+    "a) Khoản khấu hao nào được trừ, không được trừ? Giải thích.",
+    "b) Tính thu nhập tính thuế và thuế TNDN phải nộp năm 2026.",
+    "c) Nếu Công ty L kinh doanh vận tải hành khách và xe 7 chỗ dùng để chở khách thì thuế thay đổi thế nào?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Dây chuyền dừng bảo trì dưới 12 tháng: 360 được trừ",
+     "pts": 0.4,
+     "key": [
+      "12 tháng"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Máy không dùng cho kinh doanh: loại 120",
+     "pts": 0.3,
+     "key": [
+      120
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Ô tô 7 chỗ: chỉ tính trên 1.600: được trừ 200, loại 100",
+     "pts": 0.6,
+     "key": [
+      200,
+      100
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Xe tải không bị khống chế 1,6 tỷ: 190 được trừ",
+     "pts": 0.3,
+     "key": [
+      190
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Nhà nghỉ giữa ca phục vụ người lao động: 60 được trừ",
+     "pts": 0.3,
+     "key": [
+      60
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Vượt mức 45 và đã khấu hao hết 30: loại",
+     "pts": 0.4,
+     "key": [
+      45,
+      30
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng loại 295; thu nhập tính thuế 1.795",
+     "pts": 0.5,
+     "key": [
+      295,
+      1795
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế 1.795 × 17% = 305,15",
+     "pts": 0.4,
+     "key": [
+      305.15
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Xe kinh doanh vận tải hành khách không bị khống chế: loại 195, thu nhập 1.695, thuế 288,15",
+     "pts": 0.6,
+     "key": [
+      1695,
+      288.15
+     ]
+    }
+   ],
+   "points": 3.8,
+   "solution": "a) 1. Tài sản tạm dừng để sửa chữa, bảo trì dưới 12 tháng rồi tiếp tục sử dụng: khấu hao trong thời gian dừng vẫn được trừ (360).\n2. Tài sản không sử dụng cho sản xuất, kinh doanh: không được trừ 120.\n3. Ô tô chở người từ 9 chỗ trở xuống: chỉ được trừ khấu hao ứng với nguyên giá đến 1.600: 1.600 / 8 = 200; không được trừ 100.\n4. Xe tải không thuộc loại bị khống chế: được trừ 190.\n5. Nhà nghỉ giữa ca phục vụ người lao động làm việc tại doanh nghiệp: được trừ 60.\n6. Phần vượt mức quy định: không được trừ 45.\n7. Tài sản đã khấu hao hết giá trị: không được trừ 30.\nb) Tổng không được trừ = 120 + 100 + 45 + 30 = 295. Thu nhập tính thuế = 1.500 + 295 = 1.795. Doanh thu năm trước 18 tỷ nên thuế suất 17%: 305,15. Doanh thu 2026 trên 10 tỷ nên không giảm.\nc) Xe dùng cho kinh doanh vận tải hành khách không bị khống chế 1,6 tỷ nên được trừ cả 300. Tổng không được trừ còn 195; thu nhập tính thuế 1.695; thuế = 288,15, giảm 17.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv15-tndn-12",
+   "topic": "tndn",
+   "title": "Quyết toán tổng hợp công ty thương mại nhỏ năm 2026",
+   "minutes": 55,
+   "unit": "triệu đồng",
+   "prompt": "Công ty V (độc lập, nộp GTGT khấu trừ) có tổng doanh thu năm 2025 là 9.000, năm 2026 là 9.600; lợi nhuận kế toán trước thuế năm 2026 là 900. Trong chi phí đã hạch toán có:\n1. Tiền phạt vi phạm hành chính về hóa đơn 15.\n2. Mua hàng 36 (đã có thuế, không khấu trừ GTGT, ghi toàn bộ vào chi phí), có hóa đơn, trả tiền mặt một lần.\n3. Mua rau của một nông dân tự trồng 3 trong một ngày, trả tiền mặt, có Bảng kê thu mua.\n4. Lãi vay ngân hàng: vay 2.000 cả năm, lãi suất 9%/năm. Vốn điều lệ còn thiếu 500 suốt năm 2026 so với tiến độ góp.\n5. Tài trợ xây lớp học cho trường công lập 50, đủ hồ sơ theo quy định.\nDoanh thu tài chính có cổ tức 80 từ công ty trong nước đã nộp thuế TNDN. Lỗ năm 2025 được chuyển 110. Đã tạm nộp 4 quý 60.",
+   "asks": [
+    "a) Xét từng khoản 1 đến 5: được trừ hay không, vì sao?",
+    "b) Tính thu nhập tính thuế năm 2026.",
+    "c) Tính thuế TNDN phải nộp sau khi giảm theo NĐ 398/2026, số còn phải nộp khi quyết toán.",
+    "d) Tính phần tạm nộp thiếu so với mức 80% (tính trên số thuế sau giảm)."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Phạt vi phạm hành chính 15: không được trừ",
+     "pts": 0.3,
+     "key": [
+      15
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Mua hàng 36 trả tiền mặt từ 5 triệu trở lên: không được trừ",
+     "pts": 0.4,
+     "key": [
+      36
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Rau 3 triệu/ngày có Bảng kê, dưới 5 triệu: được trừ",
+     "pts": 0.4,
+     "key": [
+      "bảng kê"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lãi vay ứng với vốn thiếu 500 × 9% = 45: không được trừ",
+     "pts": 0.5,
+     "key": [
+      45
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tài trợ giáo dục đủ hồ sơ: được trừ",
+     "pts": 0.3,
+     "key": [
+      "giáo dục|trường"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "900 + 15 + 36 + 45 − 80 − 110 = 806",
+     "pts": 0.6,
+     "key": [
+      806
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thuế suất 17% (doanh thu 2025 là 9 tỷ): 137,02",
+     "pts": 0.4,
+     "key": [
+      137.02
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Giảm 30% còn 95,914",
+     "pts": 0.4,
+     "key": [
+      95.914
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Còn phải nộp 35,914",
+     "pts": 0.3,
+     "key": [
+      35.914
+     ]
+    },
+    {
+     "a": 3,
+     "t": "80% = 76,731; thiếu 16,731",
+     "pts": 0.5,
+     "key": [
+      76.731,
+      16.731
+     ]
+    }
+   ],
+   "points": 4.1,
+   "solution": "a) 1. Tiền phạt vi phạm hành chính: không được trừ 15.\n2. Hóa đơn từ 5 triệu đồng trở lên trả tiền mặt: không được trừ 36.\n3. Mua nông sản của người trực tiếp sản xuất, có Bảng kê, giá trị trong ngày 3 triệu (dưới 5 triệu): được trừ.\n4. Lãi vay tương ứng vốn điều lệ còn thiếu: 500 × 9% = 45 không được trừ; phần còn lại 135 được trừ.\n5. Tài trợ cho giáo dục đúng đối tượng, đủ hồ sơ: được trừ.\nb) Thu nhập chịu thuế = 900 + 15 + 36 + 45 = 996. Trừ thu nhập miễn thuế (cổ tức) 80, trừ lỗ được chuyển 110. Thu nhập tính thuế = 806.\nc) Doanh thu năm 2025 là 9 tỷ nên thuế suất 17%: 806 × 17% = 137,02. Doanh thu năm 2026 là 9,6 tỷ, không quá 10 tỷ nên giảm 30%: 137,02 × 70% = 95,914. Còn phải nộp = 95,914 − 60 = 35,914.\nd) 80% × 95,914 = 76,731. Thiếu 76,731 − 60 = 16,731, bị tính tiền chậm nộp 0,03%/ngày từ sau hạn tạm nộp quý 4.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 398/2026/NĐ-CP; NĐ 252/2026/NĐ-CP"
   }
  ]
 }
