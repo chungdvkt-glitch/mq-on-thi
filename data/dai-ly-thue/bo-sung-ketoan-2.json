@@ -1,0 +1,186 @@
+{
+ "questions": [
+  {
+   "id": "b13-nghiepvu-1",
+   "topic": "nghiepvu",
+   "q": "Mua hàng hóa giá chưa thuế 50 triệu, thuế GTGT 10% được khấu trừ, chưa trả tiền. Định khoản đúng là:",
+   "options": [
+    "Nợ 156: 55 / Có 331: 55",
+    "Nợ 632: 50; Nợ 133: 5 / Có 331: 55",
+    "Nợ 156: 50; Nợ 3331: 5 / Có 331: 55",
+    "Nợ 156: 50; Nợ 133: 5 / Có 331: 55"
+   ],
+   "answer": 3,
+   "explain": "Thuế được khấu trừ ghi TK 133, không tính vào giá gốc hàng.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-2",
+   "topic": "nghiepvu",
+   "q": "Khách hàng thanh toán trước hạn được hưởng chiết khấu thanh toán, bên bán ghi vào:",
+   "options": [
+    "TK 521 – Các khoản giảm trừ doanh thu",
+    "TK 811 – Chi phí khác",
+    "TK 641 – Chi phí bán hàng",
+    "TK 635 – Chi phí tài chính"
+   ],
+   "answer": 3,
+   "explain": "Chiết khấu thanh toán là chi phí tài chính; chiết khấu thương mại mới giảm trừ doanh thu.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-3",
+   "topic": "nghiepvu",
+   "q": "Tính lương phải trả cho nhân viên bán hàng 80 triệu, định khoản là:",
+   "options": [
+    "Nợ 622 / Có 334: 80",
+    "Nợ 642 / Có 334: 80",
+    "Nợ 334 / Có 641: 80",
+    "Nợ 641 / Có 334: 80"
+   ],
+   "answer": 3,
+   "explain": "Lương bộ phận bán hàng tính vào chi phí bán hàng.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-4",
+   "topic": "nghiepvu",
+   "q": "Khấu trừ thuế TNCN của người lao động vào lương, định khoản là:",
+   "options": [
+    "Nợ 3335 / Có 334",
+    "Nợ 334 / Có 3335",
+    "Nợ 3335 / Có 112",
+    "Nợ 642 / Có 3335"
+   ],
+   "answer": 1,
+   "explain": "Khấu trừ làm giảm khoản phải trả người lao động, tăng thuế TNCN phải nộp.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-5",
+   "topic": "nghiepvu",
+   "q": "Khoản dự phòng phải thu khó đòi cần trích cuối năm nay 30 triệu, số dư đã trích 45 triệu. Bút toán đúng là:",
+   "options": [
+    "Trích thêm 30 triệu: Nợ 642 / Có 2293",
+    "Trích thêm 15 triệu: Nợ 642 / Có 2293",
+    "Hoàn nhập 45 triệu: Nợ 2293 / Có 711",
+    "Hoàn nhập 15 triệu: Nợ 2293 / Có 642"
+   ],
+   "answer": 3,
+   "explain": "Số cần lập nhỏ hơn số đã lập thì hoàn nhập phần chênh lệch, ghi giảm chi phí quản lý.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-6",
+   "topic": "nghiepvu",
+   "q": "Xác định thuế TNDN hiện hành phải nộp trong năm, định khoản là:",
+   "options": [
+    "Nợ 3334 / Có 8211",
+    "Nợ 421 / Có 3334",
+    "Nợ 642 / Có 3334",
+    "Nợ 8211 / Có 3334"
+   ],
+   "answer": 3,
+   "explain": "Chi phí thuế TNDN hiện hành ghi TK 8211, thuế phải nộp TK 3334.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-7",
+   "topic": "nghiepvu",
+   "q": "Xuất kho hàng gửi đại lý bán đúng giá, hàng chưa bán được. Kế toán ghi:",
+   "options": [
+    "Nợ 632 / Có 156",
+    "Nợ 157 / Có 156",
+    "Nợ 131 / Có 511",
+    "Nợ 151 / Có 156"
+   ],
+   "answer": 1,
+   "explain": "Hàng gửi đại lý chưa được xác định tiêu thụ, theo dõi trên TK 157.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-nghiepvu-8",
+   "topic": "nghiepvu",
+   "q": "Mua công cụ dụng cụ 36 triệu dùng cho quản lý, phân bổ 24 tháng. Chi phí mỗi tháng là:",
+   "options": [
+    "3 triệu đồng",
+    "1,5 triệu đồng",
+    "36 triệu đồng",
+    "0,75 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "36 / 24 = 1,5 triệu/tháng: Nợ 642 / Có 242.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-bctc-1",
+   "topic": "bctc",
+   "q": "Khoản khách hàng trả tiền trước (dư Có TK 131) được trình bày trên Báo cáo tình hình tài chính ở:",
+   "options": [
+    "Tài sản, ghi số âm",
+    "Nợ phải trả",
+    "Vốn chủ sở hữu",
+    "Không trình bày"
+   ],
+   "answer": 1,
+   "explain": "Không bù trừ dư Nợ và dư Có TK 131; dư Có là người mua trả tiền trước, thuộc nợ phải trả.",
+   "ref": "TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-bctc-2",
+   "topic": "bctc",
+   "q": "Tiền chi mua tài sản cố định được trình bày trên Báo cáo lưu chuyển tiền tệ thuộc hoạt động:",
+   "options": [
+    "Tài chính",
+    "Kinh doanh",
+    "Không trình bày",
+    "Đầu tư"
+   ],
+   "answer": 3,
+   "explain": "Mua, thanh lý TSCĐ là luồng tiền từ hoạt động đầu tư.",
+   "ref": "VAS 24"
+  },
+  {
+   "id": "b13-bctc-3",
+   "topic": "bctc",
+   "q": "Doanh thu 900, các khoản giảm trừ 40, giá vốn 600 (triệu đồng). Lợi nhuận gộp là:",
+   "options": [
+    "300 triệu đồng",
+    "220 triệu đồng",
+    "860 triệu đồng",
+    "260 triệu đồng"
+   ],
+   "answer": 3,
+   "explain": "Doanh thu thuần 860 − giá vốn 600 = 260.",
+   "ref": "Mẫu B02-DN TT 99/2025/TT-BTC"
+  },
+  {
+   "id": "b13-bctc-4",
+   "topic": "bctc",
+   "q": "Theo phương pháp gián tiếp, chi phí khấu hao TSCĐ được:",
+   "options": [
+    "Trình bày ở hoạt động tài chính",
+    "Trừ khỏi lợi nhuận trước thuế",
+    "Trình bày ở hoạt động đầu tư",
+    "Cộng vào lợi nhuận trước thuế"
+   ],
+   "answer": 3,
+   "explain": "Khấu hao là chi phí không bằng tiền nên cộng ngược lại.",
+   "ref": "VAS 24"
+  },
+  {
+   "id": "b13-bctc-5",
+   "topic": "bctc",
+   "q": "Khoản vay phải trả trong vòng 8 tháng kể từ ngày kết thúc kỳ kế toán được trình bày là:",
+   "options": [
+    "Nợ ngắn hạn",
+    "Tài sản ngắn hạn",
+    "Nợ dài hạn",
+    "Vốn chủ sở hữu"
+   ],
+   "answer": 0,
+   "explain": "Đến hạn trong 12 tháng thì phân loại ngắn hạn.",
+   "ref": "TT 99/2025/TT-BTC"
+  }
+ ]
+}

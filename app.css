@@ -45,7 +45,6 @@ h1{font-size:22px;margin:4px 0 12px}h2{font-size:18px;margin:20px 0 10px}h3{font
 .ref{font-size:13px;color:var(--muted);margin-top:6px}
 .badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--gold-bg);color:var(--gold-ink);border:1px solid var(--gold)}
 .badge.green{background:var(--green-bg);color:var(--green-2);border-color:var(--green-2)}
-.flash{min-height:180px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;font-size:17px;white-space:pre-wrap}
 .pre{white-space:pre-wrap}
 textarea,input,select{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 textarea{min-height:140px}
@@ -56,9 +55,18 @@ label{display:block;font-size:14px;color:var(--muted);margin:10px 0 4px}
 .qnav button.done{background:var(--green-bg);border-color:var(--green-2)}
 .qnav button.flag{border-color:var(--gold);border-width:2px}
 .qnav button.cur{outline:2px solid var(--green-2)}
-.diff ins{background:var(--ok-bg);text-decoration:none}.diff del{background:var(--bad-bg)}
 table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
 #toast{position:fixed;left:50%;bottom:calc(80px + var(--safe-b));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9;max-width:90vw}
 #toast.show{opacity:1}
 .err{color:var(--bad);font-size:13px;margin-top:4px}
 @media (min-width:900px){main{padding-top:24px}}
+
+.kw{color:var(--green-2)}
+mark{background:var(--gold-bg);color:var(--gold-ink);font-weight:600;padding:0 4px;border-radius:4px}
+.sum{margin:0;padding-left:20px}.sum li{margin:6px 0}
+details.card>summary{cursor:pointer;font-weight:600;min-height:28px}details.card[open]>summary{margin-bottom:12px}
+textarea.ans{min-height:190px;line-height:1.6;resize:vertical}
+.ask{font-size:16px;color:var(--ink);font-weight:600;margin:4px 0 8px}
+.mine{white-space:pre-wrap;border-left:3px solid var(--line);padding:4px 12px;margin:6px 0 10px;overflow-wrap:anywhere}
+.tl-line{border-top:1px solid var(--line);padding:10px 0}.tl-pts{float:right;font-size:12px;opacity:.7}
+.tl-chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer;color:var(--ink);margin:0}.tl-chk input{width:22px;height:22px;flex:none;margin-top:2px}

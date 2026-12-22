@@ -86,7 +86,8 @@
     }
    ],
    "solution": "1. Nợ 152: 201; Nợ 133: 20,1 / Có 331: 215,6; Có 111: 5,5.\n2. Nợ 156: 275 / Có 331: 250; Có 3333: 25. Nợ 133 / Có 33312: 27,5. Nộp thuế: Nợ 3333: 25, Nợ 33312: 27,5 / Có 112: 52,5.\n3. Nợ 131: 125 / Có 511: 100; Có 33311: 10; Có 3387: 15. Nợ 112 / Có 131: 35. Nợ 632 / Có 156: 70.\n4. Nợ 112: 108,9; Nợ 635: 1,1 / Có 131: 110.\n5. Nợ 214: 270; Nợ 811: 30 / Có 211: 300. Nợ 112: 44 / Có 711: 40; Có 33311: 4. Nợ 811 / Có 111: 2.\n6. Nợ 1381 / Có 152: 6. Nợ 334: 3; Nợ 632: 3 / Có 1381: 6.\n7. Nợ 642 / Có 2293: 25.\n8. Nợ 242 / Có 153: 24. Nợ 641 / Có 242: 2.\n9. Nợ 1122 / Có 413: 2; kết chuyển Nợ 413 / Có 515: 2.\n10. Nợ 211: 480; Nợ 133: 48 / Có 341: 500; Có 112: 28.\nGhi chú: đối chiếu số hiệu tài khoản và mức trích dự phòng theo TT 99/2025/TT-BTC và quy định hiện hành.",
-   "ref": "TT 99/2025/TT-BTC; VAS 02, 03, 10, 14"
+   "ref": "TT 99/2025/TT-BTC; VAS 02, 03, 10, 14",
+   "topic": "nghiepvu"
   },
   {
    "id": "tl-gt-01",
@@ -127,7 +128,8 @@
     }
    ],
    "solution": "Sản phẩm chuẩn 1.600; giá thành đơn vị chuẩn 1,05 (NVL 0,525; NC 0,2625; SXC 0,2625).\nA: 1.050 (NVL 525, NC 262,5, SXC 262,5), đơn vị 1,05.\nB: 630 (NVL 315, NC 157,5, SXC 157,5), đơn vị 1,575.",
-   "ref": "Chế độ kế toán doanh nghiệp, phương pháp tính giá thành"
+   "ref": "Chế độ kế toán doanh nghiệp, phương pháp tính giá thành",
+   "topic": "nghiepvu"
   },
   {
    "id": "tl-hl-01",
@@ -163,7 +165,8 @@
     }
    ],
    "solution": "Nợ 8211 / Có 3334: 210. Nợ 243 / Có 8212: 10. Chi phí thuế TNDN = 200 (= 1.000 × 20%).\nNăm 2030 và 2031: Nợ 8212 / Có 243: 20 mỗi năm.",
-   "ref": "VAS 17"
+   "ref": "VAS 17",
+   "topic": "nguyentac"
   },
   {
    "id": "tl-ss-01",
@@ -190,7 +193,8 @@
     }
    ],
    "solution": "Điều chỉnh hồi tố, không ghi vào chi phí 2026: Nợ 4211: 80, Nợ 3334: 20 / Có 214: 100. Điều chỉnh số liệu so sánh năm 2025 trên BCTC 2026 và thuyết minh sai sót. Song song, khai bổ sung quyết toán TNDN 2025 để giảm thuế 20.",
-   "ref": "VAS 29"
+   "ref": "VAS 29",
+   "topic": "nguyentac"
   },
   {
    "id": "tl-ts-01",
@@ -236,7 +240,8 @@
     }
    ],
    "solution": "1. Nợ 211: 620; Nợ 133: 62 / Có 112: 682. Khấu hao: Nợ 642 (hoặc 627) / Có 214: 124.\n2. Nợ 214: 180; Nợ 811: 120 / Có 211: 300. Nợ 131 / Có 711: 150 (và thuế GTGT nếu có); nhận tài sản mới ghi Nợ 211 / Có 131.\n3. Nợ 112 / Có 511 (doanh thu kinh doanh BĐS đầu tư): 60, Có 33311 nếu chịu thuế.\n4. Nợ 242 / Có 112: 48; phân bổ Nợ 642 / Có 242: 24.",
-   "ref": "VAS 03, 05; TT 99/2025/TT-BTC"
+   "ref": "VAS 03, 05; TT 99/2025/TT-BTC",
+   "topic": "nghiepvu"
   },
   {
    "id": "tl-gt-02",
@@ -266,7 +271,8 @@
     }
    ],
    "solution": "Dở dang cuối = 1.000/1.000 × 200 = 200. Tổng giá thành = 100 + (900 + 300 + 200) − 200 = 1.300. Đơn vị = 1,625.",
-   "ref": "Chế độ kế toán doanh nghiệp"
+   "ref": "Chế độ kế toán doanh nghiệp",
+   "topic": "nghiepvu"
   },
   {
    "id": "tl-tg-01",
@@ -295,7 +301,8 @@
     }
    ],
    "solution": "Mua: Nợ 156 / Có 331: 502. Trả: Nợ 331: 502 (tỷ giá ghi sổ đích danh); Nợ 635: 2 / Có 1122: 504 (tỷ giá ghi sổ bình quân).",
-   "ref": "VAS 10; TT 99/2025/TT-BTC"
+   "ref": "VAS 10; TT 99/2025/TT-BTC",
+   "topic": "nghiepvu"
   },
   {
    "id": "tl-lctt-01",
@@ -319,7 +326,8 @@
     }
    ],
    "solution": "Lợi nhuận trước thay đổi vốn lưu động = 800 + 120 + 20 − 30 + 40 = 950. Trừ tăng phải thu 90, tăng tồn kho 60; cộng tăng phải trả 50; trừ lãi vay đã trả 40, thuế TNDN đã nộp 150 → 660.",
-   "ref": "VAS 24; Mẫu B03 TT 99/2025/TT-BTC"
+   "ref": "VAS 24; Mẫu B03 TT 99/2025/TT-BTC",
+   "topic": "bctc"
   }
  ]
 }

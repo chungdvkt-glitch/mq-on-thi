@@ -10,7 +10,7 @@ App ôn thi chứng chỉ chạy offline (PWA) trên iPhone, iPad, laptop. Kế 
 ## Cấu trúc
 ```
 index.html, app.css, app.js   khung app (không cần sửa khi thêm chứng chỉ)
-essay.js                       tab Luyện đề: Ôn thi tổng hợp (đề ngẫu nhiên, không lặp) + Bài tự luận chấm barem
+essay.js                       bài tập tự luận viết lời giải + thi thử theo chuyên đề và tổng hợp (không trùng đề liền trước)
 plan.js                        tab Lịch học: buổi học hôm nay trên trang chủ, nút "Hôm nay bận" dời lịch
 sw.js                          lưu offline
 data/catalog.json              danh sách kỳ thi → môn → file nội dung, cấu hình đề thi thử
@@ -47,8 +47,11 @@ Gói Đại lý thuế được sinh từ `tools/gen_dai_ly_thue.py` (kèm `tool
 `python3 tools/gen_dai_ly_thue.py data`. Thêm câu mới vào cuối mỗi phần để giữ nguyên `id` câu cũ.
 Mỗi lần cập nhật nội dung, tăng tên bộ nhớ đệm `CACHE` trong `sw.js` và đẩy lên cả nhánh `main` lẫn `gh-pages`.
 
-## Bài tự luận, ôn thi tổng hợp, lịch học
-- Bài tự luận: file `data/<ky-thi>/tu-luan-<mon>.json`, khai trong `catalog.json` ở trường `essays` của môn. Mỗi bài: `id, title, points, minutes, unit, prompt, lines[{label, answer, pts, explain, tol?}], solution, ref, review?`. Tổng `pts` các dòng bằng `points`.
-- Ôn thi tổng hợp dùng chung ngân hàng trắc nghiệm, bài tự luận và bài tính toán ngắn; `exam.essayPoints` là số điểm tự luận theo thang đề (mặc định 7). Câu đã gặp được ghi lại trên máy, chỉ lặp khi đã dùng hết.
-- Lịch học: file khai ở trường `plan` của kỳ thi: `start, weekend, holidays, slots, sessions[{phase, do[4 ca]}]`. Ngày học tự tính, bỏ chủ nhật, ngày lễ và ngày bận anh đánh dấu trong app.
-- Câu đã thuộc (đúng từ 3 lần, lần gần nhất đúng, tỷ lệ đúng từ 75%) được bỏ khỏi đề tổng hợp, lượt ôn bổ sung và trắc nghiệm chuyên đề; nếu số câu còn lại không đủ thì app lấy lại cả câu đã thuộc.
+## Tóm tắt, bài tự luận, thi thử, lịch học (từ bản 13)
+- Tóm tắt: file khai ở trường `summary` của môn, `{topics: {<chuyên đề>: {intro, ref, sections: [{h, items}]}}}`. Trong `items`: `**từ khóa**`, `==mức tiền, tỷ lệ, thời hạn==`. Ghi chú (`notes`) hiện ở mục "Tra cứu chi tiết".
+- Bài tự luận: file khai ở trường `essays`. Mỗi bài: `id, topic, title, points, minutes, unit, prompt, asks[], rubric[{a, t, pts, key}], solution, ref`. `a` là thứ tự câu hỏi; `key` là số hoặc cụm từ để app gợi ý tích barem. Bài cũ dùng `lines[{label, answer, pts, explain}]` vẫn chạy.
+- Thi thử theo chuyên đề: cấu hình `exam.topic` (`counts, minutes, mcqPoints, exercises, essays`). Muốn đề sau không trùng đề trước, mỗi chuyên đề phải có ít nhất 2 lần số câu của đề. Lịch sử đề: `S.examHist`.
+- Sửa nội dung bản 13: sửa file trong `tools/ban13/` rồi chạy `python3 tools/ban13/build.py`. Không đổi thứ tự câu đã có vì `id` đánh theo thứ tự; câu mới thêm vào cuối chuyên đề. Không chạy lại `gen_dai_ly_thue.py`.
+- Đã bỏ chức năng Thẻ ghi nhớ và Chép lại để nhớ; mảng `cards` trong dữ liệu không còn hiển thị.
+- Lịch học: file khai ở trường `plan` của kỳ thi: `start, weekend, holidays, slots, sessions[{phase, do[4 ca]}]`.
+- Câu đã thuộc (đúng từ 3 lần, lần gần nhất đúng, tỷ lệ đúng từ 75%) được bỏ khỏi trắc nghiệm chuyên đề và ra sau trong đề thi thử.

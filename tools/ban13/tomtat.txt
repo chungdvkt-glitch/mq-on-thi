@@ -1,0 +1,293 @@
+@@qlt|Thuế được quản lý theo cơ chế NNT tự tính, tự khai, tự nộp, tự chịu trách nhiệm; cơ quan thuế quản lý theo rủi ro và mức độ tuân thủ.|Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP; TT 89/2026, TT 90/2026, TT 109/2026/TT-BTC; NĐ 125/2020/NĐ-CP (VBHN 27/2026)
+# 1. Văn bản và hiệu lực
+- **Luật 108/2025/QH15** hiệu lực ==01/7/2026==, thay Luật 38/2019. Riêng Điều 13 (thuế hộ, cá nhân kinh doanh) và Điều 26 (hóa đơn điện tử) áp dụng sớm từ ==01/01/2026==.
+- **NĐ 252/2026** quy định chi tiết; **TT 89/2026** thủ tục, mẫu biểu; **TT 90/2026** đăng ký thuế; **TT 109/2026** đại lý thuế, đánh giá năng lực.
+# 2. Nguyên tắc quản lý thuế
+- Công khai, minh bạch, bình đẳng, lấy NNT làm trung tâm.
+- **Bản chất hoạt động quyết định nghĩa vụ thuế**; giao dịch liên kết theo nguyên tắc giao dịch độc lập.
+- Áp dụng **quản lý rủi ro** và **quản lý tuân thủ**; phù hợp thông lệ quốc tế.
+- NNT tuân thủ tốt, rủi ro thấp ít nhất ==02 năm== liên tục, có kết nối dữ liệu điện tử và kiểm soát nội bộ: được **chế độ ưu tiên** (hoàn trước kiểm sau, không vào kế hoạch kiểm tra tại trụ sở).
+# 3. Đăng ký thuế
+- Doanh nghiệp đăng ký cùng đăng ký kinh doanh (một cửa liên thông); đối tượng khác đăng ký trực tiếp với cơ quan thuế trong ==10 ngày làm việc==.
+- Hộ, cá nhân dùng **số định danh cá nhân** thay mã số thuế.
+- Thay đổi thông tin: ==10 ngày làm việc==. Tạm ngừng kinh doanh: báo trước ít nhất ==01 ngày làm việc==.
+# 4. Khai thuế: khai gì, hạn nào
+- **Từng lần phát sinh**: ngày thứ ==10==. **Tháng**: ngày ==20 tháng sau==. **Quý**: ngày cuối ==tháng đầu quý sau==.
+- **Quyết toán năm**: ngày cuối ==tháng thứ 3==; cá nhân tự quyết toán TNCN: ngày cuối ==tháng thứ 4==; giải thể, chấm dứt hoạt động: ==45 ngày== từ ngày có quyết định.
+- Hạn trùng ngày nghỉ thì lùi sang **ngày làm việc tiếp theo**.
+- Tạm ngừng kinh doanh trọn kỳ thì không phải nộp hồ sơ khai của kỳ đó.
+- Gia hạn nộp hồ sơ (thiên tai, hỏa hoạn, tai nạn bất ngờ): ==30 ngày== với tờ khai; ==60 ngày== với quyết toán.
+# 5. Khai bổ sung
+- Được khai bổ sung trong ==05 năm== từ ngày hết hạn nộp hồ sơ của kỳ có sai sót, **trước khi công bố quyết định thanh tra, kiểm tra**.
+- Làm **tăng** thuế: nộp đủ phần tăng và **tiền chậm nộp**. Làm **giảm** thuế: điều chỉnh giảm, bù trừ hoặc hoàn.
+# 6. Nộp thuế, chậm nộp, ấn định
+- Tự tính thì hạn nộp thuế trùng **hạn nộp hồ sơ khai**. Tạm nộp TNDN 4 quý không thấp hơn ==80%== số quyết toán năm.
+- **Tiền chậm nộp = số thuế chậm × ==0,03%/ngày== × số ngày chậm**, tính liên tục từ ngày sau hạn nộp đến ngày liền trước ngày nộp tiền.
+- **Ấn định thuế** khi không đăng ký, không khai, khai không đúng mà không giải trình, không xuất trình sổ sách, chứng từ.
+# 7. Hoàn thuế, nộp thừa, miễn số nhỏ
+- **Hoàn trước, kiểm tra sau**: ==06 ngày làm việc==. **Kiểm tra trước, hoàn sau**: ==10 ngày làm việc== từ khi có kết luận hoặc quyết định xử lý sau kiểm tra.
+- Nộp thừa: bù trừ nợ, bù kỳ sau hoặc hoàn. Quá ==10 năm== không đề nghị thì không hoàn.
+- Miễn số thuế từ ==50.000 đồng== trở xuống với quyết toán TNCN tiền lương, hộ kinh doanh.
+# 8. Kiểm tra thuế
+- Ưu tiên kiểm tra **điện tử, từ xa** tại cơ quan thuế trước khi kiểm tra tại trụ sở NNT.
+- Tại trụ sở: không quá ==01 lần/năm== cùng nội dung theo kế hoạch; ==20 ngày==, gia hạn một lần ==20 ngày== (có giao dịch liên kết ==40 + 40==).
+# 9. Nợ thuế và cưỡng chế
+- Quá hạn ==30 ngày==: thông báo nợ. Quá ==90 ngày==: **cưỡng chế** và công khai thông tin.
+- Biện pháp: trích tiền tài khoản, phong tỏa; khấu trừ lương; ngừng làm thủ tục hải quan; **ngừng sử dụng hóa đơn**; kê biên, bán đấu giá; thu tiền do bên thứ ba giữ; thu hồi giấy phép.
+- **Nộp dần**: tối đa ==12 tháng==, phải có bảo lãnh. **Xóa nợ**: nợ quá ==10 năm==, đã cưỡng chế hết biện pháp.
+- **Tạm hoãn xuất cảnh**: cá nhân, chủ hộ nợ từ ==50 triệu==; người đại diện doanh nghiệp nợ từ ==500 triệu==; đều quá hạn từ ==120 ngày==.
+# 10. Xử phạt
+- **Khai sai** dẫn đến thiếu thuế: phạt ==20%== số thiếu. **Trốn thuế**: phạt ==1–3 lần== số thuế trốn. Đều phải nộp đủ thuế và tiền chậm nộp.
+- **Chậm nộp hồ sơ khai** (tổ chức): 1–30 ngày ==2–5 triệu==; 31–60 ngày ==5–8 triệu==; 61–90 ngày ==8–15 triệu==. Cá nhân, hộ bằng một nửa.
+- Mức phạt cụ thể là **trung bình khung**, mỗi tình tiết tăng nặng, giảm nhẹ cộng trừ 10%.
+- Thời hiệu xử phạt: thủ tục, hóa đơn ==02 năm==; khai sai, trốn thuế ==05 năm==; truy thu ==10 năm==.
+- Làm theo **văn bản hướng dẫn, quyết định xử lý** của cơ quan có thẩm quyền: không bị phạt, không tính chậm nộp.
+# 11. Đại lý thuế
+- Doanh nghiệp có ít nhất ==02 người== đủ tiêu chuẩn chuyên môn về thuế, làm việc **toàn thời gian**.
+- Dịch vụ: đăng ký, khai, nộp, quyết toán, hồ sơ miễn giảm hoàn, tư vấn thuế. Làm kế toán cho DN siêu nhỏ, hộ kinh doanh khi có ít nhất ==01 người== có chứng chỉ kế toán viên.
+- Cập nhật kiến thức tối thiểu ==24 giờ/năm==; môn thi đạt được bảo lưu ==36 tháng==. Phải **giữ bí mật** thông tin NNT.
+@@hoadon|Người bán phải lập hóa đơn giao người mua khi bán hàng hóa, cung cấp dịch vụ, kể cả hàng khuyến mại, cho, biếu, tặng, trả thay lương; không phân biệt giá trị từng lần bán.|NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC; NĐ 125/2020/NĐ-CP (sđ NĐ 310/2025, NĐ 291/2026)
+# 1. Văn bản
+- **NĐ 254/2026** thay NĐ 123/2020 và NĐ 70/2025; **TT 91/2026** thay TT 32/2025, cùng hiệu lực ==01/7/2026==. Xử phạt theo **NĐ 125/2020** đã sửa đổi.
+# 2. Các loại hóa đơn, chứng từ
+- **Hóa đơn GTGT** (mẫu số ==1==): người bán khai theo phương pháp khấu trừ.
+- **Hóa đơn bán hàng** (mẫu số ==2==): người bán khai theo phương pháp trực tiếp, tổ chức trong khu phi thuế quan.
+- Mẫu ==3== bán tài sản công, ==4== hàng dự trữ quốc gia, ==5== tem, vé, thẻ, ==6== phiếu xuất kho nội bộ và gửi bán đại lý, ==7== hóa đơn thương mại điện tử (xuất khẩu, dịch vụ ra nước ngoài).
+- **Có mã** (được cơ quan thuế cấp mã trước khi gửi người mua) và **không mã** (điện lực, xăng dầu, viễn thông, ngân hàng, bảo hiểm… đủ điều kiện). DN rủi ro cao phải dùng hóa đơn **có mã**.
+- **Từ máy tính tiền**: kết nối dữ liệu với cơ quan thuế, không bắt buộc chữ ký số, vẫn được dùng để khấu trừ và tính chi phí.
+# 3. Đọc ký hiệu hóa đơn (6 ký tự)
+- Ký tự 1: ==C== có mã, ==K== không mã. Ký tự 2–3: năm lập. Ký tự 4: loại sử dụng (==T== DN đăng ký, ==L== cấp từng lần, ==M== máy tính tiền, ==N== xuất kho nội bộ, ==B== gửi đại lý, ==X== thương mại điện tử). Ký tự 5–6: người bán tự đặt.
+- Ví dụ **1C26TAB**: hóa đơn GTGT, có mã, lập năm 2026, DN đăng ký sử dụng.
+# 4. Thời điểm lập hóa đơn
+- **Bán hàng hóa**: khi chuyển giao quyền sở hữu, quyền sử dụng, **không phân biệt đã thu tiền hay chưa**.
+- **Dịch vụ**: khi hoàn thành; **thu tiền trước hoặc trong khi làm thì lập khi thu tiền** (trừ tiền đặt cọc).
+- **Xây dựng, lắp đặt**: khi nghiệm thu, bàn giao; tiền tạm ứng chưa phải lập hóa đơn.
+- **Xuất khẩu**: chậm nhất ==ngày làm việc tiếp theo== từ ngày thông quan.
+- **Cần đối soát** (viễn thông, điện nước, giao hàng số lượng lớn): chậm nhất ==ngày 07 tháng sau==. Bảo hiểm, vé máy bay qua đại lý: ==ngày 10 tháng sau==. **Xăng dầu bán lẻ**: từng lần bán.
+- Giao nhiều lần: mỗi lần giao lập một hóa đơn theo khối lượng, giá trị giao.
+# 5. Không phải lập hóa đơn
+- Góp vốn bằng tài sản; điều chuyển tài sản nội bộ, khi chia, tách, sáp nhập; luân chuyển nội bộ để tiếp tục sản xuất; nhận bồi thường, thưởng, thu hộ, chi hộ.
+# 6. Nội dung bắt buộc
+- Tên, ký hiệu, số hóa đơn; tên, địa chỉ, MST người bán, người mua (cá nhân không kinh doanh không bắt buộc MST); hàng hóa, đơn vị tính, số lượng, đơn giá; thuế suất, tiền thuế; **chữ ký số**; thời điểm lập.
+- Ký số khác ngày lập: chậm nhất ==ngày làm việc tiếp theo==.
+# 7. Xử lý hóa đơn sai
+- Sai **tên, địa chỉ** nhưng đúng MST và số tiền: thông báo người mua, gửi **Mẫu 04/SS-HĐĐT**, không lập lại.
+- Sai **MST, số tiền, thuế suất, tiền thuế, hàng hóa**: lập hóa đơn **điều chỉnh** hoặc **thay thế**.
+- **Trả lại hàng**: người bán lập hóa đơn điều chỉnh giảm, hoặc người mua lập hóa đơn trả hàng nếu thỏa thuận.
+# 8. Sự cố
+- Hệ thống thuế lỗi: chuyển dữ liệu trong ==02 ngày làm việc== sau khi hoạt động lại. Lỗi phía người bán: lập, gửi trong ==03 ngày làm việc==.
+# 9. Hộ kinh doanh
+- Doanh thu trên ==01 tỷ đồng/năm==: bắt buộc hóa đơn điện tử có mã hoặc từ máy tính tiền.
+# 10. Xử phạt (tổ chức; cá nhân bằng một nửa)
+- **Không lập hóa đơn**: 1 số ==1–2 triệu==; 2–dưới 10 số ==2–10 triệu==; 10–dưới 20 số ==10–30 triệu==; từ 50 số ==60–80 triệu==.
+- **Lập sai thời điểm**: nhẹ hơn, 1 số ==0,5–1,5 triệu==, từ 100 số ==50–70 triệu==.
+- **Cho, bán hóa đơn, dùng hóa đơn không hợp pháp**: ==20–50 triệu==. Thời hiệu xử phạt ==02 năm==.
+@@gtgt|Thuế gián thu, tính trên phần giá trị tăng thêm qua từng khâu từ sản xuất, lưu thông đến tiêu dùng. Người tiêu dùng chịu, doanh nghiệp nộp thay.|Luật Thuế GTGT (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC; NQ 204/2025/QH15
+# 1. Đối tượng chịu thuế, người nộp thuế
+- **Chịu thuế**: hàng hóa, dịch vụ dùng cho sản xuất, kinh doanh, tiêu dùng tại Việt Nam.
+- **Người nộp thuế**: cơ sở kinh doanh, người nhập khẩu; bên Việt Nam mua dịch vụ của nhà thầu nước ngoài; nhà cung cấp và sàn thương mại điện tử theo quy định.
+# 2. Đối tượng KHÔNG chịu thuế (không tính đầu ra, KHÔNG khấu trừ đầu vào)
+- **Nông nghiệp**: sản phẩm trồng trọt, chăn nuôi, thủy sản chưa chế biến do người sản xuất tự bán.
+- **Tài chính**: cấp tín dụng, chuyển nhượng vốn, chứng khoán; bảo hiểm nhân thọ, sức khỏe, nông nghiệp.
+- **Xã hội**: y tế, dạy học, xe buýt công cộng, công trình công cộng bằng vốn dân góp, viện trợ (vốn từ ==50%==).
+- **Chuyển quyền sử dụng đất**; chuyển giao công nghệ, phần mềm; hộ, cá nhân doanh thu từ ==01 tỷ đồng/năm== trở xuống.
+# 3. Không phải kê khai, tính nộp thuế (VẪN được khấu trừ đầu vào)
+- Tiền bồi thường, tiền thưởng, hỗ trợ không gắn bán hàng; góp vốn bằng tài sản; điều chuyển tài sản nội bộ; hoa hồng đại lý bán đúng giá các mặt hàng theo quy định.
+- **Bẫy**: phân biệt với nhóm "không chịu thuế" ở chỗ đầu vào có được khấu trừ hay không.
+# 4. Giá tính thuế: là giá bán CHƯA có thuế GTGT
+- Hàng chịu TTĐB, BVMT: giá đã gồm TTĐB, BVMT. **Nhập khẩu**: giá tính thuế NK + thuế NK + TTĐB + BVMT.
+- **Trả góp**: giá bán trả một lần, không gồm lãi. **Khuyến mại đúng luật**: bằng ==0==. **Biếu, tặng, trao đổi**: giá hàng cùng loại.
+- **Bất động sản**: giá bán trừ giá đất được trừ. **Xây dựng**: giá trị nghiệm thu, bàn giao. **Gia công**: tiền công, nhiên liệu, vật liệu phụ.
+- **Cho thuê thu tiền trước nhiều kỳ**: tính thuế trên toàn bộ số thu trước.
+- Giá đã gồm thuế: giá chưa thuế = giá thanh toán / (1 + thuế suất).
+# 5. Thời điểm xác định thuế
+- Hàng hóa: chuyển giao quyền sở hữu. Dịch vụ: hoàn thành hoặc lập hóa đơn. Xây dựng: nghiệm thu, bàn giao. Nhập khẩu: đăng ký tờ khai hải quan. **Không phân biệt đã thu tiền hay chưa.**
+# 6. Thuế suất
+- ==0%==: **xuất khẩu**, vận tải quốc tế, bán vào khu phi thuế quan. Điều kiện: **hợp đồng, thanh toán không dùng tiền mặt, tờ khai hải quan** (hàng hóa).
+- Không được 0%: chuyển giao công nghệ, quyền sở hữu trí tuệ, tín dụng, chuyển nhượng vốn ra nước ngoài; ô tô bán vào khu phi thuế quan; thuốc lá, rượu, bia nhập khẩu rồi xuất khẩu.
+- ==5%==: nước sạch, phân bón, thuốc và thiết bị y tế, sách, đồ chơi trẻ em, nông sản chưa chế biến ở khâu thương mại, nhà ở xã hội.
+- ==10%==: còn lại. Giảm còn ==8%== đến hết ==31/12/2026==, trừ viễn thông, tài chính, ngân hàng, bảo hiểm, bất động sản, kim loại, khai khoáng, hàng chịu TTĐB.
+- Nhiều thuế suất không tách riêng được: áp **mức cao nhất**.
+# 7. Phương pháp tính thuế
+- **Khấu trừ** (doanh thu từ ==01 tỷ đồng/năm== hoặc tự nguyện): **thuế phải nộp = đầu ra − đầu vào được khấu trừ**.
+- **Trực tiếp trên GTGT** (vàng, bạc, đá quý): (giá bán − giá mua) × 10%.
+- **Trực tiếp trên doanh thu**: hàng hóa ==1%==; dịch vụ, xây dựng không bao thầu ==5%==; sản xuất, vận tải, xây dựng có bao thầu ==3%==; khác ==2%==. Ổn định ==02 năm==.
+# 8. Điều kiện khấu trừ đầu vào
+- (1) **Hóa đơn GTGT hợp pháp** hoặc chứng từ nộp thuế khâu nhập khẩu, nộp thay nhà thầu; (2) **thanh toán không dùng tiền mặt** khi mua từ ==05 triệu đồng== (đã có thuế, cộng các lần mua cùng ngày cùng người bán); (3) dùng cho hoạt động **chịu thuế**.
+- **Ô tô đến 9 chỗ**: chỉ khấu trừ thuế ứng với phần giá đến ==1,6 tỷ đồng==, trừ xe kinh doanh vận tải, du lịch, khách sạn.
+- **Dùng chung** chịu thuế và không chịu thuế: phân bổ theo **doanh thu chịu thuế / tổng doanh thu**.
+- Trả chậm: chưa đến hạn vẫn khấu trừ; đến hạn mà trả tiền mặt thì **điều chỉnh giảm**.
+- Hàng tổn thất do thiên tai, hỏa hoạn không được bồi thường: vẫn khấu trừ. Kê khai sót: khai bổ sung trong ==05 năm==.
+# 9. Hoàn thuế
+- **Xuất khẩu**: đầu vào chưa khấu trừ hết từ ==300 triệu đồng==, mức hoàn tối đa ==10%== doanh thu xuất khẩu của kỳ. Hàng nhập khẩu rồi xuất khẩu: không hoàn.
+- **Dự án đầu tư**: bù trừ với hoạt động kinh doanh, còn từ ==300 triệu==; nộp hồ sơ trong ==01 năm== từ khi hoàn thành.
+- **Chỉ sản xuất hàng, dịch vụ 5%**: từ ==300 triệu== sau ==12 tháng hoặc 04 quý== liên tục. Giải thể, phá sản cũng được hoàn.
+# 10. Kê khai
+- Doanh thu năm trước trên ==50 tỷ==: khai **tháng** (ngày ==20==). Từ 50 tỷ trở xuống, DN mới: khai **quý** (cuối tháng đầu quý sau).
+@@tndn|Thuế trực thu, tính trên thu nhập chịu thuế của doanh nghiệp sau khi trừ chi phí được trừ, thu nhập miễn thuế và lỗ được chuyển.|Luật Thuế TNDN 67/2025/QH15 (VBHN 113); NĐ 320/2025/NĐ-CP (sđ NĐ 141/2026, NĐ 441/2026); TT 20/2026/TT-BTC; NĐ 398/2026/NĐ-CP; Luật 33/2026/QH16
+# 1. Người nộp thuế và phạm vi
+- **DN Việt Nam**: nộp thuế trên thu nhập **trong và ngoài Việt Nam**. **DN nước ngoài không có cơ sở thường trú**: thu nhập phát sinh tại Việt Nam.
+- **Kỳ tính thuế**: năm dương lịch hoặc năm tài chính.
+# 2. Công thức phải thuộc
+- **Thu nhập chịu thuế = Doanh thu − Chi phí được trừ + Thu nhập khác.**
+- **Thu nhập tính thuế = Thu nhập chịu thuế − Thu nhập miễn thuế − Lỗ được chuyển.**
+- **Thuế = (Thu nhập tính thuế − Trích quỹ KH&CN) × Thuế suất.**
+- Từ lợi nhuận kế toán: **+ chi phí không được trừ − thu nhập miễn thuế − lỗ được chuyển**.
+# 3. Doanh thu
+- Là tiền bán hàng, gia công, dịch vụ gồm cả trợ giá, phụ thu; DN khấu trừ thì **không gồm GTGT**, DN trực tiếp thì **gồm GTGT**.
+- **Bán hàng**: khi chuyển giao quyền sở hữu. **Dịch vụ**: khi hoàn thành. **Trả góp**: giá trả một lần. **Cho thuê thu trước**: được chọn phân bổ hoặc ghi một lần.
+# 4. Chi phí được trừ: đủ 3 điều kiện
+- (1) **Thực tế phát sinh, liên quan** hoạt động kinh doanh; (2) **có hóa đơn, chứng từ** hợp pháp; (3) từ ==05 triệu đồng/lần== phải **thanh toán không dùng tiền mặt**.
+- **Bảng kê thu mua** thay hóa đơn khi mua nông, lâm, thủy sản, phế liệu của người trực tiếp làm ra và mua của hộ kinh doanh dưới ngưỡng thuế. Người bán ở địa bàn khó khăn được trả tiền mặt (NĐ 441/2026).
+# 5. Chi phí bị khống chế
+- **Phúc lợi**: tối đa ==01 tháng lương== bình quân. **Trang phục bằng tiền**: ==05 triệu/người/năm==. **Hưu trí tự nguyện, nhân thọ**: ==05 triệu/người/tháng==.
+- **Khấu hao ô tô đến 9 chỗ**: phần nguyên giá đến ==1,6 tỷ==. **Dự phòng tiền lương**: ==17%== quỹ lương, dùng trong ==06 tháng==.
+- **Lãi vay cá nhân, tổ chức ngoài TCTD**: tối đa ==20%/năm==. **Giao dịch liên kết**: ==30% EBITDA==.
+# 6. Chi phí KHÔNG được trừ
+- **Phạt vi phạm hành chính** (phạt vi phạm hợp đồng thì được trừ); lương **chủ DN tư nhân, chủ công ty TNHH một thành viên** là cá nhân; thù lao sáng lập viên không điều hành.
+- **Lãi vay ứng với vốn điều lệ còn thiếu**; khấu hao tài sản không dùng cho kinh doanh; tài trợ sai đối tượng; trích dự phòng sai quy định; lương, thưởng không ghi trong hợp đồng, quy chế; GTGT đã khấu trừ.
+# 7. Thu nhập khác và thu nhập miễn thuế
+- **Thu nhập khác**: chuyển nhượng vốn, bất động sản, thanh lý tài sản, lãi tiền gửi, phạt hợp đồng thu được, nợ phải trả không xác định chủ nợ, nợ khó đòi đã xóa nay thu được.
+- **Miễn thuế**: cổ tức, lợi nhuận được chia từ DN trong nước đã nộp thuế; nông nghiệp ở địa bàn đặc biệt khó khăn; nghiên cứu khoa học (tối đa ==03 năm==); DN doanh thu từ ==01 tỷ== trở xuống.
+# 8. Thuế suất theo tổng doanh thu năm trước
+- Đến ==01 tỷ==: miễn. Đến ==03 tỷ==: ==15%==. Trên ==03 đến 50 tỷ==: ==17%==. Trên ==50 tỷ==: ==20%==. Dầu khí ==25–50%==.
+- Mức 15%, 17% **không áp dụng** cho thu nhập chuyển nhượng vốn, bất động sản và công ty con, công ty liên kết với bên không đủ điều kiện.
+- **Giảm 30%** số thuế năm 2026, 2027 khi doanh thu năm đó không quá ==10 tỷ== (NĐ 398/2026).
+# 9. Lỗ và quỹ KH&CN
+- **Chuyển lỗ** toàn bộ, liên tục, không quá ==05 năm== từ năm sau năm lỗ. Hết 5 năm thì mất.
+- **Quỹ KH&CN**: trích tối đa ==20%== thu nhập tính thuế; sau 5 năm dùng không hết ==70%== phải nộp lại thuế và lãi.
+# 10. Ưu đãi
+- Dự án mới thuộc ngành, địa bàn ưu đãi: ==10% trong 15 năm==, miễn ==4 năm==, giảm 50% ==9 năm==. Công nghệ chiến lược, công nghệ cao nhóm 1: ==10% trong 25 năm==.
+- Mức thấp hơn: ==17% trong 10 năm==, miễn ==2 năm==, giảm 50% ==4 năm==. Phải **hạch toán riêng**; được chọn mức có lợi nhất.
+- Miễn, giảm tính từ năm đầu có thu nhập chịu thuế; 3 năm đầu có doanh thu mà chưa có thu nhập thì tính từ **năm thứ 4**.
+# 11. Kê khai, tạm nộp, quyết toán
+- **Tạm nộp quý**: cuối tháng đầu quý sau; tổng 4 quý ít nhất ==80%== số quyết toán, thiếu thì tính chậm nộp ==0,03%/ngày==.
+- **Quyết toán**: cuối ==tháng thứ 3== sau khi kết thúc năm, hồ sơ gồm tờ khai quyết toán, phụ lục kết quả kinh doanh, chuyển lỗ, ưu đãi (nếu có) và báo cáo tài chính.
+# 12. Điểm mới từ kỳ tính thuế 2027 (Luật 33/2026)
+- DN nhỏ và vừa thành lập mới: miễn ==03 năm==. Doanh thu không quá ==10 tỷ==: được **chọn** nộp theo thu nhập hoặc tỷ lệ % doanh thu.
+@@tncn|Thuế trực thu đánh vào thu nhập của cá nhân. Tiền lương tính lũy tiến sau giảm trừ; các khoản khác tính theo thuế suất toàn phần từng lần.|Luật Thuế TNCN 109/2025/QH15 (VBHN 112); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC
+# 1. Cư trú và không cư trú
+- **Cư trú**: có mặt từ ==183 ngày== trong năm dương lịch hoặc 12 tháng liên tục, **hoặc** có nơi ở thường xuyên (thường trú, thuê nhà từ ==183 ngày==).
+- **Cư trú**: chịu thuế trên **thu nhập toàn cầu**, được giảm trừ gia cảnh, biểu lũy tiến. **Không cư trú**: chỉ thu nhập tại Việt Nam, lương ==20%==, không giảm trừ.
+# 2. Mười nhóm thu nhập chịu thuế
+- Kinh doanh; tiền lương; đầu tư vốn; chuyển nhượng vốn; chuyển nhượng bất động sản; trúng thưởng; bản quyền; nhượng quyền thương mại; thừa kế, quà tặng; thu nhập khác (vàng miếng, tài sản số, tên miền, biển số trúng đấu giá…).
+# 3. Thu nhập được miễn thuế
+- Bất động sản giữa **vợ chồng, cha mẹ con, ông bà cháu, anh chị em ruột**; bán nhà, đất ở **duy nhất** đã sở hữu từ ==183 ngày==, bán toàn bộ.
+- Lãi tiền gửi tiết kiệm, lãi trái phiếu chính phủ, kiều hối, lương hưu do quỹ BHXH trả, học bổng, bồi thường bảo hiểm.
+- Tiền **làm thêm giờ, làm đêm** trả đúng luật lao động: miễn **toàn bộ**.
+# 4. Tính thuế tiền lương (cư trú, hợp đồng từ 3 tháng)
+- **Thu nhập tính thuế = Tổng thu nhập − khoản không chịu, miễn thuế − bảo hiểm bắt buộc − giảm trừ gia cảnh − từ thiện, hưu trí tự nguyện, y tế, giáo dục.**
+- **Giảm trừ**: bản thân ==15,5 triệu/tháng==; mỗi người phụ thuộc ==6,2 triệu/tháng==. Bảo hiểm bắt buộc người lao động đóng ==10,5%==.
+- **Biểu 5 bậc/tháng**: đến 10 triệu ==5%==; 10–30 ==10%==; 30–60 ==20%==; 60–100 ==30%==; trên 100 ==35%==. Tính nhanh: 10%×TN − 0,5; 20%×TN − 3,5; 30%×TN − 9,5; 35%×TN − 14,5 (triệu).
+# 5. Khoản không tính hoặc bị khống chế trong lương
+- **Ăn ca bằng tiền**: đến ==1,2 triệu/tháng==. **Tiền thuê nhà trả thay**: tối đa ==15%== tổng thu nhập chịu thuế chưa gồm tiền nhà. **Trang phục bằng tiền**: ==5 triệu/năm==.
+- **Hưu trí tự nguyện, nhân thọ**: trừ tối đa ==3 triệu/tháng==. **Y tế**: ==23 triệu/năm==. **Giáo dục**: ==24 triệu/năm== (phải tự quyết toán).
+# 6. Người phụ thuộc
+- Con dưới 18 tuổi; con đang học, vợ, chồng, cha mẹ hết tuổi lao động hoặc không có khả năng lao động, thu nhập bình quân không quá ==3 triệu/tháng==. Mỗi người chỉ được tính **một lần vào một người nộp thuế**.
+# 7. Thuế suất toàn phần các khoản khác
+- **Đầu tư vốn** (cổ tức, lãi cho vay): ==5%==. **Chứng khoán, tài sản số**: ==0,1%== giá bán. **Phần vốn góp**: ==20%== lãi. **Bất động sản**: ==2%== giá bán.
+- **Trúng thưởng, thừa kế, quà tặng**: ==10%== phần vượt ==20 triệu==. **Bản quyền, nhượng quyền**: ==5%== phần vượt ==20 triệu/hợp đồng==.
+# 8. Khấu trừ tại nguồn
+- Hợp đồng từ ==3 tháng==: theo biểu lũy tiến. Không hợp đồng hoặc dưới 3 tháng: từ ==5 triệu/lần== khấu trừ ==10%== trên toàn bộ; có **cam kết** chưa đến mức nộp thuế thì tạm chưa khấu trừ.
+- Thời điểm tính: khi **trả thu nhập**, không theo tháng làm việc.
+# 9. Quyết toán
+- Tổ chức trả thu nhập: cuối ==tháng thứ 3==. Cá nhân tự quyết toán: cuối ==tháng thứ 4==. Khai khấu trừ theo **quý**.
+- **Được ủy quyền** khi có hợp đồng từ 3 tháng tại một nơi, đang làm việc lúc quyết toán; thu nhập vãng lai bình quân đến ==15 triệu/tháng== đã khấu trừ 10%.
+- Còn phải nộp từ ==50.000 đồng== trở xuống: miễn.
+@@hkd|Từ 01/01/2026 bỏ thuế khoán. Hộ, cá nhân kinh doanh tự khai, tự nộp GTGT và TNCN theo mức doanh thu năm.|Luật QLT 108/2025 (Điều 13, 26); NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026); Luật Thuế TNCN 109/2025; NĐ 398/2026; Luật 33/2026/QH16
+# 1. Đối tượng và nghĩa vụ
+- Hộ kinh doanh, cá nhân kinh doanh, cá nhân cho thuê bất động sản. Hai sắc thuế: **GTGT** và **TNCN**. **Lệ phí môn bài đã bỏ** từ ==01/01/2026==.
+- Mã số thuế là **số định danh cá nhân** của chủ hộ.
+# 2. Ngưỡng 01 tỷ đồng/năm
+- Doanh thu từ ==01 tỷ== trở xuống: **không chịu GTGT, không nộp TNCN**, vẫn phải **thông báo doanh thu** (chậm nhất ==31/01== năm sau).
+- Trên 01 tỷ: **GTGT tính trên TOÀN BỘ doanh thu; TNCN tính trên phần VƯỢT 01 tỷ**. Đây là bẫy hay gặp nhất.
+- Mức trừ 01 tỷ chỉ tính **một lần/năm** cho mọi ngành nghề, địa điểm; được chọn ngành có lợi nhất để trừ.
+# 3. Cách tính TNCN theo mức doanh thu
+- Trên ==01 đến 03 tỷ==: được **chọn** tỷ lệ % × phần vượt 01 tỷ, hoặc ==15%== × (doanh thu − chi phí).
+- Trên ==03 đến 50 tỷ==: ==17%== × (doanh thu − chi phí). Trên ==50 tỷ==: ==20%== × (doanh thu − chi phí).
+- **Cho thuê bất động sản**: ==5%== × phần vượt 01 tỷ, không tính theo thu nhập.
+- Phương pháp thu nhập ổn định ==02 năm==. Từ kỳ 2027, mức được chọn nâng từ 03 tỷ lên ==10 tỷ==.
+# 4. Tỷ lệ % (GTGT | TNCN)
+- **Bán hàng hóa**: ==1% | 0,5%==. **Dịch vụ, xây dựng không bao thầu**: ==5% | 2%==.
+- **Sản xuất, vận tải, ăn uống, xây dựng có bao thầu**: ==3% | 1,5%==. **Khác**: ==2% | 1%==.
+- Cho thuê tài sản, đại lý bảo hiểm, xổ số, nội dung số: TNCN ==5%==.
+# 5. Giảm thuế
+- Giảm ==30%== thuế **TNCN** năm 2026, 2027 khi doanh thu năm không quá ==10 tỷ==. **GTGT không giảm.**
+# 6. Kê khai và thời hạn
+- Doanh thu trên 01 đến ==50 tỷ==: khai **quý**; trên 50 tỷ: khai **tháng**. Vượt 01 tỷ giữa năm: khai từ quý phát sinh vượt.
+- Quyết toán TNCN theo thu nhập: chậm nhất ==31/3== năm sau. Cho thuê nhà tự khai: 2 lần/năm (==31/7==, ==31/01==) hoặc 1 lần.
+- Thay đổi, tạm ngừng địa điểm kinh doanh: ==10 ngày làm việc==.
+# 7. Hóa đơn, sổ sách, chi phí
+- Trên 01 tỷ: bắt buộc **hóa đơn điện tử** có mã hoặc từ **máy tính tiền**, đăng ký trong ==30 ngày==.
+- Tính theo thu nhập thì chi phí phải có hóa đơn, chứng từ; từ ==05 triệu/lần== thanh toán không dùng tiền mặt.
+# 8. Thương mại điện tử
+- Sàn có **chức năng thanh toán**: chủ sàn **khấu trừ, nộp thay** GTGT và TNCN. Sàn không có chức năng thanh toán: cá nhân tự khai.
+# 9. Lên doanh nghiệp
+- Hộ chuyển thành DN nhỏ: miễn TNDN ==02 năm== liên tục từ khi có thu nhập chịu thuế, nếu đã hoạt động ít nhất ==12 tháng==.
+@@ntnn|Thuế GTGT và TNDN (hoặc TNCN) áp dụng cho tổ chức, cá nhân nước ngoài có thu nhập phát sinh tại Việt Nam theo hợp đồng với bên Việt Nam. Bên Việt Nam thường khấu trừ, nộp thay.|NĐ 320/2025/NĐ-CP (khoản 3 Điều 12); TT 20/2026/TT-BTC (Điều 7); TT 69/2025/TT-BTC (Điều 9); TT 89/2026/TT-BTC (Điều 30)
+# 1. Văn bản
+- **TT 103/2014 đã hết hiệu lực.** Phần TNDN theo **TT 20/2026**; phần GTGT theo **TT 69/2025**; khai, nộp theo **TT 89/2026** từ ==01/7/2026==.
+# 2. Đối tượng áp dụng
+- Nhà thầu, nhà thầu phụ nước ngoài kinh doanh tại Việt Nam theo hợp đồng; bán hàng kèm dịch vụ tại Việt Nam; xuất nhập khẩu tại chỗ; kinh doanh trên nền tảng số.
+- Khoản hay gặp: **bản quyền, lãi vay, tư vấn, quảng cáo Google, Facebook, phần mềm, thuê máy móc**.
+# 3. Không áp dụng
+- Hàng giao tại **cửa khẩu**, không kèm dịch vụ tại Việt Nam.
+- Dịch vụ thực hiện và tiêu dùng **ngoài Việt Nam**; sửa chữa, quảng cáo, xúc tiến, môi giới, đào tạo thực hiện ở nước ngoài. **Ngoại lệ**: quảng cáo trên internet, đào tạo trực tuyến vẫn chịu thuế.
+# 4. Phương pháp nộp thuế
+- **Kê khai**: có cơ sở thường trú, kinh doanh từ ==183 ngày==, áp dụng kế toán Việt Nam và đăng ký thuế; GTGT khấu trừ, TNDN tính doanh thu trừ chi phí.
+- **GTGT khấu trừ, TNDN theo tỷ lệ %**: TT 89/2026 có mẫu khai riêng cho trường hợp này.
+- **Trực tiếp theo tỷ lệ %** (phổ biến nhất): bên Việt Nam **khấu trừ, nộp thay** trước khi trả tiền.
+# 5. Tỷ lệ GTGT trên doanh thu
+- Dịch vụ, xây dựng không bao thầu ==5%==; sản xuất, vận tải, xây dựng có bao thầu ==3%==; khác ==2%==.
+- **Không chịu GTGT**: lãi vay, chuyển nhượng vốn, chứng khoán, chuyển giao công nghệ, bản quyền phần mềm.
+- **Cần đối chiếu**: dịch vụ số cung cấp qua nền tảng số, Luật Thuế GTGT xếp vào thuế suất 10%; các hướng dẫn về phần bên Việt Nam khấu trừ thay còn khác nhau (5% hoặc 10%).
+# 6. Tỷ lệ TNDN trên doanh thu
+- Hàng hóa ==1%==; dịch vụ ==5%==; quản lý nhà hàng, khách sạn, casino ==10%==; dịch vụ kèm hàng hóa không tách riêng ==2%==.
+- **Bản quyền** ==10%==; **lãi vay** ==5%==; xây dựng, vận tải ==2%==; thuê máy móc ==5%==; thuê tàu bay, tàu biển ==2%==.
+- Chuyển nhượng vốn ==2%== doanh thu (mới, không còn 20% trên lãi); chứng khoán, tái bảo hiểm ==0,1%==.
+- Hợp đồng nhiều hoạt động: **tách riêng** thì áp từng tỷ lệ; không tách được thì áp mức cao nhất của hợp đồng.
+# 7. Quy đổi giá NET
+- **Bước 1**: doanh thu tính TNDN = giá net / (1 − tỷ lệ TNDN).
+- **Bước 2**: doanh thu tính GTGT = doanh thu tính TNDN / (1 − tỷ lệ GTGT).
+- Ví dụ net 95, tỷ lệ 5% và 5%: TNDN = 100 × 5% = 5; GTGT = 105,263 × 5% = 5,263.
+- **Bẫy**: chia cho (1 − tỷ lệ), không nhân với (1 + tỷ lệ). Chi phí bên Việt Nam trả thay (vé, khách sạn) cộng vào doanh thu.
+# 8. Giá GROSS
+- GTGT = giá đã gồm thuế × tỷ lệ GTGT; số thực trả = giá hợp đồng − GTGT − TNDN.
+- **Lưu ý**: TT 20/2026 không còn ghi rõ doanh thu tính TNDN "không gồm GTGT" như TT 103 cũ, nên đang có hai cách hiểu. Bài tập trong app tính TNDN trên giá **đã trừ GTGT**. Đề thi ghi thế nào thì làm theo đề.
+# 9. Khai, nộp
+- Theo **từng lần thanh toán**: ==10 ngày==. Trả nhiều lần trong tháng: đăng ký khai theo tháng, ngày ==20 tháng sau==.
+- Quyết toán khi kết thúc hợp đồng: ==45 ngày==, chỉ khi có thay đổi số thuế đã khai.
+# 10. Bên Việt Nam xử lý
+- GTGT nộp thay có chứng từ nộp thuế: được **khấu trừ đầu vào** nếu phục vụ hoạt động chịu thuế.
+- TNDN nộp thay theo hợp đồng **net**: tính vào **chi phí được trừ**. Hợp đồng gross: trừ vào tiền trả nhà thầu, không phải chi phí của mình.
+@@khac|Nhóm thuế gián thu và thu một lần: TTĐB, bảo vệ môi trường, xuất nhập khẩu, tài nguyên; cùng lệ phí. Đề thi hay lồng vào bài GTGT hàng nhập khẩu, hàng sản xuất.|Luật Thuế TTĐB 66/2025/QH15 (VBHN 111), NĐ 360/2025; Luật Thuế BVMT 57/2010; Luật Thuế tài nguyên (VBHN 23); Luật Thuế XNK 107/2016
+# 1. Thuế TTĐB: đối tượng
+- **Hàng hóa**: thuốc lá, rượu, bia, ô tô dưới 24 chỗ, mô tô trên ==125 cm³==, tàu bay, du thuyền, xăng, điều hòa trên ==24.000–90.000 BTU==, bài lá, vàng mã; nước giải khát có đường trên ==5g/100ml== từ ==01/01/2027==.
+- **Dịch vụ**: vũ trường, mát-xa, karaoke, casino, đặt cược, golf, xổ số.
+- **Không chịu thuế**: hàng sản xuất trực tiếp xuất khẩu, hàng tạm nhập tái xuất đúng hạn, xe chuyên dùng, xe không đăng ký lưu hành chỉ chạy trong khu vui chơi, bệnh viện, trường học.
+- **Thu một lần** ở khâu sản xuất, nhập khẩu hoặc kinh doanh dịch vụ; cơ sở thương mại mua đi bán lại không nộp.
+# 2. Thuế TTĐB: cách tính
+- **Hàng trong nước**: giá tính thuế = (giá bán chưa GTGT − BVMT nếu có) / (1 + thuế suất TTĐB).
+- **Hàng nhập khẩu**: giá tính thuế = giá tính thuế NK + thuế NK. **Dịch vụ**: giá chưa GTGT / (1 + thuế suất).
+- **Khấu trừ**: TTĐB của nguyên liệu, hàng nhập khẩu tương ứng với **số hàng đã tiêu thụ**.
+- **Giảm thuế** khi thiên tai, tai nạn bất ngờ: tối đa ==30%== số thuế của năm thiệt hại.
+# 3. Thuế TTĐB: thuế suất chính năm 2026
+- Rượu từ 20 độ và bia ==65%== (2027: ==70%==); rượu dưới 20 độ ==35%== (2027: ==40%==); thuốc lá ==75%==.
+- Ô tô đến 9 chỗ theo dung tích: ==35%== (đến 1.500 cm³) đến ==150%== (trên 6.000 cm³); xe điện pin ==3%==.
+- Xăng ==10%==, E5 ==8%==, E10 ==7%==; karaoke, mát-xa ==30%==; vũ trường ==40%==; casino ==35%==; golf ==20%==; xổ số ==15%==.
+# 4. Thuế xuất nhập khẩu
+- **Thời điểm tính**: đăng ký tờ khai hải quan. **Thuế NK = số lượng × trị giá tính thuế (CIF) × thuế suất**. Xuất khẩu tính theo giá FOB.
+- **Miễn thuế**: tạm nhập tái xuất đúng hạn, nguyên liệu gia công, sản xuất hàng xuất khẩu, hàng tạo tài sản cố định của dự án ưu đãi.
+- **Thứ tự tính hàng nhập khẩu**: NK → TTĐB → BVMT → GTGT, mỗi thuế sau cộng dồn thuế trước vào giá.
+# 5. Thuế bảo vệ môi trường
+- **Chịu thuế**: xăng dầu, than đá, dung dịch HCFC, túi ni lông, thuốc bảo vệ thực vật hạn chế sử dụng.
+- **Thuế = số lượng × mức thuế TUYỆT ĐỐI**, thu **một lần** khi sản xuất hoặc nhập khẩu; hàng xuất khẩu không chịu.
+- Mức 2026: xăng ==2.000 đ/lít==, dầu diesel ==1.000==, dầu hỏa ==600==. Xăng E5, E10 chỉ tính phần gốc hóa thạch.
+# 6. Thuế tài nguyên
+- **Người nộp**: tổ chức, cá nhân **khai thác** tài nguyên: khoáng sản, dầu khí, nước, gỗ, yến sào.
+- **Thuế = sản lượng × giá tính thuế đơn vị × thuế suất**. Giá tính thuế là giá bán chưa GTGT, không thấp hơn giá UBND cấp tỉnh quy định.
+- Khung: vàng ==9–25%==; than ==4–20%==; đá, cát, sỏi ==5–15%==; đất san lấp ==3–10%==; dầu thô ==6–40%==. Hải sản tự nhiên: miễn.
+# 7. Lệ phí
+- **Lệ phí môn bài bỏ** từ ==01/01/2026==. **Lệ phí trước bạ** nhà, đất, xe: nộp trong ==30 ngày== từ thông báo.
+# 8. Phân biệt trực thu, gián thu
+- **Trực thu**: TNDN, TNCN (người nộp là người chịu). **Gián thu**: GTGT, TTĐB, XNK, BVMT (người tiêu dùng chịu qua giá).

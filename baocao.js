@@ -41,7 +41,7 @@
       ${row('Tháng này', mo, `(đến hôm nay cần xong ${mo.due})`)}
       ${row('Cả lộ trình', tot, `(đến hôm nay cần xong ${tot.due})`)}
       <p class="small ${late > 0 ? '' : 'muted'}" style="margin-top:8px">${late > 0 ? `<b>Đang chậm ${late} buổi so với lịch.</b> Bấm vào buổi trong tab Lịch học để đánh dấu xong, hoặc đánh dấu ngày bận để dời lịch.` : 'Đang đúng tiến độ.'}</p>
-      <p class="small muted">Lượt làm câu, thẻ, bài: 7 ngày qua ${acts(7)} · 30 ngày qua ${acts(30)}.</p></div>`;
+      <p class="small muted">Lượt làm câu, bài: 7 ngày qua ${acts(7)} · 30 ngày qua ${acts(30)}.</p></div>`;
   }
 
   function spark(scores) {
@@ -58,7 +58,7 @@
       const avg = sc.length ? Math.round(sc.reduce((a, b) => a + b, 0) / sc.length) : 0;
       html += `<div class="card"><div class="row"><h3>${esc(s.name)}</h3><span class="small muted">${l.length} đề</span></div>${l.length ? `<p class="small">Gần nhất ${sc[sc.length - 1]} · trung bình ${avg} · cao nhất ${Math.max(...sc)} · đạt ${sc.filter(v => v >= 50).length}/${sc.length} lần</p>${spark(sc.slice(-20))}` : '<p class="small muted">Chưa làm đề nào.</p>'}</div>`;
     }
-    const rows = ex.slice(-20).reverse().map(e => `<tr><td>${new Date(e.at).toLocaleDateString('vi-VN')}</td><td>${esc((subjectMeta(e.sid) || {}).name || e.sid)}</td><td>${e.kind === 'tonghop' ? 'Tổng hợp' : 'Thi thử'}</td><td><b>${e.score}</b></td><td>${esc(e.mcq || '')}</td></tr>`).join('');
+    const rows = ex.slice(-20).reverse().map(e => `<tr><td>${new Date(e.at).toLocaleDateString('vi-VN')}</td><td>${esc((subjectMeta(e.sid) || {}).name || e.sid)}</td><td>${e.kind === 'tonghop' ? 'Tổng hợp' : esc(e.tname || 'Thi thử')}</td><td><b>${e.score}</b></td><td>${esc(e.mcq || '')}</td></tr>`).join('');
     return html + (rows ? `<div class="card"><h3>20 lần làm đề gần nhất</h3><table><tr><th>Ngày</th><th>Môn</th><th>Loại</th><th>Điểm</th><th>TN đúng</th></tr>${rows}</table></div>` : '');
   }
 

@@ -1,5 +1,5 @@
 {
- "updated": "21/12/2026 (bản 12 – Bảng ngưỡng mức tiền, số ngày từng sắc thuế; Luật 33/2026/QH16)",
+ "updated": "22/12/2026 (bản 13 – Tóm tắt đầy đủ từng sắc thuế, bài tự luận viết lời giải, thi thử theo sắc thuế không trùng câu)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -18,7 +18,8 @@
       "data/dai-ly-thue/bo-sung-thue-1.json",
       "data/dai-ly-thue/bo-sung-thue-2.json",
       "data/dai-ly-thue/bo-sung-thue-3.json",
-      "data/dai-ly-thue/bo-sung-thue-4.json"
+      "data/dai-ly-thue/bo-sung-thue-4.json",
+      "data/dai-ly-thue/bo-sung-thue-5.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {
@@ -42,8 +43,19 @@
        "hkd": 0.5,
        "ntnn": 0.5,
        "khac": 0.5
+      },
+      "topic": {
+       "counts": [
+        20,
+        30
+       ],
+       "minutes": 90,
+       "mcqPoints": 40,
+       "exercises": 2,
+       "essays": 1
       }
-     }
+     },
+     "summary": "data/dai-ly-thue/tom-tat-thue.json"
     },
     {
      "id": "ketoan",
@@ -51,7 +63,8 @@
      "file": "data/dai-ly-thue/ke-toan.json",
      "essays": "data/dai-ly-thue/tu-luan-ketoan.json",
      "extra": [
-      "data/dai-ly-thue/bo-sung-ketoan-1.json"
+      "data/dai-ly-thue/bo-sung-ketoan-1.json",
+      "data/dai-ly-thue/bo-sung-ketoan-2.json"
      ],
      "scope": "Luật Kế toán, chuẩn mực kế toán, chế độ kế toán doanh nghiệp TT 99/2025, nghiệp vụ, báo cáo tài chính.",
      "exam": {
@@ -65,7 +78,17 @@
        "count": 2,
        "points": 70
       },
-      "essayPoints": 6
+      "essayPoints": 6,
+      "topic": {
+       "counts": [
+        20,
+        30
+       ],
+       "minutes": 90,
+       "mcqPoints": 40,
+       "exercises": 2,
+       "essays": 1
+      }
      }
     }
    ]

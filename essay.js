@@ -1,191 +1,241 @@
-/* MQ Ôn Thi — tab "Luyện đề":
-   1) Ôn thi tổng hợp: đề ngẫu nhiên như đề thật (trắc nghiệm + bài tự luận), ưu tiên câu chưa gặp ở các lần trước.
-   2) Bài tự luận: đề tự luận dài, chấm theo barem từng dòng.
+/* MQ Ôn Thi — bài tập tự luận (viết lời giải) và thi thử (theo từng chuyên đề, hoặc tổng hợp cả môn).
    Nội dung tự luận: trường "essays" của môn trong data/catalog.json, trỏ tới file có mảng "essays".
-   Mỗi bài: {id, title, points, minutes, unit, prompt, lines:[{label, answer, pts, explain, tol?}], solution, ref, review?}
+   Bài viết lời giải: {id, topic, title, points, minutes, unit, prompt, asks: ["a) ..."], rubric: [{a, t, pts, key}], solution, ref}
+     a = thứ tự câu hỏi (từ 0); key = dấu hiệu để app gợi ý ý đã có: số, hoặc chuỗi "cụm 1|cụm 2"; phải đủ mọi phần tử.
+   Bài kiểu cũ có lines[{label, answer, pts, explain}] vẫn dùng được: app tự đổi thành barem.
    Không đổi id bài đã có vì điểm và lịch sử lưu theo id. */
 'use strict';
 (() => {
   const ES = {};
-  /* Câu đã thuộc: làm đúng từ 3 lần trở lên, lần gần nhất đúng, tỷ lệ đúng từ 75%. Được bỏ khỏi đề và lượt ôn. */
+  /* Câu đã thuộc: làm đúng từ 3 lần trở lên, lần gần nhất đúng, tỷ lệ đúng từ 75%. */
   const MQMaster = window.MQMaster = {
     q: (sid, q) => { const l = S.qlog[uid(sid, 'q', q.id)]; return !!(l && l.last && l.ok >= 3 && l.ok / l.n >= 0.75); },
     x: (sid, x) => { const l = S.exLog[uid(sid, 'x', x.id)]; return !!(l && l.last === 1 && (l.ok || 0) >= 3); },
-    e: (sid, e) => { const l = (S.esLog || {})[uid(sid, 'tl', e.id)]; return !!(l && l.n >= 3 && l.last >= e.points * 0.9); },
-    pool(sid, arr, kind, need) { const f = arr.filter(x => !MQMaster[kind](sid, x)); return f.length >= need ? f : arr; }
+    e: (sid, e) => { const l = (S.esLog || {})[uid(sid, 'tl', e.id)]; return !!(l && l.n >= 3 && l.last >= e.points * 0.9); }
   };
+  const f2 = n => Number(n).toLocaleString('vi-VN', { maximumFractionDigits: 3 });
+  const round2 = x => Math.round(x * 100) / 100;
+  const mmss = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0'); };
+
+  function normalize(e) {
+    if (e.rubric) return e;
+    return { ...e, asks: ['Trình bày lời giải: căn cứ, cách tính từng khoản và kết quả'], rubric: e.lines.map(l => ({ a: 0, t: `${l.label}: ${f2(l.answer)}${l.explain ? ' (' + l.explain + ')' : ''}`, pts: l.pts, key: l.answer ? [l.answer] : [] })) };
+  }
   async function essays(sid) {
     const key = S.examId + '/' + sid;
-    if (!ES[key]) { const f = (subjectMeta(sid) || {}).essays; ES[key] = f ? ((await getJSON(f)).essays || []) : []; }
+    if (!ES[key]) { const f = (subjectMeta(sid) || {}).essays; ES[key] = f ? ((await getJSON(f)).essays || []).map(normalize) : []; }
     return ES[key];
   }
-  const logs = () => (S.esLog = S.esLog || {});
-  const eNum = v => { const s = String(v ?? '').trim().replace(/\s/g, ''); return s ? Number(s.replace(/\./g, '').replace(',', '.')) : NaN; };
-  const f2 = n => Number(n).toLocaleString('vi-VN', { maximumFractionDigits: 3 });
-  const lineOk = (l, v) => { const n = eNum(v); return !isNaN(n) && Math.abs(n - l.answer) <= (l.tol ?? Math.max(0.0005, Math.abs(l.answer) * 0.001)); };
-  const round2 = x => Math.round(x * 100) / 100;
-  const essayScore = (e, vals) => round2(e.lines.reduce((a, l, i) => a + (lineOk(l, vals[i]) ? l.pts : 0), 0));
-  function record(sid, e, score) { const L = logs(), k = uid(sid, 'tl', e.id), p = L[k] || {}; L[k] = { best: Math.max(score, p.best || 0), last: score, n: (p.n || 0) + 1, at: Date.now() }; }
-  function css() {
-    if (document.getElementById('tlcss')) return;
-    const st = document.createElement('style'); st.id = 'tlcss';
-    st.textContent = '.tl-line{border-top:1px solid rgba(0,0,0,.08);padding:10px 0}.tl-pts{float:right;font-size:12px;opacity:.7}.tl-chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer}.tl-chk input{width:22px;height:22px;flex:none;margin-top:2px}';
-    document.head.appendChild(st);
-  }
-  const mmss = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0'); };
-  const essayHead = e => `<div class="card"><h3>${esc(e.title)}</h3><p class="small muted">${f2(e.points)} điểm · gợi ý ${e.minutes} phút · đơn vị: ${esc(e.unit || '')}</p><div class="pre">${esc(e.prompt)}</div>${e.review ? '<span class="badge">Cần duyệt lại</span>' : ''}</div>`;
-  function essayRows(e, vals, reveal, pre) {
-    return e.lines.map((l, i) => {
-      let mark = '';
-      if (reveal) mark = lineOk(l, vals[i]) ? `<span class="badge green">Đúng +${f2(l.pts)}đ</span>` : `<span class="badge">Đáp án: ${f2(l.answer)}</span>${l.explain ? `<div class="small muted">${esc(l.explain)}</div>` : ''}`;
-      return `<div class="tl-line"><span class="tl-pts">${f2(l.pts)}đ</span><label for="${pre}${i}">${esc(l.label)}</label><input id="${pre}${i}" inputmode="decimal" value="${esc(vals[i] ?? '')}" ${reveal ? 'disabled' : ''} placeholder="Thập phân dùng dấu phẩy, ví dụ 174,4">${mark}</div>`;
-    }).join('');
-  }
-  const solBlock = e => `<div class="explain pre">${esc(e.solution || '')}${e.ref ? `<div class="ref">Căn cứ: ${esc(e.ref)}</div>` : ''}</div>`;
+  window.MQEssay = { list: essays, reload() { for (const k in ES) delete ES[k]; } };
 
-  /* ---------- trang Luyện đề ---------- */
+  /* ---------- gợi ý chấm: tìm con số và cụm từ của từng ý trong bài viết ---------- */
+  const flat = s => String(s || '').toLowerCase().normalize('NFC').replace(/[–—−]/g, '-').replace(/\s+/g, ' ');
+  function numbers(text) {
+    const out = [];
+    (String(text || '').match(/\d[\d.,]*/g) || []).forEach(m => {
+      const s = m.replace(/[.,]+$/, '');
+      out.push(Number(s.replace(/\./g, '').replace(',', '.')));             // 1.115,15
+      if (/^\d+\.\d+$/.test(s)) out.push(Number(s));                         // 1115.15
+      if (/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) out.push(Number(s.replace(/,/g, ''))); // 1,115.15
+    });
+    return out.filter(n => !isNaN(n));
+  }
+  function found(r, text) {
+    if (!r.key || !r.key.length || !String(text || '').trim()) return false;
+    const t = flat(text), ns = numbers(text);
+    const near = (a, b) => Math.abs(a - b) <= Math.max(0.006, Math.abs(b) * 0.0005);
+    return r.key.every(k => typeof k === 'number' ? ns.some(n => near(n, k) || near(n / 1e6, k)) : k.split('|').some(x => t.includes(flat(x))));
+  }
+  const suggest = (e, ans) => e.rubric.map(r => found(r, ans[r.a]));
+  const sumPts = (e, tick) => round2(e.rubric.reduce((a, r, i) => a + (tick[i] ? r.pts : 0), 0));
+
+  const logs = () => (S.esLog = S.esLog || {});
+  const texts = () => (S.esText = S.esText || {});
+  /* ghi điểm một lần làm; trả về hàm sửa điểm khi anh đổi dấu tích */
+  function record(sid, e, score) {
+    const L = logs(), k = uid(sid, 'tl', e.id), p = L[k] || {}, best = p.best || 0, n = (p.n || 0) + 1;
+    const set = s => { L[k] = { best: Math.max(s, best), last: s, n, at: Date.now() }; };
+    set(score); return set;
+  }
+
+  /* ---------- khung hiển thị ---------- */
+  const head = e => `<div class="card"><h3>${esc(e.title)}</h3><p class="small muted">${f2(e.points)} điểm · gợi ý ${e.minutes} phút${e.unit ? ' · đơn vị: ' + esc(e.unit) : ''}</p><div class="pre">${esc(e.prompt)}</div>${e.review ? '<span class="badge">Cần duyệt lại</span>' : ''}</div>`;
+  const answerBoxes = (e, ans, pre) => e.asks.map((q, i) => `<div class="card"><label class="ask" for="${pre}${i}">${esc(q)}</label><textarea class="ans" id="${pre}${i}" placeholder="Viết lời giải: căn cứ, lập luận, phép tính, kết luận…">${esc(ans[i] || '')}</textarea></div>`).join('');
+  const readBoxes = (e, pre) => e.asks.map((_, i) => ($('#' + pre + i) || {}).value || '');
+  const solution = e => `<div class="card"><h3>Lời giải mẫu</h3><div class="explain pre">${esc(e.solution || '')}${e.ref ? `<div class="ref">Căn cứ: ${esc(e.ref)}</div>` : ''}</div></div>`;
+  function gradeHtml(e, ans, tick, pre) {
+    return e.asks.map((q, a) => `<div class="card"><div class="ask">${esc(q)}</div><div class="small muted">Bài làm của anh</div><div class="mine">${ans[a] && ans[a].trim() ? esc(ans[a]) : '<span class="muted">Chưa viết.</span>'}</div><div class="small muted">Barem, tích các ý đã nêu đúng</div>` +
+      e.rubric.map((r, i) => r.a !== a ? '' : `<div class="tl-line"><label class="tl-chk"><input type="checkbox" id="${pre}${i}" ${tick[i] ? 'checked' : ''}><span>${esc(r.t)} <span class="small muted">(${f2(r.pts)}đ)</span></span></label></div>`).join('') + '</div>').join('');
+  }
+  const bindTicks = (e, tick, pre, onChange) => e.rubric.forEach((_, i) => { const c = $('#' + pre + i); if (c) c.onchange = () => { tick[i] = c.checked; onChange(); }; });
+  const HINT = '<p class="small muted">App đã tích sẵn ý nào tìm thấy con số hoặc từ khóa trong bài viết. Đây chỉ là gợi ý: anh đối chiếu lời giải mẫu rồi sửa dấu tích cho đúng, điểm tự lưu.</p>';
+
+  /* ---------- danh sách bài tự luận ---------- */
+  const tile = (sid, e) => { const l = logs()[uid(sid, 'tl', e.id)], d = texts()[uid(sid, 'tl', e.id)]; return `<a class="tile" href="#/tl/${sid}/${encodeURIComponent(e.id)}"><div class="row"><b>${esc(e.title)}</b><span class="small muted">${f2(e.points)}đ</span></div><small>${e.minutes} phút · ${e.asks.length > 1 ? e.asks.length + ' câu hỏi · ' : ''}${l ? `lần gần nhất ${f2(l.last)}đ, cao nhất ${f2(l.best)}đ` : d && d.some(x => x.trim()) ? 'đang viết dở' : 'chưa làm'}</small></a>`; };
+  route(/^\/bt\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
+    const p = await pack(sid), list = byTopic(await essays(sid), tid); setTitle('Bài tập tự luận');
+    view(`<h1>Bài tập tự luận: ${esc(topicName(p, tid))}</h1><p class="small muted">Viết lời giải đầy đủ như bài thi rồi chấm theo barem và đối chiếu lời giải mẫu. Bài viết dở được tự lưu trên máy.</p>` + (list.length ? `<div class="grid">${list.map(e => tile(sid, e)).join('')}</div>` : '<p class="muted">Chuyên đề này chưa có bài tự luận.</p>'));
+  });
   route(/^\/tl$/, async () => {
-    setTitle('Luyện đề'); css();
+    setTitle('Luyện đề');
     let mock = '', html = '';
     for (const s of exam().subjects) {
-      const p = await pack(s.id), list = await essays(s.id), m = mockState(s.id);
-      mock += `<a class="tile" href="#/mock/${s.id}"><b>Ôn thi tổng hợp: ${esc(s.name)}</b><small>Đề mới mỗi lần · đã làm ${m.n || 0} đề · còn ${Math.max(0, p.questions.length - m.q.length)} câu trắc nghiệm chưa gặp</small></a>`;
-      if (!list.length) continue;
-      html += `<h2>Bài tự luận: ${esc(s.name)}</h2><div class="grid">` + list.map(e => {
-        const l = logs()[uid(s.id, 'tl', e.id)];
-        return `<a class="tile" href="#/tl/${s.id}/${encodeURIComponent(e.id)}"><div class="row"><b>${esc(e.title)}</b><span class="small muted">${f2(e.points)}đ</span></div><small>${e.minutes} phút · ${e.lines.length} dòng barem · ${l ? `lần gần nhất ${f2(l.last)}đ, cao nhất ${f2(l.best)}đ` : 'chưa làm'}</small></a>`;
-      }).join('') + '</div>';
+      const p = await pack(s.id), list = await essays(s.id);
+      mock += `<a class="tile" href="#/mock/${s.id}"><b>Thi thử tổng hợp: ${esc(s.name)}</b><small>Đề mới mỗi lần · đã làm ${hist(s.id).n} đề</small></a>`;
+      html += `<h2>Thi thử theo chuyên đề: ${esc(s.name)}</h2><div class="grid">` + p.topics.map(t => `<a class="tile" href="#/exam/${s.id}/${t.id}"><b>${esc(t.name)}</b><small>${byTopic(p.questions, t.id).length} câu trong ngân hàng · đã thi ${hist(s.id, t.id).n} đề</small></a>`).join('') + '</div>';
+      for (const t of p.topics) { const l = byTopic(list, t.id); if (l.length) html += `<h2>Bài tự luận: ${esc(t.name)}</h2><div class="grid">${l.map(e => tile(s.id, e)).join('')}</div>`; }
     }
-    view(`<div class="card"><h1>Luyện đề</h1><p class="small muted">Ôn thi tổng hợp: app tự ghép đề như đề thật (trắc nghiệm + tự luận), ưu tiên câu và bài chưa gặp ở các lần trước, chỉ lặp lại khi đã dùng hết ngân hàng. Bài tự luận: luyện từng bài, chấm barem từng dòng.</p></div><h2>Ôn thi tổng hợp</h2><div class="grid">${mock}</div>` + html);
+    view(`<h1>Luyện đề</h1><div class="grid">${mock}</div>${html}`);
   });
 
-  /* ---------- bài tự luận lẻ ---------- */
+  /* ---------- làm một bài tự luận ---------- */
   route(/^\/tl\/([^/]+)\/([^/]+)$/, async (sid, id) => {
-    css(); setTitle('Bài tự luận');
+    setTitle('Bài tự luận');
     const e = (await essays(sid)).find(x => x.id === id);
     if (!e) { view('<p class="muted">Không tìm thấy bài.</p>'); return; }
-    const head = essayHead(e);
-    let timer = null, end = 0, warned = false;
-    const stop = () => { clearInterval(timer); timer = null; };
-    cleanup = stop;
-    function startClock() { end = Date.now() + e.minutes * 60000; warned = false; stop(); timer = setInterval(() => { const tm = $('#tm'); if (tm) tm.textContent = mmss(end - Date.now()); if (!warned && Date.now() >= end) { warned = true; toast('Hết thời gian gợi ý'); } }, 1000); }
-    const clockBar = () => `<div class="row"><span class="small muted">Thời gian còn lại</span><span class="timer" id="tm">${mmss(end - Date.now())}</span></div>`;
-    const result = score => `<div class="card hero center"><div class="big">${f2(score)}/${f2(e.points)}đ</div><b>${score >= e.points * 0.5 ? 'Đạt từ 50% số điểm bài' : 'Dưới 50% số điểm bài'}</b></div>`;
-    const sol = () => `<div class="card"><h3>Lời giải</h3>${solBlock(e)}</div>`;
-    const done = s => { record(sid, e, s); bumpToday(); save(); };
-    function intro() {
-      stop();
-      view(head + `<div class="btn-row"><button class="btn" id="paper">Làm trên giấy, tự chấm</button><button class="btn primary" id="onapp">Làm trên app</button></div>`);
-      $('#paper').onclick = () => { startClock(); paper(); };
-      $('#onapp').onclick = () => { startClock(); onApp(); };
+    const key = uid(sid, 'tl', e.id), back = `#/bt/${sid}/${e.topic || 'all'}`;
+    let timer = null, end = 0;
+    const stop = () => { clearInterval(timer); timer = null; }; cleanup = stop;
+    function write() {
+      stop(); end = Date.now() + e.minutes * 60000; let warned = false, t0 = null;
+      view(`<div class="row"><span class="small muted">Thời gian gợi ý còn lại</span><span class="timer" id="tm">${mmss(end - Date.now())}</span></div>` + head(e) + answerBoxes(e, texts()[key] || [], 'tv') + `<div class="err" id="er"></div><button class="btn primary block" id="chk">Nộp bài, xem barem và lời giải</button><div class="btn-row"><button class="btn" id="paper">Làm trên giấy, xem barem</button><button class="btn" id="clr">Xóa bài viết</button></div>`);
+      const keep = () => { texts()[key] = readBoxes(e, 'tv'); save(); };
+      cleanup = () => { stop(); clearTimeout(t0); if ($('#tv0')) keep(); };
+      e.asks.forEach((_, i) => { $('#tv' + i).oninput = () => { $('#er').textContent = ''; clearTimeout(t0); t0 = setTimeout(keep, 600); }; });
+      timer = setInterval(() => { const tm = $('#tm'); if (tm) tm.textContent = mmss(end - Date.now()); if (!warned && Date.now() >= end) { warned = true; toast('Hết thời gian gợi ý, anh vẫn viết tiếp được'); } }, 1000);
+      $('#chk').onclick = () => { clearTimeout(t0); keep(); const a = texts()[key]; if (!a.some(x => x.trim())) { $('#er').textContent = 'Hãy viết lời giải trước khi nộp, hoặc chọn làm trên giấy.'; return; } grade(a); };
+      $('#paper').onclick = () => { clearTimeout(t0); keep(); grade(e.asks.map(() => ''), true); };
+      $('#clr').onclick = () => { if (!confirm('Xóa toàn bộ phần đã viết của bài này?')) return; delete texts()[key]; save(); cleanup = stop; clearTimeout(t0); write(); };
     }
-    function onApp(vals = [], reveal = false) {
-      const rows = essayRows(e, vals, reveal, 'tl');
-      if (!reveal) {
-        view(clockBar() + head + `<div class="card"><h3>Kết quả từng dòng (${esc(e.unit || '')})</h3>${rows}</div><div class="err" id="er"></div><button class="btn primary block" id="chk">Chấm bài</button>`);
-        $('#chk').onclick = () => {
-          const v = e.lines.map((_, i) => $('#tl' + i).value);
-          if (v.some(x => !String(x).trim())) { $('#er').textContent = 'Hãy điền đủ các dòng, dòng không phát sinh ghi 0'; return; }
-          stop(); onApp(v, true);
-        };
-      } else {
-        const score = essayScore(e, vals); done(score);
-        view(result(score) + `<div class="card">${rows}</div>` + sol() + `<div class="btn-row"><button class="btn" id="redo">Làm lại</button><a class="btn primary" href="#/tl">Danh sách</a></div>`);
-        $('#redo').onclick = intro;
-      }
+    function grade(ans, paper) {
+      stop(); cleanup = null;
+      const tick = suggest(e, ans), set = record(sid, e, sumPts(e, tick)); bumpToday(); save();
+      view(`<div class="card hero center"><div class="big"><span id="sc"></span>/${f2(e.points)}đ</div><b id="st"></b></div>${paper ? '<p class="small muted">Tích các ý anh đã làm đúng trên giấy, điểm tự lưu.</p>' : HINT}` + gradeHtml(e, ans, tick, 'ck') + solution(e) + `<div class="btn-row"><button class="btn" id="fix">Sửa bài viết</button><button class="btn" id="redo">Làm lại từ đầu</button><a class="btn primary" href="${back}">Danh sách bài</a></div>`);
+      const show = () => { const s = sumPts(e, tick); $('#sc').textContent = f2(s); $('#st').textContent = s >= e.points * 0.5 ? 'Đạt từ 50% số điểm bài' : 'Dưới 50% số điểm bài'; };
+      show(); bindTicks(e, tick, 'ck', () => { set(sumPts(e, tick)); save(); show(); }); window.scrollTo(0, 0);
+      $('#fix').onclick = () => { write(); window.scrollTo(0, 0); };
+      $('#redo').onclick = () => { delete texts()[key]; save(); write(); window.scrollTo(0, 0); };
     }
-    function paper() {
-      view(clockBar() + head + `<p class="small muted">Làm ra giấy như phòng thi: bảng nghiệp vụ, căn cứ, số tiền. Làm xong mới bấm xem barem.</p><button class="btn primary block" id="fin">Đã làm xong, xem barem</button>`);
-      $('#fin').onclick = () => { stop(); grade(); };
-    }
-    function grade() {
-      const rows = e.lines.map((l, i) => `<div class="tl-line"><label class="tl-chk"><input type="checkbox" id="ck${i}"><span><b>${esc(l.label)}: ${f2(l.answer)}</b> <span class="small muted">(${f2(l.pts)}đ)</span>${l.explain ? `<br><span class="small muted">${esc(l.explain)}</span>` : ''}</span></label></div>`).join('');
-      view(head + `<div class="card"><h3>Barem: tích dòng làm đúng cả kết luận và số tiền</h3>${rows}<div class="row" style="margin-top:10px"><b>Điểm</b><b id="sc">0/${f2(e.points)}đ</b></div></div>` + sol() + `<button class="btn primary block" id="sv">Lưu điểm</button>`);
-      const calc = () => round2(e.lines.reduce((a, l, i) => a + ($('#ck' + i).checked ? l.pts : 0), 0));
-      e.lines.forEach((_, i) => { $('#ck' + i).onchange = () => { $('#sc').textContent = f2(calc()) + '/' + f2(e.points) + 'đ'; }; });
-      $('#sv').onclick = () => { const s = calc(); done(s); view(result(s) + `<div class="btn-row"><button class="btn" id="redo">Làm lại</button><a class="btn primary" href="#/tl">Danh sách</a></div>`); $('#redo').onclick = intro; };
-    }
-    intro();
+    write();
   });
 
-  /* ---------- ôn thi tổng hợp ---------- */
-  function mockState(sid) { S.mock = S.mock || {}; const k = S.examId + '/' + sid; return (S.mock[k] = S.mock[k] || { q: [], e: [], x: [], n: 0 }); }
-  // Lấy n mục, ưu tiên mục chưa dùng; dùng hết thì bắt đầu vòng mới cho loại đó.
-  function takeFresh(all, used, n, pick) {
-    let fresh = all.filter(x => !used.includes(x.id));
-    let out = pick(fresh, Math.min(n, fresh.length));
-    if (out.length < n) { used.length = 0; const rest = all.filter(x => !out.includes(x)); out = out.concat(pick(rest, n - out.length)); }
-    out.forEach(x => used.push(x.id));
-    return out;
+  /* ---------- chọn câu cho đề: không trùng đề liền trước ----------
+     S.examHist[<kỳ thi>/<môn>[/<chuyên đề>]] = {n: số đề đã tạo, q|x|e: {mã câu: đề gần nhất có câu đó}}.
+     Lấy câu lâu chưa gặp nhất trước, nên câu của đề vừa rồi chỉ quay lại khi mọi câu khác đã dùng hết. */
+  function hist(sid, tid) {
+    S.examHist = S.examHist || {}; const k = S.examId + '/' + sid + (tid ? '/' + tid : '');
+    if (!S.examHist[k]) {
+      const h = S.examHist[k] = { n: 0, q: {}, x: {}, e: {} }, old = !tid && (S.mock || {})[k];
+      if (old && old.n) { h.n = old.n; ['q', 'x', 'e'].forEach(t => (old[t] || []).forEach(id => { h[t][id] = old.n; })); }
+    }
+    return S.examHist[k];
   }
-  route(/^\/mock\/([^/]+)$/, async sid => {
-    css(); setTitle('Ôn thi tổng hợp');
-    const s = subjectMeta(sid), cfg = s.exam || {}, p = await pack(sid), es = await essays(sid), m = mockState(sid);
-    const mcqN = Math.min(cfg.mcq?.count || 30, p.questions.length), ptsMcq = cfg.mcq?.points ?? 30, ptsEx = cfg.exercises?.points ?? 70;
-    const target = (cfg.essayPoints || 7);
-    view(`<div class="card"><h1>Ôn thi tổng hợp: ${esc(s.name)}</h1>
-      <p>Mỗi lần bấm là một đề mới: ${mcqN} câu trắc nghiệm (${ptsMcq} điểm) + phần tự luận khoảng ${f2(target)} điểm theo thang đề thi, quy về ${ptsEx} điểm. Đạt từ ${cfg.pass || 50}/100.</p>
-      <p class="small muted">Ngân hàng: ${p.questions.length} câu trắc nghiệm (đã thuộc ${p.questions.filter(q => MQMaster.q(sid, q)).length} câu, được bỏ khỏi đề; còn ${Math.max(0, p.questions.length - m.q.length)} câu chưa gặp), ${es.length} bài tự luận, ${p.exercises.length} bài tính toán ngắn. Đã làm ${m.n || 0} đề.</p>
-      <label for="mins">Thời gian làm bài (phút)</label><input id="mins" type="number" min="10" max="240" value="${cfg.minutes || 150}"><div class="err" id="er"></div>
-      <button class="btn primary block" style="margin-top:12px" id="go">Tạo đề mới và bắt đầu</button></div>`);
+  function pick(sid, kind, arr, n, used) {
+    const seen = kind === 'q' ? x => S.qlog[uid(sid, 'q', x.id)] : kind === 'x' ? x => S.exLog[uid(sid, 'x', x.id)] : x => logs()[uid(sid, 'tl', x.id)];
+    const rank = x => (used[x.id] || 0) * 4 + (MQMaster[kind](sid, x) ? 2 : 0) + (seen(x) ? 1 : 0);
+    return shuffle(arr).map(x => [rank(x), x]).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]);
+  }
+  function pickByWeight(sid, list, n, weights, used) {
+    if (!weights) return pick(sid, 'q', list, n, used);
+    const g = {}; list.forEach(q => (g[q.topic] = g[q.topic] || []).push(q));
+    const tot = Object.keys(g).reduce((a, t) => a + (weights[t] || 1), 0); let out = [];
+    Object.keys(g).forEach(t => { out = out.concat(pick(sid, 'q', g[t], Math.round(n * (weights[t] || 1) / tot), used)); });
+    if (out.length < n) out = out.concat(pick(sid, 'q', list.filter(q => !out.includes(q)), n - out.length, used));
+    return shuffle(out).slice(0, n);
+  }
+  function commit(h, qs, parts) { h.n++; qs.forEach(q => { h.q[q.id] = h.n; }); parts.forEach(p => { h[p.t][p.e.id] = h.n; }); save(); }
+  const minsBox = v => `<label for="mins">Thời gian làm bài (phút)</label><input id="mins" type="number" min="10" max="240" value="${v}"><div class="err" id="er"></div>`;
+  function readMins() { const m = +$('#mins').value; if (!(m >= 10 && m <= 240)) { $('#er').textContent = 'Nhập số phút từ 10 đến 240'; return 0; } return m; }
+
+  /* ---------- thi thử theo chuyên đề (sắc thuế) ---------- */
+  route(/^\/exam\/([^/]+)$/, async sid => { location.replace('#/mock/' + sid); });
+  route(/^\/exam\/([^/]+)\/([^/]+)$/, async (sid, tid) => {
+    if (tid === 'all') { location.replace('#/mock/' + sid); return; }
+    const s = subjectMeta(sid), cfg = s.exam || {}, tc = cfg.topic || { counts: [20], minutes: 60, mcqPoints: 40, exercises: 2, essays: 1 };
+    const p = await pack(sid), name = topicName(p, tid), qAll = byTopic(p.questions, tid), xAll = byTopic(p.exercises, tid), eAll = byTopic(await essays(sid), tid), h = hist(sid, tid); setTitle('Thi thử');
+    const counts = tc.counts.filter(c => qAll.length >= c * 2); if (!counts.length) counts.push(Math.floor(qAll.length / 2));
+    const xN = xAll.length >= tc.exercises * 2 ? tc.exercises : 0, eN = eAll.length >= tc.essays * 2 ? tc.essays : 0;
+    const ptsMcq = xN || eN ? tc.mcqPoints : 100, unseen = qAll.filter(q => !h.q[q.id]).length;
+    view(`<div class="card"><h1>Thi thử: ${esc(name)}</h1>
+      <p>Đề chỉ gồm nội dung chuyên đề này: <span id="cn">${counts[0]}</span> câu trắc nghiệm (${ptsMcq} điểm)${xN ? ` + ${xN} bài tình huống` : ''}${eN ? ` + ${eN} bài tự luận` : ''}${xN || eN ? ` (${100 - ptsMcq} điểm)` : ''}. Đạt từ ${cfg.pass || 50}/100.</p>
+      <p class="small muted">Đã thi ${h.n} đề. Ngân hàng ${qAll.length} câu, còn ${unseen} câu chưa ra ở các đề trước. Đề mới không lặp lại câu nào của đề liền trước; thứ tự câu và đáp án được đảo.</p>
+      ${counts.length > 1 ? `<label for="cnt">Số câu trắc nghiệm</label><select id="cnt">${counts.map(c => `<option value="${c}">${c} câu</option>`).join('')}</select>` : ''}
+      ${minsBox(xN || eN ? tc.minutes : 45)}<button class="btn primary block" style="margin-top:12px" id="go">Tạo đề mới và bắt đầu</button></div>`);
+    if ($('#cnt')) $('#cnt').onchange = () => { $('#cn').textContent = $('#cnt').value; };
     $('#mins').oninput = () => { $('#er').textContent = ''; };
     $('#go').onclick = () => {
-      const mins = +$('#mins').value; if (!(mins >= 10 && mins <= 240)) { $('#er').textContent = 'Nhập số phút từ 10 đến 240'; return; }
-      const qs = takeFresh(MQMaster.pool(sid, p.questions, 'q', mcqN), m.q, mcqN, (arr, n) => pickWeighted(arr, n, cfg.weights));
-      // phần tự luận: ưu tiên bài tự luận dài chưa gặp, bù bằng bài tính toán ngắn (mỗi bài tính 1 điểm thang đề)
-      const parts = []; let pts = 0;
-      const ePick = takeFresh(MQMaster.pool(sid, es, 'e', 2), m.e, Math.min(es.length, Math.max(1, Math.round(target / 3.5))), (arr, n) => shuffle(arr).slice(0, n));
-      ePick.forEach(e => { if (pts < target) { parts.push({ t: 'e', e, v: [] }); pts += e.points; } });
-      if (pts < target && p.exercises.length) {
-        const need = Math.min(p.exercises.length, Math.ceil(target - pts));
-        takeFresh(MQMaster.pool(sid, p.exercises, 'x', need), m.x, need, (arr, n) => shuffle(arr).slice(0, n)).forEach(x => { parts.push({ t: 'x', e: x, v: [] }); pts += 1; });
-      }
-      m.n = (m.n || 0) + 1; save();
-      runMock(sid, s, qs, parts, mins, ptsMcq, ptsEx, cfg.pass || 50);
+      const m = readMins(); if (!m) return;
+      const qs = pick(sid, 'q', qAll, $('#cnt') ? +$('#cnt').value : counts[0], h.q);
+      const parts = pick(sid, 'x', xAll, xN, h.x).map(e => ({ t: 'x', e, v: [] })).concat(pick(sid, 'e', eAll, eN, h.e).map(e => ({ t: 'e', e, v: [] })));
+      commit(h, qs, parts); runExam({ sid, tid, name, qs, parts, minutes: m, ptsMcq, pass: cfg.pass || 50, again: `#/exam/${sid}/${tid}`, home: `#/s/${sid}/${tid}`, kind: 'chuyende' });
     };
   });
-  function runMock(sid, s, qs, parts, minutes, ptsMcq, ptsEx, pass) {
+
+  /* ---------- thi thử tổng hợp cả môn ---------- */
+  route(/^\/mock\/([^/]+)$/, async sid => {
+    setTitle('Thi thử tổng hợp');
+    const s = subjectMeta(sid), cfg = s.exam || {}, p = await pack(sid), es = await essays(sid), h = hist(sid);
+    const mcqN = Math.min(cfg.mcq?.count || 30, p.questions.length), ptsMcq = cfg.mcq?.points ?? 30, target = cfg.essayPoints || 7;
+    view(`<div class="card"><h1>Thi thử tổng hợp: ${esc(s.name)}</h1>
+      <p>${mcqN} câu trắc nghiệm mọi chuyên đề (${ptsMcq} điểm) + phần tự luận viết lời giải (${100 - ptsMcq} điểm). Đạt từ ${cfg.pass || 50}/100.</p>
+      <p class="small muted">Đã làm ${h.n} đề. Ngân hàng ${p.questions.length} câu trắc nghiệm, còn ${p.questions.filter(q => !h.q[q.id]).length} câu chưa ra ở các đề trước; ${es.length} bài tự luận. Đề mới không lặp lại câu của đề liền trước.</p>
+      ${minsBox(cfg.minutes || 150)}<button class="btn primary block" style="margin-top:12px" id="go">Tạo đề mới và bắt đầu</button></div>`);
+    $('#mins').oninput = () => { $('#er').textContent = ''; };
+    $('#go').onclick = () => {
+      const m = readMins(); if (!m) return;
+      const qs = pickByWeight(sid, p.questions, mcqN, cfg.weights, h.q), parts = []; let pts = 0;
+      // bài tự luận: mỗi bài một chuyên đề khác nhau nếu được, đến khi đủ khoảng điểm của đề
+      const order = pick(sid, 'e', es, es.length, h.e).filter(e => h.e[e.id] !== h.n || h.n === 0), tp = new Set();
+      for (const e of order.filter(e => !tp.has(e.topic) && tp.add(e.topic))) { if (pts >= target - 1) break; parts.push({ t: 'e', e, v: [] }); pts += e.points; }
+      commit(h, qs, parts); runExam({ sid, name: s.name, qs, parts, minutes: m, ptsMcq: parts.length ? ptsMcq : 100, pass: cfg.pass || 50, again: `#/mock/${sid}`, home: '#/tl', kind: 'tonghop' });
+    };
+  });
+
+  /* ---------- làm bài thi, chấm, xem lại ---------- */
+  function runExam(o) {
+    const { sid, parts, pass, ptsMcq } = o, qs = o.qs.map(shuffleOpts);
     const items = qs.map(q => ({ t: 'q', q, a: null, flag: false })).concat(parts.map(x => Object.assign(x, { flag: false })));
-    let cur = 0; const end = Date.now() + minutes * 60000;
-    const left = () => Math.max(0, end - Date.now());
-    const label = (x, k) => x.t === 'q' ? String(k + 1) : 'TL' + (k - qs.length + 1);
+    let cur = 0; const end = Date.now() + o.minutes * 60000, left = () => Math.max(0, end - Date.now());
+    const label = (x, k) => x.t === 'q' ? String(k + 1) : (x.t === 'x' ? 'BT' : 'TL') + (parts.filter(y => y.t === x.t).indexOf(x) + 1);
     const answered = x => x.t === 'q' ? x.a !== null : x.v.some(v => String(v || '').trim());
-    function saveInputs() { const it = items[cur]; if (it.t === 'e') it.v = it.e.lines.map((_, i) => ($('#me' + i) || {}).value || ''); if (it.t === 'x') it.v = it.e.steps.map((_, i) => ($('#st' + i) || {}).value || ''); }
-    function body(it) {
-      if (it.t === 'q') return qCard(it.q, it.a, false, `Câu ${cur + 1}/${qs.length}`);
-      if (it.t === 'x') return exCard(it.e, it.v, false);
-      return essayHead(it.e) + `<div class="card"><h3>Kết quả từng dòng (${esc(it.e.unit || '')})</h3>${essayRows(it.e, it.v, false, 'me')}</div>`;
-    }
+    function saveInputs() { const it = items[cur]; if (it.t === 'e') it.v = readBoxes(it.e, 'me'); if (it.t === 'x') it.v = it.e.steps.map((_, i) => ($('#st' + i) || {}).value || ''); }
     function draw() {
       const it = items[cur];
       const nav = items.map((x, k) => `<button data-k="${k}" class="${answered(x) ? 'done' : ''} ${x.flag ? 'flag' : ''} ${k === cur ? 'cur' : ''}">${label(x, k)}</button>`).join('');
-      view(`<div class="row"><b>${esc(s.name)}</b><span class="timer" id="tm">${mmss(left())}</span></div><div class="qnav">${nav}</div>` + body(it) +
+      view(`<div class="row"><b>${esc(o.name)}</b><span class="timer" id="tm">${mmss(left())}</span></div><div class="qnav">${nav}</div>` +
+        (it.t === 'q' ? qCard(it.q, it.a, false, `Câu ${cur + 1}/${qs.length}`) : it.t === 'x' ? exCard(it.e, it.v, false) : head(it.e) + answerBoxes(it.e, it.v, 'me')) +
         `<div class="btn-row"><button class="btn" id="prev">Trước</button><button class="btn gold" id="flag">${it.flag ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại'}</button><button class="btn" id="nxt">Sau</button></div><button class="btn primary block" style="margin-top:10px" id="submit">Nộp bài</button>`);
       if (it.t === 'q') document.querySelectorAll('.opt').forEach(b => b.onclick = () => { it.a = +b.dataset.i; draw(); });
       if (it.t === 'x') bindPM();
       document.querySelectorAll('.qnav button').forEach(b => b.onclick = () => { saveInputs(); cur = +b.dataset.k; draw(); });
-      $('#prev').onclick = () => { saveInputs(); if (cur > 0) cur--; draw(); };
-      $('#nxt').onclick = () => { saveInputs(); if (cur < items.length - 1) cur++; draw(); };
+      $('#prev').onclick = () => { saveInputs(); if (cur > 0) cur--; draw(); window.scrollTo(0, 0); };
+      $('#nxt').onclick = () => { saveInputs(); if (cur < items.length - 1) cur++; draw(); window.scrollTo(0, 0); };
       $('#flag').onclick = () => { saveInputs(); it.flag = !it.flag; draw(); };
       $('#submit').onclick = () => { saveInputs(); const blank = items.filter(x => !answered(x)).length; if (blank && !confirm(`Còn ${blank} phần chưa làm. Vẫn nộp bài?`)) return; finish(); };
     }
     function finish() {
       clearInterval(timer); cleanup = null;
       let ok = 0; qs.forEach((q, k) => { const r = items[k].a === q.answer; if (r) ok++; recordQ(sid, q, r); });
-      let got = 0, tot = 0;
+      const tot = parts.reduce((a, x) => a + (x.t === 'e' ? x.e.points : 1), 0);
       parts.forEach(x => {
-        if (x.t === 'e') { const sc = essayScore(x.e, x.v); record(sid, x.e, sc); got += sc; tot += x.e.points; }
-        else { const sc = scoreEx(x.e, x.v); const key = uid(sid, 'x', x.e.id), p = S.exLog[key] || {}; S.exLog[key] = { best: Math.max(sc, p.best || 0), last: sc, n: (p.n || 0) + 1, ok: (p.ok || 0) + (sc === 1 ? 1 : 0) }; got += sc; tot += 1; }
+        if (x.t === 'e') { x.tick = suggest(x.e, x.v); x.got = sumPts(x.e, x.tick); x.set = record(sid, x.e, x.got); }
+        else { x.got = scoreEx(x.e, x.v); const key = uid(sid, 'x', x.e.id), p = S.exLog[key] || {}; S.exLog[key] = { best: Math.max(x.got, p.best || 0), last: x.got, n: (p.n || 0) + 1, ok: (p.ok || 0) + (x.got === 1 ? 1 : 0) }; }
       });
-      const total = Math.round((qs.length ? ok / qs.length * ptsMcq : 0) + (tot ? got / tot * ptsEx : 0));
-      S.exams.push({ exam: S.examId, sid, at: Date.now(), score: total, mcq: ok + '/' + qs.length, minutes, kind: 'tonghop' }); save();
-      const review = items.map((x, k) => x.t === 'q' ? qCard(x.q, x.a, true, `Câu ${k + 1}`) : x.t === 'x' ? exCard(x.e, x.v, true)
-        : essayHead(x.e) + `<div class="card">${essayRows(x.e, x.v, true, 'rv' + k + '_')}<h3>Lời giải</h3>${solBlock(x.e)}</div>`).join('');
-      view(`<div class="card hero center"><div class="big">${total}/100</div><b>${total >= pass ? 'Đạt' : 'Chưa đạt'}</b> (mức đạt ${pass})<p class="small">Trắc nghiệm đúng ${ok}/${qs.length} · Tự luận ${f2(round2(got))}/${f2(tot)} điểm thang đề</p><div class="btn-row"><a class="btn" href="#/mock/${sid}">Làm đề mới</a><a class="btn primary" href="#/tl">Về Luyện đề</a></div></div><h2>Xem lại bài làm</h2>${review}`);
+      const got = () => parts.reduce((a, x) => a + x.got, 0);
+      const total = () => Math.round((qs.length ? ok / qs.length * ptsMcq : 0) + (tot ? got() / tot * (100 - ptsMcq) : 0));
+      const rec = { exam: S.examId, sid, at: Date.now(), score: total(), mcq: ok + '/' + qs.length, minutes: o.minutes, kind: o.kind }; if (o.tid) { rec.tid = o.tid; rec.tname = o.name; }
+      S.exams.push(rec); save();
+      const hasE = parts.some(x => x.t === 'e');
+      const review = parts.map((x, k) => x.t === 'x' ? exCard(x.e, x.v, true) : head(x.e) + gradeHtml(x.e, x.v, x.tick, 'g' + k + '_') + solution(x.e)).join('') + qs.map((q, k) => qCard(q, items[k].a, true, `Câu ${k + 1}`)).join('');
+      view(`<div class="card hero center"><div class="big"><span id="tt"></span>/100</div><b id="ps"></b> (mức đạt ${pass})<p class="small">Trắc nghiệm đúng ${ok}/${qs.length}${tot ? ` · Tự luận, bài tập <span id="gt"></span>/${f2(round2(tot))} điểm` : ''}</p><div class="btn-row"><a class="btn" id="again" href="${o.again}">Làm đề khác</a><a class="btn primary" href="${o.home}">Xong</a></div></div>${hasE ? HINT : ''}<h2>Xem lại bài làm</h2>${review}`);
+      const show = () => { rec.score = total(); $('#tt').textContent = rec.score; $('#ps').textContent = rec.score >= pass ? 'Đạt' : 'Chưa đạt'; if ($('#gt')) $('#gt').textContent = f2(round2(got())); };
+      show(); $('#again').onclick = ev => { ev.preventDefault(); if (location.hash === o.again) render(); else location.hash = o.again; };
+      parts.forEach((x, k) => { if (x.t === 'e') bindTicks(x.e, x.tick, 'g' + k + '_', () => { x.got = sumPts(x.e, x.tick); x.set(x.got); show(); save(); }); });
+      window.scrollTo(0, 0);
     }
     const timer = setInterval(() => { const tm = $('#tm'); if (tm) tm.textContent = mmss(left()); if (!left()) { toast('Hết giờ, bài đã được nộp'); saveInputs(); finish(); } }, 1000);
     cleanup = () => clearInterval(timer);
-    draw();
+    draw(); window.scrollTo(0, 0);
   }
 
   /* Trắc nghiệm theo chuyên đề: bỏ câu đã thuộc (vẫn cho làm cả nếu anh muốn) */
