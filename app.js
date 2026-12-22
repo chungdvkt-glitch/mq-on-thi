@@ -2,7 +2,7 @@
    Nội dung nằm trong data/: catalog.json liệt kê kỳ thi → môn → file gói câu hỏi.
    Thêm chứng chỉ mới = thêm 1 mục trong catalog.json + các file môn, không sửa code. */
 'use strict';
-const APP_VERSION = '1.4.1';
+const APP_VERSION = '1.5.0';
 const STORE_KEY = 'mqonthi.v1';
 const DAY = 86400000;
 
@@ -190,11 +190,44 @@ function exCard(ex, vals, reveal) {
     let mark = '';
     if (reveal) { const ok = checkStep(s, vals[i]); mark = ok ? `<span class="badge green">Đúng</span>` : `<span class="badge">Đáp án: ${fmtNum(s.answer)}</span>`; }
     const ph = s.unit === 'TK' ? 'Số hiệu tài khoản, ví dụ 152' : s.unit === '%' ? 'Số %, ví dụ 17' : 'Nhập số, ví dụ 1.250.000';
-    return `<label for="st${i}">${esc(s.label)} ${s.unit ? '(' + esc(s.unit) + ')' : ''}</label><div class="row" style="gap:6px"><input id="st${i}" inputmode="decimal" value="${esc(vals[i] ?? '')}" ${reveal ? 'disabled' : ''} placeholder="${ph}">${reveal || s.unit === 'TK' ? '' : `<button class="btn pm" data-pm="${i}" type="button" aria-label="Đổi dấu âm dương" style="min-width:44px;padding:8px">±</button>`}</div>${mark}`;
+    return `<label for="st${i}">${esc(s.label)} ${s.unit ? '(' + esc(s.unit) + ')' : ''}</label><div class="row" style="gap:6px"><input id="st${i}" ${s.unit === 'TK' ? '' : `data-num="${['%', 'ngày', 'năm'].includes(s.unit) ? 'le' : 'tien'}" autocomplete="off" `}inputmode="decimal" value="${esc(vals[i] ?? '')}" ${reveal ? 'disabled' : ''} placeholder="${ph}">${reveal || s.unit === 'TK' ? '' : `<button class="btn pm" data-pm="${i}" type="button" aria-label="Đổi dấu âm dương" style="min-width:44px;padding:8px">±</button>`}</div>${mark}`;
   }).join('');
   return `<div class="card"><h3>${esc(ex.title)}</h3><div class="pre">${esc(ex.prompt)}</div>${ex.review ? '<span class="badge">Cần duyệt lại</span>' : ''}${steps}${reveal ? `<div class="explain pre">${esc(ex.solution || '')}${ex.ref ? `<div class="ref">Căn cứ: ${esc(ex.ref)}</div>` : ''}</div>` : ''}</div>`;
 }
-const parseNum = v => { if (v == null) return NaN; const s = String(v).trim().replace(/\s/g, ''); if (!s) return NaN; const t = /,\d{1,2}$/.test(s) ? s.replace(/\./g, '').replace(',', '.') : s.replace(/[.,](?=\d{3}(\D|$))/g, '').replace(',', '.'); return Number(t); };
+/* Tự tách hàng nghìn khi gõ số: 160000000 -> 160.000.000; dấu phẩy là phần thập phân.
+   Ô số (data-num): "tien" = số tiền, "le" = %, ngày, năm (gõ dấu chấm thì hiểu là phẩy thập phân).
+   Ô viết tự luận (textarea.ans): chỉ tách số từ 6 chữ số, để không đụng năm 2026, tài khoản 33311, mã số thuế bắt đầu bằng 0. */
+const group3 = d => d.replace(/\B(?=(\d{3})+$)/g, '.');
+function formatNum(raw, kind) {
+  let s = String(raw).replace(/[−–]/g, '-').replace(/[^\d.,-]/g, ''); const neg = s.startsWith('-') ? '-' : ''; s = s.replace(/-/g, '');
+  if (kind === 'le' && !s.includes(',') && /^\d*\.\d{0,2}$/.test(s)) s = s.replace('.', ',');
+  if ((s.match(/,/g) || []).length > 1 || (kind === 'tien' && /^[1-9][\d.]*,\d{3}$/.test(s))) s = s.replace(/,/g, '');
+  s = s.replace(/\./g, ''); const k = s.indexOf(','), int = (k < 0 ? s : s.slice(0, k)).replace(/^0+(?=\d)/, '');
+  return neg + group3(int) + (k < 0 ? '' : (int ? '' : '0') + s.slice(k));
+}
+function caretAfter(text, digits) { let i = 0, n = 0; while (i < text.length && n < digits) { if (/[\d,]/.test(text[i])) n++; i++; } return i; }
+function onNumInput(ev) {
+  const el = ev.target; if (!el || ev.isComposing) return;
+  if (el.dataset && el.dataset.num) {
+    const v = el.value, out = formatNum(v, el.dataset.num); if (out === v) return;
+    const right = v.slice(el.selectionStart).replace(/[^\d,]/g, '').length, all = out.replace(/[^\d,]/g, '').length, end = right === 0;
+    el.value = out; const c = end ? out.length : caretAfter(out, all - right); el.setSelectionRange(c, c);
+  } else if (el.matches && el.matches('textarea.ans')) {
+    const v = el.value, c = el.selectionStart; let a = c, b = c;
+    while (a > 0 && /[\d.]/.test(v[a - 1])) a--; while (b < v.length && /[\d.]/.test(v[b])) b++;
+    while (b > a && v[b - 1] === '.') b--; while (a < b && v[a] === '.') a++;
+    const tok = v.slice(a, b), d = tok.replace(/\./g, ''), del = /^delete/.test(ev.inputType || '');
+    if (c < a || c > b || !d || d[0] === '0' || /[,/\w]/.test(v[a - 1] || '') || v[b] === '/') return;
+    if (!del && (ev.data || '').endsWith('.')) return;
+    let out = tok;
+    if (del) { if (tok.includes('.') && /^\d{1,3}(\.\d+)+$/.test(tok) && tok.split('.').slice(1).some(g => g.length !== 3)) out = d.length >= 6 || tok.split('.').length > 2 ? group3(d) : tok; }
+    else if (d.length >= 6 && d.length <= 15 && (/^\d+$/.test(tok) || /^\d{1,3}(\.\d{3})*\.\d{1,4}$|^\d{1,3}(\.\d{1,4})+$/.test(tok) || (c < b && /^\d{4}(\.\d{3})+$/.test(tok)))) out = group3(d);
+    if (out === tok) return;
+    const left = v.slice(a, c).replace(/\./g, '').length; el.setRangeText(out, a, b, 'end'); const n = a + caretAfter(out, left); el.setSelectionRange(n, n);
+  }
+}
+document.addEventListener('input', onNumInput); document.addEventListener('compositionend', onNumInput);
+const parseNum = v => { if (v == null) return NaN; const s = String(v).trim().replace(/\s/g, ''); if (!s) return NaN; if (/^-?(\d{1,3}(\.\d{3})+|\d+)(,\d*)?$/.test(s)) return Number(s.replace(/\./g, '').replace(',', '.')); const t = /,\d{1,2}$/.test(s) ? s.replace(/\./g, '').replace(',', '.') : s.replace(/[.,](?=\d{3}(\D|$))/g, '').replace(',', '.'); return Number(t); };
 const checkStep = (s, v) => { const n = parseNum(v); return !isNaN(n) && Math.abs(n - s.answer) <= (s.tol ?? Math.max(1, Math.abs(s.answer) * 0.001)); };
 function scoreEx(ex, vals) { const ok = ex.steps.filter((s, i) => checkStep(s, vals[i])).length; return ok / ex.steps.length; }
 function bindPM() { document.querySelectorAll('[data-pm]').forEach(b => b.onclick = () => { const el = $('#st' + b.dataset.pm); const v = el.value.trim(); el.value = v.startsWith('-') ? v.slice(1) : '-' + v; }); }

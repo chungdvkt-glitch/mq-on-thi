@@ -55,5 +55,5 @@ Mỗi lần cập nhật nội dung, tăng tên bộ nhớ đệm `CACHE` trong 
 - Đã bỏ chức năng Thẻ ghi nhớ và Chép lại để nhớ; mảng `cards` trong dữ liệu không còn hiển thị.
 - Lịch học (từ bản 14): file khai ở trường `plan`: `ranges` (khoảng ngày mặc định từng môn), `tracks` (`core`, `filler`, `tail`). App tự rải lộ trình vào số ngày học; người dùng đổi khoảng ngày ngay trong tab Lịch học. Sinh lại bằng `python3 tools/ban14/lich.py`.
 - Trắc nghiệm bản 14: `tools/ban14/cau1.txt`, `cau2.txt` (câu soạn), `tinh.py` (câu tính toán), chạy `python3 tools/ban14/build.py`. Câu mới thêm vào cuối. Không chạy lại `tools/ban13/build.py` sau bản 14.
-- Tự luận TNDN bản 15: `tools/ban15/build.py`. Sửa khung app thì PHẢI tăng số `CACHE` trong `sw.js`.
+- Tự luận TNDN bản 15: `tools/ban15/build.py`; các chủ đề thuế còn lại bản 16: `tools/ban16/build.py`. Sửa khung app thì PHẢI tăng số `CACHE` trong `sw.js`.
 - Câu đã thuộc (đúng từ 3 lần, lần gần nhất đúng, tỷ lệ đúng từ 75%) được bỏ khỏi trắc nghiệm chuyên đề và ra sau trong đề thi thử.
