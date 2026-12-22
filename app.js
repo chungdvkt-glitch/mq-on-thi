@@ -2,7 +2,7 @@
    Nội dung nằm trong data/: catalog.json liệt kê kỳ thi → môn → file gói câu hỏi.
    Thêm chứng chỉ mới = thêm 1 mục trong catalog.json + các file môn, không sửa code. */
 'use strict';
-const APP_VERSION = '1.4.0';
+const APP_VERSION = '1.4.1';
 const STORE_KEY = 'mqonthi.v1';
 const DAY = 86400000;
 
@@ -311,5 +311,14 @@ window.addEventListener('hashchange', render);
   load();
   try { await loadCatalog(); save(); render(); }
   catch (e) { view(`<div class="card"><b>Chưa tải được dữ liệu</b><p class="muted">Lần mở đầu tiên cần có mạng để tải nội dung về máy. Sau đó app chạy offline.</p></div>`); }
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator) {
+    // có bản mới: tự tải lại một lần để cả bộ file cùng phiên bản; đang làm bài thi thì chỉ báo
+    let had = !!navigator.serviceWorker.controller, done = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!had) { had = true; return; }
+      if (done) return; done = true;
+      if (document.querySelector('.timer, textarea.ans')) toast('Có bản mới, sẽ dùng từ lần mở app sau'); else location.reload();
+    });
+    navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
+  }
 })();
