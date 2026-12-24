@@ -1,0 +1,143 @@
+@@gtgt
+%Điều 5, 9 Luật Thuế GTGT (sđ Luật 149/2025/QH15, VBHN 114); Điều 17, 18 NĐ 181/2025/NĐ-CP
+Công ty bán phần mềm cho khách trong nước 500 triệu và cho công ty nước ngoài 300 triệu (có hợp đồng, thanh toán qua ngân hàng, tiêu dùng ở nước ngoài). Cách tính thuế GTGT đúng là|Trong nước không chịu thuế, bán ra nước ngoài thuế suất 0%|Cả hai đều không chịu thuế|Cả hai đều thuế suất 0%|Trong nước 10%, bán ra nước ngoài 0%|BẪY: phần mềm trong nước không chịu thuế, nhưng cung cấp cho nước ngoài đủ điều kiện xuất khẩu thì 0%.
+Khi tính tỷ lệ phân bổ thuế đầu vào dùng chung, doanh thu xuất khẩu thuế suất 0% được xếp vào|Tử số, vì là doanh thu chịu thuế|Chỉ mẫu số, vì thuế bằng 0|Không tính vào cả tử số và mẫu số|Nhóm không chịu thuế|0% vẫn là đối tượng chịu thuế nên đầu vào được khấu trừ.
+Công ty thương mại mua cà phê nhân chưa chế biến bán cho hợp tác xã (năm 2026). Thuế GTGT đầu ra|Không phải kê khai, tính nộp và vẫn được khấu trừ đầu vào|Không chịu thuế, không được khấu trừ đầu vào|Thuế suất 5%|Thuế suất 0%|Từ 01/01/2026, doanh nghiệp, hợp tác xã mua nông sản chưa chế biến bán cho doanh nghiệp, hợp tác xã khác thì không phải kê khai, tính nộp.
+Cũng lô nông sản chưa chế biến đó, công ty thương mại bán cho một hộ kinh doanh thì|Áp dụng thuế suất 5%|Không phải kê khai, tính nộp|Không chịu thuế|Áp dụng thuế suất 10%|Chỉ khi người mua là doanh nghiệp, hợp tác xã mới không phải kê khai; bán cho hộ, cá nhân là 5%.
+%Điều 26 NĐ 181/2025/NĐ-CP (VBHN 67/2026)
+Bên mua mang tiền mặt ra ngân hàng nộp vào tài khoản của bên bán để trả hóa đơn 60 triệu đồng. Thuế GTGT đầu vào|Không được khấu trừ|Được khấu trừ vì tiền vào tài khoản ngân hàng|Được khấu trừ một nửa|Được khấu trừ nếu có giấy nộp tiền|Chứng từ nộp tiền mặt vào tài khoản bên bán không phải chứng từ thanh toán không dùng tiền mặt.
+Hóa đơn 110 triệu (thuế 10 triệu) được bù trừ công nợ 77 triệu đúng quy định, còn lại 33 triệu trả tiền mặt. Thuế được khấu trừ là|7 triệu đồng|10 triệu đồng|0 đồng|3 triệu đồng|Phần còn lại từ 5 triệu trả tiền mặt thì không được khấu trừ: 10 × 77/110 = 7.
+%Điều 24, 26 NĐ 181/2025/NĐ-CP (VBHN 67/2026); Điều 14 Luật Thuế GTGT (VBHN 114)
+Mua ô tô 5 chỗ giá chưa thuế 2 tỷ (thuế 200 triệu) dùng chung cho hoạt động chịu thuế và không chịu thuế, tỷ lệ phân bổ 50%. Thuế được khấu trừ là|80 triệu đồng|100 triệu đồng|160 triệu đồng|200 triệu đồng|Giới hạn 1,6 tỷ trước: 160; phân bổ sau: 160 × 50% = 80.
+%Điều 7 Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP
+Công ty nhận gia công: tiền công 100 triệu, vật liệu phụ của công ty 20 triệu, nguyên liệu chính bên thuê giao 500 triệu. Giá tính thuế GTGT là|120 triệu đồng|100 triệu đồng|620 triệu đồng|600 triệu đồng|Giá gia công gồm tiền công, nhiên liệu, vật liệu phụ; không gồm nguyên liệu của bên thuê.
+Doanh nghiệp thu 20 triệu tiền phạt do khách vi phạm hợp đồng và nhận 30 triệu của hãng để làm dịch vụ bảo hành. Khoản phải tính thuế GTGT là|Chỉ 30 triệu tiền dịch vụ bảo hành|Cả 50 triệu|Chỉ 20 triệu tiền phạt|Không khoản nào|Tiền phạt không gắn với bán hàng nên không kê khai; tiền bảo hành là trả cho dịch vụ.
+Thanh lý ô tô 5 chỗ giá chưa thuế 600 triệu, thuế suất 10%; khi mua chỉ được khấu trừ 80% số thuế. Thuế đầu ra khi thanh lý là|60 triệu đồng|48 triệu đồng|0 đồng|12 triệu đồng|Bán ra tính trên toàn bộ giá bán, không phụ thuộc phần đã được khấu trừ khi mua.
+%Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP; Luật QLT 108/2025/QH15
+Khai bổ sung tháng trước chỉ làm giảm số thuế GTGT còn được khấu trừ chuyển kỳ sau (không phát sinh số phải nộp) thì|Điều chỉnh giảm số được khấu trừ, không phát sinh tiền chậm nộp ở kỳ đó|Nộp ngay số giảm kèm tiền chậm nộp|Không cần khai bổ sung|Bị phạt 20% số giảm|Chưa thiếu thuế phải nộp thì chưa có tiền chậm nộp.
+Tháng có đầu ra 300 triệu, đầu vào được khấu trừ 180 triệu, kỳ trước chuyển sang 50 triệu nhưng phải điều chỉnh giảm 20 triệu do khai sai. Thuế phải nộp là|90 triệu đồng|70 triệu đồng|120 triệu đồng|50 triệu đồng|300 − 180 − (50 − 20) = 90.
+@@tndn
+%Khoản 3 Điều 3, khoản 16 Điều 10 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Cuối năm đánh giá lại ngoại tệ: lãi tiền gửi 100 triệu, lãi nợ phải trả 60 triệu. Khoản tính vào thu nhập chịu thuế TNDN là|60 triệu đồng|160 triệu đồng|100 triệu đồng|0 đồng|Đánh giá lại tiền, nợ phải thu cuối năm không tính; đánh giá lại nợ phải trả thì tính.
+%Điều 3 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Lợi nhuận từ dự án ở nước ngoài nhận về 900 triệu sau khi nộp thuế thu nhập 10% ở nước đó. Số thuế TNDN phải nộp thêm tại Việt Nam (20%) là|100 triệu đồng|180 triệu đồng|90 triệu đồng|80 triệu đồng|Trước thuế 900/0,9 = 1.000; thuế 200; trừ 100 đã nộp; còn 100.
+Thuế thu nhập đã nộp ở nước ngoài 30% trên thu nhập 1.000 triệu. Khi tính thuế tại Việt Nam (20%), số thuế được trừ là|200 triệu đồng|300 triệu đồng|100 triệu đồng|0 đồng|Số được trừ không vượt quá số thuế tính theo luật Việt Nam: 200.
+%Khoản 9 Điều 23 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Công ty độc lập kinh doanh karaoke, tổng doanh thu năm trước 8 tỷ đồng. Thuế suất TNDN của thu nhập từ karaoke là|20%|17%|15%|10%|Thu nhập từ dịch vụ chịu thuế TTĐB không được áp dụng mức 15%, 17%.
+%Điều 11 NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 398/2026/NĐ-CP
+Doanh thu năm 2025 là 55 tỷ, năm 2026 là 8 tỷ. Thuế TNDN năm 2026 của doanh nghiệp độc lập, không ưu đãi|Thuế suất 20% và được giảm 30% số thuế|Thuế suất 17% và được giảm 30% số thuế|Thuế suất 20%, không được giảm|Thuế suất 17%, không được giảm|Thuế suất xét doanh thu năm trước; giảm 30% xét doanh thu của chính năm 2026.
+%Điểm c khoản 1 Điều 9 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Mua hàng năm 2025 đã tính vào chi phí, năm 2026 trả nợ 80 triệu bằng tiền mặt. Xử lý đúng là|Điều chỉnh giảm chi phí 80 triệu vào năm 2026|Khai lại quyết toán năm 2025|Không phải điều chỉnh vì đã quyết toán|Chỉ điều chỉnh khi cơ quan thuế yêu cầu|Giảm chi phí vào kỳ phát sinh việc thanh toán bằng tiền mặt.
+Cuối năm còn nợ người bán 300 triệu, hàng đã bán, có hóa đơn. Khoản chi này khi quyết toán|Được trừ|Không được trừ vì chưa trả tiền|Được trừ 50%|Chỉ được trừ khi có bảo lãnh|Chưa thanh toán vẫn được trừ; khi trả mà dùng tiền mặt mới phải điều chỉnh.
+%Điều 10 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Chi phí mua thẻ hội viên sân golf để tiếp khách hàng, có hóa đơn và chuyển khoản|Không được trừ|Được trừ toàn bộ|Được trừ tối đa 5 triệu đồng/tháng|Được trừ trong mức phúc lợi|Thẻ hội viên golf, chi phí chơi golf nằm trong danh mục không được trừ, dù đủ hóa đơn.
+Khoản chi nào ĐƯỢC trừ khi tính thuế TNDN?|Tiền phạt giao hàng chậm theo hợp đồng kinh tế|Tiền chậm nộp thuế GTGT|Tiền phạt vi phạm hành chính về hóa đơn|Lương của cá nhân là chủ công ty TNHH một thành viên|Phạt vi phạm hợp đồng được trừ; phạt hành chính, tiền chậm nộp thì không.
+Chi phí cải tạo mặt bằng 500 triệu đến cuối năm chưa hoàn thành, kế toán ghi hết vào chi phí quản lý. Khi quyết toán|Loại 500 triệu vì còn là chi phí đầu tư xây dựng dở dang|Được trừ vì đã có hóa đơn|Được trừ 50%|Được trừ nếu dưới 1 tỷ đồng|Chi xây dựng cơ bản để hình thành tài sản không được tính chi phí trong kỳ.
+%Điều 7 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Lỗ còn lại của năm 2020 là 300 triệu, năm 2023 là 200 triệu. Lỗ được chuyển vào năm 2026 là|200 triệu đồng|500 triệu đồng|300 triệu đồng|0 đồng|Lỗ 2020 chỉ chuyển đến hết 2025.
+%Điều 4 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Lợi nhuận kế toán 1.000 triệu, trong đó có 200 triệu lợi nhuận được chia từ công ty trong nước đã nộp thuế; chi phí không được trừ 50 triệu. Thu nhập tính thuế là|850 triệu đồng|1.050 triệu đồng|1.250 triệu đồng|750 triệu đồng|1.000 + 50 − 200 = 850.
+@@tncn
+%Điều 58 NĐ 253/2026/NĐ-CP
+Cá nhân thực nhận 65 triệu đồng tiền trúng thưởng sau khi đã bị khấu trừ thuế. Giải thưởng trước thuế là|70 triệu đồng|72,2 triệu đồng|71,5 triệu đồng|85 triệu đồng|X − (X − 20) × 10% = 65, nên X = 63/0,9 = 70.
+Hai người mua chung một vé số có giấy tờ chứng minh, trúng 60 triệu, chia đôi. Tổng thuế TNCN là|2 triệu đồng|4 triệu đồng|6 triệu đồng|0 đồng|Mỗi người (30 − 20) × 10% = 1; hai người 2.
+%Điều 52 NĐ 253/2026/NĐ-CP
+Cá nhân nhận cổ tức bằng cổ phiếu thì nộp thuế TNCN từ đầu tư vốn khi nào?|Khi chuyển nhượng số cổ phiếu đó|Ngay khi nhận cổ phiếu|Cuối năm nhận cổ phiếu|Không phải nộp|Nhận cổ phiếu chưa nộp; khi bán mới nộp 5% đầu tư vốn cùng 0,1% chuyển nhượng.
+Bán 1.000 cổ phiếu nhận từ cổ tức (mệnh giá 10.000 đồng) với giá 30.000 đồng/cổ phiếu. Tổng thuế TNCN là|530.000 đồng|30.000 đồng|1.500.000 đồng|1.530.000 đồng|Đầu tư vốn 10 triệu × 5% = 500.000; chuyển nhượng 30 triệu × 0,1% = 30.000.
+%Điều 19 NĐ 253/2026/NĐ-CP
+Vợ chồng bán căn nhà chung 3 tỷ (mỗi người một nửa, sở hữu trên 183 ngày); chồng còn đứng tên một căn nhà khác, vợ thì không. Thuế TNCN là|30 triệu đồng|60 triệu đồng|0 đồng|15 triệu đồng|Vợ được miễn; chồng 1.500 × 2% = 30.
+Người đang bán căn nhà duy nhất nhưng có thêm một căn hộ hình thành trong tương lai thì|Không được miễn thuế|Được miễn vì căn hộ chưa bàn giao|Được miễn 50%|Được miễn nếu bán toàn bộ|Có thêm nhà hình thành trong tương lai thì không còn là nhà ở duy nhất.
+%Điều 50, 51 NĐ 253/2026/NĐ-CP
+Cá nhân có hợp đồng lao động 6 tháng tại công ty thứ hai, lương 12 triệu/tháng, đã giảm trừ gia cảnh ở công ty thứ nhất. Công ty thứ hai khấu trừ mỗi tháng|0,7 triệu đồng theo biểu lũy tiến|1,2 triệu đồng (10%)|0 đồng|2,4 triệu đồng (20%)|Hợp đồng từ 3 tháng thì dùng biểu lũy tiến: 12 × 10% − 0,5 = 0,7.
+Người có hai hợp đồng lao động từ 3 tháng trở lên ở hai công ty muốn quyết toán năm thì|Tự quyết toán với cơ quan thuế|Ủy quyền cho công ty trả lương cao hơn|Ủy quyền cho cả hai công ty|Không phải quyết toán|Chỉ được ủy quyền khi có một nơi ký hợp đồng từ 3 tháng, thu nhập vãng lai trong mức.
+%Điều 46–49 NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC
+Vợ 35 tuổi, khỏe mạnh, nội trợ, không có thu nhập có được tính là người phụ thuộc của chồng không?|Không, vì trong độ tuổi lao động và có khả năng lao động|Có, vì không có thu nhập|Có, nếu đăng ký kết hôn|Có, nhưng giảm trừ một nửa|Người trong độ tuổi lao động phải không có khả năng lao động VÀ thu nhập không quá 3 triệu/tháng.
+%Điều 8 NĐ 253/2026/NĐ-CP; Điều 10 NĐ 320/2025/NĐ-CP (VBHN 74/2026)
+Công ty thưởng 20 triệu không ghi trong hợp đồng, quy chế. Phát biểu đúng là|Không được trừ khi tính TNDN nhưng vẫn chịu thuế TNCN|Không được trừ TNDN và không chịu TNCN|Được trừ TNDN và chịu TNCN|Được trừ TNDN và không chịu TNCN|Hai sắc thuế độc lập nhau.
+Công ty đóng hưu trí tự nguyện cho nhân viên 5 triệu/tháng (ghi trong hợp đồng). Mức được trừ TNDN và mức giảm trừ TNCN mỗi tháng lần lượt là|5 triệu và 3 triệu đồng|3 triệu và 5 triệu đồng|5 triệu và 5 triệu đồng|3 triệu và 3 triệu đồng|TNDN tối đa 5 triệu/tháng/người; TNCN tối đa 3 triệu/tháng.
+%Điều 53 NĐ 253/2026/NĐ-CP
+Bán phần vốn góp công ty TNHH giá 500 triệu, giá vốn 520 triệu, đủ chứng từ. Thuế TNCN là|0 đồng|0,5 triệu đồng|10 triệu đồng|100 triệu đồng|Vốn góp tính 20% trên lãi, lỗ thì không có thuế. Khác chứng khoán: 0,1% giá bán, lỗ vẫn nộp.
+@@hkd
+%NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026); Luật Thuế TNCN 109/2025/QH15; NĐ 398/2026/NĐ-CP
+Hộ bán hàng hóa có doanh thu năm 2026 là 1.010 triệu đồng. Thuế GTGT phải nộp là|10,1 triệu đồng|0,1 triệu đồng|0 đồng|7,07 triệu đồng|Vượt 1 tỷ thì tính trên toàn bộ: 1.010 × 1%; GTGT không được giảm 30%.
+Hộ dịch vụ doanh thu 1,5 tỷ, chọn tính TNCN theo tỷ lệ 2%. TNCN năm 2026 phải nộp là|7 triệu đồng|10 triệu đồng|21 triệu đồng|30 triệu đồng|(1.500 − 1.000) × 2% = 10; giảm 30% còn 7.
+Hộ có doanh thu 2 tỷ gồm dịch vụ (TNCN 2%) 600 triệu và hàng hóa (0,5%) 1.400 triệu. Để có lợi nhất, mức trừ 01 tỷ được trừ vào|Hết 600 triệu dịch vụ trước, rồi 400 triệu hàng hóa|Hàng hóa toàn bộ 1 tỷ|Chia theo tỷ lệ doanh thu|Mỗi ngành trừ 1 tỷ|Trừ ngành có tỷ lệ cao trước để số thuế thấp nhất.
+Hộ kinh doanh doanh thu 3,5 tỷ năm 2026 muốn nộp TNCN theo tỷ lệ % trên doanh thu thì|Không được, phải tính 17% trên thu nhập|Được chọn tự do|Được nếu cơ quan thuế đồng ý|Được nếu bán hàng hóa|Năm 2026 chỉ doanh thu trên 1 đến 3 tỷ mới được chọn; từ kỳ 2027 nâng lên 10 tỷ.
+Hộ doanh thu 11 tỷ năm 2026 có thu nhập tính thuế 500 triệu. Thuế TNCN là|85 triệu đồng|59,5 triệu đồng|100 triệu đồng|75 triệu đồng|17% × 500 = 85; doanh thu trên 10 tỷ nên không được giảm 30%.
+Hộ doanh thu 2,5 tỷ, thu nhập (doanh thu trừ chi phí) chỉ 20 triệu, bán hàng hóa 0,5%. Cách tính TNCN có lợi là|Theo thu nhập 15%: 3 triệu, giảm còn 2,1 triệu|Theo tỷ lệ %: 7,5 triệu, giảm còn 5,25 triệu|Hai cách bằng nhau|Theo tỷ lệ %: 12,5 triệu|20 × 15% = 3 thấp hơn (2.500 − 1.000) × 0,5% = 7,5.
+Nhận định nào SAI về cho thuê bất động sản của cá nhân?|Được chọn tính TNCN theo doanh thu trừ chi phí|TNCN 5% trên phần vượt 1 tỷ đồng|GTGT 5% trên toàn bộ doanh thu khi vượt 1 tỷ|Có thể khai một lần trong năm|Cho thuê bất động sản không áp dụng cách tính theo thu nhập.
+%NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026); Luật QLT 108/2025/QH15
+Cá nhân bán hàng livestream trên nền tảng KHÔNG có chức năng thanh toán, doanh thu 1,6 tỷ/năm. Ai khai, nộp thuế?|Cá nhân tự khai, tự nộp|Nền tảng khấu trừ, nộp thay|Đơn vị vận chuyển nộp thay|Ngân hàng khấu trừ|Chỉ sàn có chức năng đặt hàng và thanh toán mới khấu trừ, nộp thay.
+Hộ có doanh thu lũy kế quý 1 là 400, quý 2 là 350, quý 3 là 450 triệu. Hộ bắt đầu khai, nộp thuế từ|Quý 3|Quý 1|Quý 2|Quý 4|Lũy kế đến quý 3 là 1.200, vượt 1 tỷ, nên khai từ quý 3.
+%NĐ 254/2026/NĐ-CP; NĐ 441/2026/NĐ-CP
+Công ty mua hàng 30 triệu của hộ có doanh thu 2 tỷ/năm, hộ không xuất hóa đơn, công ty lập bảng kê và chuyển khoản. Khoản chi này|Không được trừ vì hộ thuộc diện phải lập hóa đơn|Được trừ vì đã có bảng kê|Được trừ vì đã chuyển khoản|Được trừ 50%|Bảng kê chỉ dùng khi mua của hộ dưới ngưỡng chịu thuế hoặc người trực tiếp sản xuất, thu nhặt.
+Hộ kinh doanh không lập 1 số hóa đơn khi bán hàng bị phạt mức trung bình (không có tình tiết khác) là|0,75 triệu đồng|1,5 triệu đồng|3 triệu đồng|0,5 triệu đồng|Khung tổ chức 1–2 triệu, trung bình 1,5; hộ bằng một nửa.
+%Luật QLT 108/2025/QH15; NĐ 68/2026/NĐ-CP
+Hộ có doanh thu năm 2026 là 700 triệu đồng. Nghĩa vụ nào vẫn phải thực hiện?|Thông báo doanh thu chậm nhất 31/01/2027|Nộp lệ phí môn bài|Nộp thuế GTGT 1%|Quyết toán thuế TNCN trước 31/3|Dưới ngưỡng không phải nộp thuế nhưng vẫn phải thông báo doanh thu.
+@@ntnn
+%NĐ 320/2025/NĐ-CP (khoản 3 Điều 12); TT 20/2026/TT-BTC; TT 69/2025/TT-BTC
+Hợp đồng dịch vụ giá net 190 triệu, TNDN 5%. Kế toán tính thuế TNDN bằng 190 × 5% = 9,5 triệu. Kết quả đúng là|10 triệu đồng|9,5 triệu đồng|9,975 triệu đồng|10,5 triệu đồng|190/0,95 = 200; thuế 10. Không nhân thẳng trên giá net.
+Hợp đồng net 90 triệu, bên Việt Nam trả thay thêm 5 triệu tiền khách sạn cho chuyên gia. Doanh thu tính thuế TNDN (5%) là|100 triệu đồng|94,74 triệu đồng|95 triệu đồng|99,75 triệu đồng|Cộng khoản trả thay: (90 + 5)/0,95 = 100.
+Trả lãi vay cho ngân hàng nước ngoài giá net 285 triệu. Tổng thuế nhà thầu phải nộp thay là|15 triệu đồng|30 triệu đồng|14,25 triệu đồng|30,8 triệu đồng|Lãi vay không chịu GTGT; TNDN = 285/0,95 × 5% = 15.
+Cặp tỷ lệ TNDN nào đúng cho thuê máy móc và thuê tàu biển của nhà thầu nước ngoài?|5% và 2%|2% và 5%|5% và 5%|2% và 2%|Thuê tàu bay, tàu biển 2%; thuê máy móc, thiết bị 5%.
+Phí thuê công ty nước ngoài quản lý khách sạn 500 triệu (chưa gồm GTGT) chịu TNDN|50 triệu đồng|25 triệu đồng|10 triệu đồng|5 triệu đồng|Dịch vụ quản lý nhà hàng, khách sạn, casino 10%, không phải 5%.
+Khoản nào KHÔNG chịu thuế nhà thầu?|Đào tạo trực tiếp tại Singapore cho nhân viên|Đào tạo trực tuyến cho nhân viên tại Việt Nam|Quảng cáo trên mạng xã hội cho khách Việt Nam|Tư vấn thực hiện tại Hà Nội|Đào tạo thực hiện ở nước ngoài không áp dụng, trừ đào tạo trực tuyến.
+Bên Việt Nam mua máy giao tại cảng nước ngoài, nhà cung cấp cử kỹ sư sang Việt Nam lắp đặt theo cùng hợp đồng. Thuế nhà thầu|Có áp dụng vì có dịch vụ tại Việt Nam kèm theo|Không áp dụng vì giao ở nước ngoài|Chỉ áp dụng khi hợp đồng trên 1 tỷ|Chỉ áp dụng thuế GTGT|Chỉ hàng giao ở cửa khẩu, nước ngoài và không kèm dịch vụ tại Việt Nam mới không chịu.
+Thuế TNDN nộp thay theo hợp đồng giá GROSS được bên Việt Nam|Khấu trừ vào tiền trả nhà thầu, không cộng thêm vào chi phí|Tính thêm vào chi phí được trừ|Khấu trừ như thuế GTGT đầu vào|Hạch toán giảm thuế TNDN của mình|Gross: thuế đã nằm trong giá hợp đồng.
+Thuế GTGT nộp thay nhà thầu phục vụ hoạt động chịu thuế được khấu trừ khi|Có chứng từ nộp thuế GTGT thay nhà thầu|Có hóa đơn của nhà thầu nước ngoài|Đã ký hợp đồng|Đã quyết toán hợp đồng|Căn cứ khấu trừ là chứng từ nộp thuế thay phía nước ngoài.
+Với hợp đồng net, thứ tự quy đổi đúng là|Doanh thu tính TNDN trước, doanh thu tính GTGT sau|Doanh thu tính GTGT trước, TNDN sau|Hai loại tính song song trên giá net|Chỉ quy đổi GTGT|Doanh thu tính GTGT đã gồm thuế TNDN nên phải tính TNDN trước.
+%Điều 10 NĐ 252/2026/NĐ-CP; TT 89/2026/TT-BTC
+Ngày 05/11/2026 thanh toán một lần cho nhà thầu nước ngoài. Hạn khai, nộp thuế nhà thầu theo lần phát sinh là|15/11/2026, trùng Chủ nhật nên lùi sang 16/11/2026|20/12/2026|30/11/2026|05/12/2026|10 ngày từ ngày phát sinh; hạn trùng ngày nghỉ thì lùi sang ngày làm việc tiếp theo.
+%Điều 45 Luật QLT 108/2025/QH15; NĐ 125/2020/NĐ-CP (VBHN 27/2026)
+Khai thiếu thuế nhà thầu 50 triệu, công ty tự khai bổ sung và nộp đủ trước khi có quyết định kiểm tra. Công ty phải nộp|50 triệu và tiền chậm nộp|50 triệu, tiền chậm nộp và phạt 20%|Chỉ 50 triệu|50 triệu và phạt 10 triệu|Tự khai bổ sung trước kiểm tra: không bị phạt khai sai nhưng vẫn tính tiền chậm nộp.
+@@qlt
+%Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP
+Hạn nộp thuế 20/10/2026, công ty nộp tiền ngày 30/10/2026. Số ngày tính tiền chậm nộp là|9 ngày|10 ngày|11 ngày|8 ngày|Từ 21/10 đến ngày liền trước ngày nộp là 29/10: 9 ngày.
+Hạn nộp tờ khai là thứ Bảy 20/6/2026. Công ty nộp tiền thuế ngày 23/6/2026 thì chậm|0 ngày tính tiền chậm nộp|3 ngày|1 ngày|2 ngày|Hạn lùi sang thứ Hai 22/6; tính từ 23/6 đến ngày liền trước ngày nộp (22/6) nên không có ngày nào.
+Mốc nào ghép ĐÚNG với hậu quả của nợ thuế doanh nghiệp?|Quá 90 ngày: cưỡng chế; từ 120 ngày và 500 triệu: tạm hoãn xuất cảnh người đại diện|Quá 30 ngày: cưỡng chế; 90 ngày: tạm hoãn xuất cảnh|Quá 120 ngày: cưỡng chế; 90 ngày: tạm hoãn xuất cảnh|Quá 90 ngày: xóa nợ; 120 ngày: cưỡng chế|30 ngày thông báo nợ, 90 ngày cưỡng chế, 120 ngày xét tạm hoãn xuất cảnh.
+Người nộp thuế được nộp dần tiền nợ trong 12 tháng có bảo lãnh thì tiền chậm nộp|Vẫn tính trên số còn nợ|Được miễn|Giảm 50%|Chỉ tính 3 tháng đầu|Nộp dần không dừng việc tính tiền chậm nộp.
+Phát hiện năm 2026 số thuế trốn của năm 2018. Kết luận đúng là|Không phạt do hết thời hiệu 5 năm nhưng vẫn truy thu thuế|Không phạt và không truy thu|Vẫn phạt và truy thu|Chỉ phạt, không truy thu|Thời hiệu phạt 5 năm; truy thu 10 năm trở về trước.
+Doanh nghiệp tạm ngừng kinh doanh từ 15/8 đến 31/12/2026, khai thuế theo quý. Kỳ phải nộp hồ sơ khai là|Quý 3, vì tạm ngừng không trọn quý|Quý 3 và quý 4|Chỉ quý 4|Không kỳ nào|Chỉ kỳ tạm ngừng trọn vẹn (quý 4) mới không phải nộp.
+Gia hạn NỘP HỒ SƠ quyết toán thuế và gia hạn NỘP THUẾ do bất khả kháng tối đa lần lượt là|60 ngày và 02 năm|30 ngày và 02 năm|60 ngày và 01 năm|45 ngày và 02 năm|Hồ sơ: tháng, quý 30 ngày, quyết toán 60 ngày. Nộp thuế: bất khả kháng 2 năm, di dời cơ sở 1 năm.
+%NĐ 125/2020/NĐ-CP (VBHN 27/2026); Điều 45 Luật QLT 108/2025/QH15
+Hộ kinh doanh khai sai làm thiếu thuế 10 triệu đồng thì bị phạt|2 triệu đồng|1 triệu đồng|0,5 triệu đồng|4 triệu đồng|Phạt 20% số thuế thiếu, không chia đôi cho hộ, cá nhân.
+Hộ kinh doanh nộp hồ sơ khai thuế chậm 40 ngày, không tình tiết tăng nặng, giảm nhẹ, bị phạt|3,25 triệu đồng|6,5 triệu đồng|1,75 triệu đồng|5 triệu đồng|Khung tổ chức 5–8, trung bình 6,5; hộ bằng một nửa.
+Công ty nộp hồ sơ khai chậm 20 ngày, có 2 tình tiết giảm nhẹ. Mức phạt là|2,8 triệu đồng|3,5 triệu đồng|2 triệu đồng|4,2 triệu đồng|Khung 2–5, trung bình 3,5; mỗi tình tiết giảm 10%: 3,5 × 80% = 2,8.
+%Điều 40 Luật QLT 108/2025/QH15; TT 109/2026/TT-BTC
+Đại lý thuế khai sai cho khách hàng làm thiếu thuế. Ai phải nộp số thuế thiếu vào ngân sách?|Người nộp thuế, sau đó xử lý với đại lý theo hợp đồng|Đại lý thuế nộp toàn bộ|Mỗi bên một nửa|Không ai phải nộp vì lỗi của đại lý|Nghĩa vụ thuế vẫn thuộc người nộp thuế; đại lý chịu trách nhiệm theo hợp đồng.
+%Điều 12 Luật QLT 108/2025/QH15
+Kỳ khai thuế GTGT không phát sinh mua bán, doanh nghiệp vẫn hoạt động thì|Vẫn phải nộp hồ sơ khai thuế|Không phải nộp hồ sơ khai|Chỉ nộp khi cơ quan thuế yêu cầu|Gộp vào kỳ sau|Không phát sinh thuế vẫn phải khai, trừ khi thuộc diện không phải nộp hồ sơ.
+@@hoadon
+%NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC
+Thu trước 100% tiền dịch vụ tháng 12/2026, hoàn thành tháng 3/2027. Hóa đơn được lập|Tháng 12/2026 khi thu tiền|Tháng 3/2027 khi hoàn thành|Chia đều các tháng|Khi khách yêu cầu|Dịch vụ thu tiền trước thì lập hóa đơn khi thu tiền (trừ tiền đặt cọc).
+Nghiệm thu công trình 28/12/2026, chủ đầu tư trả tiền tháng 4/2027. Hóa đơn được lập|Khi nghiệm thu, bàn giao tháng 12/2026|Khi nhận tiền tháng 4/2027|Khi quyết toán vốn đầu tư|Khi có đủ hồ sơ thanh toán|Xây dựng: lập khi nghiệm thu, không phụ thuộc đã thu tiền hay chưa.
+Khoản nào KHÔNG lập hóa đơn mà dùng chứng từ thu, chi?|Chiết khấu thanh toán do trả tiền sớm|Chiết khấu thương mại theo doanh số|Hàng khuyến mại|Trả thay lương bằng sản phẩm|Chiết khấu thanh toán là khoản tài chính, không phải giảm giá hàng.
+Chiết khấu thương mại theo doanh số quý được tính sau khi đã lập hết hóa đơn. Cách xử lý đúng là|Lập hóa đơn điều chỉnh giảm kèm bảng kê các hóa đơn liên quan|Hủy tất cả hóa đơn trong quý|Chỉ lập phiếu chi|Khai lại các tháng trong quý|Có thể trừ trên hóa đơn lần mua cuối hoặc lập hóa đơn điều chỉnh kèm bảng kê.
+Hóa đơn ghi đúng mã số thuế, số tiền nhưng sai địa chỉ người mua. Cách xử lý là|Thông báo người mua, gửi mẫu 04/SS-HĐĐT, không lập lại|Lập hóa đơn thay thế|Lập hóa đơn điều chỉnh|Hủy hóa đơn, lập số mới|Chỉ sai tên, địa chỉ thì không phải lập lại hóa đơn.
+Hóa đơn ghi thuế suất 8% trong khi đúng là 10%. Cách xử lý là|Lập hóa đơn điều chỉnh hoặc thay thế|Chỉ gửi thông báo cho người mua|Để nguyên vì đã giao khách|Lập biên bản, không lập hóa đơn mới|Sai thuế suất, tiền thuế phải điều chỉnh hoặc thay thế.
+Hóa đơn ký hiệu 2C26MAA cho biết đây là|Hóa đơn bán hàng có mã, khởi tạo từ máy tính tiền, lập năm 2026|Hóa đơn GTGT có mã, lập năm 2026|Hóa đơn bán hàng không mã, lập năm 2026|Phiếu xuất kho nội bộ có mã|Số 2: hóa đơn bán hàng; C: có mã; 26: năm; M: máy tính tiền.
+Gửi hàng cho đại lý bán đúng giá, chứng từ khi xuất kho là|Phiếu xuất kho hàng gửi bán đại lý điện tử|Hóa đơn GTGT cho toàn bộ hàng gửi|Biên bản giao nhận viết tay|Hóa đơn thương mại điện tử|Khi đại lý bán được hàng mới lập hóa đơn cho số đã bán.
+Tiền nào nhận được KHÔNG phải lập hóa đơn?|Tiền bồi thường do bên bán giao hàng chậm|Tiền thuê nhà thu trước 6 tháng|Tiền dịch vụ bảo hành hãng trả|Tiền hoa hồng đại lý|Bồi thường không phải bán hàng, cung cấp dịch vụ: dùng chứng từ thu, chi.
+%NĐ 125/2020/NĐ-CP (VBHN 27/2026; sđ NĐ 310/2025, NĐ 291/2026)
+Công ty lập hóa đơn sai thời điểm 1 số và công ty khác không lập 1 số hóa đơn. Mức phạt trung bình lần lượt là|1 triệu và 1,5 triệu đồng|1,5 triệu và 1 triệu đồng|1 triệu và 1 triệu đồng|0,5 triệu và 1 triệu đồng|Sai thời điểm 0,5–1,5; không lập 1–2 triệu.
+%NĐ 125/2020/NĐ-CP (VBHN 27/2026); Luật QLT 108/2025/QH15
+Một hóa đơn đầu vào không hợp pháp (giá chưa thuế 100, GTGT 10 triệu) đã khấu trừ và tính chi phí, thuế suất TNDN 20%. Tổng thuế thiếu là|30 triệu đồng|10 triệu đồng|20 triệu đồng|32 triệu đồng|GTGT 10 và TNDN 100 × 20% = 20.
+%NĐ 254/2026/NĐ-CP; NĐ 181/2025/NĐ-CP
+Hàng khuyến mại đúng luật thương mại thì|Vẫn lập hóa đơn, giá tính thuế GTGT bằng 0|Không lập hóa đơn, không tính thuế|Lập hóa đơn, tính thuế như hàng bán|Chỉ lập phiếu xuất kho|Giá tính thuế bằng 0 không có nghĩa là không phải lập hóa đơn.
+@@khac
+%NĐ 360/2025/NĐ-CP; Luật Thuế TTĐB 66/2025/QH15 (VBHN 111)
+Cơ sở sản xuất bia có được trừ giá trị vỏ chai khỏi giá tính thuế TTĐB không?|Không được trừ|Được trừ nếu vỏ thu hồi|Được trừ 50%|Được trừ nếu ghi riêng trên hóa đơn|Giá tính TTĐB không loại trừ giá trị vỏ bao bì, vỏ chai.
+Tiền cược vỏ chai bia tương ứng số vỏ KHÔNG thu hồi được thì|Đưa vào doanh thu tính thuế TTĐB|Không chịu thuế vì là tiền cược|Chỉ tính thuế GTGT|Hoàn cho cơ quan thuế|Quyết toán hằng quý, phần cược của vỏ không thu hồi được phải tính TTĐB.
+Bán qua đại lý đúng giá 33.000 đồng/chai (chưa GTGT), hoa hồng 10%, thuế suất TTĐB 65%. Giá tính thuế TTĐB là|20.000 đồng|18.000 đồng|29.700 đồng|33.000 đồng|Không trừ hoa hồng: 33.000/1,65 = 20.000.
+Nhà máy rượu bán cho công ty con giá 85, công ty con bán ra bình quân 100 (chưa GTGT). Giá làm căn cứ tính TTĐB tối thiểu là|93|85|100|107|Không thấp hơn 7% so với giá bình quân công ty con bán ra: 100 × 93%.
+Nhập khẩu 100 sản phẩm, TTĐB khâu nhập khẩu 200 triệu; trong tháng bán 40 sản phẩm, TTĐB đầu ra 90 triệu. TTĐB phải nộp khâu bán ra là|10 triệu đồng|0 đồng|90 triệu đồng|50 triệu đồng|Chỉ khấu trừ phần tương ứng hàng đã bán: 200 × 40% = 80; 90 − 80 = 10.
+TTĐB khâu nhập khẩu của số hàng đã bán là 80 triệu, TTĐB tính ở khâu bán ra là 70 triệu. Số được khấu trừ là|70 triệu đồng|80 triệu đồng|10 triệu đồng|0 đồng|Khấu trừ tối đa bằng số thuế tính ở khâu bán ra; phần 10 còn lại tính vào chi phí khi tính TNDN.
+Công ty thương mại mua bia của nhà máy để xuất khẩu (chưa nộp TTĐB) nhưng bán trong nước. Người nộp TTĐB là|Công ty thương mại|Nhà máy bia|Người tiêu dùng|Không ai phải nộp|Cơ sở kinh doanh xuất khẩu tiêu thụ trong nước là người nộp thuế TTĐB.
+Hàng chịu TTĐB bán từ nội địa vào khu phi thuế quan có được coi là hàng xuất khẩu không chịu TTĐB không?|Không|Có|Có, nếu qua hải quan|Có, trừ rượu bia|Hàng bán từ nội địa vào khu phi thuế quan không thuộc trường hợp xuất khẩu ra nước ngoài.
+%Luật Thuế BVMT 57/2010/QH12; Luật Thuế TTĐB (VBHN 111)
+Xăng giá bán chưa GTGT 24.000 đồng/lít gồm BVMT 2.000 đồng và TTĐB 10%. Thuế TTĐB mỗi lít là|2.000 đồng|2.182 đồng|2.400 đồng|2.200 đồng|(24.000 − 2.000)/1,1 × 10% = 2.000. Phải trừ BVMT trước.
+Dầu diesel nhập khẩu chịu những loại thuế nào trong nhóm sau?|Bảo vệ môi trường và GTGT, không chịu TTĐB|TTĐB, bảo vệ môi trường và GTGT|Chỉ GTGT|TTĐB và GTGT|TTĐB chỉ áp dụng cho xăng các loại, không áp dụng cho dầu.
+%Luật Thuế tài nguyên (VBHN 23)
+Công ty khai thác đá bán tại công trình 260.000 đồng/m³ (chưa GTGT), cước vận chuyển ghi riêng 40.000 đồng; giá UBND tỉnh quy định 230.000 đồng. Giá tính thuế tài nguyên là|230.000 đồng|220.000 đồng|260.000 đồng|270.000 đồng|Loại cước còn 220.000, thấp hơn giá UBND tỉnh nên lấy 230.000.
+%Luật Thuế XNK 107/2016/QH13; Luật Thuế GTGT (VBHN 114)
+Nhập khẩu hàng giá CIF 1.000, thuế nhập khẩu 10%, TTĐB 50%, GTGT 10%. Thuế GTGT khâu nhập khẩu là|165|100|110|160|(1.000 + 100 + 550) × 10% = 165; TTĐB = 1.100 × 50% = 550.

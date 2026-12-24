@@ -8555,6 +8555,2785 @@
    "points": 3.5,
    "solution": "a) Giá tính thuế = giá chưa GTGT / (1 + thuế suất TTĐB).\n1. Golf: 2.400 / 1,2 = 2.000; TTĐB = 400.\n2. Vũ trường: doanh thu tính thuế gồm toàn bộ doanh thu trong vũ trường, kể cả đồ uống, dịch vụ đi kèm: (700 + 140) = 840; 840 / 1,4 = 600; TTĐB = 240.\n3. Mát-xa: 390 / 1,3 = 300; TTĐB = 90.\n4. Nhà hàng hạch toán riêng: không chịu TTĐB.\nTổng = 400 + 240 + 90 = 730.\nb) GTGT tính trên giá đã gồm TTĐB: (2.400 + 840 + 390 + 500) × 10% = 413.\nc) Không. Hàng hóa, dịch vụ chịu TTĐB thuộc nhóm loại trừ, vẫn áp dụng 10%.\nd) TTĐB chỉ đánh vào một số mặt hàng, thu một lần ở khâu sản xuất, nhập khẩu, kinh doanh dịch vụ; giá tính thuế chưa gồm TTĐB. GTGT đánh rộng, thu ở mọi khâu, giá tính thuế đã gồm TTĐB; đầu vào được khấu trừ rộng rãi, còn TTĐB chỉ khấu trừ phần nguyên liệu hoặc hàng nhập khẩu tương ứng số đã bán.",
    "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); NĐ 360/2025/NĐ-CP; Luật Thuế GTGT (VBHN 114)"
+  },
+  {
+   "id": "tv17-gtgt-01",
+   "topic": "gtgt",
+   "title": "Dạng đề thi: GTGT tháng có phần mềm, xuất khẩu, dùng chung, sửa kỳ trước",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty A (khấu trừ, khai tháng) tháng 10/2026, thuế suất phổ thông đề cho 10%:\n1. Nhập khẩu 150 máy in để bán: giá tính thuế nhập khẩu 2.400, thuế nhập khẩu 5%; đã nộp đủ thuế.\n2. Mua ô tô 7 chỗ dùng chung cho mọi hoạt động, giá chưa thuế 2.000, thuế 200, chuyển khoản.\n3. Bán máy in trong nước, giá chưa thuế 3.600.\n4. Bán phần mềm trong nước 2.000.\n5. Bán phần mềm cho công ty nước ngoài 1.400: có hợp đồng, thu qua ngân hàng, tiêu dùng ngoài Việt Nam.\n6. Dịch vụ bảo trì máy in 1.000 (chịu thuế).\n7. Mua dịch vụ dùng chung, không hạch toán riêng được: thuế 30.\n8. Khai bổ sung tháng 6/2026: giảm số thuế còn được khấu trừ chuyển kỳ sau 15. Số còn được khấu trừ đầu tháng 10 theo sổ là 40, chưa phản ánh khoản này.",
+   "asks": [
+    "a) Xác định thuế suất và thuế đầu ra của từng khoản bán.",
+    "b) Tính tỷ lệ phân bổ và thuế đầu vào được khấu trừ của từng khoản mua.",
+    "c) Xử lý khoản 8 và tính thuế phải nộp tháng 10.",
+    "d) Nếu khoản 5 không có chứng từ thanh toán qua ngân hàng thì còn được hưởng 0% không?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Máy in 360, bảo trì 100; tổng đầu ra 460",
+     "pts": 0.5,
+     "key": [
+      360,
+      460
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Phần mềm bán trong nước: không chịu thuế",
+     "pts": 0.3,
+     "key": [
+      "không chịu thuế"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Phần mềm xuất khẩu đủ điều kiện: 0%",
+     "pts": 0.4,
+     "key": [
+      "0%"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tỷ lệ = 6.000 / 8.000 = 75%, doanh thu 0% nằm trong tử số",
+     "pts": 0.5,
+     "key": [
+      75
+     ]
+    },
+    {
+     "a": 1,
+     "t": "GTGT khâu nhập khẩu (2.400 + 120) × 10% = 252, khấu trừ hết",
+     "pts": 0.5,
+     "key": [
+      252
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Ô tô: chỉ tính đến 1.600, thuế 160 × 75% = 120",
+     "pts": 0.6,
+     "key": [
+      160,
+      120
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Dùng chung 30 × 75% = 22,5; tổng 394,5",
+     "pts": 0.4,
+     "key": [
+      22.5,
+      394.5
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Kỳ trước chuyển sang còn 40 − 15 = 25",
+     "pts": 0.4,
+     "key": [
+      25
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phải nộp 460 − 394,5 − 25 = 40,5",
+     "pts": 0.5,
+     "key": [
+      40.5
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Không, vì thiếu điều kiện thanh toán không dùng tiền mặt",
+     "pts": 0.3,
+     "key": [
+      "thanh toán"
+     ]
+    }
+   ],
+   "points": 4.4,
+   "solution": "a) 3. Máy in: 3.600 × 10% = 360. 6. Bảo trì: 1.000 × 10% = 100.\n4. Phần mềm bán trong nước: không chịu thuế, không tính đầu ra.\n5. Dịch vụ, sản phẩm phần mềm cung cấp cho bên nước ngoài, tiêu dùng ngoài Việt Nam, có hợp đồng và thanh toán không dùng tiền mặt: thuế suất 0%.\nTổng đầu ra 460.\nb) Doanh thu được khấu trừ = 3.600 + 1.400 + 1.000 = 6.000 (doanh thu 0% vẫn là doanh thu chịu thuế). Tổng doanh thu 8.000. Tỷ lệ 75%.\n1. Nhập khẩu: thuế nhập khẩu 120; GTGT = (2.400 + 120) × 10% = 252. Dùng riêng cho hàng chịu thuế nên khấu trừ hết.\n2. Ô tô đến 9 chỗ: giới hạn 1.600 trước (thuế 160), phân bổ sau: 160 × 75% = 120.\n7. Dùng chung: 30 × 75% = 22,5.\nTổng = 252 + 120 + 22,5 = 394,5.\nc) Khai bổ sung chỉ làm giảm số còn được khấu trừ thì điều chỉnh vào kỳ hiện tại: 40 − 15 = 25.\nPhải nộp = 460 − 394,5 − 25 = 40,5.\nd) Không. Thiếu chứng từ thanh toán không dùng tiền mặt thì không đủ điều kiện áp dụng 0%.\nBẪY: (1) xếp doanh thu xuất khẩu vào nhóm không được khấu trừ; (2) phân bổ cả 200 của ô tô mà quên mức 1,6 tỷ; (3) lấy nguyên 40 của kỳ trước.",
+   "ref": "Điều 5, 9, 14 Luật Thuế GTGT (VBHN 114); Điều 17, 18, 24, 26 NĐ 181/2025/NĐ-CP; Cổng Chính sách online của Chính phủ (thuế suất phần mềm xuất khẩu)"
+  },
+  {
+   "id": "tv17-gtgt-02",
+   "topic": "gtgt",
+   "title": "Dạng đề thi: công ty nông sản, mỗi khâu một cách tính",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 9/2026 Công ty B (khấu trừ) kinh doanh nông sản, giá chưa thuế:\n1. Nhập khẩu táo tươi 800 để bán.\n2. Bán táo tươi cho Công ty X 600.\n3. Bán táo tươi cho các hộ, cá nhân 400.\n4. Bán thanh long do chính Công ty trồng 800.\n5. Mua thanh long của nông dân rồi xuất khẩu 700, đủ hồ sơ.\n6. Bán mứt trái cây (đã chế biến) 1.500, đề cho thuế suất 8%.\n7. Mua xe tải cũ dùng riêng chở mứt và táo: giá thanh toán 440, trong đó thuế 40. Theo hợp đồng, bù trừ công nợ 330 (có biên bản); phần còn lại 110 trả tiền mặt.\n8. Thuế đầu vào dùng chung 40; thuế đầu vào dùng riêng cho vườn thanh long 12.\nTỷ lệ phân bổ: doanh thu thuộc diện được khấu trừ / tổng doanh thu bán ra.",
+   "asks": [
+    "a) Xác định cách tính thuế từ khoản 1 đến khoản 6, nêu lý do.",
+    "b) Tính thuế đầu vào được khấu trừ.",
+    "c) Tính thuế phải nộp. So sánh khoản 2 với khoản 4 về quyền khấu trừ đầu vào."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Nông sản chưa chế biến ở khâu nhập khẩu: không chịu thuế",
+     "pts": 0.4,
+     "key": [
+      "nhập khẩu"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Bán cho doanh nghiệp khác: không phải kê khai, tính nộp",
+     "pts": 0.5,
+     "key": [
+      "không phải kê khai"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Bán cho hộ, cá nhân: 5%, thuế 20",
+     "pts": 0.4,
+     "key": [
+      20
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tự trồng bán ra: không chịu thuế; xuất khẩu 0%",
+     "pts": 0.4,
+     "key": [
+      "không chịu thuế",
+      "0%"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Mứt đã chế biến: 1.500 × 8% = 120",
+     "pts": 0.3,
+     "key": [
+      120
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tỷ lệ 3.200 / 4.000 = 80%; dùng chung 32",
+     "pts": 0.5,
+     "key": [
+      80,
+      32
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Xe tải: chỉ khấu trừ phần bù trừ 40 × 330 / 440 = 30",
+     "pts": 0.6,
+     "key": [
+      30
+     ]
+    },
+    {
+     "a": 1,
+     "t": "12 của vườn thanh long không được khấu trừ; tổng 62",
+     "pts": 0.4,
+     "key": [
+      62
+     ]
+    },
+    {
+     "a": 2,
+     "t": "140 − 62 = 78",
+     "pts": 0.4,
+     "key": [
+      140,
+      78
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không phải kê khai thì được khấu trừ, không chịu thuế thì không",
+     "pts": 0.3,
+     "key": [
+      "được khấu trừ"
+     ]
+    }
+   ],
+   "points": 4.2,
+   "solution": "a) 1. Nông sản chưa chế biến ở khâu nhập khẩu: không chịu thuế.\n2. Doanh nghiệp mua nông sản chưa chế biến bán cho doanh nghiệp, hợp tác xã khác: không phải kê khai, tính nộp nhưng được khấu trừ đầu vào (từ 01/01/2026).\n3. Bán cho hộ, cá nhân: 5% × 400 = 20.\n4. Tự trồng bán ra: không chịu thuế.\n5. Xuất khẩu đủ điều kiện: 0%.\n6. Mứt là hàng đã chế biến: 1.500 × 8% = 120.\nTổng đầu ra = 140.\nb) Doanh thu được khấu trừ = 600 + 400 + 700 + 1.500 = 3.200; tổng 4.000; tỷ lệ 80%.\nDùng chung: 40 × 80% = 32.\nXe tải: bù trừ công nợ theo hợp đồng, có biên bản được coi là thanh toán không dùng tiền mặt. Phần còn lại 110 từ 5 triệu đồng trả tiền mặt nên không được khấu trừ: 40 × 330 / 440 = 30.\nVườn thanh long dùng cho hàng không chịu thuế: 12 không được khấu trừ.\nTổng = 32 + 30 = 62.\nc) Phải nộp = 140 − 62 = 78.\nKhoản 2 không phải kê khai, tính nộp nên đầu vào vẫn được khấu trừ. Khoản 4 không chịu thuế nên đầu vào không được khấu trừ, tính vào chi phí.\nBẪY: cùng là nông sản chưa chế biến nhưng cách tính thay đổi theo người bán, người mua và khâu bán.",
+   "ref": "Khoản 1 Điều 5, Điều 9, 14 Luật Thuế GTGT (sđ Luật 149/2025/QH15, VBHN 114); Điều 26 NĐ 181/2025/NĐ-CP"
+  },
+  {
+   "id": "tv17-gtgt-03",
+   "topic": "gtgt",
+   "title": "Bẫy thanh toán: bảy hóa đơn, hóa đơn nào được khấu trừ",
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 11/2026 Công ty C (khấu trừ) nhận các hóa đơn, giá thanh toán đã gồm thuế, thuế suất 10%, đều phục vụ hoạt động chịu thuế:\n1. Hóa đơn 4,95 trả tiền mặt.\n2. Hai hóa đơn cùng ngày, cùng người bán: 3,3 và 2,2, đều trả tiền mặt.\n3. Hóa đơn 88: Công ty nộp tiền mặt tại ngân hàng vào tài khoản của bên bán.\n4. Hóa đơn 33: nhân viên quẹt thẻ cá nhân trả trước theo quy chế, ủy quyền của Công ty; Công ty chuyển khoản trả lại nhân viên.\n5. Hóa đơn 220: bù trừ công nợ 165 theo hợp đồng và biên bản, còn lại chuyển khoản.\n6. Hóa đơn 110 mua trả chậm, đến hạn 31/3/2027, chưa trả.\n7. Hóa đơn bán hàng 50 của hộ kinh doanh, chuyển khoản.",
+   "asks": [
+    "a) Xét từng hóa đơn: được khấu trừ bao nhiêu, vì sao?",
+    "b) Tính tổng thuế được khấu trừ và tổng thuế bị loại.",
+    "c) Ngày 31/3/2027 Công ty trả hóa đơn 6 bằng tiền mặt thì xử lý thế nào về GTGT và TNDN?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "4,95 dưới 5 triệu: khấu trừ 0,45",
+     "pts": 0.3,
+     "key": [
+      0.45
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Cộng cùng ngày cùng người bán 5,5: loại 0,5",
+     "pts": 0.5,
+     "key": [
+      5.5,
+      0.5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Nộp tiền mặt vào tài khoản bên bán không phải thanh toán không dùng tiền mặt: loại 8",
+     "pts": 0.6,
+     "key": [
+      8
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Thẻ cá nhân có ủy quyền, Công ty chuyển khoản trả lại: khấu trừ 3",
+     "pts": 0.4,
+     "key": [
+      3
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Bù trừ công nợ hợp lệ: khấu trừ 20",
+     "pts": 0.4,
+     "key": [
+      20
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Trả chậm chưa đến hạn: khấu trừ 10",
+     "pts": 0.3,
+     "key": [
+      10
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Hóa đơn bán hàng không có thuế GTGT để khấu trừ",
+     "pts": 0.3,
+     "key": [
+      "hóa đơn bán hàng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Được khấu trừ 33,45; bị loại 8,5",
+     "pts": 0.5,
+     "key": [
+      33.45,
+      8.5
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Giảm 10 thuế đầu vào của kỳ trả tiền mặt",
+     "pts": 0.4,
+     "key": [
+      "điều chỉnh giảm"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Giảm 100 chi phí được trừ của năm 2027",
+     "pts": 0.4,
+     "key": [
+      100,
+      2027
+     ]
+    }
+   ],
+   "points": 4.1,
+   "solution": "a) Ngưỡng là từ 5 triệu đồng, đã gồm thuế, cộng các lần mua cùng ngày của cùng người bán.\n1. 4,95: dưới ngưỡng, khấu trừ 0,45.\n2. 3,3 + 2,2 = 5,5: từ 5 triệu mà trả tiền mặt, loại 0,3 + 0,2 = 0,5.\n3. Bên mua nộp tiền mặt vào tài khoản bên bán không được coi là chứng từ thanh toán không dùng tiền mặt: loại 8.\n4. Ủy quyền cho người lao động trả không dùng tiền mặt, Công ty hoàn lại không dùng tiền mặt: khấu trừ 3.\n5. Bù trừ công nợ có hợp đồng, biên bản và phần còn lại chuyển khoản: khấu trừ 20.\n6. Chưa đến hạn thanh toán vẫn được khấu trừ 10.\n7. Hóa đơn bán hàng không ghi thuế GTGT nên không có gì để khấu trừ; toàn bộ 50 tính vào giá mua.\nb) Được khấu trừ = 0,45 + 3 + 20 + 10 = 33,45. Bị loại = 0,5 + 8 = 8,5.\nc) GTGT: điều chỉnh giảm 10 thuế đầu vào vào kỳ trả tiền mặt.\nTNDN: điều chỉnh giảm chi phí 100 vào kỳ tính thuế phát sinh việc trả tiền mặt, tức năm 2027, không sửa lại năm 2026.",
+   "ref": "Điều 26 NĐ 181/2025/NĐ-CP (VBHN 67/2026); điểm c khoản 1 Điều 9 NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv17-gtgt-04",
+   "topic": "gtgt",
+   "title": "Bẫy giá tính thuế: đại lý, gia công, trợ giá, tặng quà, tiền phạt",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 10/2026 Công ty D (khấu trừ), thuế suất đề cho 10%, giá chưa thuế:\n1. Làm đại lý bán đúng giá cho hãng: bán được 1.000, hoa hồng 5%.\n2. Nhận gia công: tiền công 200, vật liệu phụ của Công ty 40, nguyên liệu chính do bên thuê cung cấp 600.\n3. Bán hàng 300, thu thêm phụ thu 15 theo hợp đồng.\n4. Xuất 30 sản phẩm do Công ty làm ra để phân xưởng khác tiếp tục sản xuất hàng chịu thuế.\n5. Tặng khách hàng 20 sản phẩm, giá bán 1/sản phẩm, không thuộc chương trình khuyến mại theo pháp luật thương mại.\n6. Nhận 60 của hãng để làm dịch vụ bảo hành cho khách của hãng.\n7. Thu 12 tiền phạt vi phạm hợp đồng của khách.\n8. Thanh lý ô tô 5 chỗ đã dùng, giá 500; khi mua chỉ được khấu trừ một phần thuế.",
+   "asks": [
+    "a) Xác định giá tính thuế và thuế đầu ra từng khoản.",
+    "b) Tính tổng thuế đầu ra.",
+    "c) Hãy phân biệt khoản 6 với khoản 7: vì sao cùng là tiền nhận được mà cách tính khác nhau?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Đại lý: chỉ tính trên hoa hồng 50, thuế 5",
+     "pts": 0.5,
+     "key": [
+      50,
+      5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Gia công: 200 + 40 = 240, thuế 24, không tính nguyên liệu bên thuê",
+     "pts": 0.6,
+     "key": [
+      240,
+      24
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Phụ thu nằm trong giá: 315, thuế 31,5",
+     "pts": 0.4,
+     "key": [
+      315,
+      31.5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Luân chuyển nội bộ để tiếp tục sản xuất: không tính thuế",
+     "pts": 0.4,
+     "key": [
+      "nội bộ"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tặng quà ngoài khuyến mại: 20, thuế 2",
+     "pts": 0.4,
+     "key": [
+      2
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Dịch vụ bảo hành 6; thanh lý ô tô tính trên toàn bộ 500, thuế 50",
+     "pts": 0.5,
+     "key": [
+      6,
+      50
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng 118,5",
+     "pts": 0.4,
+     "key": [
+      118.5
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Khoản 6 là tiền trả cho dịch vụ; khoản 7 không gắn với bán hàng, không phải kê khai",
+     "pts": 0.5,
+     "key": [
+      "dịch vụ",
+      "không phải kê khai"
+     ]
+    }
+   ],
+   "points": 3.7,
+   "solution": "a) 1. Đại lý bán đúng giá: hàng là của hãng, đại lý tính thuế trên hoa hồng 1.000 × 5% = 50; thuế 5.\n2. Gia công: giá gồm tiền công, nhiên liệu, vật liệu phụ: 200 + 40 = 240; thuế 24. Nguyên liệu 600 của bên thuê không tính.\n3. Phụ thu bên bán được hưởng nằm trong giá tính thuế: 300 + 15 = 315; thuế 31,5.\n4. Luân chuyển nội bộ để tiếp tục sản xuất: không phải tính thuế.\n5. Tặng không theo chương trình khuyến mại đúng luật: tính như bán hàng cùng loại 20 × 1 = 20; thuế 2.\n6. Nhận tiền để làm dịch vụ bảo hành cho hãng: doanh thu dịch vụ 60; thuế 6.\n7. Tiền phạt vi phạm hợp đồng: không phải kê khai, tính nộp thuế.\n8. Bán ô tô đã dùng: tính trên toàn bộ giá bán 500; thuế 50. Việc bị giới hạn khấu trừ khi mua không làm giảm giá tính thuế khi bán.\nb) Tổng = 5 + 24 + 31,5 + 2 + 6 + 50 = 118,5.\nc) Khoản 6 là tiền trả cho việc Công ty thực hiện dịch vụ, tức có cung cấp dịch vụ chịu thuế. Khoản 7 là khoản bồi thường, không phải tiền bán hàng, cung cấp dịch vụ nên không phải kê khai.\nMẸO: hỏi \"Công ty có giao hàng hay làm dịch vụ gì để đổi lấy khoản tiền này không?\" Có thì tính thuế.",
+   "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026)"
+  },
+  {
+   "id": "tv17-tndn-01",
+   "topic": "tndn",
+   "title": "Dạng đề thi: quyết toán có lãi tỷ giá, thu nhập nước ngoài, lỗ hết hạn",
+   "minutes": 50,
+   "unit": "triệu đồng",
+   "prompt": "Công ty A kinh doanh thương mại (khấu trừ GTGT, không ưu đãi), tổng doanh thu năm 2025 là 120.000. Số liệu năm 2026:\n– Doanh thu bán hàng 140.000.\n– Doanh thu tài chính 650, gồm: lãi tỷ giá phát sinh khi trả nợ trong năm 300; lãi do đánh giá lại nợ phải trả ngoại tệ cuối năm 200; lãi do đánh giá lại tiền gửi ngoại tệ cuối năm 150.\n– Thu nhập khác: lợi nhuận được chia từ liên doanh trong nước đã nộp thuế TNDN 4.000; lợi nhuận nhận về từ dự án ở nước ngoài 8.500 (sau khi nộp thuế thu nhập ở nước đó 15%, có chứng từ).\n– Chi phí 128.000, trong đó:\n  a. Mua hàng của Công ty B 2.200, cuối năm chưa trả tiền, có hóa đơn.\n  b. Mua hàng của một cá nhân 900, trả tiền mặt, hàng đã bán hết.\n  c. Sửa chữa, cải tạo mặt bằng kho 1.500, cuối năm chưa hoàn thành.\n  d. Phạt vi phạm hành chính 40.\n– Lỗ chưa chuyển: năm 2020 là 2.000; năm 2022 là 1.200; năm 2024 là 800.\n– Đã tạm nộp 4 quý 2.600.",
+   "asks": [
+    "a) Xử lý từng khoản doanh thu tài chính và chi phí a, b, c, d.",
+    "b) Số lỗ nào được chuyển vào năm 2026? Tính thu nhập tính thuế của hoạt động trong nước.",
+    "c) Tính thuế đối với thu nhập nước ngoài và tổng thuế phải nộp.",
+    "d) Còn phải nộp bao nhiêu? Có bị tính chậm nộp do tạm nộp thiếu không? Hạn quyết toán?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Lãi đánh giá lại tiền gửi 150: không tính vào thu nhập chịu thuế",
+     "pts": 0.4,
+     "key": [
+      150
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lãi tỷ giá phát sinh 300 và đánh giá lại nợ phải trả 200: tính",
+     "pts": 0.3,
+     "key": [
+      300,
+      200
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Chưa trả tiền vẫn được trừ 2.200",
+     "pts": 0.3,
+     "key": [
+      "được trừ"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Loại 900 trả tiền mặt, 1.500 chưa hoàn thành, 40 tiền phạt",
+     "pts": 0.6,
+     "key": [
+      900,
+      1500,
+      40
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Lỗ 2020 đã hết 5 năm (hạn cuối 2025); chuyển 1.200 + 800 = 2.000",
+     "pts": 0.5,
+     "key": [
+      2025,
+      2000
+     ]
+    },
+    {
+     "a": 1,
+     "t": "140.500 − 125.560 = 14.940; trừ lỗ còn 12.940",
+     "pts": 0.6,
+     "key": [
+      125560,
+      12940
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Quy về trước thuế 8.500 / 85% = 10.000; thuế Việt Nam 2.000; trừ 1.500; nộp thêm 500",
+     "pts": 0.7,
+     "key": [
+      10000,
+      1500,
+      500
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Trong nước 12.940 × 20% = 2.588; tổng 3.088",
+     "pts": 0.4,
+     "key": [
+      2588,
+      3088
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Còn nộp 488; 80% là 2.470,4 nhỏ hơn 2.600 nên không bị chậm nộp",
+     "pts": 0.5,
+     "key": [
+      488,
+      2470.4
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Hạn 31/3/2027",
+     "pts": 0.2,
+     "key": [
+      "31/3/2027|31/03/2027"
+     ]
+    }
+   ],
+   "points": 4.5,
+   "solution": "a) Lãi tỷ giá phát sinh trong kỳ 300 và lãi đánh giá lại nợ phải trả cuối kỳ 200: tính vào thu nhập. Lãi đánh giá lại tiền gửi, nợ phải thu cuối năm: không tính, loại 150.\na. Mua hàng chưa trả tiền: được trừ; sau này trả tiền mặt thì giảm chi phí ở kỳ trả.\nb. Từ 5 triệu đồng trả tiền mặt: loại 900.\nc. Chưa hoàn thành, còn là chi phí xây dựng cơ bản: loại 1.500.\nd. Phạt vi phạm hành chính: loại 40.\nb) Lỗ được chuyển liên tục không quá 5 năm kể từ năm sau năm lỗ. Lỗ 2020 chỉ chuyển đến 2025: hết hạn. Lỗ 2022 và 2024: 1.200 + 800 = 2.000.\nDoanh thu tính thuế trong nước = 140.000 + 300 + 200 = 140.500.\nChi phí được trừ = 128.000 − 900 − 1.500 − 40 = 125.560.\nThu nhập = 14.940. Lợi nhuận liên doanh 4.000 được miễn thuế nên không cộng vào. Trừ lỗ 2.000 còn 12.940.\nc) Thu nhập nước ngoài trước thuế = 8.500 / (1 − 15%) = 10.000. Thuế tính theo Việt Nam 10.000 × 20% = 2.000. Đã nộp ở nước ngoài 1.500, không vượt 2.000 nên trừ hết. Nộp thêm 500.\nTrong nước: doanh thu năm trước trên 50 tỷ nên 12.940 × 20% = 2.588.\nTổng = 2.588 + 500 = 3.088.\nd) Còn phải nộp = 3.088 − 2.600 = 488. 80% × 3.088 = 2.470,4; đã tạm nộp 2.600 nên không bị tính chậm nộp phần tạm nộp. Hạn 31/3/2027.\nBẪY: tính thuế trên 8.500 thay vì 10.000; cộng cả cổ tức 4.000; chuyển cả lỗ 2020.",
+   "ref": "Khoản 3 Điều 3, Điều 4, 7, 9, 10 NĐ 320/2025/NĐ-CP (VBHN 74/2026); Luật Thuế TNDN 67/2025/QH15; NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "tv17-tndn-02",
+   "topic": "tndn",
+   "title": "Dạng đề thi: hoạt động ưu đãi và không ưu đãi, phân bổ chi phí chung",
+   "minutes": 50,
+   "unit": "triệu đồng",
+   "prompt": "Công ty Bệnh viện B có hoạt động khám chữa bệnh hưởng ưu đãi (đề cho): thuế suất 10%, miễn 4 năm, giảm 50% trong 5 năm tiếp theo, năm đầu có thu nhập chịu thuế là 2022. Hoạt động bán thuốc cho khách ngoài không được ưu đãi. Tổng doanh thu năm 2025 là 95.000. Năm 2026:\n– Doanh thu khám chữa bệnh 60.000; bán thuốc 40.000.\n– Chi phí trực tiếp: khám chữa bệnh 42.000; bán thuốc 34.000. Chi phí quản lý chung 10.000 không tách riêng được.\n– Trong chi phí khám chữa bệnh có 400 tiền vận chuyển, lắp đặt máy X-quang mua cuối năm, đến 2027 mới dùng.\n– Năm 2026 trả bằng tiền mặt 600 nợ mua vật tư khám chữa bệnh của năm 2024 (năm 2024 đã tính vào chi phí được trừ; giả định điều chỉnh vào hoạt động khám chữa bệnh).\n– Nhận tài trợ 2.000 để chữa bệnh nhân đạo, đã dùng đúng mục đích, chưa ghi vào doanh thu ở trên.\n– Đã tạm nộp 4 quý 700.",
+   "asks": [
+    "a) Phân bổ chi phí chung cho từng hoạt động.",
+    "b) Xử lý khoản 400, 600 và 2.000.",
+    "c) Năm 2026 là năm thứ mấy của ưu đãi? Tính thuế từng hoạt động và tổng số.",
+    "d) Tính số còn phải nộp và phần tạm nộp thiếu so với 80%."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Theo doanh thu 60:40: khám 6.000, thuốc 4.000",
+     "pts": 0.5,
+     "key": [
+      6000,
+      4000
+     ]
+    },
+    {
+     "a": 1,
+     "t": "400 tính vào nguyên giá, không phải chi phí năm 2026",
+     "pts": 0.4,
+     "key": [
+      "nguyên giá"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "600 trả tiền mặt: giảm chi phí của năm 2026, không sửa năm 2024",
+     "pts": 0.5,
+     "key": [
+      2026
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tài trợ dùng đúng mục đích: miễn thuế",
+     "pts": 0.3,
+     "key": [
+      "miễn"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Khám: 60.000 − 41.000 − 6.000 = 13.000",
+     "pts": 0.5,
+     "key": [
+      13000
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Năm thứ 5, bắt đầu giảm 50%: 13.000 × 10% × 50% = 650",
+     "pts": 0.6,
+     "key": [
+      650
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thuốc: 2.000 × 20% = 400; tổng 1.050",
+     "pts": 0.5,
+     "key": [
+      400,
+      1050
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Còn nộp 350; 80% là 840, thiếu 140",
+     "pts": 0.5,
+     "key": [
+      350,
+      840,
+      140
+     ]
+    }
+   ],
+   "points": 3.8,
+   "solution": "a) Không tách riêng được chi phí chung thì phân bổ theo doanh thu: khám chữa bệnh 10.000 × 60% = 6.000; bán thuốc 10.000 × 40% = 4.000.\nb) 400 là chi phí đưa tài sản vào sử dụng, tính vào nguyên giá máy, khấu hao từ khi đưa vào dùng: loại khỏi chi phí 2026.\n600: khoản đã tính chi phí khi chưa trả tiền, nay trả tiền mặt thì điều chỉnh giảm chi phí vào kỳ trả tiền là năm 2026.\n2.000: tài trợ nhận được dùng cho hoạt động từ thiện, nhân đạo đúng mục đích là thu nhập miễn thuế.\nc) Miễn thuế 2022, 2023, 2024, 2025. Năm 2026 là năm thứ 5, năm đầu tiên giảm 50%.\nKhám chữa bệnh: chi phí trực tiếp được trừ = 42.000 − 400 − 600 = 41.000. Thu nhập = 60.000 − 41.000 − 6.000 = 13.000. Thuế = 13.000 × 10% × 50% = 650.\nBán thuốc: 40.000 − 34.000 − 4.000 = 2.000. Doanh thu năm trước trên 50 tỷ nên thuế suất 20%: 400.\nTổng = 1.050.\nd) Còn phải nộp = 1.050 − 700 = 350. Mức tạm nộp tối thiểu = 80% × 1.050 = 840; thiếu 840 − 700 = 140, phần này bị tính chậm nộp từ sau hạn tạm nộp quý 4.\nBẪY: đếm năm ưu đãi từ năm thành lập; áp 10% cho cả tiền bán thuốc.",
+   "ref": "Luật Thuế TNDN 67/2025/QH15 (VBHN 113); NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "tv17-tndn-03",
+   "topic": "tndn",
+   "title": "Bẫy thuế suất 15%, 17%, 20%: năm nào quyết định, khoản nào bị loại",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Năm 2026, năm công ty không hưởng ưu đãi đầu tư, có (doanh thu là tổng doanh thu cả năm):\n– Công ty A (độc lập): doanh thu 2025 là 2.800; doanh thu 2026 là 4.000; thu nhập tính thuế 200.\n– Công ty B: doanh thu 2025 là 2.800, 2026 là 12.000; do tập đoàn có doanh thu 500 tỷ nắm 100% vốn; thu nhập tính thuế 200.\n– Công ty C (độc lập): kinh doanh karaoke và quán ăn, hạch toán riêng; doanh thu 2025 là 8.000, 2026 là 11.000; thu nhập tính thuế karaoke 500, quán ăn 100.\n– Công ty D (độc lập): doanh thu 2025 là 30.000, 2026 là 35.000; thu nhập bán hàng 1.000, chuyển nhượng bất động sản 600.\n– Công ty E (độc lập): doanh thu 2025 là 60.000, 2026 là 9.000; thu nhập tính thuế 300.",
+   "asks": [
+    "a) Tính thuế TNDN năm 2026 của từng công ty.",
+    "b) Doanh thu năm nào dùng để xác định thuế suất, năm nào dùng để xét giảm 30%?",
+    "c) Nêu các khoản thu nhập, đối tượng không được áp dụng 15% và 17%."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "A: 200 × 15% = 30, giảm 30% còn 21",
+     "pts": 0.5,
+     "key": [
+      30,
+      21
+     ]
+    },
+    {
+     "a": 0,
+     "t": "B: công ty con của bên không đủ điều kiện: 20%, thuế 40",
+     "pts": 0.5,
+     "key": [
+      40
+     ]
+    },
+    {
+     "a": 0,
+     "t": "C: karaoke chịu TTĐB nên 20% là 100; quán ăn 17% là 17; tổng 117",
+     "pts": 0.7,
+     "key": [
+      100,
+      17,
+      117
+     ]
+    },
+    {
+     "a": 0,
+     "t": "D: 170 + 120 = 290",
+     "pts": 0.5,
+     "key": [
+      170,
+      120,
+      290
+     ]
+    },
+    {
+     "a": 0,
+     "t": "E: 300 × 20% = 60, giảm còn 42",
+     "pts": 0.5,
+     "key": [
+      60,
+      42
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế suất: doanh thu năm trước liền kề; giảm 30%: doanh thu chính năm đó không quá 10 tỷ",
+     "pts": 0.6,
+     "key": [
+      "năm trước",
+      "10 tỷ"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Chuyển nhượng vốn, bất động sản; thu nhập ở nước ngoài; hàng hóa, dịch vụ chịu TTĐB; công ty con, liên kết không đủ điều kiện",
+     "pts": 0.6,
+     "key": [
+      "bất động sản",
+      "tiêu thụ đặc biệt|TTĐB"
+     ]
+    }
+   ],
+   "points": 3.9,
+   "solution": "a) A: doanh thu 2025 là 2.800, không quá 3 tỷ: 15%. Thuế 30. Doanh thu 2026 là 4.000, không quá 10 tỷ: giảm 30%, còn 21.\nB: là công ty con của doanh nghiệp không đủ điều kiện nên không áp 15%, 17%: 200 × 20% = 40. Doanh thu 2026 trên 10 tỷ: không giảm.\nC: doanh thu 2025 là 8.000, thuộc mức 17%. Nhưng thu nhập từ kinh doanh dịch vụ chịu thuế TTĐB (karaoke) không áp mức này: 500 × 20% = 100. Quán ăn 100 × 17% = 17. Tổng 117. Doanh thu 2026 trên 10 tỷ: không giảm.\nD: bán hàng 1.000 × 17% = 170; bất động sản 600 × 20% = 120. Tổng 290.\nE: doanh thu 2025 trên 50 tỷ: 20%, thuế 60. Doanh thu 2026 là 9.000, không quá 10 tỷ: giảm 30%, còn 42.\nb) Thuế suất xét theo tổng doanh thu của năm trước liền kề (2025). Giảm 30% xét theo doanh thu của chính năm 2026, không quá 10 tỷ đồng.\nc) Không áp dụng cho: thu nhập từ chuyển nhượng vốn, chuyển nhượng bất động sản (trừ nhà ở xã hội), chuyển nhượng dự án; thu nhập từ sản xuất, kinh doanh ở nước ngoài; dầu khí, khai thác khoáng sản; hàng hóa, dịch vụ chịu thuế TTĐB (trừ ngoại lệ); công ty con, công ty có quan hệ liên kết với bên không đủ điều kiện.\nBẪY: E có doanh thu giảm mạnh vẫn chịu 20% nhưng lại được giảm 30%.",
+   "ref": "Điều 11, khoản 9 Điều 23 NĐ 320/2025/NĐ-CP (VBHN 74/2026); Điều 3 NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "tv17-tndn-04",
+   "topic": "tndn",
+   "title": "Bẫy cặp đôi: khoản nào được trừ, khoản nào không",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Công ty TNHH một thành viên F do ông Phú (cá nhân) làm chủ sở hữu kiêm giám đốc. Tổng doanh thu năm 2025 là 40.000, năm 2026 là 45.000. Lợi nhuận kế toán trước thuế năm 2026 là 2.000, sau khi đã trừ các khoản sau (đều có hóa đơn, chứng từ, thanh toán đúng quy định):\n1. Phạt giao hàng chậm theo hợp đồng 30; tiền chậm nộp thuế 12.\n2. Lương ông Phú 360; lương trưởng phòng kinh doanh 240 theo hợp đồng lao động.\n3. Lãi vay một cá nhân: gốc 1.000 cả năm, lãi suất 24%/năm. Vốn điều lệ đã góp đủ.\n4. Khấu hao ô tô 5 chỗ dùng cho quản lý: nguyên giá 2.400, khấu hao năm 300.\n5. Ủng hộ hội đồng hương 20; tài trợ trường học 50 đủ hồ sơ.\n6. Phúc lợi (hiếu hỉ, nghỉ mát) 500; quỹ lương thực hiện năm 4.800.\n7. Thưởng Tết 150 không ghi trong hợp đồng, thỏa ước, quy chế.\n8. Mua thẻ hội viên sân golf tiếp khách 80.\nCông ty không có quan hệ liên kết.",
+   "asks": [
+    "a) Xét từng khoản, nêu phần được trừ và phần không được trừ.",
+    "b) Tính tổng chi phí không được trừ và thu nhập tính thuế.",
+    "c) Tính thuế TNDN phải nộp. Công ty có được giảm 30% không?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Phạt hợp đồng 30 được trừ; chậm nộp thuế 12 không",
+     "pts": 0.4,
+     "key": [
+      12
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lương chủ công ty TNHH MTV là cá nhân 360 không được trừ; trưởng phòng được trừ",
+     "pts": 0.5,
+     "key": [
+      360
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lãi vay trần 20%: được trừ 200, loại 40",
+     "pts": 0.5,
+     "key": [
+      200,
+      40
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Ô tô: 300 × 1.600 / 2.400 = 200; loại 100",
+     "pts": 0.5,
+     "key": [
+      1600,
+      100
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Hội đồng hương 20 không; trường học 50 được",
+     "pts": 0.3,
+     "key": [
+      20,
+      50
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Phúc lợi tối đa 4.800 / 12 = 400; loại 100",
+     "pts": 0.4,
+     "key": [
+      400
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Thưởng không có quy chế 150; thẻ golf 80: loại",
+     "pts": 0.4,
+     "key": [
+      150,
+      80
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng loại 862; thu nhập tính thuế 2.862",
+     "pts": 0.5,
+     "key": [
+      862,
+      2862
+     ]
+    },
+    {
+     "a": 2,
+     "t": "2.862 × 17% = 486,54",
+     "pts": 0.4,
+     "key": [
+      486.54
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không giảm 30% vì doanh thu 2026 trên 10 tỷ",
+     "pts": 0.2,
+     "key": [
+      "10 tỷ"
+     ]
+    }
+   ],
+   "points": 4.1,
+   "solution": "a) 1. Phạt vi phạm hợp đồng: được trừ (bù trừ trong thu nhập khác). Tiền chậm nộp thuế: loại 12.\n2. Lương của cá nhân là chủ sở hữu công ty TNHH một thành viên: loại 360, dù có trực tiếp điều hành. Lương trưởng phòng: được trừ.\n3. Lãi vay cá nhân được trừ theo trần 20%/năm: 200; loại 240 − 200 = 40.\n4. Ô tô đến 9 chỗ: khấu hao phần nguyên giá đến 1.600: 300 × 1.600 / 2.400 = 200; loại 100.\n5. Ủng hộ hội đồng hương: loại 20. Tài trợ giáo dục đủ hồ sơ: được trừ 50.\n6. Phúc lợi tối đa một tháng lương bình quân: 4.800 / 12 = 400; loại 100.\n7. Thưởng không được quy định trong hồ sơ nào: loại 150.\n8. Thẻ hội viên golf: loại 80, kể cả khi dùng để tiếp khách.\nb) Tổng loại = 12 + 360 + 40 + 100 + 20 + 100 + 150 + 80 = 862.\nThu nhập tính thuế = 2.000 + 862 = 2.862.\nc) Doanh thu 2025 là 40 tỷ: thuế suất 17%. Thuế = 2.862 × 17% = 486,54. Doanh thu 2026 là 45 tỷ, vượt 10 tỷ nên không được giảm 30%.",
+   "ref": "Điều 9, 10, 11 NĐ 320/2025/NĐ-CP (VBHN 74/2026); NĐ 398/2026/NĐ-CP; khoản 1 Điều 468 Bộ luật Dân sự 2015"
+  },
+  {
+   "id": "tv17-tncn-01",
+   "topic": "tncn",
+   "title": "Dạng đề thi: tổng thuế TNCN cả năm của một cá nhân nhiều nguồn thu",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Ông Khải là cá nhân cư trú. Năm 2026 (áp dụng quy định của Luật Thuế TNCN 2025 cho mọi khoản):\n1. Lương 45/tháng, thưởng Tết 45; bảo hiểm bắt buộc 4,5/tháng.\n2. Cổ tức bằng tiền 60 (trước thuế).\n3. Lãi tiết kiệm ngân hàng 35.\n4. Trúng xổ số một vé, số tiền thực nhận sau khi đã khấu trừ thuế là 110.\n5. Bán thửa đất ở giá 2.500; ông còn sở hữu một căn nhà khác.\n6. Ủng hộ Quỹ Vì người nghèo 10, có chứng từ.\nGia đình: con 10 tuổi; con 20 tuổi học đại học, làm thêm 2,5/tháng; vợ 40 tuổi khỏe mạnh, nội trợ, không thu nhập; mẹ 70 tuổi có lương hưu 5/tháng. Người đủ điều kiện đã đăng ký cả năm. Công ty đã khấu trừ thuế tiền lương 15.",
+   "asks": [
+    "a) Ai được tính là người phụ thuộc? Vì sao?",
+    "b) Tính thuế tiền lương khi quyết toán và số được hoàn hoặc nộp thêm.",
+    "c) Tính thuế các khoản 2 đến 5.",
+    "d) Tính tổng nghĩa vụ thuế năm. Ông Khải có được ủy quyền quyết toán không?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Hai con được tính",
+     "pts": 0.4,
+     "key": [
+      "con"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Vợ trong độ tuổi, có khả năng lao động: không; mẹ thu nhập trên 3 triệu: không",
+     "pts": 0.5,
+     "key": [
+      "vợ",
+      "mẹ"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Giảm trừ gia cảnh 186 + 148,8",
+     "pts": 0.4,
+     "key": [
+      186,
+      148.8
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thu nhập tính thuế 585 − 54 − 334,8 − 10 = 186,2",
+     "pts": 0.5,
+     "key": [
+      186.2
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế 6 + 6,62 = 12,62; hoàn 2,38",
+     "pts": 0.5,
+     "key": [
+      12.62,
+      2.38
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Cổ tức 60 × 5% = 3; lãi tiết kiệm miễn",
+     "pts": 0.4,
+     "key": [
+      3,
+      "miễn"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Xổ số: giải thưởng trước thuế 120, thuế 10",
+     "pts": 0.6,
+     "key": [
+      120,
+      10
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Đất: 2.500 × 2% = 50, không được miễn vì còn nhà khác",
+     "pts": 0.4,
+     "key": [
+      50
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Tổng 75,62",
+     "pts": 0.3,
+     "key": [
+      75.62
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Không, vì muốn trừ khoản từ thiện phải tự quyết toán",
+     "pts": 0.3,
+     "key": [
+      "tự quyết toán"
+     ]
+    }
+   ],
+   "points": 4.3,
+   "solution": "a) Con 10 tuổi: được. Con 20 tuổi đang học đại học, thu nhập bình quân không quá 3 triệu đồng/tháng: được.\nVợ trong độ tuổi lao động, có khả năng lao động: không, dù không có thu nhập. Mẹ hết tuổi lao động nhưng thu nhập 5 triệu đồng/tháng, vượt 3 triệu: không.\nb) Thu nhập chịu thuế = 45 × 12 + 45 = 585. Bảo hiểm 54. Giảm trừ bản thân 186; hai con 2 × 74,4 = 148,8. Từ thiện 10.\nThu nhập tính thuế = 585 − 54 − 186 − 148,8 − 10 = 186,2.\nThuế = 120 × 5% + 66,2 × 10% = 6 + 6,62 = 12,62. Đã khấu trừ 15: được hoàn 2,38.\nc) 2. 60 × 5% = 3.\n3. Miễn thuế.\n4. Gọi X là giải thưởng: X − (X − 20) × 10% = 110, nên 0,9X = 108, X = 120. Thuế = (120 − 20) × 10% = 10.\n5. Không phải đất ở duy nhất: 2.500 × 2% = 50.\nd) Tổng = 12,62 + 3 + 10 + 50 = 75,62.\nMuốn giảm trừ khoản từ thiện thì cá nhân phải tự quyết toán, không ủy quyền cho Công ty.\nBẪY: khoản 4 cho số thực nhận, phải quy ngược; lấy 110 − 20 là sai.",
+   "ref": "Luật Thuế TNCN 109/2025/QH15 (VBHN 112); NĐ 253/2026/NĐ-CP"
+  },
+  {
+   "id": "tv17-tncn-02",
+   "topic": "tncn",
+   "title": "Bẫy cổ tức bằng cổ phiếu, nhà chung vợ chồng, vé số chung",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Từ tháng 7/2026, ông Long (cư trú) có:\n1. Nhận cổ tức bằng 10.000 cổ phiếu, mệnh giá 10.000 đồng/cổ phiếu.\n2. Tháng 9 bán 6.000 cổ phiếu này, giá 25.000 đồng/cổ phiếu.\n3. Tháng 11 bán nốt 4.000 cổ phiếu, giá 8.000 đồng/cổ phiếu.\n4. Ông Long và vợ bán căn nhà chung (mỗi người 50%), giá 4.000, đã có Giấy chứng nhận 3 năm. Ông Long còn đứng tên riêng một căn nhà khác; vợ không có nhà đất nào khác.\n5. Ông Long và bạn mua chung một vé số, có giấy tờ chứng minh, trúng 200, chia đôi.\n6. Chuyển nhượng phần vốn góp tại công ty TNHH: giá bán 700, giá vốn 500, chi phí hợp lý 20.",
+   "asks": [
+    "a) Khi nhận cổ phiếu ở khoản 1 ông Long có phải nộp thuế ngay không?",
+    "b) Tính các loại thuế khi bán cổ phiếu ở khoản 2 và khoản 3.",
+    "c) Tính thuế khoản 4 của từng người, giải thích.",
+    "d) Tính thuế khoản 5 (cả hai người) và khoản 6. Nếu khoản 5 không có giấy tờ chứng minh mua chung thì sao?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Chưa nộp khi nhận; nộp khi chuyển nhượng",
+     "pts": 0.4,
+     "key": [
+      "chưa"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Bán 6.000: đầu tư vốn 6.000 × 10.000 đồng = 60, thuế 3",
+     "pts": 0.6,
+     "key": [
+      60,
+      3
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chuyển nhượng chứng khoán 150 × 0,1% = 0,15",
+     "pts": 0.4,
+     "key": [
+      150,
+      0.15
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Bán 4.000 dưới mệnh giá: tính theo giá thị trường 32, thuế 1,6 và 0,032",
+     "pts": 0.6,
+     "key": [
+      32,
+      1.6
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Vợ được miễn vì chỉ có nhà này",
+     "pts": 0.4,
+     "key": [
+      "miễn"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Ông Long: 2.000 × 2% = 40",
+     "pts": 0.4,
+     "key": [
+      2000,
+      40
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Mỗi người (100 − 20) × 10% = 8",
+     "pts": 0.4,
+     "key": [
+      8
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Không chứng minh được: tính cho một người (200 − 20) × 10% = 18",
+     "pts": 0.4,
+     "key": [
+      18
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Vốn góp: (700 − 500 − 20) × 20% = 36",
+     "pts": 0.4,
+     "key": [
+      36
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) Không. Nhận cổ tức bằng cổ phiếu chưa phải nộp thuế; khi chuyển nhượng mới nộp thuế đầu tư vốn cùng với thuế chuyển nhượng chứng khoán.\nb) Bán 6.000 cổ phiếu:\n– Đầu tư vốn: 6.000 × 10.000 đồng (mệnh giá) = 60; thuế 5% = 3.\n– Chuyển nhượng: 6.000 × 25.000 đồng = 150; thuế 0,1% = 0,15.\nBán 4.000 cổ phiếu giá thấp hơn mệnh giá: đầu tư vốn tính theo giá thị trường 4.000 × 8.000 đồng = 32; thuế 5% = 1,6. Chuyển nhượng: 32 × 0,1% = 0,032.\nc) Nhà chung sở hữu: chỉ người chưa có nhà, đất ở nơi khác được miễn. Vợ được miễn phần 2.000. Ông Long còn nhà khác: 2.000 × 2% = 40.\nd) Vé số chung có căn cứ pháp lý: chia cho từng người, mỗi người (100 − 20) × 10% = 8, hai người 16. Không chứng minh được thì tính cho một người: (200 − 20) × 10% = 18.\nPhần vốn góp: (700 − 500 − 20) × 20% = 36. Tính trên lãi, khác chứng khoán tính 0,1% trên giá bán.",
+   "ref": "Điều 19, 52, 58 NĐ 253/2026/NĐ-CP; Luật Thuế TNCN 109/2025/QH15 (VBHN 112)"
+  },
+  {
+   "id": "tv17-tncn-03",
+   "topic": "tncn",
+   "title": "Dạng đề thi: hai hợp đồng lao động và thu nhập vãng lai",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Bà Lan là cá nhân cư trú, có 1 con nhỏ đã đăng ký cả năm 2026:\n– Công ty A: hợp đồng không xác định thời hạn, thu nhập chịu thuế 40/tháng, bảo hiểm bắt buộc 4/tháng; đăng ký giảm trừ gia cảnh tại đây.\n– Công ty B: hợp đồng lao động 12 tháng, thu nhập chịu thuế 15/tháng, không đóng bảo hiểm.\n– Trung tâm C: không hợp đồng lao động, 3 lần giảng bài, mỗi lần 6.\nCác nơi trả đều khấu trừ đúng quy định.",
+   "asks": [
+    "a) Tính số thuế từng nơi khấu trừ hằng tháng và cả năm.",
+    "b) Tính thuế cả năm khi quyết toán, số nộp thêm hoặc được hoàn.",
+    "c) Vì sao khấu trừ đúng mà cuối năm vẫn có chênh lệch? Bà Lan có được ủy quyền cho Công ty A quyết toán không?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "A: 40 − 4 − 15,5 − 6,2 = 14,3; thuế 0,93/tháng, 11,16/năm",
+     "pts": 0.7,
+     "key": [
+      14.3,
+      0.93,
+      11.16
+     ]
+    },
+    {
+     "a": 0,
+     "t": "B: hợp đồng từ 3 tháng nên theo biểu lũy tiến: 15 × 10% − 0,5 = 1/tháng, 12/năm",
+     "pts": 0.7,
+     "key": [
+      1,
+      12
+     ]
+    },
+    {
+     "a": 0,
+     "t": "C: 6 × 10% = 0,6/lần, tổng 1,8",
+     "pts": 0.4,
+     "key": [
+      1.8
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thu nhập chịu thuế cả năm 678",
+     "pts": 0.3,
+     "key": [
+      678
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thu nhập tính thuế 369,6",
+     "pts": 0.5,
+     "key": [
+      369.6
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thuế 6 + 24 + 1,92 = 31,92",
+     "pts": 0.4,
+     "key": [
+      31.92
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Đã khấu trừ 24,96; nộp thêm 6,96",
+     "pts": 0.4,
+     "key": [
+      24.96,
+      6.96
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Mỗi nơi tính lũy tiến riêng từ bậc thấp nhất, cộng cả năm lên bậc cao hơn",
+     "pts": 0.4,
+     "key": [
+      "bậc"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không được ủy quyền vì có hợp đồng từ 3 tháng ở hai nơi",
+     "pts": 0.4,
+     "key": [
+      "hai nơi|2 nơi|hai hợp đồng"
+     ]
+    }
+   ],
+   "points": 4.2,
+   "solution": "a) Công ty A: thu nhập tính thuế 40 − 4 − 15,5 − 6,2 = 14,3; thuế = 14,3 × 10% − 0,5 = 0,93; cả năm 11,16.\nCông ty B: hợp đồng từ 3 tháng trở lên thì khấu trừ theo biểu lũy tiến, không phải 10%. Giảm trừ gia cảnh đã tính ở A nên B không tính nữa: 15 × 10% − 0,5 = 1; cả năm 12.\nTrung tâm C: mỗi lần 6, từ 5 triệu đồng: 6 × 10% = 0,6; ba lần 1,8.\nTổng đã khấu trừ = 11,16 + 12 + 1,8 = 24,96.\nb) Thu nhập chịu thuế = 40 × 12 + 15 × 12 + 18 = 678.\nThu nhập tính thuế = 678 − 48 − 186 − 74,4 = 369,6.\nThuế theo biểu năm: 120 × 5% + 240 × 10% + 9,6 × 20% = 6 + 24 + 1,92 = 31,92.\nNộp thêm = 31,92 − 24,96 = 6,96.\nc) Mỗi nơi trả tính thuế từ bậc 5% trên phần thu nhập riêng; khi gộp cả năm, phần thu nhập đó rơi vào bậc cao hơn.\nBà Lan có hợp đồng từ 3 tháng ở hai nơi nên phải tự quyết toán, hạn cuối tháng thứ 4 năm sau (30/4/2027 là ngày nghỉ lễ, lùi sang ngày làm việc tiếp theo).\nBẪY: Công ty B khấu trừ 10% × 15 = 1,5 là sai.",
+   "ref": "Điều 48, 50, 51 NĐ 253/2026/NĐ-CP; Luật Thuế TNCN 109/2025/QH15 (VBHN 112)"
+  },
+  {
+   "id": "tv17-tncn-04",
+   "topic": "tncn",
+   "title": "Bẫy hai sắc thuế: cùng một khoản chi, TNDN và TNCN tính khác nhau",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Năm 2026 Công ty D (khấu trừ GTGT) chi cho ông Hùng, trưởng phòng, cá nhân cư trú, không có người phụ thuộc (áp dụng quy định mới cho cả năm):\n1. Lương theo hợp đồng 30/tháng.\n2. Tiền ăn ca bằng tiền theo quy chế 1,5/tháng.\n3. Trang phục bằng tiền 8/năm.\n4. Đóng quỹ hưu trí tự nguyện cho ông Hùng 4/tháng, ghi trong hợp đồng lao động.\n5. Thưởng đột xuất 50, không ghi trong hợp đồng hay quy chế nào.\n6. Tiền mừng cưới 5 theo quy chế phúc lợi (tổng phúc lợi của Công ty chưa vượt mức).\nBảo hiểm bắt buộc trừ vào lương ông Hùng 36/năm.",
+   "asks": [
+    "a) Phần nào được tính vào chi phí được trừ của Công ty? Tính tổng.",
+    "b) Phần nào tính vào thu nhập chịu thuế TNCN của ông Hùng? Tính tổng.",
+    "c) Tính thuế TNCN cả năm.",
+    "d) Khoản 5 Công ty không được trừ khi tính TNDN thì ông Hùng có phải chịu TNCN không?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Lương 360; ăn ca theo quy chế 18",
+     "pts": 0.3,
+     "key": [
+      360,
+      18
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Trang phục tối đa 5; hưu trí 48 (trong mức 5/tháng); mừng cưới 5",
+     "pts": 0.5,
+     "key": [
+      48,
+      5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Thưởng 50 không được trừ; tổng 436",
+     "pts": 0.4,
+     "key": [
+      436
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Ăn ca phần vượt 1,2: 0,3 × 12 = 3,6",
+     "pts": 0.4,
+     "key": [
+      3.6
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Trang phục vượt 5: 3; hưu trí 48; thưởng 50; mừng cưới không tính",
+     "pts": 0.5,
+     "key": [
+      3,
+      48,
+      50
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng 464,6",
+     "pts": 0.3,
+     "key": [
+      464.6
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Giảm trừ hưu trí tối đa 3/tháng = 36",
+     "pts": 0.4,
+     "key": [
+      36
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thu nhập tính thuế 206,6; thuế 14,66",
+     "pts": 0.5,
+     "key": [
+      206.6,
+      14.66
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Vẫn chịu: hai sắc thuế độc lập",
+     "pts": 0.4,
+     "key": [
+      "vẫn"
+     ]
+    }
+   ],
+   "points": 3.7,
+   "solution": "a) TNDN: lương 360; ăn ca 18 (có quy chế); trang phục bằng tiền tối đa 5; hưu trí tự nguyện 48 (mức trần 5/tháng/người); mừng cưới 5 thuộc phúc lợi. Thưởng 50 không có trong hồ sơ nào: không được trừ.\nTổng được trừ = 360 + 18 + 5 + 48 + 5 = 436.\nb) TNCN: lương 360; ăn ca phần vượt 1,2/tháng: 0,3 × 12 = 3,6; trang phục phần vượt 5: 3; hưu trí tự nguyện Công ty đóng: 48; thưởng 50; mừng cưới theo quy chế: không tính.\nTổng = 360 + 3,6 + 3 + 48 + 50 = 464,6.\nc) Giảm trừ: bảo hiểm bắt buộc 36; bản thân 186; hưu trí tự nguyện tối đa 3/tháng: 36.\nThu nhập tính thuế = 464,6 − 36 − 186 − 36 = 206,6.\nThuế = 6 + 86,6 × 10% = 14,66.\nd) Vẫn chịu. Khoản không được trừ ở Công ty vẫn là thu nhập ông Hùng nhận được.\nGHI NHỚ CẶP SỐ: ăn ca – TNCN 1,2/tháng, TNDN theo quy chế; hưu trí – TNCN trừ 3/tháng, TNDN 5/tháng; trang phục bằng tiền – cả hai 5/năm.",
+   "ref": "Điều 8, 49 NĐ 253/2026/NĐ-CP; Điều 9, 10 NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv17-hkd-01",
+   "topic": "hkd",
+   "title": "Bẫy tìm lỗi: bảng tính thuế của hộ sai ở đâu",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Hộ ông Tâm năm 2026 bán vật liệu xây dựng 2.200 và nhận sửa chữa nhà không bao thầu vật liệu 300. Tỷ lệ GTGT | TNCN: hàng hóa 1% | 0,5%; dịch vụ 5% | 2%. Hộ chọn nộp TNCN theo tỷ lệ % doanh thu. Con trai ông tính như sau:\n– GTGT = (2.500 − 1.000) × 1% = 15, giảm 30% còn 10,5.\n– TNCN = 2.500 × 0,5% = 12,5, giảm 30% còn 8,75.\n– Tổng 19,25.",
+   "asks": [
+    "a) Chỉ ra các lỗi sai trong bảng tính.",
+    "b) Tính lại cho đúng theo cách trừ 01 tỷ có lợi nhất.",
+    "c) Hộ khai theo bảng sai thì thiếu bao nhiêu thuế GTGT, thừa hay thiếu bao nhiêu TNCN?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "GTGT phải tính trên toàn bộ doanh thu, không trừ 1 tỷ",
+     "pts": 0.5,
+     "key": [
+      "toàn bộ"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Mỗi ngành áp tỷ lệ riêng, không áp 1% cho cả dịch vụ",
+     "pts": 0.4,
+     "key": [
+      "từng ngành|mỗi ngành|tỷ lệ riêng"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "GTGT không được giảm 30%",
+     "pts": 0.4,
+     "key": [
+      "không được giảm|không giảm"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "TNCN phải trừ 1 tỷ, chỉ tính phần vượt",
+     "pts": 0.4,
+     "key": [
+      "vượt"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "GTGT 22 + 15 = 37",
+     "pts": 0.5,
+     "key": [
+      22,
+      15,
+      37
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Trừ hết dịch vụ 300, trừ tiếp 700 hàng hóa; TNCN 1.500 × 0,5% = 7,5, giảm còn 5,25",
+     "pts": 0.7,
+     "key": [
+      1500,
+      7.5,
+      5.25
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng 42,25",
+     "pts": 0.2,
+     "key": [
+      42.25
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Thiếu GTGT 26,5; thừa TNCN 3,5",
+     "pts": 0.5,
+     "key": [
+      26.5,
+      3.5
+     ]
+    }
+   ],
+   "points": 3.6,
+   "solution": "a) Bốn lỗi:\n1. GTGT tính trên toàn bộ doanh thu khi đã vượt 01 tỷ, không trừ 1.000.\n2. Từng ngành có tỷ lệ riêng: dịch vụ 5% GTGT và 2% TNCN, không áp chung 1% và 0,5%.\n3. Giảm 30% chỉ áp dụng cho TNCN; GTGT không được giảm.\n4. TNCN chỉ tính trên phần doanh thu vượt 01 tỷ, bảng tính lại lấy toàn bộ 2.500.\nb) GTGT = 2.200 × 1% + 300 × 5% = 22 + 15 = 37.\nTNCN: được chọn ngành để trừ 1.000. Trừ hết dịch vụ 300 (tỷ lệ 2%), trừ tiếp 700 vào hàng hóa. Còn tính thuế: hàng hóa 1.500 × 0,5% = 7,5; giảm 30% còn 5,25.\nTổng = 42,25.\nc) GTGT thiếu 37 − 10,5 = 26,5. TNCN thừa 8,75 − 5,25 = 3,5.\nCÂU THẦN CHÚ: GTGT \"toàn bộ, không giảm\"; TNCN \"phần vượt, giảm 30%\".",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026/NĐ-CP); Luật Thuế TNCN 109/2025/QH15; NĐ 398/2026/NĐ-CP"
+  },
+  {
+   "id": "tv17-hkd-02",
+   "topic": "hkd",
+   "title": "Cùng một hộ, năm 2026 và năm 2027 tính khác nhau",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Hộ bà Mai sản xuất đồ gỗ (GTGT 3%, TNCN 1,5%), doanh thu mỗi năm 6.000, chi phí hợp lệ mỗi năm 5.400. Giả định năm 2027 các quy định khác giữ nguyên, việc giảm 30% TNCN áp dụng cho cả 2026 và 2027 theo NĐ 398/2026.",
+   "asks": [
+    "a) Năm 2026 hộ phải tính TNCN theo cách nào? Tính GTGT và TNCN.",
+    "b) Năm 2027 hộ có thêm lựa chọn gì? Tính và chọn cách có lợi.",
+    "c) Thu nhập (doanh thu trừ chi phí) bằng bao nhiêu thì hai cách bằng nhau? Nếu chi phí là 5.700 thì chọn cách nào?",
+    "d) Đã chọn phương pháp theo thu nhập thì phải ổn định bao lâu? Nêu một rủi ro khi chi phí thiếu hóa đơn."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Trên 3 tỷ: bắt buộc theo thu nhập, thuế suất 17%",
+     "pts": 0.5,
+     "key": [
+      17
+     ]
+    },
+    {
+     "a": 0,
+     "t": "GTGT 6.000 × 3% = 180",
+     "pts": 0.4,
+     "key": [
+      180
+     ]
+    },
+    {
+     "a": 0,
+     "t": "TNCN 600 × 17% = 102, giảm còn 71,4",
+     "pts": 0.5,
+     "key": [
+      102,
+      71.4
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Từ 2027 doanh thu đến 10 tỷ được chọn tỷ lệ %",
+     "pts": 0.5,
+     "key": [
+      "10 tỷ"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "5.000 × 1,5% = 75, giảm còn 52,5; chọn tỷ lệ %",
+     "pts": 0.6,
+     "key": [
+      75,
+      52.5
+     ]
+    },
+    {
+     "a": 2,
+     "t": "75 / 17% = 441,176",
+     "pts": 0.5,
+     "key": [
+      441.176
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Chi phí 5.700: thu nhập 300, thuế 35,7, chọn theo thu nhập",
+     "pts": 0.5,
+     "key": [
+      35.7
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Ổn định 02 năm; chi phí thiếu hóa đơn bị loại, thuế tăng",
+     "pts": 0.4,
+     "key": [
+      "02 năm|2 năm",
+      "hóa đơn"
+     ]
+    }
+   ],
+   "points": 3.9,
+   "solution": "a) Doanh thu trên 3 đến 50 tỷ: năm 2026 bắt buộc tính theo thu nhập, thuế suất 17%.\nGTGT = 6.000 × 3% = 180. TNCN = (6.000 − 5.400) × 17% = 102; doanh thu không quá 10 tỷ nên giảm 30%, còn 71,4.\nb) Từ kỳ tính thuế 2027, hộ doanh thu đến 10 tỷ được chọn tính theo tỷ lệ % trên phần vượt 01 tỷ: (6.000 − 1.000) × 1,5% = 75; giảm 30% còn 52,5.\nTheo thu nhập vẫn là 71,4. Chọn tỷ lệ %, tiết kiệm 18,9. GTGT không đổi: 180.\nc) Bằng nhau khi thu nhập × 17% = 75, tức thu nhập = 441,176. Thu nhập thấp hơn mức này thì cách theo thu nhập có lợi.\nChi phí 5.700: thu nhập 300 × 17% = 51; giảm còn 35,7, thấp hơn 52,5 nên chọn theo thu nhập.\nd) Phương pháp theo thu nhập ổn định 02 năm liên tục. Chi phí thiếu hóa đơn, chứng từ hoặc trả tiền mặt từ 5 triệu đồng bị loại, thu nhập và thuế tăng.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026/NĐ-CP); Luật Thuế TNCN 109/2025/QH15; NĐ 398/2026/NĐ-CP; Luật 33/2026/QH16"
+  },
+  {
+   "id": "tv17-hkd-03",
+   "topic": "hkd",
+   "title": "Công ty mua hàng của hộ, cá nhân: lúc nào dùng bảng kê, lúc nào phải có hóa đơn",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty X (khấu trừ GTGT, thuế suất TNDN 17%, có lãi) trong tháng 12/2026 mua:\n1. Hàng của hộ An (doanh thu năm 800, dưới ngưỡng chịu thuế GTGT) 40: lập bảng kê, chuyển khoản.\n2. Hàng của hộ Bình (doanh thu năm 3.000) 60: có hóa đơn bán hàng, chuyển khoản.\n3. Hàng của hộ Bình 22: không có hóa đơn, Công ty tự lập bảng kê, chuyển khoản.\n4. Hàng của hộ An 12 trong một ngày: lập bảng kê, trả tiền mặt; hộ An ở phường nội thành.\n5. Rau của nông dân tự trồng 4,5 trong một ngày: lập bảng kê, trả tiền mặt.",
+   "asks": [
+    "a) Xét từng khoản có được tính vào chi phí được trừ không.",
+    "b) Tính tổng được trừ, tổng bị loại và số thuế TNDN tăng thêm.",
+    "c) Công ty có được khấu trừ thuế GTGT đầu vào ở các khoản này không?",
+    "d) Hộ Bình có nghĩa vụ gì về hóa đơn? Không lập hóa đơn cho khoản 3 thì hộ bị xử lý thế nào (1 số)?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Khoản 1: hộ dưới ngưỡng được lập bảng kê, được trừ 40",
+     "pts": 0.4,
+     "key": [
+      40
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 2: có hóa đơn bán hàng, được trừ 60",
+     "pts": 0.3,
+     "key": [
+      60
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 3: hộ trên 1 tỷ phải có hóa đơn, bảng kê không thay được: loại 22",
+     "pts": 0.6,
+     "key": [
+      22
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 4: từ 5 triệu trong ngày trả tiền mặt: loại 12",
+     "pts": 0.4,
+     "key": [
+      12
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 5: được trừ 4,5",
+     "pts": 0.3,
+     "key": [
+      4.5
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Được trừ 104,5; loại 34; thuế tăng 5,78",
+     "pts": 0.5,
+     "key": [
+      104.5,
+      34,
+      5.78
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không: hóa đơn bán hàng và bảng kê không có thuế GTGT",
+     "pts": 0.4,
+     "key": [
+      "không"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Doanh thu trên 1 tỷ: hóa đơn điện tử có mã hoặc từ máy tính tiền",
+     "pts": 0.3,
+     "key": [
+      "máy tính tiền|có mã"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Không lập 1 số: tổ chức 1–2 triệu, hộ bằng một nửa, mức trung bình 0,75",
+     "pts": 0.4,
+     "key": [
+      0.75
+     ]
+    }
+   ],
+   "points": 3.6,
+   "solution": "a) 1. Hộ kinh doanh có doanh thu dưới ngưỡng chịu thuế GTGT: Công ty được lập bảng kê thu mua thay hóa đơn (NĐ 441/2026); đã chuyển khoản: được trừ 40.\n2. Có hóa đơn bán hàng, chuyển khoản: được trừ 60.\n3. Hộ Bình doanh thu trên 01 tỷ, bắt buộc lập hóa đơn điện tử. Bảng kê không thay được hóa đơn: loại 22.\n4. Được lập bảng kê, nhưng giá trị mua trong ngày của một người từ 5 triệu đồng mà trả tiền mặt, người bán không ở địa bàn khó khăn: loại 12.\n5. Nông sản của người trực tiếp sản xuất, dưới 5 triệu đồng/ngày: được trừ 4,5.\nb) Được trừ = 40 + 60 + 4,5 = 104,5. Bị loại = 22 + 12 = 34. Thuế TNDN tăng = 34 × 17% = 5,78.\nc) Không. Hộ nộp GTGT theo tỷ lệ % dùng hóa đơn bán hàng, không ghi thuế GTGT; bảng kê cũng không có thuế để khấu trừ.\nd) Hộ Bình phải dùng hóa đơn điện tử có mã hoặc khởi tạo từ máy tính tiền. Không lập 1 số hóa đơn: khung của tổ chức 1–2 triệu đồng, hộ bằng một nửa là 0,5–1 triệu đồng, mức trung bình 0,75.",
+   "ref": "Điểm b, c khoản 1 Điều 9 NĐ 320/2025/NĐ-CP (sđ NĐ 441/2026); NĐ 254/2026/NĐ-CP; NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv17-hkd-04",
+   "topic": "hkd",
+   "title": "Bẫy đúng hay sai: tám nhận định về hộ kinh doanh",
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Cho biết mỗi nhận định sau đúng hay sai trong năm 2026 và giải thích ngắn gọn:\n1. Hộ có doanh thu 900 triệu đồng/năm không phải làm gì với cơ quan thuế.\n2. Hộ có doanh thu 1,2 tỷ đồng chỉ nộp GTGT trên 200 triệu đồng.\n3. Hộ có hai cửa hàng thì mỗi cửa hàng được trừ 01 tỷ đồng khi tính TNCN.\n4. Cho thuê nhà được chọn tính TNCN theo doanh thu trừ chi phí nếu có đủ hóa đơn.\n5. Hộ có doanh thu 5 tỷ đồng vẫn phải nộp lệ phí môn bài.\n6. Bán qua sàn có chức năng thanh toán thì chủ sàn khấu trừ, nộp thay thuế.\n7. Hộ vượt 01 tỷ đồng từ quý 3 thì khai thuế từ quý 3.\n8. Hộ có doanh thu 12 tỷ đồng được giảm 30% thuế TNCN năm 2026.",
+   "asks": [
+    "a) Nhận định 1 đến 4.",
+    "b) Nhận định 5 đến 8.",
+    "c) Viết ba câu ghi nhớ để không nhầm giữa GTGT và TNCN của hộ kinh doanh."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "1 sai: vẫn phải thông báo doanh thu, chậm nhất 31/01 năm sau",
+     "pts": 0.4,
+     "key": [
+      "thông báo"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "2 sai: GTGT tính trên toàn bộ 1,2 tỷ",
+     "pts": 0.4,
+     "key": [
+      "toàn bộ"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "3 sai: chỉ trừ một lần cho mọi địa điểm",
+     "pts": 0.4,
+     "key": [
+      "một lần"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "4 sai: cho thuê bất động sản chỉ tính 5% trên phần vượt",
+     "pts": 0.4,
+     "key": [
+      "5%"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "5 sai: lệ phí môn bài đã bỏ từ 01/01/2026",
+     "pts": 0.4,
+     "key": [
+      "đã bỏ|bỏ từ|bãi bỏ"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "6 đúng; 7 đúng",
+     "pts": 0.4,
+     "key": [
+      "đúng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "8 sai: chỉ giảm khi doanh thu không quá 10 tỷ",
+     "pts": 0.4,
+     "key": [
+      "10 tỷ"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Nêu được: GTGT toàn bộ, TNCN phần vượt, chỉ TNCN được giảm",
+     "pts": 0.6,
+     "key": [
+      "toàn bộ",
+      "vượt",
+      "giảm"
+     ]
+    }
+   ],
+   "points": 3.4,
+   "solution": "a) 1. Sai. Không phải nộp thuế nhưng vẫn phải thông báo doanh thu, chậm nhất 31/01 năm sau.\n2. Sai. Khi vượt 01 tỷ, GTGT tính trên toàn bộ 1,2 tỷ đồng; chỉ TNCN tính trên phần vượt 200 triệu.\n3. Sai. Mức trừ 01 tỷ chỉ tính một lần trong năm cho mọi ngành nghề, địa điểm.\n4. Sai. Cho thuê bất động sản tính TNCN 5% trên phần vượt 01 tỷ, không có cách tính theo thu nhập.\nb) 5. Sai. Lệ phí môn bài bỏ từ 01/01/2026.\n6. Đúng. Sàn có chức năng đặt hàng và thanh toán phải khấu trừ, nộp thay GTGT và TNCN.\n7. Đúng. Khai, nộp thuế từ quý phát sinh doanh thu lũy kế vượt 01 tỷ.\n8. Sai. Chỉ giảm khi doanh thu của năm không quá 10 tỷ đồng.\nc) – GTGT: dưới ngưỡng thì không, vượt ngưỡng thì tính toàn bộ doanh thu.\n– TNCN: tính trên phần vượt 01 tỷ hoặc trên thu nhập, tùy mức doanh thu.\n– Giảm 30% chỉ dành cho TNCN, không dành cho GTGT.",
+   "ref": "NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026/NĐ-CP); Luật Thuế TNCN 109/2025/QH15; NĐ 398/2026/NĐ-CP; Luật QLT 108/2025/QH15"
+  },
+  {
+   "id": "tv17-ntnn-01",
+   "topic": "ntnn",
+   "title": "Dạng đề thi: hợp đồng net bằng ngoại tệ, trả thay vé và khách sạn",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 11/2026 Công ty A (GTGT khấu trừ) thuê tổ chức nước ngoài không có cơ sở thường trú làm dịch vụ kỹ thuật tại Việt Nam. Hợp đồng ghi giá net 20.000 USD, nhà thầu nhận đủ, Công ty A chịu mọi loại thuế và trả thay tiền vé, khách sạn cho chuyên gia là 50. Tỷ giá tính thuế đề cho 26.000 đồng/USD. Tỷ lệ GTGT 5%, TNDN 5%. Dịch vụ phục vụ hoạt động chịu thuế GTGT.",
+   "asks": [
+    "a) Xác định thu nhập net của nhà thầu bằng đồng Việt Nam.",
+    "b) Tính thuế TNDN và GTGT nộp thay.",
+    "c) Tổng tiền Công ty A phải chi, thuế GTGT được khấu trừ và chi phí được trừ là bao nhiêu?",
+    "d) Hạn khai, nộp thuế nếu thanh toán một lần ngày 16/11/2026?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "20.000 × 26.000 = 520",
+     "pts": 0.4,
+     "key": [
+      520
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Cộng khoản trả thay 50 thành 570",
+     "pts": 0.6,
+     "key": [
+      570
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Doanh thu tính TNDN 570 / 0,95 = 600; TNDN 30",
+     "pts": 0.6,
+     "key": [
+      600,
+      30
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Doanh thu tính GTGT 600 / 0,95 = 631,579; GTGT 31,579",
+     "pts": 0.6,
+     "key": [
+      631.579,
+      31.579
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Tổng chi 631,579",
+     "pts": 0.4,
+     "key": [
+      631.579
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Khấu trừ 31,579; chi phí được trừ 600",
+     "pts": 0.6,
+     "key": [
+      31.579,
+      600
+     ]
+    },
+    {
+     "a": 3,
+     "t": "10 ngày: chậm nhất 26/11/2026",
+     "pts": 0.4,
+     "key": [
+      "26/11"
+     ]
+    }
+   ],
+   "points": 3.6,
+   "solution": "a) 20.000 USD × 26.000 = 520 triệu đồng. Vé, khách sạn trả thay 50 cũng là lợi ích nhà thầu được hưởng nên cộng vào: 520 + 50 = 570.\nb) Doanh thu tính TNDN = 570 / (1 − 5%) = 600; TNDN = 30.\nDoanh thu tính GTGT = 600 / (1 − 5%) = 631,579; GTGT = 31,579.\nc) Tổng chi = 570 + 30 + 31,579 = 631,579.\nGTGT nộp thay 31,579 được khấu trừ theo chứng từ nộp thuế. Chi phí được trừ = 520 + 50 + 30 = 600.\nd) Khai theo từng lần thanh toán, chậm nhất ngày thứ 10: 26/11/2026.\nBẪY: quên cộng 50 trả thay; hoặc nhân 5% trực tiếp trên 570.",
+   "ref": "NĐ 320/2025/NĐ-CP (khoản 3 Điều 12); TT 20/2026/TT-BTC; TT 69/2025/TT-BTC; NĐ 252/2026/NĐ-CP; TT 89/2026/TT-BTC"
+  },
+  {
+   "id": "tv17-ntnn-02",
+   "topic": "ntnn",
+   "title": "Bẫy chọn tỷ lệ: bảy khoản trả cho nhà thầu nước ngoài",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 10/2026 Công ty B trả cho các tổ chức nước ngoài không có cơ sở thường trú, giá gross đã gồm mọi loại thuế:\n1. Lãi vay 200.\n2. Chuyển giao công nghệ 300.\n3. Phí quản lý khách sạn 400.\n4. Thuê cần cẩu 100.\n5. Thuê tàu biển 500.\n6. Thi công công trình có bao thầu vật liệu 1.000.\n7. Phí tái bảo hiểm ra nước ngoài 800.\nQuy ước của đề: doanh thu tính TNDN không gồm GTGT; dịch vụ cho thuê, quản lý áp GTGT 5%.",
+   "asks": [
+    "a) Khoản nào không chịu GTGT? Nêu tỷ lệ GTGT của các khoản còn lại.",
+    "b) Nêu tỷ lệ TNDN và tính thuế TNDN từng khoản.",
+    "c) Tính tổng GTGT, TNDN và số tiền thực trả của khoản 3.",
+    "d) Nhóm các tỷ lệ TNDN 0,1%, 1%, 2%, 5%, 10% theo loại thu nhập để dễ nhớ."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Không chịu GTGT: lãi vay, chuyển giao công nghệ, tái bảo hiểm",
+     "pts": 0.5,
+     "key": [
+      "lãi vay",
+      "công nghệ",
+      "tái bảo hiểm"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Quản lý, cho thuê 5%: 20; 5; 25. Xây dựng có bao thầu 3%: 30",
+     "pts": 0.5,
+     "key": [
+      20,
+      5,
+      25,
+      30
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Lãi vay 5%: 10; công nghệ 10%: 30",
+     "pts": 0.4,
+     "key": [
+      10,
+      30
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Quản lý khách sạn 10% × 380 = 38",
+     "pts": 0.5,
+     "key": [
+      380,
+      38
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Cần cẩu 5% × 95 = 4,75; tàu biển 2% × 475 = 9,5",
+     "pts": 0.5,
+     "key": [
+      4.75,
+      9.5
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Xây dựng 2% × 970 = 19,4; tái bảo hiểm 0,1% × 800 = 0,8",
+     "pts": 0.5,
+     "key": [
+      19.4,
+      0.8
+     ]
+    },
+    {
+     "a": 2,
+     "t": "GTGT 80; TNDN 112,45; khoản 3 thực trả 342",
+     "pts": 0.6,
+     "key": [
+      80,
+      112.45,
+      342
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Xếp đúng các nhóm tỷ lệ",
+     "pts": 0.4,
+     "key": [
+      "0,1%",
+      "10%"
+     ]
+    }
+   ],
+   "points": 3.9,
+   "solution": "a) Không chịu GTGT: lãi vay (cấp tín dụng), chuyển giao công nghệ, tái bảo hiểm ra nước ngoài.\nQuản lý khách sạn: 400 × 5% = 20. Cần cẩu: 100 × 5% = 5. Tàu biển: 500 × 5% = 25. Xây dựng có bao thầu: 1.000 × 3% = 30.\nb) 1. Lãi vay 5%: 200 × 5% = 10.\n2. Chuyển giao công nghệ là tiền bản quyền 10%: 300 × 10% = 30.\n3. Quản lý khách sạn 10%, không phải 5% như dịch vụ thường: (400 − 20) × 10% = 380 × 10% = 38.\n4. Thuê máy móc 5%: (100 − 5) × 5% = 4,75.\n5. Thuê tàu biển 2%, khác thuê máy móc: (500 − 25) × 2% = 9,5.\n6. Xây dựng 2%: (1.000 − 30) × 2% = 19,4.\n7. Tái bảo hiểm 0,1%: 0,8.\nc) GTGT = 20 + 5 + 25 + 30 = 80. TNDN = 10 + 30 + 38 + 4,75 + 9,5 + 19,4 + 0,8 = 112,45.\nKhoản 3 thực trả = 400 − 20 − 38 = 342.\nd) 0,1%: chuyển nhượng chứng khoán, tái bảo hiểm.\n1%: bán hàng hóa.\n2%: xây dựng, vận tải, thuê tàu bay, tàu biển, chuyển nhượng vốn, dịch vụ kèm hàng không tách được.\n5%: dịch vụ, lãi vay, thuê máy móc.\n10%: bản quyền; quản lý nhà hàng, khách sạn, casino.",
+   "ref": "NĐ 320/2025/NĐ-CP (khoản 3 Điều 12); TT 20/2026/TT-BTC; TT 69/2025/TT-BTC"
+  },
+  {
+   "id": "tv17-ntnn-03",
+   "topic": "ntnn",
+   "title": "Bẫy tìm lỗi: kế toán quy đổi giá net sai",
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Công ty C ký hợp đồng dịch vụ với nhà thầu nước ngoài, giá net 1.140, tỷ lệ GTGT 5%, TNDN 5%. Kế toán tính: TNDN = 1.140 × 5% = 57; GTGT = 1.140 × 5% = 57; đã khai, nộp đúng hạn 114.",
+   "asks": [
+    "a) Chỉ ra lỗi và tính lại số thuế đúng.",
+    "b) Công ty tự phát hiện, khai bổ sung và nộp phần thiếu khi đã chậm 40 ngày, trước khi có quyết định kiểm tra. Phải nộp thêm những gì?",
+    "c) Nếu cơ quan thuế kiểm tra phát hiện và kết luận khai sai thì thêm khoản nào?",
+    "d) Vì sao phải quy đổi TNDN trước, GTGT sau?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Tính thẳng trên giá net là sai, phải chia cho (1 − 5%)",
+     "pts": 0.4,
+     "key": [
+      "chia|0,95|1 − 5%|1 - 5%"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "TNDN: 1.140 / 0,95 = 1.200; thuế 60",
+     "pts": 0.6,
+     "key": [
+      1200,
+      60
+     ]
+    },
+    {
+     "a": 0,
+     "t": "GTGT: 1.200 / 0,95 = 1.263,158; thuế 63,158",
+     "pts": 0.6,
+     "key": [
+      1263.158,
+      63.158
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Thiếu 3 + 6,158 = 9,158",
+     "pts": 0.4,
+     "key": [
+      9.158
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chậm nộp 9,158 × 0,03% × 40 = 0,11; không bị phạt khai sai",
+     "pts": 0.5,
+     "key": [
+      0.11,
+      "không bị phạt|không phạt"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phạt 20% × 9,158 = 1,832",
+     "pts": 0.4,
+     "key": [
+      1.832
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Giá tính GTGT gồm cả thuế TNDN nên phải có doanh thu tính TNDN trước",
+     "pts": 0.4,
+     "key": [
+      "gồm"
+     ]
+    }
+   ],
+   "points": 3.3,
+   "solution": "a) 1.140 là số nhà thầu nhận sau thuế, chưa phải doanh thu tính thuế.\nDoanh thu tính TNDN = 1.140 / (1 − 5%) = 1.200; TNDN = 60.\nDoanh thu tính GTGT = 1.200 / (1 − 5%) = 1.263,158; GTGT = 63,158.\nKiểm tra: 1.263,158 − 63,158 − 60 = 1.140.\nb) Thiếu TNDN 3, GTGT 6,158; tổng 9,158. Tiền chậm nộp = 9,158 × 0,03% × 40 = 0,11. Tự khai bổ sung trước khi có quyết định kiểm tra nên không bị phạt khai sai.\nc) Thêm tiền phạt 20% × 9,158 = 1,832, ngoài thuế thiếu và tiền chậm nộp.\nd) Doanh thu tính GTGT là doanh thu chưa trừ các loại thuế, tức đã gồm thuế TNDN. Phải tìm doanh thu tính TNDN (1.200) rồi mới quy tiếp sang doanh thu tính GTGT.",
+   "ref": "NĐ 320/2025/NĐ-CP (khoản 3 Điều 12); TT 20/2026/TT-BTC; TT 69/2025/TT-BTC; Luật QLT 108/2025/QH15; NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv17-ntnn-04",
+   "topic": "ntnn",
+   "title": "Dạng liên hoàn: thuế nhà thầu nối sang GTGT và TNDN của bên Việt Nam",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 9/2026 Công ty D (GTGT khấu trừ, có lãi, thuế suất TNDN 20%) thanh toán cho các tổ chức nước ngoài không có cơ sở thường trú:\n1. Tư vấn phục vụ hoạt động chịu thuế: giá net 950; GTGT 5%, TNDN 5%.\n2. Tiền chuyển giao công nghệ: giá gross 400, nhà thầu chịu thuế; TNDN 10%.\n3. Lãi vay: net 190; TNDN 5%.\nTrong tháng, thuế GTGT đầu ra 300; đầu vào trong nước được khấu trừ 120. Các khoản chi đủ điều kiện được trừ, không bị khống chế.",
+   "asks": [
+    "a) Tính thuế nhà thầu của từng khoản.",
+    "b) Tính thuế GTGT phải nộp của Công ty D. Nếu tháng 9 chưa có chứng từ nộp GTGT thay nhà thầu thì số phải nộp là bao nhiêu?",
+    "c) Tính chi phí được trừ của ba khoản và số thuế TNDN giảm được.",
+    "d) Vì sao thuế TNDN khoản 1, 3 được tính vào chi phí, còn khoản 2 thì không cộng thêm?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Khoản 1: TNDN 50; GTGT 52,632",
+     "pts": 0.6,
+     "key": [
+      50,
+      52.632
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 2: TNDN 40, không chịu GTGT, thực trả 360",
+     "pts": 0.5,
+     "key": [
+      40,
+      360
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 3: 190 / 0,95 = 200; TNDN 10",
+     "pts": 0.4,
+     "key": [
+      200,
+      10
+     ]
+    },
+    {
+     "a": 1,
+     "t": "300 − 120 − 52,632 = 127,368",
+     "pts": 0.5,
+     "key": [
+      127.368
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chưa có chứng từ: 180",
+     "pts": 0.3,
+     "key": [
+      180
+     ]
+    },
+    {
+     "a": 2,
+     "t": "1.000 + 400 + 200 = 1.600; giảm thuế 320",
+     "pts": 0.6,
+     "key": [
+      1600,
+      320
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Net: thuế do bên Việt Nam gánh; gross: thuế đã nằm trong giá hợp đồng",
+     "pts": 0.5,
+     "key": [
+      "net",
+      "gross"
+     ]
+    }
+   ],
+   "points": 3.4,
+   "solution": "a) 1. Doanh thu tính TNDN = 950 / 0,95 = 1.000; TNDN = 50. Doanh thu tính GTGT = 1.000 / 0,95 = 1.052,632; GTGT = 52,632.\n2. Chuyển giao công nghệ không chịu GTGT; TNDN = 400 × 10% = 40; thực trả 360.\n3. Lãi vay không chịu GTGT; 190 / 0,95 = 200; TNDN = 10.\nb) GTGT nộp thay 52,632 được khấu trừ theo chứng từ nộp thuế: phải nộp = 300 − 120 − 52,632 = 127,368.\nChưa có chứng từ nộp thuế thì chưa được khấu trừ: 300 − 120 = 180; khấu trừ ở kỳ có chứng từ.\nc) Khoản 1: 950 + 50 = 1.000. Khoản 2: 400. Khoản 3: 190 + 10 = 200. Tổng 1.600. Thuế TNDN giảm = 1.600 × 20% = 320.\nd) Giá net: Công ty D gánh thuế TNDN của nhà thầu nên đó là chi phí thực tế của Công ty. Giá gross: 40 trừ vào tiền trả nhà thầu, đã nằm trong 400; cộng thêm nữa là tính hai lần.",
+   "ref": "NĐ 320/2025/NĐ-CP (khoản 3 Điều 12); TT 20/2026/TT-BTC; TT 69/2025/TT-BTC; NĐ 181/2025/NĐ-CP"
+  },
+  {
+   "id": "tv17-qlt-01",
+   "topic": "qlt",
+   "title": "Dạng đề thi: khai bổ sung, lúc nào phát sinh tiền chậm nộp",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty A khai GTGT theo tháng, ngày 30/9/2026 rà soát và nộp hồ sơ khai bổ sung (chưa có quyết định kiểm tra), nộp đủ tiền cùng ngày:\n1. Tháng 3/2026: tờ khai cũ còn được khấu trừ 100; bỏ sót thuế đầu ra 60.\n2. Tháng 4/2026: tờ khai cũ phải nộp 90, đã nộp; khai trùng thuế đầu ra 40.\n3. Tháng 5/2026: tờ khai cũ phải nộp 80, đã nộp đúng hạn; bỏ sót thuế đầu ra 50. Ngày 20/6/2026 là thứ Bảy.",
+   "asks": [
+    "a) Từng tháng, sau khi khai bổ sung thì kết quả thuế thay đổi thế nào?",
+    "b) Tháng nào phát sinh tiền chậm nộp? Tính số ngày và số tiền.",
+    "c) Khoản nộp thừa được xử lý ra sao?",
+    "d) Nếu cơ quan thuế công bố quyết định kiểm tra rồi mới phát hiện khoản 3 (kết luận khai sai) thì Công ty chịu thêm gì?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Tháng 3: còn được khấu trừ 40, không phải nộp",
+     "pts": 0.5,
+     "key": [
+      40
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tháng 4: phải nộp 50, nộp thừa 40",
+     "pts": 0.4,
+     "key": [
+      50,
+      40
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tháng 5: phải nộp 130, thiếu 50",
+     "pts": 0.4,
+     "key": [
+      130,
+      50
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Chỉ tháng 5; hạn lùi sang 22/6/2026",
+     "pts": 0.5,
+     "key": [
+      "22/6"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Từ 23/6 đến 29/9 là 99 ngày",
+     "pts": 0.4,
+     "key": [
+      "99"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "50 × 0,03% × 99 = 1,485",
+     "pts": 0.4,
+     "key": [
+      1.485
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Bù trừ nợ hoặc kỳ sau, đề nghị hoàn; thời hạn 10 năm",
+     "pts": 0.4,
+     "key": [
+      "bù trừ",
+      "hoàn"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Phạt 20% × 50 = 10",
+     "pts": 0.4,
+     "key": [
+      10
+     ]
+    }
+   ],
+   "points": 3.4,
+   "solution": "a) Tháng 3: còn được khấu trừ 100 − 60 = 40. Không phát sinh số phải nộp, chỉ giảm số chuyển kỳ sau.\nTháng 4: phải nộp đúng = 90 − 40 = 50; đã nộp 90 nên nộp thừa 40.\nTháng 5: phải nộp đúng = 80 + 50 = 130; thiếu 50.\nb) Tháng 3 không phát sinh chậm nộp vì không thiếu thuế phải nộp ở kỳ đó (đề giả định các kỳ sau vẫn còn số được khấu trừ).\nTháng 5: hạn 20/6/2026 là thứ Bảy, lùi sang thứ Hai 22/6/2026. Số ngày chậm tính từ 23/6 đến ngày liền trước ngày nộp là 29/9: 8 + 31 + 31 + 29 = 99 ngày. Tiền chậm nộp = 50 × 0,03% × 99 = 1,485.\nc) Nộp thừa 40: bù trừ với khoản còn nợ (có thể bù với phần thiếu tháng 5), bù trừ kỳ sau hoặc đề nghị hoàn; quá 10 năm không đề nghị thì không được hoàn.\nd) Thêm tiền phạt 20% số thuế thiếu: 50 × 20% = 10, ngoài 50 tiền thuế và tiền chậm nộp.\nBẪY: tính cả ngày nộp tiền vào số ngày chậm; tính từ 21/6 mà quên lùi hạn.",
+   "ref": "Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP; NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv17-qlt-02",
+   "topic": "qlt",
+   "title": "Bẫy mức phạt: khi nào hộ kinh doanh bằng một nửa, khi nào không",
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Công ty B và hộ kinh doanh Hòa cùng có các vi phạm giống nhau (phạt theo mức trung bình khung, không có tình tiết tăng nặng, giảm nhẹ):\n1. Nộp hồ sơ khai thuế chậm 45 ngày.\n2. Không lập hóa đơn khi bán hàng, 1 số.\n3. Khai sai dẫn đến thiếu thuế 100.\n4. Trốn thuế 40, quyết định áp dụng mức 1,5 lần.",
+   "asks": [
+    "a) Tính tiền phạt của Công ty B.",
+    "b) Tính tiền phạt của hộ Hòa.",
+    "c) Vì sao khoản 3, 4 hai bên bị phạt như nhau?",
+    "d) Nếu ở khoản 1 Công ty B có một tình tiết tăng nặng thì phạt bao nhiêu? Ngoài tiền phạt còn phải nộp gì ở khoản 3?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Chậm 45 ngày: khung 5–8, mức 6,5",
+     "pts": 0.4,
+     "key": [
+      6.5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Không lập 1 số: khung 1–2, mức 1,5",
+     "pts": 0.3,
+     "key": [
+      1.5
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khai sai 20; trốn thuế 60; tổng 88",
+     "pts": 0.5,
+     "key": [
+      20,
+      60,
+      88
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Hộ: 3,25 và 0,75",
+     "pts": 0.5,
+     "key": [
+      3.25,
+      0.75
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Khai sai 20, trốn thuế 60; tổng 84",
+     "pts": 0.5,
+     "key": [
+      84
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phạt theo tỷ lệ % hoặc số lần thuế không chia đôi",
+     "pts": 0.5,
+     "key": [
+      "không chia đôi|không giảm một nửa|như nhau"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "6,5 + 10% = 7,15",
+     "pts": 0.3,
+     "key": [
+      7.15
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Nộp đủ thuế thiếu và tiền chậm nộp",
+     "pts": 0.3,
+     "key": [
+      "chậm nộp"
+     ]
+    }
+   ],
+   "points": 3.3,
+   "solution": "a) 1. Chậm 31–60 ngày: khung tổ chức 5–8 triệu đồng, trung bình 6,5.\n2. Không lập hóa đơn 1 số: 1–2 triệu đồng, trung bình 1,5.\n3. Khai sai: 20% × 100 = 20.\n4. Trốn thuế: 40 × 1,5 = 60.\nTổng = 6,5 + 1,5 + 20 + 60 = 88.\nb) Mức tiền phạt cố định của hộ, cá nhân bằng một nửa tổ chức: 3,25 và 0,75.\nKhai sai 20 và trốn thuế 60 giữ nguyên. Tổng = 3,25 + 0,75 + 20 + 60 = 84.\nc) Quy tắc một nửa chỉ áp dụng cho mức phạt bằng số tiền cố định theo khung. Phạt theo tỷ lệ % số thuế thiếu hoặc số lần số thuế trốn thì tổ chức, cá nhân như nhau.\nd) Mỗi tình tiết tăng nặng cộng 10% mức trung bình: 6,5 × 1,1 = 7,15.\nKhoản 3 còn phải nộp đủ 100 tiền thuế thiếu và tiền chậm nộp 0,03%/ngày.",
+   "ref": "Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP; NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv17-qlt-03",
+   "topic": "qlt",
+   "title": "Dạng tình huống: nộp dần nợ thuế và xin dùng hóa đơn từng lần",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty C nợ thuế 1.200 đã quá hạn trên 90 ngày, đang bị cưỡng chế ngừng sử dụng hóa đơn. Công ty muốn:\n– Nộp dần: chia đều 12 lần, mỗi lần 100, nộp vào cuối mỗi tháng (đề giả định mỗi tháng 30 ngày). Chỉ tính tiền chậm nộp trong 12 tháng nộp dần.\n– Trong khi chờ, xin dùng hóa đơn từng lần cho lô hàng có giá trị thanh toán 500.",
+   "asks": [
+    "a) Điều kiện và thời gian tối đa được nộp dần?",
+    "b) Trong thời gian nộp dần có phải tính tiền chậm nộp không? Tính tổng số.",
+    "c) Xin hóa đơn từng lần thì phải nộp ngay ít nhất bao nhiêu?",
+    "d) Người đại diện theo pháp luật có thể bị tạm hoãn xuất cảnh không? Nêu ngưỡng."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Có bảo lãnh của tổ chức tín dụng",
+     "pts": 0.4,
+     "key": [
+      "bảo lãnh"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Tối đa 12 tháng",
+     "pts": 0.3,
+     "key": [
+      "12 tháng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Vẫn tính 0,03%/ngày trên số còn nợ",
+     "pts": 0.4,
+     "key": [
+      "vẫn"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng dư nợ các tháng 7.800",
+     "pts": 0.5,
+     "key": [
+      7800
+     ]
+    },
+    {
+     "a": 1,
+     "t": "7.800 × 0,03% × 30 = 70,2",
+     "pts": 0.5,
+     "key": [
+      70.2
+     ]
+    },
+    {
+     "a": 2,
+     "t": "500 × 18% = 90",
+     "pts": 0.5,
+     "key": [
+      90
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Nợ từ 500 triệu và quá hạn từ 120 ngày",
+     "pts": 0.6,
+     "key": [
+      500,
+      120
+     ]
+    }
+   ],
+   "points": 3.2,
+   "solution": "a) Phải có bảo lãnh thanh toán của tổ chức tín dụng cho số tiền nợ; thời gian nộp dần không quá 12 tháng.\nb) Vẫn tính tiền chậm nộp 0,03%/ngày trên số còn nợ. Số nợ trong từng tháng lần lượt là 1.200; 1.100; …; 100. Tổng = (1.200 + 100) × 12 / 2 = 7.800.\nTiền chậm nộp = 7.800 × 0,03% × 30 = 70,2.\nc) Đang bị cưỡng chế ngừng sử dụng hóa đơn mà xin dùng từng lần thì nộp ngay ít nhất 18% giá trị thanh toán trên hóa đơn: 500 × 18% = 90.\nd) Có thể. Người đại diện theo pháp luật của doanh nghiệp bị tạm hoãn khi doanh nghiệp nợ từ 500 triệu đồng và quá hạn từ 120 ngày. Công ty nợ 1.200, nếu quá hạn đủ 120 ngày thì thuộc diện này.\nBẪY: 90 ngày là mốc cưỡng chế, 120 ngày là mốc tạm hoãn xuất cảnh.",
+   "ref": "Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP; NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv17-qlt-04",
+   "topic": "qlt",
+   "title": "Bẫy đúng hay sai: tám nhận định dễ nhầm về quản lý thuế",
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Cho biết mỗi nhận định đúng hay sai và giải thích ngắn gọn:\n1. Kỳ tính thuế không phát sinh thuế phải nộp thì không cần nộp tờ khai.\n2. Đại lý thuế làm sai thì người nộp thuế không phải chịu trách nhiệm với cơ quan thuế về số thuế thiếu.\n3. Hết thời hiệu xử phạt thì cũng không phải nộp số thuế thiếu.\n4. Khai bổ sung sau khi công bố quyết định kiểm tra vẫn được miễn phạt.\n5. Hạn quyết toán thuế TNDN và hạn cá nhân tự quyết toán TNCN là như nhau.\n6. Nộp thừa thuế thì được bù trừ hoặc hoàn, nhưng quá 10 năm không đề nghị thì mất.\n7. Tạm ngừng kinh doanh trọn quý thì không phải nộp hồ sơ khai thuế của quý đó.\n8. Tiền chậm nộp là 0,03%/ngày và tính cả ngày nộp tiền.",
+   "asks": [
+    "a) Nhận định 1 đến 4.",
+    "b) Nhận định 5 đến 8.",
+    "c) Phân biệt thời hiệu xử phạt và thời hạn truy thu thuế."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "1 sai: vẫn phải nộp hồ sơ khai, trừ trường hợp được miễn nộp",
+     "pts": 0.4,
+     "key": [
+      "vẫn"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "2 sai: người nộp thuế vẫn chịu trách nhiệm nộp thuế thiếu, sau đó xử lý với đại lý theo hợp đồng",
+     "pts": 0.4,
+     "key": [
+      "hợp đồng"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "3 sai: hết thời hiệu phạt vẫn bị truy thu",
+     "pts": 0.4,
+     "key": [
+      "truy thu"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "4 sai: chỉ không bị phạt nếu khai trước khi công bố quyết định",
+     "pts": 0.4,
+     "key": [
+      "trước khi"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "5 sai: tháng thứ 3 và tháng thứ 4",
+     "pts": 0.4,
+     "key": [
+      "tháng thứ 3",
+      "tháng thứ 4"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "6 đúng; 7 đúng",
+     "pts": 0.4,
+     "key": [
+      "đúng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "8 sai: tính đến ngày liền trước ngày nộp",
+     "pts": 0.4,
+     "key": [
+      "liền trước"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Phạt: 02 năm thủ tục, hóa đơn; 05 năm khai sai, trốn thuế. Truy thu 10 năm",
+     "pts": 0.6,
+     "key": [
+      "5 năm|05 năm",
+      "10 năm"
+     ]
+    }
+   ],
+   "points": 3.4,
+   "solution": "a) 1. Sai. Không phát sinh thuế vẫn phải nộp hồ sơ khai đúng hạn, trừ trường hợp pháp luật quy định không phải nộp.\n2. Sai. Người nộp thuế vẫn phải nộp đủ số thuế thiếu; đại lý thuế chịu trách nhiệm theo hợp đồng và quy định pháp luật.\n3. Sai. Hết thời hiệu thì không phạt nhưng vẫn phải nộp thuế thiếu, tiền chậm nộp trong thời hạn truy thu.\n4. Sai. Chỉ khi khai bổ sung và nộp đủ trước khi công bố quyết định thanh tra, kiểm tra mới không bị phạt khai sai.\nb) 5. Sai. Quyết toán TNDN: cuối tháng thứ 3; cá nhân tự quyết toán TNCN: cuối tháng thứ 4.\n6. Đúng.\n7. Đúng. Tạm ngừng trọn kỳ (tháng, quý, năm) thì không phải nộp hồ sơ khai của kỳ đó; tạm ngừng không trọn kỳ thì vẫn phải nộp.\n8. Sai. Tính từ ngày sau hạn nộp đến ngày liền trước ngày nộp tiền.\nc) Thời hiệu xử phạt: thủ tục thuế, hóa đơn 02 năm; khai sai thiếu thuế, trốn thuế 05 năm. Truy thu thuế: 10 năm trở về trước kể từ ngày phát hiện; không đăng ký thuế thì truy thu toàn bộ thời gian.",
+   "ref": "Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP; NĐ 125/2020/NĐ-CP (VBHN 27/2026)"
+  },
+  {
+   "id": "tv17-hoadon-01",
+   "topic": "hoadon",
+   "title": "Dạng đề thi: cùng một giao dịch, hóa đơn, GTGT và TNDN rơi vào kỳ nào",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Công ty A (khấu trừ, khai tháng, năm tài chính dương lịch), giá chưa thuế, thuế suất đề cho 10%, trừ khoản 4 là 8%:\n1. Giao hàng 28/12/2026 giá 400; khách trả tiền tháng 01/2027.\n2. Ngày 15/12/2026 thu trước 200 tiền dịch vụ tư vấn; hoàn thành dịch vụ tháng 02/2027.\n3. Ngày 20/12/2026 nhận 50 tiền đặt cọc bảo đảm thực hiện hợp đồng bán hàng, hàng giao năm 2027.\n4. Công trình nghiệm thu, bàn giao 30/12/2026 giá 1.200; chưa thu tiền.\n5. Ngày 25/12/2026 thu trước 24 tháng tiền thuê văn phòng 480, kỳ thuê từ 01/01/2027. Công ty chọn phân bổ doanh thu tính TNDN theo số năm trả trước.",
+   "asks": [
+    "a) Khoản nào phải lập hóa đơn trong tháng 12/2026? Khoản nào chưa?",
+    "b) Tính thuế GTGT đầu ra tháng 12/2026.",
+    "c) Doanh thu tính thuế TNDN năm 2026 gồm những khoản nào, tổng bao nhiêu?",
+    "d) Rút ra khác biệt giữa thời điểm lập hóa đơn, tính GTGT và ghi doanh thu TNDN đối với tiền thu trước."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Hàng hóa: lập khi giao, không phụ thuộc thu tiền",
+     "pts": 0.4,
+     "key": [
+      "giao"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Dịch vụ thu tiền trước: lập khi thu tiền",
+     "pts": 0.4,
+     "key": [
+      "thu tiền"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Đặt cọc: chưa lập",
+     "pts": 0.3,
+     "key": [
+      "đặt cọc"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Xây dựng: lập khi nghiệm thu; cho thuê thu trước: lập khi thu",
+     "pts": 0.4,
+     "key": [
+      "nghiệm thu"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "40 + 20 + 96 + 48 = 204",
+     "pts": 0.7,
+     "key": [
+      40,
+      20,
+      96,
+      48,
+      204
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Chỉ khoản 1 và 4: 400 + 1.200 = 1.600",
+     "pts": 0.6,
+     "key": [
+      1600
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Tư vấn ghi năm 2027; tiền thuê phân bổ 240 cho mỗi năm 2027, 2028",
+     "pts": 0.5,
+     "key": [
+      240
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Hóa đơn, GTGT theo lúc thu tiền; TNDN theo lúc hoàn thành hoặc kỳ thuê",
+     "pts": 0.5,
+     "key": [
+      "hoàn thành"
+     ]
+    }
+   ],
+   "points": 3.8,
+   "solution": "a) 1. Chuyển giao quyền sở hữu ngày 28/12: lập hóa đơn ngay, không phân biệt đã thu tiền hay chưa.\n2. Dịch vụ thu tiền trước: lập hóa đơn khi thu tiền, 15/12.\n3. Tiền đặt cọc bảo đảm thực hiện hợp đồng: chưa phải tiền bán hàng, chưa lập hóa đơn.\n4. Nghiệm thu, bàn giao 30/12: lập hóa đơn, không phụ thuộc thu tiền.\n5. Thu tiền thuê trước: lập hóa đơn khi thu, 25/12.\nb) 400 × 10% = 40; 200 × 10% = 20; 1.200 × 8% = 96; 480 × 10% = 48 (tính trên toàn bộ tiền thu trước). Tổng 204.\nc) Doanh thu TNDN 2026: hàng đã giao 400 và công trình đã nghiệm thu 1.200, tổng 1.600.\nDịch vụ tư vấn hoàn thành năm 2027 nên ghi 2027. Tiền thuê 480 chia 2 năm: 240 cho 2027 và 240 cho 2028.\nd) Với tiền thu trước: hóa đơn và GTGT phát sinh ngay khi thu tiền; doanh thu tính TNDN xác định khi hoàn thành dịch vụ, hoặc phân bổ theo số năm thuê (cũng được chọn ghi một lần toàn bộ).\nBẪY: thấy có hóa đơn năm 2026 là cộng hết vào doanh thu TNDN 2026.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC; NĐ 181/2025/NĐ-CP; Điều 6 NĐ 320/2025/NĐ-CP (VBHN 74/2026)"
+  },
+  {
+   "id": "tv17-hoadon-02",
+   "topic": "hoadon",
+   "title": "Bẫy chiết khấu thương mại, chiết khấu thanh toán, thưởng bằng hàng",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Công ty B (khấu trừ, khai tháng, thuế suất 10%) bán cho đại lý X (mua đứt bán đoạn) quý 3/2026, giá chưa thuế: tháng 7 là 800; tháng 8 là 700; tháng 9 là 1.000, đều đã lập hóa đơn theo giá đầy đủ. Theo chính sách:\n1. Doanh số quý từ 2.400 trở lên được chiết khấu thương mại 2% trên doanh số quý, tính vào cuối tháng 9.\n2. Trả tiền trước hạn được chiết khấu thanh toán 10, trả bằng chuyển khoản.\n3. Thưởng thêm 20 sản phẩm, giá bán 1/sản phẩm, không thuộc chương trình khuyến mại đúng luật thương mại.",
+   "asks": [
+    "a) Đại lý X có đạt chiết khấu thương mại không? Tính số chiết khấu và nêu cách lập hóa đơn.",
+    "b) Chiết khấu thanh toán có phải lập hóa đơn, giảm giá tính thuế GTGT không?",
+    "c) Hàng thưởng khoản 3 lập hóa đơn và tính thuế thế nào?",
+    "d) Tính thuế đầu ra tháng 9 của Công ty B từ các giao dịch trên."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Doanh số 2.500, đạt mức; chiết khấu 50",
+     "pts": 0.5,
+     "key": [
+      2500,
+      50
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lập hóa đơn điều chỉnh giảm kèm bảng kê hoặc trừ trên hóa đơn cuối; giảm thuế 5",
+     "pts": 0.6,
+     "key": [
+      "điều chỉnh",
+      5
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Không lập hóa đơn, dùng chứng từ thu chi; không giảm giá tính thuế",
+     "pts": 0.6,
+     "key": [
+      "chứng từ",
+      "không giảm"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Lập hóa đơn như bán hàng cùng loại: 20, thuế 2",
+     "pts": 0.6,
+     "key": [
+      20,
+      2
+     ]
+    },
+    {
+     "a": 3,
+     "t": "1.000 × 10% = 100; 100 − 5 + 2 = 97",
+     "pts": 0.7,
+     "key": [
+      100,
+      97
+     ]
+    }
+   ],
+   "points": 3.0,
+   "solution": "a) Doanh số quý = 800 + 700 + 1.000 = 2.500, từ 2.400 trở lên: đạt. Chiết khấu = 2.500 × 2% = 50.\nCách lập: trừ trên hóa đơn của lần mua cuối cùng hoặc kỳ sau; hoặc lập hóa đơn điều chỉnh giảm kèm bảng kê các hóa đơn, số tiền, tiền thuế điều chỉnh: giảm giá 50, giảm thuế 5.\nb) Chiết khấu thanh toán là khoản thưởng vì trả tiền sớm, không phải giảm giá hàng. Không lập hóa đơn, dùng chứng từ thu, chi; không giảm giá tính thuế GTGT. Bên B ghi chi phí tài chính, bên X ghi thu nhập tài chính.\nc) Không thuộc chương trình khuyến mại đúng luật nên tính thuế như bán hàng cùng loại: 20 × 1 = 20; thuế 2; phải lập hóa đơn. Nếu đúng luật thương mại thì giá tính thuế bằng 0 nhưng vẫn lập hóa đơn.\nd) Tháng 9: 100 (hàng bán) − 5 (điều chỉnh chiết khấu cả quý vào tháng 9) + 2 (hàng thưởng) = 97. Không phải khai lại tháng 7, tháng 8.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC; NĐ 181/2025/NĐ-CP"
+  },
+  {
+   "id": "tv17-hoadon-03",
+   "topic": "hoadon",
+   "title": "Dạng tình huống: dùng hóa đơn không hợp pháp, hậu quả liên hoàn",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Kiểm tra Công ty C (khấu trừ, thuế suất TNDN 17%, có lãi) phát hiện một hóa đơn đầu vào không hợp pháp, giá thanh toán 330, trong đó thuế GTGT 30, đã khấu trừ và đã tính 300 vào chi phí. Số ngày chậm nộp: GTGT 100 ngày, TNDN 60 ngày. Xét hai giả định:\n– Giả định 1: hàng có thật, sổ sách ghi đủ, lỗi do bên bán; cơ quan thuế kết luận Công ty khai sai dẫn đến thiếu thuế.\n– Giả định 2: mua hóa đơn khống, không có hàng; kết luận trốn thuế, phạt 1,5 lần.",
+   "asks": [
+    "a) Tính số thuế GTGT và TNDN thiếu.",
+    "b) Tính tiền chậm nộp.",
+    "c) Tính tiền phạt và tổng số phải nộp theo từng giả định.",
+    "d) Nêu bốn việc cần kiểm tra trước khi nhận một hóa đơn đầu vào."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "GTGT thiếu 30; TNDN thiếu 300 × 17% = 51; tổng 81",
+     "pts": 0.7,
+     "key": [
+      30,
+      51,
+      81
+     ]
+    },
+    {
+     "a": 1,
+     "t": "0,9 + 0,918 = 1,818",
+     "pts": 0.5,
+     "key": [
+      1.818
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Khai sai: 20% × 81 = 16,2; tổng 99,018",
+     "pts": 0.6,
+     "key": [
+      16.2,
+      99.018
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Trốn thuế: 121,5; tổng 204,318",
+     "pts": 0.6,
+     "key": [
+      121.5,
+      204.318
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Tra cứu hóa đơn trên cổng thuế, tình trạng bên bán",
+     "pts": 0.4,
+     "key": [
+      "tra cứu"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Hợp đồng, giao nhận hàng thật, thanh toán không dùng tiền mặt",
+     "pts": 0.4,
+     "key": [
+      "hợp đồng",
+      "thanh toán"
+     ]
+    }
+   ],
+   "points": 3.2,
+   "solution": "a) GTGT đã khấu trừ sai: 30. Chi phí bị loại 300: TNDN thiếu 300 × 17% = 51. Tổng 81.\nb) GTGT: 30 × 0,03% × 100 = 0,9. TNDN: 51 × 0,03% × 60 = 0,918. Tổng 1,818.\nc) Giả định 1: phạt 20% × 81 = 16,2. Tổng = 81 + 1,818 + 16,2 = 99,018.\nGiả định 2: phạt 81 × 1,5 = 121,5. Tổng = 81 + 1,818 + 121,5 = 204,318; còn có thể bị xem xét trách nhiệm hình sự.\nd) (1) Tra cứu hóa đơn trên cổng của cơ quan thuế: có tồn tại, đúng trạng thái, chưa bị thay thế. (2) Tra tình trạng hoạt động của bên bán. (3) Có hợp đồng, phiếu giao nhận, hàng thật đúng số lượng. (4) Thanh toán không dùng tiền mặt vào tài khoản của bên bán từ 5 triệu đồng.\nGHI NHỚ: một hóa đơn sai kéo theo bốn khoản: GTGT, TNDN, chậm nộp, tiền phạt.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC; NĐ 125/2020/NĐ-CP (VBHN 27/2026); Luật QLT 108/2025/QH15"
+  },
+  {
+   "id": "tv17-hoadon-04",
+   "topic": "hoadon",
+   "title": "Bẫy đúng hay sai: tám nhận định về hóa đơn điện tử",
+   "minutes": 30,
+   "unit": "triệu đồng",
+   "prompt": "Cho biết mỗi nhận định đúng hay sai và giải thích ngắn gọn:\n1. Bán hàng dưới 200.000 đồng, khách không lấy hóa đơn thì không phải lập.\n2. Hóa đơn khởi tạo từ máy tính tiền không có chữ ký số nên không dùng để khấu trừ thuế.\n3. Hóa đơn sai tên người mua nhưng đúng mã số thuế, số tiền thì phải lập hóa đơn thay thế.\n4. Hóa đơn ghi sai thuế suất thì chỉ cần thông báo cho người mua.\n5. Hàng khuyến mại có giá tính thuế bằng 0 nên không phải lập hóa đơn.\n6. Tiền tạm ứng của hợp đồng xây dựng, chưa có khối lượng nghiệm thu, chưa phải lập hóa đơn.\n7. Hóa đơn 1K26TAA là hóa đơn GTGT không có mã của cơ quan thuế, lập năm 2026.\n8. Xuất hàng cho đại lý bán đúng giá phải lập ngay hóa đơn GTGT cho toàn bộ hàng gửi.",
+   "asks": [
+    "a) Nhận định 1 đến 4.",
+    "b) Nhận định 5 đến 8.",
+    "c) Lập bảng phân biệt ba cách xử lý sai sót: thông báo, điều chỉnh, thay thế."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "1 sai: không phân biệt giá trị từng lần bán",
+     "pts": 0.4,
+     "key": [
+      "không phân biệt"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "2 sai: vẫn được khấu trừ, tính chi phí",
+     "pts": 0.4,
+     "key": [
+      "vẫn"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "3 sai: chỉ thông báo, gửi mẫu 04/SS-HĐĐT",
+     "pts": 0.4,
+     "key": [
+      "04/SS|thông báo"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "4 sai: phải điều chỉnh hoặc thay thế",
+     "pts": 0.4,
+     "key": [
+      "điều chỉnh",
+      "thay thế"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "5 sai: vẫn phải lập hóa đơn",
+     "pts": 0.3,
+     "key": [
+      "vẫn phải lập"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "6 đúng; 7 đúng",
+     "pts": 0.4,
+     "key": [
+      "đúng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "8 sai: dùng phiếu xuất kho gửi bán đại lý, lập hóa đơn khi bán được",
+     "pts": 0.4,
+     "key": [
+      "phiếu xuất kho"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Tên, địa chỉ: thông báo; mã số thuế, tiền, thuế suất, hàng hóa: điều chỉnh hoặc thay thế",
+     "pts": 0.6,
+     "key": [
+      "địa chỉ",
+      "mã số thuế"
+     ]
+    }
+   ],
+   "points": 3.3,
+   "solution": "a) 1. Sai. Phải lập hóa đơn khi bán hàng, không phân biệt giá trị từng lần bán.\n2. Sai. Hóa đơn từ máy tính tiền không bắt buộc chữ ký số nhưng vẫn được dùng để khấu trừ thuế, tính chi phí.\n3. Sai. Chỉ sai tên, địa chỉ: thông báo cho người mua, gửi mẫu 04/SS-HĐĐT cho cơ quan thuế, không lập lại.\n4. Sai. Sai thuế suất, tiền thuế: lập hóa đơn điều chỉnh hoặc thay thế.\nb) 5. Sai. Hàng khuyến mại vẫn phải lập hóa đơn.\n6. Đúng. Xây dựng lập hóa đơn khi nghiệm thu, bàn giao.\n7. Đúng. Số 1: hóa đơn GTGT; K: không mã; 26: năm 2026; T: doanh nghiệp đăng ký sử dụng.\n8. Sai. Khi gửi hàng dùng phiếu xuất kho hàng gửi bán đại lý; khi đại lý bán được mới lập hóa đơn.\nc) – Thông báo (mẫu 04/SS-HĐĐT): sai tên, địa chỉ người mua, các nội dung khác đúng.\n– Điều chỉnh: sai mã số thuế, số tiền, thuế suất, tiền thuế, hàng hóa; lập hóa đơn mới ghi phần tăng, giảm hoặc nội dung sửa.\n– Thay thế: cùng các lỗi trên; lập hóa đơn mới ghi đầy đủ, hóa đơn cũ không còn giá trị.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC"
+  },
+  {
+   "id": "tv17-khac-01",
+   "topic": "khac",
+   "title": "Dạng đề thi: nhập khẩu rượu vang và bánh kẹo, bán một phần",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 11/2026 Công ty A (khấu trừ) có:\n1. Nhập khẩu 1.000 chai rượu vang 12 độ, giá CIF 400; thuế nhập khẩu 50%, TTĐB 35%, GTGT 10%.\n2. Nhập khẩu bánh kẹo, giá CIF 300; thuế nhập khẩu 20%, GTGT 10%.\n3. Bán trong nước 600 chai rượu, giá chưa GTGT 1,35/chai; bán hết bánh kẹo, giá chưa GTGT 500.\nĐã nộp đủ thuế ở khâu nhập khẩu. Đề cho GTGT bán ra 10%.",
+   "asks": [
+    "a) Tính các loại thuế ở khâu nhập khẩu.",
+    "b) Tính TTĐB phải nộp ở khâu bán ra.",
+    "c) Tính GTGT phải nộp trong tháng.",
+    "d) Vì sao TTĐB chỉ khấu trừ theo 600 chai, còn GTGT khấu trừ cả 1.000 chai?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Rượu: nhập khẩu 200; TTĐB 600 × 35% = 210; GTGT 810 × 10% = 81",
+     "pts": 0.8,
+     "key": [
+      200,
+      210,
+      81
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Bánh kẹo: nhập khẩu 60; GTGT 36",
+     "pts": 0.4,
+     "key": [
+      60,
+      36
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Bán ra 810 / 1,35 = 600; TTĐB 210",
+     "pts": 0.5,
+     "key": [
+      600,
+      210
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Khấu trừ 210 × 600 / 1.000 = 126; phải nộp 84",
+     "pts": 0.6,
+     "key": [
+      126,
+      84
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Đầu ra 81 + 50 = 131; đầu vào 117; phải nộp 14",
+     "pts": 0.6,
+     "key": [
+      131,
+      117,
+      14
+     ]
+    },
+    {
+     "a": 3,
+     "t": "TTĐB khấu trừ theo hàng đã bán; GTGT khấu trừ theo kỳ phát sinh, không phụ thuộc đã bán",
+     "pts": 0.5,
+     "key": [
+      "đã bán",
+      "kỳ"
+     ]
+    }
+   ],
+   "points": 3.4,
+   "solution": "a) Rượu vang: thuế nhập khẩu 400 × 50% = 200. TTĐB = (400 + 200) × 35% = 210. GTGT = (400 + 200 + 210) × 10% = 81.\nBánh kẹo: thuế nhập khẩu 60; GTGT = (300 + 60) × 10% = 36.\nTổng khâu nhập khẩu = 200 + 210 + 81 + 60 + 36 = 587.\nb) Doanh thu rượu = 600 × 1,35 = 810. Giá tính TTĐB = 810 / (1 + 35%) = 600; TTĐB = 210.\nTTĐB khâu nhập khẩu tương ứng 600 chai đã bán: 210 × 60% = 126. Phải nộp = 210 − 126 = 84. Phần 84 của 400 chai tồn chờ khấu trừ khi bán.\nc) Đầu ra = 810 × 10% + 500 × 10% = 131. Đầu vào = 81 + 36 = 117. Phải nộp = 14.\nd) TTĐB được khấu trừ tương ứng số hàng nhập khẩu đã bán ra và không vượt TTĐB tính ở khâu bán ra. GTGT đầu vào phát sinh kỳ nào thì khấu trừ kỳ đó, không phân biệt hàng đã bán hay còn tồn.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); NĐ 360/2025/NĐ-CP; Luật Thuế XNK 107/2016/QH13; Luật Thuế GTGT (VBHN 114)"
+  },
+  {
+   "id": "tv17-khac-02",
+   "topic": "khac",
+   "title": "Dạng đề thi: bia có cược vỏ chai, mua để xuất khẩu rồi bán trong nước",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Quý 4/2026 Nhà máy bia B và Công ty thương mại C (thuế suất TTĐB của bia 65%):\n1. Nhà máy B bán trong nước 100.000 chai, giá chưa GTGT 16.500 đồng/chai (gồm cả vỏ).\n2. B thu tiền cược vỏ 3.300 đồng/chai. Quyết toán cuối quý: 5.000 vỏ không thu hồi được, B giữ tiền cược (coi là khoản thu chưa GTGT, đã gồm TTĐB).\n3. B trực tiếp xuất khẩu 20.000 chai.\n4. Công ty C mua của B 10.000 chai theo hợp đồng để xuất khẩu (B chưa nộp TTĐB); thực tế xuất khẩu 7.000 chai, 3.000 chai bán trong nước giá chưa GTGT 16.500 đồng/chai.",
+   "asks": [
+    "a) Tính TTĐB khoản 1. Có được trừ giá trị vỏ chai khỏi giá tính thuế không?",
+    "b) Tiền cược vỏ được xử lý thế nào? Tính TTĐB khoản 2.",
+    "c) Khoản 3 và phần 7.000 chai có chịu TTĐB không?",
+    "d) Ai nộp TTĐB cho 3.000 chai bán trong nước? Tính số thuế và tổng cộng."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "16.500 / 1,65 = 10.000 đồng/chai; thuế 650 triệu đồng",
+     "pts": 0.7,
+     "key": [
+      10000,
+      650
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Không được trừ giá trị vỏ chai",
+     "pts": 0.4,
+     "key": [
+      "không"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Vỏ không thu hồi được phải đưa vào doanh thu tính TTĐB: 16,5; thuế 6,5",
+     "pts": 0.7,
+     "key": [
+      16.5,
+      6.5
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Hàng xuất khẩu không chịu TTĐB",
+     "pts": 0.4,
+     "key": [
+      "không chịu"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Công ty C nộp, vì mua để xuất khẩu nhưng bán trong nước",
+     "pts": 0.5,
+     "key": [
+      "Công ty C"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "3.000 × 10.000 × 65% = 19,5; tổng 676",
+     "pts": 0.6,
+     "key": [
+      19.5,
+      676
+     ]
+    }
+   ],
+   "points": 3.3,
+   "solution": "a) Giá tính TTĐB = 16.500 / (1 + 65%) = 10.000 đồng/chai. TTĐB = 100.000 × 10.000 × 65% = 650 triệu đồng. Giá tính thuế không loại trừ giá trị vỏ bao bì, vỏ chai.\nb) Tiền cược của vỏ thu hồi được là khoản trả lại, không tính thuế. Tiền cược ứng với vỏ không thu hồi được phải đưa vào doanh thu tính TTĐB khi quyết toán quý: 5.000 × 3.300 = 16,5 triệu đồng; giá tính thuế 16,5 / 1,65 = 10; TTĐB = 6,5.\nc) Hàng do cơ sở sản xuất trực tiếp xuất khẩu, và hàng bán cho cơ sở kinh doanh khác để xuất khẩu, thực tế đã xuất khẩu: không chịu TTĐB. Cả 20.000 chai và 7.000 chai không chịu thuế.\nd) Cơ sở mua hàng để xuất khẩu nhưng tiêu thụ trong nước là người nộp thuế: Công ty C. TTĐB = 3.000 × 10.000 × 65% = 19,5 triệu đồng.\nTổng = 650 + 6,5 + 19,5 = 676 triệu đồng.\nBẪY: cho rằng thương mại không bao giờ nộp TTĐB.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); NĐ 360/2025/NĐ-CP"
+  },
+  {
+   "id": "tv17-khac-03",
+   "topic": "khac",
+   "title": "Bẫy giá tính TTĐB: bán cho công ty con và bán qua đại lý",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Nhà máy bia D (thuế suất TTĐB 65%, không có thuế BVMT), tháng 11/2026:\n1. Bán 50.000 lon cho Công ty thương mại E là công ty con, giá chưa GTGT 19.800 đồng/lon. Cùng tháng, E bán ra bình quân 22.000 đồng/lon (chưa GTGT).\n2. Giao 10.000 lon cho đại lý F bán đúng giá 19.800 đồng/lon (chưa GTGT), hoa hồng 5%; đại lý đã bán hết.",
+   "asks": [
+    "a) Giá bán cho công ty con tối thiểu bằng bao nhiêu để làm căn cứ tính TTĐB?",
+    "b) Tính TTĐB khoản 1 và số thiếu nếu nhà máy khai theo giá 19.800.",
+    "c) Tính TTĐB khoản 2. Có được trừ hoa hồng không?",
+    "d) Công ty E bán lại có phải nộp TTĐB không? Luật đặt mức 7% để làm gì?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Không thấp hơn 7% so với giá bán bình quân của E: 22.000 × 93% = 20.460",
+     "pts": 0.6,
+     "key": [
+      20460
+     ]
+    },
+    {
+     "a": 1,
+     "t": "20.460 / 1,65 = 12.400; TTĐB 403 triệu đồng",
+     "pts": 0.7,
+     "key": [
+      12400,
+      403
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Theo 19.800: 12.000, thuế 390; thiếu 13",
+     "pts": 0.6,
+     "key": [
+      390,
+      13
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Không trừ hoa hồng: 10.000 × 12.000 × 65% = 78",
+     "pts": 0.6,
+     "key": [
+      78
+     ]
+    },
+    {
+     "a": 3,
+     "t": "E không nộp, TTĐB chỉ thu một lần",
+     "pts": 0.4,
+     "key": [
+      "một lần"
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Chống chuyển giá: bán giá thấp cho công ty con để giảm thuế",
+     "pts": 0.4,
+     "key": [
+      "chuyển giá|giá thấp"
+     ]
+    }
+   ],
+   "points": 3.3,
+   "solution": "a) Bán cho cơ sở kinh doanh thương mại là công ty con thì giá làm căn cứ không được thấp hơn 7% so với giá bình quân công ty đó bán ra: 22.000 × (1 − 7%) = 20.460 đồng/lon. Giá 19.800 thấp hơn mức này.\nb) Giá tính thuế = 20.460 / 1,65 = 12.400 đồng/lon. TTĐB = 50.000 × 12.400 × 65% = 403 triệu đồng.\nKhai theo 19.800: giá tính thuế 12.000; TTĐB 390. Thiếu 13 triệu đồng.\nc) Bán qua đại lý đúng giá: giá tính thuế là giá do cơ sở sản xuất quy định, chưa trừ hoa hồng. 19.800 / 1,65 = 12.000; TTĐB = 10.000 × 12.000 × 65% = 78 triệu đồng.\nd) E là cơ sở thương mại mua đi bán lại nên không nộp TTĐB; thuế thu một lần ở khâu sản xuất.\nVì chỉ thu ở khâu sản xuất, nhà máy có thể hạ giá bán cho công ty con để giảm thuế. Mức 7% chặn cách chuyển giá này.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); NĐ 360/2025/NĐ-CP"
+  },
+  {
+   "id": "tv17-khac-04",
+   "topic": "khac",
+   "title": "Bẫy xăng dầu: tách BVMT, TTĐB, GTGT và mức thuế 2027",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Tháng 12/2026 Công ty G là doanh nghiệp đầu mối nhập khẩu, đã bán trong nước (đề giả định tính thuế trên giá bán, bỏ qua thuế đã nộp khâu nhập khẩu và số được khấu trừ):\n1. 100.000 lít xăng, giá bán chưa GTGT 24.000 đồng/lít, đã gồm BVMT 2.000 đồng/lít và TTĐB 10%.\n2. 50.000 lít dầu diesel, giá bán chưa GTGT 19.000 đồng/lít, đã gồm BVMT 1.000 đồng/lít.\nThuế suất GTGT đề cho 10%.",
+   "asks": [
+    "a) Tính BVMT, TTĐB, GTGT của xăng.",
+    "b) Tính các loại thuế của dầu diesel. Vì sao diesel không có TTĐB?",
+    "c) Từ 01/01/2027 mức BVMT của xăng là 4.000 đồng/lít (đề cho). Giữ nguyên giá chưa thuế 20.000 đồng/lít thì giá bán chưa GTGT là bao nhiêu? GTGT của 100.000 lít thay đổi thế nào?",
+    "d) Cửa hàng bán lẻ mua xăng của Công ty G về bán có nộp BVMT, TTĐB không?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "BVMT 200 triệu đồng",
+     "pts": 0.3,
+     "key": [
+      200
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Giá tính TTĐB (24.000 − 2.000) / 1,1 = 20.000; TTĐB 200",
+     "pts": 0.7,
+     "key": [
+      20000,
+      200
+     ]
+    },
+    {
+     "a": 0,
+     "t": "GTGT 2.400 × 10% = 240",
+     "pts": 0.4,
+     "key": [
+      240
+     ]
+    },
+    {
+     "a": 1,
+     "t": "BVMT 50; GTGT 950 × 10% = 95",
+     "pts": 0.5,
+     "key": [
+      50,
+      95
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Diesel không thuộc đối tượng chịu TTĐB, chỉ xăng các loại",
+     "pts": 0.3,
+     "key": [
+      "không thuộc|không chịu"
+     ]
+    },
+    {
+     "a": 2,
+     "t": "20.000 × 1,1 + 4.000 = 26.000",
+     "pts": 0.6,
+     "key": [
+      26000
+     ]
+    },
+    {
+     "a": 2,
+     "t": "GTGT 260, tăng 20",
+     "pts": 0.4,
+     "key": [
+      260
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Không: hai thuế này thu một lần ở khâu sản xuất, nhập khẩu",
+     "pts": 0.4,
+     "key": [
+      "một lần"
+     ]
+    }
+   ],
+   "points": 3.6,
+   "solution": "a) BVMT = 100.000 × 2.000 đồng = 200 triệu đồng.\nPhải trừ BVMT trước khi tách TTĐB: (24.000 − 2.000) / (1 + 10%) = 20.000 đồng/lít. TTĐB = 100.000 × 20.000 × 10% = 200 triệu đồng.\nGTGT tính trên giá đã gồm cả BVMT và TTĐB: 2.400 × 10% = 240 triệu đồng.\nb) BVMT = 50.000 × 1.000 đồng = 50 triệu đồng. GTGT = 50.000 × 19.000 × 10% = 95 triệu đồng. Dầu diesel không thuộc đối tượng chịu TTĐB; chỉ xăng các loại chịu.\nc) Giá bán chưa GTGT = 20.000 + 2.000 (TTĐB) + 4.000 (BVMT) = 26.000 đồng/lít. GTGT = 100.000 × 26.000 × 10% = 260 triệu đồng, tăng 20 triệu dù giá gốc không đổi, vì GTGT tính chồng lên BVMT.\nd) Không. BVMT và TTĐB thu một lần ở khâu sản xuất, nhập khẩu. Cửa hàng bán lẻ chỉ tính GTGT.\nBẪY: lấy 24.000 / 1,1 mà quên trừ BVMT.\nLưu ý: mức BVMT xăng dầu năm 2027 có thể được điều chỉnh, xem lại trước kỳ thi.",
+   "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); NĐ 360/2025/NĐ-CP; Luật Thuế BVMT 57/2010/QH12"
   }
  ]
 }
