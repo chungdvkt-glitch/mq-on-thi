@@ -1775,7 +1775,7 @@
     "Đối tượng không chịu thuế GTGT"
    ],
    "answer": 3,
-   "explain": "Bán ra nước ngoài cũng không được áp dụng 0%.",
+   "explain": "Bán ra nước ngoài: phần mềm đủ hồ sơ xuất khẩu được áp dụng 0%; chuyển giao công nghệ, chuyển nhượng quyền sở hữu trí tuệ thì không được 0%.",
    "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026)"
   },
   {

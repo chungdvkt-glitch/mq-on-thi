@@ -2,7 +2,7 @@
    Khung app (SHELL): chỉ đổi CẢ BỘ một lần khi tăng tên CACHE, để không bao giờ ghép file mới với file cũ.
    Nội dung (data/): dùng bản đã lưu, đồng thời tải bản mới về cho lần sau.
    PHẢI tăng số trong CACHE mỗi lần sửa khung app, nếu không máy người dùng giữ bản cũ. */
-const CACHE = 'mqonthi-v25';
+const CACHE = 'mqonthi-v26';
 const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'essay.js', 'plan.js', 'baocao.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'data/catalog.json'];
 async function cacheData(cache) {
   try {

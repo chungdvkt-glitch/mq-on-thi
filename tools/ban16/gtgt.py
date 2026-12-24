@@ -111,7 +111,7 @@ Tổng = 120 + 48 + 250 + 96 = 514.
 b) Đầu ra = 3.000 × 10% = 300. Còn được khấu trừ chuyển kỳ sau = 514 − 300 = 214.
 c) Thuế không được khấu trừ của hàng hóa, dịch vụ được tính vào chi phí được trừ; của tài sản cố định thì tính vào nguyên giá. Riêng xe 5 chỗ, khấu hao chỉ được trừ trên phần nguyên giá đến 1,6 tỷ đồng.""","Điều 14 Luật Thuế GTGT (VBHN 114); Điều 24, 26 NĐ 181/2025/NĐ-CP")
 
-eq((1000+200+120)*.1,132); eq(150+30,180); eq(132+25+60-180,37)
+eq((1000+200+120)*.1,132); eq(150+30,180); eq(132+25+60+8-180,45)
 E("gtgt","Nhập khẩu, xuất khẩu, phần mềm và nộp thay nhà thầu",40,"""
 Công ty G (khấu trừ, khai tháng) trong tháng 11/2026, thuế suất GTGT 10%:
 1. Nhập khẩu lô hàng chịu TTĐB: giá tính thuế nhập khẩu 1.000; thuế nhập khẩu 20%; TTĐB 10%. Đã nộp đủ thuế.
@@ -120,17 +120,18 @@ Công ty G (khấu trừ, khai tháng) trong tháng 11/2026, thuế suất GTGT 
 4. Bán trong nước, giá chưa thuế 1.500.
 5. Xuất khẩu 600, đủ hợp đồng, tờ khai hải quan, thanh toán qua ngân hàng.
 6. Bán hàng 300 (chưa thuế) cho khách nước ngoài, giao và sử dụng tại Việt Nam.
-7. Bán phần mềm ra nước ngoài 200; thuế đầu vào dùng riêng 8 (chưa gồm trong khoản 3).""",
+7. Bán phần mềm cho công ty nước ngoài 200, tiêu dùng ngoài Việt Nam, có hợp đồng, thanh toán qua ngân hàng; thuế đầu vào dùng riêng 8, đủ điều kiện (chưa gồm trong khoản 3).""",
 ["Tính thuế nhập khẩu, TTĐB, GTGT của khoản 1.","Xác định thuế suất và thuế đầu ra của khoản 4 đến 7.","Tính thuế đầu vào được khấu trừ và kết quả của tháng."],
-[(0,"Thuế nhập khẩu 200",.3,200),(0,"TTĐB = (1.000 + 200) × 10% = 120",.4,120),(0,"GTGT = (1.000 + 200 + 120) × 10% = 132",.5,132),(1,"Bán trong nước 150; xuất khẩu 0%",.4,150,"0%"),(1,"Bán cho khách nước ngoài tiêu dùng tại Việt Nam: 10%, thuế 30",.5,30),(1,"Phần mềm: không chịu thuế, không được áp 0%",.4,"không chịu thuế"),(2,"Khấu trừ 132 + 25 + 60 = 217; loại 8 của phần mềm",.6,217),(2,"Đầu ra 180; còn được khấu trừ 37",.5,180,37)],
+[(0,"Thuế nhập khẩu 200",.3,200),(0,"TTĐB = (1.000 + 200) × 10% = 120",.4,120),(0,"GTGT = (1.000 + 200 + 120) × 10% = 132",.5,132),(1,"Bán trong nước 150; xuất khẩu 0%",.4,150,"0%"),(1,"Bán cho khách nước ngoài tiêu dùng tại Việt Nam: 10%, thuế 30",.5,30),(1,"Phần mềm xuất khẩu đủ hồ sơ: thuế suất 0%",.4,"0%"),(2,"Khấu trừ 132 + 25 + 60 + 8 = 225, gồm cả đầu vào của phần mềm xuất khẩu",.6,225),(2,"Đầu ra 180; còn được khấu trừ 45",.5,180,45)],
 """a) Thuế nhập khẩu = 1.000 × 20% = 200. TTĐB = (1.000 + 200) × 10% = 120. GTGT = (1.000 + 200 + 120) × 10% = 132.
 b) 4. Trong nước: 1.500 × 10% = 150.
 5. Xuất khẩu đủ điều kiện: thuế suất 0%, thuế bằng 0.
 6. Hàng giao và tiêu dùng tại Việt Nam không phải xuất khẩu, dù người mua là khách nước ngoài: 300 × 10% = 30.
-7. Phần mềm thuộc đối tượng không chịu thuế, bán ra nước ngoài cũng không áp dụng 0%.
+7. Phần mềm xuất khẩu, tiêu dùng ngoài Việt Nam, có hợp đồng và thanh toán không dùng tiền mặt: thuế suất 0%, thuế bằng 0.
 Tổng đầu ra = 150 + 30 = 180.
-c) Được khấu trừ: GTGT khâu nhập khẩu 132; GTGT nộp thay nhà thầu 25 (theo chứng từ nộp thuế); mua trong nước 60. Tổng 217. Đầu vào 8 dùng riêng cho phần mềm không chịu thuế: không được khấu trừ.
-Còn được khấu trừ = 217 − 180 = 37, chuyển tháng 12.""",L+"; Luật Thuế TTĐB 66/2025/QH15")
+c) Được khấu trừ: GTGT khâu nhập khẩu 132; GTGT nộp thay nhà thầu 25 (theo chứng từ nộp thuế); mua trong nước 60; đầu vào 8 của phần mềm xuất khẩu (0% vẫn là đối tượng chịu thuế nên được khấu trừ). Tổng 225.
+Còn được khấu trừ = 225 − 180 = 45, chuyển tháng 12.
+PHÂN BIỆT: phần mềm nhập khẩu hoặc bán trong nước: không chịu thuế, đầu vào không được khấu trừ. Phần mềm xuất khẩu đủ hồ sơ: 0%. Chuyển giao công nghệ, chuyển nhượng quyền sở hữu trí tuệ ra nước ngoài: không được áp dụng 0%.""",L+"; khoản 1 Điều 9 Luật Thuế GTGT; Điều 17, 18 NĐ 181/2025/NĐ-CP; Luật Thuế TTĐB 66/2025/QH15")
 
 import datetime as dt
 D=dt.date

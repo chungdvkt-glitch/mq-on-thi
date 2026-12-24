@@ -4950,7 +4950,7 @@
    "title": "Nhập khẩu, xuất khẩu, phần mềm và nộp thay nhà thầu",
    "minutes": 40,
    "unit": "triệu đồng",
-   "prompt": "Công ty G (khấu trừ, khai tháng) trong tháng 11/2026, thuế suất GTGT 10%:\n1. Nhập khẩu lô hàng chịu TTĐB: giá tính thuế nhập khẩu 1.000; thuế nhập khẩu 20%; TTĐB 10%. Đã nộp đủ thuế.\n2. Thuê công ty nước ngoài tư vấn cho hoạt động bán hàng; đã nộp thay GTGT 25, có chứng từ nộp thuế.\n3. Mua hàng trong nước, thuế đầu vào 60, đủ điều kiện.\n4. Bán trong nước, giá chưa thuế 1.500.\n5. Xuất khẩu 600, đủ hợp đồng, tờ khai hải quan, thanh toán qua ngân hàng.\n6. Bán hàng 300 (chưa thuế) cho khách nước ngoài, giao và sử dụng tại Việt Nam.\n7. Bán phần mềm ra nước ngoài 200; thuế đầu vào dùng riêng 8 (chưa gồm trong khoản 3).",
+   "prompt": "Công ty G (khấu trừ, khai tháng) trong tháng 11/2026, thuế suất GTGT 10%:\n1. Nhập khẩu lô hàng chịu TTĐB: giá tính thuế nhập khẩu 1.000; thuế nhập khẩu 20%; TTĐB 10%. Đã nộp đủ thuế.\n2. Thuê công ty nước ngoài tư vấn cho hoạt động bán hàng; đã nộp thay GTGT 25, có chứng từ nộp thuế.\n3. Mua hàng trong nước, thuế đầu vào 60, đủ điều kiện.\n4. Bán trong nước, giá chưa thuế 1.500.\n5. Xuất khẩu 600, đủ hợp đồng, tờ khai hải quan, thanh toán qua ngân hàng.\n6. Bán hàng 300 (chưa thuế) cho khách nước ngoài, giao và sử dụng tại Việt Nam.\n7. Bán phần mềm cho công ty nước ngoài 200, tiêu dùng ngoài Việt Nam, có hợp đồng, thanh toán qua ngân hàng; thuế đầu vào dùng riêng 8, đủ điều kiện (chưa gồm trong khoản 3).",
    "asks": [
     "a) Tính thuế nhập khẩu, TTĐB, GTGT của khoản 1.",
     "b) Xác định thuế suất và thuế đầu ra của khoản 4 đến 7.",
@@ -5000,33 +5000,33 @@
     },
     {
      "a": 1,
-     "t": "Phần mềm: không chịu thuế, không được áp 0%",
+     "t": "Phần mềm xuất khẩu đủ hồ sơ: thuế suất 0%",
      "pts": 0.4,
      "key": [
-      "không chịu thuế"
+      "0%"
      ]
     },
     {
      "a": 2,
-     "t": "Khấu trừ 132 + 25 + 60 = 217; loại 8 của phần mềm",
+     "t": "Khấu trừ 132 + 25 + 60 + 8 = 225, gồm cả đầu vào của phần mềm xuất khẩu",
      "pts": 0.6,
      "key": [
-      217
+      225
      ]
     },
     {
      "a": 2,
-     "t": "Đầu ra 180; còn được khấu trừ 37",
+     "t": "Đầu ra 180; còn được khấu trừ 45",
      "pts": 0.5,
      "key": [
       180,
-      37
+      45
      ]
     }
    ],
    "points": 3.6,
-   "solution": "a) Thuế nhập khẩu = 1.000 × 20% = 200. TTĐB = (1.000 + 200) × 10% = 120. GTGT = (1.000 + 200 + 120) × 10% = 132.\nb) 4. Trong nước: 1.500 × 10% = 150.\n5. Xuất khẩu đủ điều kiện: thuế suất 0%, thuế bằng 0.\n6. Hàng giao và tiêu dùng tại Việt Nam không phải xuất khẩu, dù người mua là khách nước ngoài: 300 × 10% = 30.\n7. Phần mềm thuộc đối tượng không chịu thuế, bán ra nước ngoài cũng không áp dụng 0%.\nTổng đầu ra = 150 + 30 = 180.\nc) Được khấu trừ: GTGT khâu nhập khẩu 132; GTGT nộp thay nhà thầu 25 (theo chứng từ nộp thuế); mua trong nước 60. Tổng 217. Đầu vào 8 dùng riêng cho phần mềm không chịu thuế: không được khấu trừ.\nCòn được khấu trừ = 217 − 180 = 37, chuyển tháng 12.",
-   "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026); Luật Thuế TTĐB 66/2025/QH15"
+   "solution": "a) Thuế nhập khẩu = 1.000 × 20% = 200. TTĐB = (1.000 + 200) × 10% = 120. GTGT = (1.000 + 200 + 120) × 10% = 132.\nb) 4. Trong nước: 1.500 × 10% = 150.\n5. Xuất khẩu đủ điều kiện: thuế suất 0%, thuế bằng 0.\n6. Hàng giao và tiêu dùng tại Việt Nam không phải xuất khẩu, dù người mua là khách nước ngoài: 300 × 10% = 30.\n7. Phần mềm xuất khẩu, tiêu dùng ngoài Việt Nam, có hợp đồng và thanh toán không dùng tiền mặt: thuế suất 0%, thuế bằng 0.\nTổng đầu ra = 150 + 30 = 180.\nc) Được khấu trừ: GTGT khâu nhập khẩu 132; GTGT nộp thay nhà thầu 25 (theo chứng từ nộp thuế); mua trong nước 60; đầu vào 8 của phần mềm xuất khẩu (0% vẫn là đối tượng chịu thuế nên được khấu trừ). Tổng 225.\nCòn được khấu trừ = 225 − 180 = 45, chuyển tháng 12.\nPHÂN BIỆT: phần mềm nhập khẩu hoặc bán trong nước: không chịu thuế, đầu vào không được khấu trừ. Phần mềm xuất khẩu đủ hồ sơ: 0%. Chuyển giao công nghệ, chuyển nhượng quyền sở hữu trí tuệ ra nước ngoài: không được áp dụng 0%.",
+   "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026); khoản 1 Điều 9 Luật Thuế GTGT; Điều 17, 18 NĐ 181/2025/NĐ-CP; Luật Thuế TTĐB 66/2025/QH15"
   },
   {
    "id": "tv16-gtgt-08",
