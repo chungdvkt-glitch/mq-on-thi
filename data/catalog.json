@@ -1,5 +1,5 @@
 {
- "updated": "24/12/2026 (bản 17 – thêm 32 bài tự luận dạng đề thi các năm và bài bẫy, 96 câu trắc nghiệm bẫy)",
+ "updated": "25/12/2026 (bản 18 – thêm 107 câu trắc nghiệm TNDN theo 3 buổi học NotebookLM: tổng quan và cơ sở thường trú, thu nhập chịu thuế và miễn thuế, doanh thu và thời điểm)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -21,7 +21,8 @@
       "data/dai-ly-thue/bo-sung-thue-4.json",
       "data/dai-ly-thue/bo-sung-thue-5.json",
       "data/dai-ly-thue/bo-sung-thue-6.json",
-      "data/dai-ly-thue/bo-sung-thue-7.json"
+      "data/dai-ly-thue/bo-sung-thue-7.json",
+      "data/dai-ly-thue/bo-sung-thue-8.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {

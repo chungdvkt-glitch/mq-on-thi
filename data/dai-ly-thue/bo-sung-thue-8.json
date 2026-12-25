@@ -1,0 +1,1617 @@
+{
+ "questions": [
+  {
+   "id": "b18-tndn-b1-01",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Đối tượng nào sau đây KHÔNG phải là người nộp thuế TNDN?",
+   "options": [
+    "Doanh nghiệp nước ngoài không có cơ sở thường trú, có thu nhập phát sinh tại Việt Nam",
+    "Đơn vị sự nghiệp công lập có hoạt động kinh doanh có thu nhập",
+    "Hợp tác xã có thu nhập chịu thuế",
+    "Hộ kinh doanh cá thể có doanh thu lớn"
+   ],
+   "answer": 3,
+   "explain": "Người nộp thuế TNDN là tổ chức có hoạt động SXKD có thu nhập chịu thuế: doanh nghiệp, HTX, đơn vị sự nghiệp, tổ chức khác. Hộ kinh doanh không phải người nộp thuế TNDN.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-02",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Công ty TNHH một thành viên do một cá nhân người nước ngoài thành lập theo pháp luật Việt Nam phải nộp thuế TNDN đối với:",
+   "options": [
+    "Chỉ thu nhập phát sinh tại Việt Nam vì chủ sở hữu là người nước ngoài",
+    "Thu nhập tại Việt Nam, còn thu nhập ngoài Việt Nam do chủ sở hữu tự nộp ở nước ngoài",
+    "Thu nhập chịu thuế phát sinh tại Việt Nam và thu nhập chịu thuế phát sinh ngoài Việt Nam",
+    "Chỉ thu nhập có nguồn gốc từ Việt Nam như doanh nghiệp nước ngoài"
+   ],
+   "answer": 2,
+   "explain": "BẪY: doanh nghiệp thành lập theo pháp luật Việt Nam là doanh nghiệp Việt Nam, không phân biệt chủ sở hữu, nên nộp thuế trên cả thu nhập trong và ngoài Việt Nam.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-03",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp nước ngoài có cơ sở thường trú tại Việt Nam nộp thuế TNDN đối với:",
+   "options": [
+    "Chỉ thu nhập phát sinh ngoài Việt Nam liên quan đến cơ sở thường trú",
+    "Toàn bộ thu nhập toàn cầu của doanh nghiệp nước ngoài",
+    "Chỉ thu nhập do cơ sở thường trú trực tiếp tạo ra tại Việt Nam",
+    "Thu nhập phát sinh tại và ngoài Việt Nam liên quan đến cơ sở thường trú, và thu nhập phát sinh tại Việt Nam không liên quan đến cơ sở thường trú"
+   ],
+   "answer": 3,
+   "explain": "Có CSTT: nộp thuế cả phần liên quan đến CSTT (trong và ngoài VN) lẫn phần phát sinh tại VN không liên quan đến CSTT.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-04",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Công ty X (thành lập tại Việt Nam) năm 2026 có thu nhập 15 tỷ đồng từ bán máy móc trong nước và 2 tỷ đồng từ dịch vụ bảo trì do chi nhánh ở Campuchia thực hiện (đã nộp thuế tại Campuchia). Thu nhập chịu thuế TNDN tại Việt Nam của X là:",
+   "options": [
+    "15 tỷ đồng cộng 2 tỷ đồng sau khi đã trừ thuế Campuchia",
+    "17 tỷ đồng, số thuế đã nộp ở Campuchia được xem xét trừ theo quy định",
+    "15 tỷ đồng vì thu nhập ở Campuchia đã nộp thuế",
+    "2 tỷ đồng vì chỉ thu nhập nước ngoài phải kê khai riêng"
+   ],
+   "answer": 1,
+   "explain": "Doanh nghiệp Việt Nam nộp thuế trên thu nhập toàn cầu: 15 + 2 = 17 tỷ. Thuế đã nộp ở nước ngoài được trừ nhưng không vượt số thuế phải nộp theo luật Việt Nam.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-05",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Chi nhánh tại Hà Nội (là cơ sở thường trú) của Công ty nước ngoài Z ký và thực hiện hợp đồng cung cấp dịch vụ cho một khách hàng ở Lào. Khoản thu nhập này:",
+   "options": [
+    "Chỉ chịu thuế nếu tiền được chuyển về tài khoản tại Việt Nam",
+    "Không chịu thuế tại Việt Nam vì khách hàng ở Lào",
+    "Chỉ chịu thuế tại Lào",
+    "Chịu thuế TNDN tại Việt Nam vì là thu nhập phát sinh ngoài Việt Nam liên quan đến cơ sở thường trú"
+   ],
+   "answer": 3,
+   "explain": "Thu nhập phát sinh ngoài Việt Nam nhưng liên quan đến hoạt động của CSTT vẫn chịu thuế TNDN tại Việt Nam.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-06",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Công ty mẹ Z ở nước ngoài trực tiếp ký hợp đồng bán một dây chuyền thiết bị cho doanh nghiệp Việt Nam, không thông qua chi nhánh Hà Nội (cơ sở thường trú của Z). Khoản thu nhập này:",
+   "options": [
+    "Không chịu thuế tại Việt Nam vì hợp đồng ký ở nước ngoài",
+    "Phải hạch toán vào doanh thu của chi nhánh Hà Nội",
+    "Chỉ chịu thuế GTGT, không chịu thuế TNDN",
+    "Vẫn chịu thuế TNDN tại Việt Nam vì là thu nhập phát sinh tại Việt Nam, dù không liên quan đến chi nhánh"
+   ],
+   "answer": 3,
+   "explain": "DNNN có CSTT vẫn nộp thuế với thu nhập phát sinh tại Việt Nam không liên quan đến CSTT. Thường thực hiện theo phương thức thuế nhà thầu, không gộp vào chi nhánh.",
+   "ref": "Điều 2 Luật Thuế TNDN 67/2025/QH15; Điều 2 NĐ 320/2025/NĐ-CP; Điều 7 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b1-07",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Chi nhánh tại Hà Nội (cơ sở thường trú) của Công ty nước ngoài Z trực tiếp đàm phán, ký và thực hiện hợp đồng tư vấn thiết kế 3 tỷ đồng cho khách hàng Việt Nam. Nghĩa vụ thuế TNDN với khoản này:",
+   "options": [
+    "Khách hàng Việt Nam khấu trừ thuế nhà thầu thay chi nhánh trong mọi trường hợp",
+    "Không chịu thuế vì chi nhánh không có tư cách pháp nhân",
+    "Công ty mẹ nộp thuế tại nước ngoài, chi nhánh không phải kê khai",
+    "Chi nhánh kê khai, nộp thuế TNDN tại Việt Nam vì là thu nhập liên quan đến cơ sở thường trú"
+   ],
+   "answer": 3,
+   "explain": "Thu nhập do CSTT trực tiếp tạo ra thuộc nghĩa vụ thuế của CSTT tại Việt Nam.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-08",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Cơ sở thường trú của doanh nghiệp nước ngoài được hiểu là:",
+   "options": [
+    "Nơi doanh nghiệp nước ngoài mở tài khoản ngân hàng tại Việt Nam",
+    "Cơ sở sản xuất, kinh doanh mà thông qua đó doanh nghiệp nước ngoài tiến hành một phần hoặc toàn bộ hoạt động sản xuất, kinh doanh tại Việt Nam",
+    "Nơi đặt máy chủ lưu trữ dữ liệu của khách hàng Việt Nam",
+    "Chỉ chi nhánh đã đăng ký kinh doanh tại Việt Nam"
+   ],
+   "answer": 1,
+   "explain": "Định nghĩa CSTT: thông qua cơ sở đó DNNN tiến hành một phần hoặc toàn bộ hoạt động SXKD tại Việt Nam.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-09",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Điểm mới của Luật Thuế TNDN 67/2025/QH15 về cơ sở thường trú là bổ sung hình thức:",
+   "options": [
+    "Văn phòng đại diện chỉ làm xúc tiến thương mại",
+    "Tài khoản ngân hàng của doanh nghiệp nước ngoài mở tại Việt Nam",
+    "Nền tảng thương mại điện tử, nền tảng số mà thông qua đó doanh nghiệp nước ngoài cung cấp hàng hóa, dịch vụ tại Việt Nam",
+    "Kho ngoại quan do doanh nghiệp Việt Nam thuê"
+   ],
+   "answer": 2,
+   "explain": "Luật mới đưa nền tảng thương mại điện tử, nền tảng số vào 07 hình thức cấu thành CSTT.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-10",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Trường hợp nào sau đây KHÔNG thuộc các hình thức cơ sở thường trú liệt kê trong Luật Thuế TNDN?",
+   "options": [
+    "Địa điểm xây dựng, công trình lắp đặt của doanh nghiệp nước ngoài tại Việt Nam",
+    "Cơ sở cung cấp dịch vụ tư vấn thông qua người làm công tại Việt Nam",
+    "Đại lý cho doanh nghiệp nước ngoài tại Việt Nam",
+    "Doanh nghiệp nước ngoài bán hàng cho doanh nghiệp Việt Nam, ký và giao hàng tại cảng nước ngoài, không có người hay cơ sở nào tại Việt Nam"
+   ],
+   "answer": 3,
+   "explain": "Ba phương án còn lại đều nằm trong 07 hình thức CSTT. Bán hàng giao tại nước ngoài, không có cơ sở hay người nào tại Việt Nam thì không hình thành CSTT.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-11",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Công ty nước ngoài trúng thầu lắp đặt dây chuyền tại một nhà máy ở Bắc Ninh và cử kỹ sư sang thực hiện tại công trường. Theo Luật Thuế TNDN, công trường lắp đặt này:",
+   "options": [
+    "Là một hình thức cơ sở thường trú của doanh nghiệp nước ngoài tại Việt Nam",
+    "Là cơ sở thường trú của chủ đầu tư Việt Nam",
+    "Không phải cơ sở thường trú vì không đăng ký chi nhánh",
+    "Chỉ là cơ sở thường trú nếu có văn phòng thuê riêng"
+   ],
+   "answer": 0,
+   "explain": "Địa điểm xây dựng, công trình lắp đặt, lắp ráp là hình thức CSTT theo luật trong nước. Hiệp định tránh đánh thuế hai lần có thể đặt thêm điều kiện về thời gian.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-12",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Công ty N (Việt Nam) là đại diện của Công ty nước ngoài M, không có thẩm quyền ký hợp đồng đứng tên M nhưng thuê kho ở Hải Phòng và thường xuyên giao hàng cho khách Việt Nam theo đơn M đã chấp thuận. Hoạt động của N:",
+   "options": [
+    "Không cấu thành cơ sở thường trú vì N không có thẩm quyền ký hợp đồng",
+    "Chỉ cấu thành cơ sở thường trú khi N hưởng hoa hồng trên 50% doanh thu",
+    "Cấu thành cơ sở thường trú của M vì thường xuyên giao hàng hóa tại Việt Nam",
+    "Không cấu thành cơ sở thường trú vì N là pháp nhân Việt Nam độc lập"
+   ],
+   "answer": 2,
+   "explain": "BẪY: đại diện không có thẩm quyền ký hợp đồng nhưng thường xuyên giao hàng hóa, cung ứng dịch vụ tại Việt Nam vẫn là CSTT.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-13",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Ông A được doanh nghiệp nước ngoài ủy quyền ký kết hợp đồng mua bán đứng tên doanh nghiệp đó với khách hàng Việt Nam. Về thuế TNDN, ông A là:",
+   "options": [
+    "Đại lý độc lập nên không tạo cơ sở thường trú",
+    "Đại diện có thẩm quyền ký kết hợp đồng, cấu thành cơ sở thường trú của doanh nghiệp nước ngoài",
+    "Người làm công bình thường, không ảnh hưởng nghĩa vụ thuế của doanh nghiệp nước ngoài",
+    "Người nộp thuế TNDN thay cho doanh nghiệp nước ngoài"
+   ],
+   "answer": 1,
+   "explain": "Đại diện tại Việt Nam có thẩm quyền ký hợp đồng đứng tên DNNN là một hình thức CSTT.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-14",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Giàn khoan khai thác dầu khí của một công ty nước ngoài đặt tại thềm lục địa Việt Nam là:",
+   "options": [
+    "Cơ sở thường trú chỉ khi công ty có văn phòng trên đất liền",
+    "Không phải cơ sở thường trú vì nằm ngoài đất liền",
+    "Cơ sở thường trú của công ty nước ngoài tại Việt Nam",
+    "Tài sản của nhà thầu, không liên quan đến cơ sở thường trú"
+   ],
+   "answer": 2,
+   "explain": "Mỏ dầu, mỏ khí, địa điểm khai thác tài nguyên thiên nhiên thuộc nhóm hình thức CSTT đầu tiên.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-15",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp nước ngoài không có cơ sở thường trú bán bản quyền phần mềm cho doanh nghiệp Việt Nam, toàn bộ việc lập trình làm ở nước ngoài. Tiền bản quyền doanh nghiệp Việt Nam trả:",
+   "options": [
+    "Không chịu thuế vì công việc thực hiện ở nước ngoài",
+    "Chỉ chịu thuế GTGT, không chịu thuế TNDN",
+    "Chỉ chịu thuế nếu doanh nghiệp nước ngoài có cơ sở thường trú",
+    "Là thu nhập phát sinh tại Việt Nam, chịu thuế TNDN vì có nguồn gốc từ Việt Nam"
+   ],
+   "answer": 3,
+   "explain": "Thu nhập có nguồn gốc từ Việt Nam là thu nhập phát sinh tại Việt Nam, không phụ thuộc địa điểm tiến hành kinh doanh.",
+   "ref": "Điều 2 Luật Thuế TNDN 67/2025/QH15; Điều 2 NĐ 320/2025/NĐ-CP; Điều 7 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b1-16",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Công ty Việt Nam thuê dịch vụ lưu trữ đám mây của một tập đoàn nước ngoài không có cơ sở thường trú, cung cấp qua nền tảng số. Nghĩa vụ thuế TNDN với khoản thu nhập của tập đoàn này:",
+   "options": [
+    "Công ty Việt Nam mua dịch vụ có trách nhiệm khấu trừ, kê khai, nộp thuế thay",
+    "Chỉ phải nộp khi tập đoàn mở chi nhánh tại Việt Nam",
+    "Tập đoàn nước ngoài không phải nộp vì máy chủ đặt ở nước ngoài",
+    "Công ty Việt Nam không có trách nhiệm gì"
+   ],
+   "answer": 0,
+   "explain": "Tổ chức thành lập tại Việt Nam mua dịch vụ hoặc hợp tác kinh doanh với DNNN không có CSTT có trách nhiệm kê khai, nộp thuế thay.",
+   "ref": "Điều 2 Luật Thuế TNDN 67/2025/QH15; Điều 2 NĐ 320/2025/NĐ-CP; Điều 7 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b1-17",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp nước ngoài B (không có cơ sở thường trú) chuyển nhượng phần vốn góp tại Công ty TNHH Y (Việt Nam) cho Công ty C cũng ở nước ngoài. Ai kê khai, nộp thuế TNDN cho khoản thu nhập này?",
+   "options": [
+    "Doanh nghiệp B tự nộp ở nước sở tại, Việt Nam không thu thuế",
+    "Công ty C phải sang Việt Nam đăng ký mã số thuế để nộp",
+    "Công ty TNHH Y, nơi có phần vốn được chuyển nhượng, kê khai và nộp thay",
+    "Không ai, vì giao dịch diễn ra giữa hai công ty nước ngoài"
+   ],
+   "answer": 2,
+   "explain": "BẪY: dù cả hai bên ở nước ngoài, thu nhập từ chuyển nhượng vốn tại doanh nghiệp Việt Nam vẫn phát sinh tại Việt Nam; doanh nghiệp Việt Nam nơi có vốn kê khai, nộp thay.",
+   "ref": "Điều 2 Luật Thuế TNDN 67/2025/QH15; Điều 2 NĐ 320/2025/NĐ-CP; Điều 7 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b1-18",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Nội dung nào sau đây KHÔNG thuộc phạm vi điều chỉnh của Luật Thuế TNDN?",
+   "options": [
+    "Thu nhập chịu thuế và thu nhập được miễn thuế",
+    "Thủ tục đăng ký thuế, khai thuế, nộp thuế",
+    "Căn cứ và phương pháp tính thuế",
+    "Ưu đãi thuế TNDN"
+   ],
+   "answer": 1,
+   "explain": "Luật Thuế TNDN quy định người nộp thuế, thu nhập chịu thuế, thu nhập miễn thuế, căn cứ, phương pháp tính thuế và ưu đãi. Thủ tục khai, nộp thuế thuộc Luật Quản lý thuế.",
+   "ref": "Điều 1, 2 Luật Thuế TNDN 67/2025/QH15 (VBHN 113/VBHN-VPQH); Điều 2 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b1-19",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp muốn áp dụng năm tài chính từ 01/4 đến 31/3 năm sau làm kỳ tính thuế TNDN thì phải:",
+   "options": [
+    "Không được, kỳ tính thuế TNDN bắt buộc theo năm dương lịch",
+    "Được Bộ Tài chính chấp thuận bằng văn bản",
+    "Thông báo với cơ quan thuế quản lý trực tiếp trước khi thực hiện",
+    "Chỉ cần ghi trong điều lệ, không phải thông báo"
+   ],
+   "answer": 2,
+   "explain": "Kỳ tính thuế theo năm dương lịch hoặc năm tài chính. Chọn năm tài chính khác năm dương lịch thì thông báo cơ quan thuế trước khi thực hiện.",
+   "ref": "Điều 5 Luật Thuế TNDN 67/2025/QH15 (kỳ tính thuế)"
+  },
+  {
+   "id": "b18-tndn-b1-20",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp A thành lập ngày 20/10/2026, chọn kỳ tính thuế theo năm dương lịch. Kỳ tính thuế TNDN đầu tiên của A:",
+   "options": [
+    "Bắt buộc là từ 20/10/2026 đến 31/12/2026",
+    "Phải xin phép Bộ Tài chính mới được gộp kỳ",
+    "Từ 20/10/2026 đến 19/10/2027 cho tròn 12 tháng",
+    "Được cộng vào kỳ tính thuế năm 2027, tính từ 20/10/2026 đến 31/12/2027"
+   ],
+   "answer": 3,
+   "explain": "Kỳ tính thuế năm đầu ngắn hơn 3 tháng được cộng với năm tiếp theo, tổng không quá 15 tháng. Ở đây khoảng 14,4 tháng nên được gộp. Mốc này em chưa đối chiếu được văn bản gốc, anh kiểm tra lại khi đọc luật.",
+   "ref": "Điều 5 Luật Thuế TNDN 67/2025/QH15 (kỳ tính thuế)",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b1-21",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp Y thành lập 15/11/2025, lỗ 100 triệu đồng trong năm 2025; năm 2026 có thu nhập chịu thuế 800 triệu đồng và đã gộp kỳ tính thuế 2025 vào 2026. Thu nhập chịu thuế của kỳ gộp là:",
+   "options": [
+    "700 triệu đồng",
+    "800 triệu đồng",
+    "800 triệu đồng, còn lỗ 100 triệu chuyển sang năm 2027",
+    "900 triệu đồng"
+   ],
+   "answer": 0,
+   "explain": "Kỳ gộp từ 15/11/2025 đến 31/12/2026 (khoảng 13,5 tháng, không quá 15 tháng) là một kỳ tính thuế: 800 - 100 = 700 triệu. Mốc này em chưa đối chiếu được văn bản gốc, anh kiểm tra lại khi đọc luật.",
+   "ref": "Điều 5 Luật Thuế TNDN 67/2025/QH15 (kỳ tính thuế)",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b1-22",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp B thành lập ngày 01/8/2026, kỳ tính thuế theo năm dương lịch. Kỳ tính thuế đầu tiên của B là:",
+   "options": [
+    "Từ 01/8/2026 đến 31/12/2026",
+    "Gộp vào năm 2027, từ 01/8/2026 đến 31/12/2027",
+    "Doanh nghiệp tự chọn gộp hay không, không có điều kiện",
+    "Từ 01/8/2026 đến 31/7/2027"
+   ],
+   "answer": 0,
+   "explain": "Kỳ đầu dài 5 tháng (không ngắn hơn 3 tháng) nên không được gộp; nếu gộp thì 17 tháng, vượt 15 tháng. Mốc này em chưa đối chiếu được văn bản gốc, anh kiểm tra lại khi đọc luật.",
+   "ref": "Điều 5 Luật Thuế TNDN 67/2025/QH15 (kỳ tính thuế)",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b1-23",
+   "topic": "tndn",
+   "lesson": "Buổi 1: Tổng quan, người nộp thuế, cơ sở thường trú",
+   "q": "Doanh nghiệp giải thể ngày 15/02/2027, kỳ tính thuế theo năm dương lịch. Kỳ tính thuế năm cuối cùng:",
+   "options": [
+    "Bắt buộc tính riêng từ 01/01/2027 đến 15/02/2027",
+    "Được cộng vào kỳ tính thuế năm 2026, từ 01/01/2026 đến 15/02/2027",
+    "Cộng vào kỳ năm 2025",
+    "Không phải quyết toán vì dưới 3 tháng"
+   ],
+   "answer": 1,
+   "explain": "Kỳ tính thuế năm cuối ngắn hơn 3 tháng được cộng với kỳ năm trước đó, tổng 13,5 tháng, không quá 15 tháng. Mốc này em chưa đối chiếu được văn bản gốc, anh kiểm tra lại khi đọc luật.",
+   "ref": "Điều 5 Luật Thuế TNDN 67/2025/QH15 (kỳ tính thuế)",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b2-01",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập chịu thuế TNDN gồm:",
+   "options": [
+    "Thu nhập từ sản xuất, kinh doanh sau khi trừ thu nhập khác",
+    "Chỉ thu nhập đã thu được tiền trong năm",
+    "Thu nhập từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ và thu nhập khác",
+    "Chỉ thu nhập từ ngành nghề ghi trên giấy chứng nhận đăng ký doanh nghiệp"
+   ],
+   "answer": 2,
+   "explain": "Thu nhập chịu thuế = thu nhập từ SXKD hàng hóa, dịch vụ + thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-02",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Năm 2026, công ty đòi được 120 triệu đồng của khoản nợ khó đòi đã xóa sổ năm 2023. Khoản này:",
+   "options": [
+    "Ghi giảm chi phí năm 2023 và nộp bổ sung tờ khai năm 2023",
+    "Là thu nhập miễn thuế",
+    "Không chịu thuế vì đã xóa sổ",
+    "Tính vào thu nhập khác năm 2026"
+   ],
+   "answer": 3,
+   "explain": "Khoản nợ khó đòi đã xóa nay đòi được là thu nhập khác của năm đòi được.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-03",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Khi rà soát năm 2026, công ty phát hiện doanh thu bán hàng năm 2025 bị bỏ sót 200 triệu đồng. Theo nhóm thu nhập khác của Luật Thuế TNDN, khoản này là:",
+   "options": [
+    "Khoản không phải xử lý nếu năm 2025 lỗ",
+    "Thu nhập từ kinh doanh của năm trước bị bỏ sót nay phát hiện ra",
+    "Thu nhập miễn thuế vì đã qua kỳ quyết toán",
+    "Doanh thu năm 2027"
+   ],
+   "answer": 1,
+   "explain": "Thu nhập từ kinh doanh những năm trước bị bỏ sót nay phát hiện ra được liệt kê trong nhóm thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-04",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty sản xuất bán nhà xưởng cũ (bất động sản), lãi 2 tỷ đồng. Khoản lãi này:",
+   "options": [
+    "Là thu nhập miễn thuế vì là tài sản cố định",
+    "Là doanh thu hoạt động sản xuất chính",
+    "Là thu nhập khác từ chuyển nhượng bất động sản",
+    "Không chịu thuế TNDN mà chỉ chịu lệ phí trước bạ"
+   ],
+   "answer": 2,
+   "explain": "Chuyển nhượng bất động sản là thu nhập khác, trừ trường hợp doanh nghiệp kinh doanh bất động sản.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-05",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Lãi cho vay của ngân hàng thương mại từ hoạt động tín dụng được xác định là:",
+   "options": [
+    "Thu nhập khác như lãi cho vay của doanh nghiệp thường",
+    "Thu nhập tài chính không chịu thuế",
+    "Doanh thu từ hoạt động kinh doanh chính, không phải thu nhập khác",
+    "Thu nhập miễn thuế"
+   ],
+   "answer": 2,
+   "explain": "Lãi tiền gửi, lãi cho vay, bán ngoại tệ là thu nhập khác, trừ thu nhập từ hoạt động tín dụng của tổ chức tín dụng.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-06",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp thương mại cho một công ty khác vay 2 tỷ đồng, thu lãi 160 triệu đồng. Khoản lãi này:",
+   "options": [
+    "Là thu nhập miễn thuế",
+    "Được trừ vào chi phí lãi vay của chính doanh nghiệp",
+    "Là thu nhập khác chịu thuế TNDN",
+    "Không phải kê khai vì không phải ngành nghề chính"
+   ],
+   "answer": 2,
+   "explain": "Lãi cho vay vốn của doanh nghiệp không phải tổ chức tín dụng là thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-07",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp xuất khẩu bán ngoại tệ thu được cho ngân hàng, phát sinh lãi 30 triệu đồng. Khoản lãi này:",
+   "options": [
+    "Ghi giảm giá vốn hàng xuất khẩu",
+    "Là thu nhập khác chịu thuế",
+    "Không chịu thuế vì là giao dịch với ngân hàng",
+    "Là thu nhập miễn thuế"
+   ],
+   "answer": 1,
+   "explain": "Thu nhập từ bán ngoại tệ là thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-08",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Năm 2026, công ty trích trước chi phí sửa chữa lớn 200 triệu đồng, thực chi 150 triệu đồng, không hạch toán điều chỉnh giảm chi phí phần chưa dùng. Phần 50 triệu đồng:",
+   "options": [
+    "Tính vào thu nhập khác",
+    "Không phải xử lý vì chỉ là bút toán nội bộ",
+    "Là thu nhập miễn thuế",
+    "Được giữ lại sang năm sau như chi phí được trừ"
+   ],
+   "answer": 0,
+   "explain": "Khoản trích trước vào chi phí không sử dụng hoặc sử dụng không hết mà không hạch toán điều chỉnh giảm chi phí được tính vào thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-09",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty nhận tiền phạt 100 triệu đồng do khách hàng vi phạm hợp đồng kinh tế. Khoản này:",
+   "options": [
+    "Ghi giảm doanh thu bán hàng",
+    "Là thu nhập miễn thuế vì là tiền bồi thường",
+    "Không phải kê khai vì không có hóa đơn",
+    "Là thu nhập khác chịu thuế TNDN"
+   ],
+   "answer": 3,
+   "explain": "Thu về tiền phạt, tiền bồi thường do vi phạm hợp đồng kinh tế hoặc tiền thưởng do thực hiện tốt cam kết theo hợp đồng thuộc nhóm thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-10",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty thương mại được một khách hàng tặng xe tải trị giá 600 triệu đồng, không thuộc trường hợp miễn thuế. Khoản này:",
+   "options": [
+    "Chỉ ghi tăng nguyên giá tài sản, không ảnh hưởng thuế",
+    "Là thu nhập khác 600 triệu đồng",
+    "Là thu nhập miễn thuế",
+    "Không chịu thuế vì không phải tiền"
+   ],
+   "answer": 1,
+   "explain": "Khoản tài trợ, tặng cho nhận được bằng tiền hoặc hiện vật (trừ trường hợp miễn thuế) là thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-11",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty sản xuất cho doanh nghiệp khác sử dụng nhãn hiệu của mình, thu phí 300 triệu đồng/năm. Khoản này:",
+   "options": [
+    "Là thu nhập khác từ quyền sở hữu trí tuệ",
+    "Chỉ chịu thuế khi nhãn hiệu đã đăng ký ở nước ngoài",
+    "Là thu nhập miễn thuế",
+    "Không chịu thuế vì không phải hàng hóa"
+   ],
+   "answer": 0,
+   "explain": "Thu nhập từ quyền sử dụng, quyền sở hữu tài sản, gồm quyền sở hữu trí tuệ, là thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-12",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp chuyển nhượng quyền thăm dò, khai thác khoáng sản cho doanh nghiệp khác. Thu nhập từ giao dịch này:",
+   "options": [
+    "Chỉ chịu thuế khi đã khai thác",
+    "Là thu nhập miễn thuế",
+    "Chỉ chịu thuế tài nguyên",
+    "Là thu nhập khác chịu thuế TNDN"
+   ],
+   "answer": 3,
+   "explain": "Chuyển nhượng dự án đầu tư, quyền tham gia dự án, quyền thăm dò, khai thác, chế biến khoáng sản là thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-13",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp thanh lý một dây chuyền máy móc đã khấu hao, thu lãi 80 triệu đồng. Khoản lãi này:",
+   "options": [
+    "Ghi giảm chi phí khấu hao các năm trước",
+    "Là thu nhập khác từ thanh lý tài sản",
+    "Là thu nhập miễn thuế",
+    "Là doanh thu bán hàng"
+   ],
+   "answer": 1,
+   "explain": "Thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản (trừ bất động sản) là thu nhập khác.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-14",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp may (không phải công ty chứng khoán) bán cổ phiếu niêm yết đang nắm giữ, lãi 500 triệu đồng. Khoản này:",
+   "options": [
+    "Là thu nhập miễn thuế như cổ tức",
+    "Là thu nhập khác từ chuyển nhượng chứng khoán",
+    "Là doanh thu hoạt động chính",
+    "Chỉ chịu thuế TNCN 0,1%"
+   ],
+   "answer": 1,
+   "explain": "BẪY: thu nhập được chia (cổ tức) mới được miễn; lãi bán chứng khoán là thu nhập khác chịu thuế.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-15",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp Việt Nam có thu nhập từ hoạt động sản xuất, kinh doanh ở nước ngoài. Khoản này:",
+   "options": [
+    "Là thu nhập miễn thuế",
+    "Chỉ chịu thuế khi chuyển về Việt Nam",
+    "Không chịu thuế tại Việt Nam nếu đã chịu thuế ở nước ngoài",
+    "Là thu nhập chịu thuế TNDN tại Việt Nam"
+   ],
+   "answer": 3,
+   "explain": "Thu nhập từ SXKD ở nước ngoài thuộc thu nhập khác; thuế đã nộp ở nước ngoài được trừ theo quy định.",
+   "ref": "Điều 3 Luật Thuế TNDN 67/2025/QH15; Điều 3 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b2-16",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp đánh bắt hải sản xa bờ tại Hải Phòng (không thuộc địa bàn khó khăn). Thu nhập từ đánh bắt hải sản:",
+   "options": [
+    "Là thu nhập được miễn thuế TNDN",
+    "Chịu thuế suất 15%",
+    "Chỉ miễn khi ở địa bàn đặc biệt khó khăn",
+    "Chỉ miễn cho hợp tác xã"
+   ],
+   "answer": 0,
+   "explain": "Đánh bắt hải sản thuộc cụm thu nhập miễn thuế nông, lâm, ngư, diêm nghiệp, luật không đặt điều kiện địa bàn cho hoạt động này.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-17",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp chăn nuôi bò sữa ở địa bàn bình thường (không thuộc địa bàn khó khăn, đặc biệt khó khăn). Thu nhập từ chăn nuôi:",
+   "options": [
+    "Không thuộc diện miễn thuế, vì doanh nghiệp chỉ được miễn khi ở địa bàn đặc biệt khó khăn",
+    "Được miễn thuế 3 năm",
+    "Được miễn nếu tỷ lệ nguyên liệu trên 30%",
+    "Được miễn thuế vì là nông nghiệp"
+   ],
+   "answer": 0,
+   "explain": "Doanh nghiệp tự trồng trọt, chăn nuôi, nuôi trồng, chế biến nông thủy sản chỉ được miễn khi ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-18",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Để thu nhập từ chế biến nông sản, thủy sản ở địa bàn đặc biệt khó khăn được miễn thuế, tỷ lệ giá trị nguyên vật liệu là nông sản, thủy sản trên chi phí sản xuất (giá thành) phải đạt:",
+   "options": [
+    "Từ 70% trở lên",
+    "Từ 30% trở lên",
+    "Từ 50% trở lên",
+    "Từ 20% trở lên"
+   ],
+   "answer": 1,
+   "explain": "Điều kiện: nguyên liệu nông, thủy sản đạt từ 30% giá thành trở lên và sản phẩm không chịu thuế TTĐB.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-19",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp ở địa bàn đặc biệt khó khăn sản xuất rượu từ gạo, giá trị gạo chiếm 60% giá thành. Thu nhập này:",
+   "options": [
+    "Được miễn 50%",
+    "Được miễn thuế vì nguyên liệu nông sản trên 30%",
+    "Được miễn nếu doanh thu dưới 1 tỷ đồng",
+    "Không được miễn thuế vì rượu thuộc diện chịu thuế TTĐB"
+   ],
+   "answer": 3,
+   "explain": "BẪY: chế biến nông sản chỉ được miễn khi sản phẩm không thuộc diện chịu thuế TTĐB.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-20",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Sản phẩm thủy sản tươi sống được đông lạnh ở nhiệt độ nào thì được coi là sản phẩm thủy sản đã qua chế biến?",
+   "options": [
+    "Dưới 0 độ C",
+    "Từ âm 18 độ C trở xuống (lạnh hơn)",
+    "Từ âm 5 độ C trở xuống",
+    "Mọi mức cấp đông đều được coi là chế biến"
+   ],
+   "answer": 1,
+   "explain": "Sản phẩm tươi sống đông lạnh đạt từ âm 18 độ C (lạnh hơn) được coi là đã qua chế biến.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b2-21",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Hợp tác xã hoạt động trong lĩnh vực nông nghiệp ở địa bàn có điều kiện kinh tế - xã hội khó khăn (không phải đặc biệt khó khăn). Thu nhập của HTX từ hoạt động này:",
+   "options": [
+    "Được giảm 50%",
+    "Chịu thuế suất 15%",
+    "Được miễn thuế TNDN",
+    "Không được miễn vì chỉ miễn ở địa bàn đặc biệt khó khăn"
+   ],
+   "answer": 2,
+   "explain": "BẪY: với HTX, luật cho miễn ở cả địa bàn khó khăn hoặc đặc biệt khó khăn; với doanh nghiệp thì chỉ địa bàn đặc biệt khó khăn.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-22",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập từ dịch vụ kỹ thuật trực tiếp phục vụ nông nghiệp:",
+   "options": [
+    "Chỉ miễn khi do đơn vị sự nghiệp cung cấp",
+    "Chỉ được giảm 50%",
+    "Là thu nhập được miễn thuế",
+    "Chịu thuế suất phổ thông 20%"
+   ],
+   "answer": 2,
+   "explain": "Dịch vụ kỹ thuật trực tiếp phục vụ nông nghiệp thuộc cụm miễn thuế nông nghiệp.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-23",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập từ thực hiện hợp đồng nghiên cứu khoa học, phát triển công nghệ, đổi mới sáng tạo, chuyển đổi số được miễn thuế:",
+   "options": [
+    "Trong suốt thời gian thực hiện hợp đồng",
+    "Tối đa không quá 3 năm",
+    "Tối đa 2 năm",
+    "Tối đa 4 năm"
+   ],
+   "answer": 1,
+   "explain": "Cụm khoa học công nghệ: miễn tối đa không quá 3 năm.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-24",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập từ bán sản phẩm làm ra từ công nghệ mới lần đầu tiên áp dụng tại Việt Nam được miễn thuế khi:",
+   "options": [
+    "Doanh nghiệp tự xác định, miễn 5 năm",
+    "Doanh thu năm dưới 3 tỷ đồng",
+    "Có xác nhận của cơ quan có thẩm quyền, thời gian miễn tối đa không quá 3 năm",
+    "Công nghệ được nhập khẩu từ nước ngoài, miễn vĩnh viễn"
+   ],
+   "answer": 2,
+   "explain": "Phải có xác nhận của cơ quan có thẩm quyền; miễn tối đa 3 năm.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-25",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thời gian miễn thuế đối với thu nhập từ bán sản phẩm sản xuất thử nghiệm được tính:",
+   "options": [
+    "Đến khi sản phẩm được bán đại trà",
+    "Từ năm đầu tiên có thu nhập chịu thuế của doanh nghiệp",
+    "Từ ngày được cấp giấy chứng nhận đầu tư",
+    "Tối đa 3 năm kể từ khi có thu nhập từ bán sản phẩm sản xuất thử nghiệm"
+   ],
+   "answer": 3,
+   "explain": "Sản xuất thử nghiệm (kể cả có kiểm soát): miễn tính 3 năm kể từ khi có thu nhập từ bán sản phẩm thử nghiệm, cần xác nhận của cơ quan có thẩm quyền.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-26",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập từ chuyển giao công nghệ thuộc lĩnh vực ưu tiên được miễn thuế khi chuyển giao cho:",
+   "options": [
+    "Doanh nghiệp có quan hệ liên kết",
+    "Bất kỳ doanh nghiệp nào trong nước",
+    "Tổ chức, cá nhân ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn",
+    "Tổ chức ở nước ngoài"
+   ],
+   "answer": 2,
+   "explain": "Miễn thuế với chuyển giao công nghệ thuộc lĩnh vực ưu tiên cho tổ chức, cá nhân ở địa bàn đặc biệt khó khăn.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-27",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp sản xuất có 25 lao động bình quân năm, trong đó 8 người khuyết tật. Thu nhập của doanh nghiệp:",
+   "options": [
+    "Không được miễn vì cần từ 50% lao động khuyết tật",
+    "Chỉ được giảm 50%",
+    "Được miễn thuế vì đạt từ 30% (32%) và từ 20 lao động bình quân trở lên",
+    "Không được miễn vì cần từ 30 lao động trở lên"
+   ],
+   "answer": 2,
+   "explain": "Điều kiện: từ 30% lao động bình quân là người khuyết tật, sau cai nghiện, nhiễm HIV và tổng lao động bình quân từ 20 người; 8/25 = 32%.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-28",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp có 50 lao động bình quân năm, trong đó 14 người khuyết tật. Thu nhập của doanh nghiệp:",
+   "options": [
+    "Được miễn một nửa số thuế",
+    "Được miễn vì có trên 10 lao động khuyết tật",
+    "Không được miễn thuế vì tỷ lệ chỉ 28%, dưới 30%",
+    "Được miễn vì tổng lao động trên 20 người"
+   ],
+   "answer": 2,
+   "explain": "14/50 = 28% < 30% nên không đủ điều kiện.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-29",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp có 18 lao động bình quân năm, trong đó 10 người sau cai nghiện ma túy. Thu nhập của doanh nghiệp:",
+   "options": [
+    "Được miễn 3 năm",
+    "Được miễn vì tỷ lệ trên 50%",
+    "Được miễn vì là chính sách xã hội",
+    "Không được miễn vì tổng lao động bình quân dưới 20 người"
+   ],
+   "answer": 3,
+   "explain": "BẪY: phải đồng thời đạt từ 30% và từ 20 lao động bình quân trở lên.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-30",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty kinh doanh bất động sản có 40 lao động bình quân, 50% là người khuyết tật. Thu nhập của công ty:",
+   "options": [
+    "Được miễn một nửa",
+    "Được miễn nếu doanh thu dưới 3 tỷ đồng",
+    "Được miễn vì đủ tỷ lệ và số lao động",
+    "Không được miễn vì lĩnh vực kinh doanh bất động sản bị loại trừ"
+   ],
+   "answer": 3,
+   "explain": "Miễn thuế cho doanh nghiệp dùng lao động đặc thù không áp dụng với lĩnh vực tài chính, kinh doanh bất động sản.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-31",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập của cơ sở dạy nghề dành riêng cho người dân tộc thiểu số, người khuyết tật, trẻ em có hoàn cảnh đặc biệt:",
+   "options": [
+    "Chỉ miễn khi là đơn vị sự nghiệp công lập",
+    "Được miễn thuế TNDN",
+    "Chỉ miễn 3 năm đầu",
+    "Chịu thuế suất 10%"
+   ],
+   "answer": 1,
+   "explain": "Giáo dục, đào tạo nghề nghiệp dành riêng cho các nhóm này, kể cả dạy nghề cho phạm nhân, thuộc diện miễn thuế.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-32",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Phần thu nhập không chia của cơ sở xã hội hóa giáo dục, y tế để lại đầu tư phát triển cơ sở (đáp ứng tỷ lệ tối thiểu theo quy định):",
+   "options": [
+    "Được miễn thuế TNDN",
+    "Chỉ được giảm 50%",
+    "Phải nộp thuế rồi mới được để lại",
+    "Chịu thuế như thu nhập khác"
+   ],
+   "answer": 0,
+   "explain": "Phần thu nhập không chia để lại đầu tư phát triển của cơ sở xã hội hóa, phần quỹ chung không chia của HTX là thu nhập miễn thuế.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-33",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty thành lập 10/9/2025, doanh thu năm 2025 (gồm doanh thu bán hàng, tài chính, thu nhập khác) là 300 triệu đồng, không có quan hệ liên kết. Về miễn thuế theo ngưỡng 1 tỷ đồng cho năm 2026:",
+   "options": [
+    "Không được miễn vì năm 2025 chưa đủ 12 tháng",
+    "Không được miễn, vì doanh thu năm thành lập không được quy đổi ra 12 tháng",
+    "Được miễn, vì doanh thu quy năm là 300 : 4 x 12 = 900 triệu đồng",
+    "Được miễn, vì doanh thu thực tế 300 triệu đồng"
+   ],
+   "answer": 2,
+   "explain": "Năm trước hoạt động dưới 12 tháng thì chia cho số tháng thực tế rồi nhân 12; tháng thành lập tính đủ tháng: tháng 9 đến 12 là 4 tháng, 900 triệu không quá 1 tỷ.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-34",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty thành lập 05/7/2025, doanh thu năm 2025 là 550 triệu đồng, không có quan hệ liên kết. Năm 2026 công ty:",
+   "options": [
+    "Không được miễn theo ngưỡng 1 tỷ đồng, vì doanh thu quy năm là 550 : 6 x 12 = 1.100 triệu đồng",
+    "Được miễn vì doanh thu thực tế dưới 1 tỷ đồng",
+    "Được miễn vì là doanh nghiệp mới thành lập",
+    "Được miễn 50% số thuế"
+   ],
+   "answer": 0,
+   "explain": "Tháng 7 đến 12 là 6 tháng (tháng thành lập tính đủ tháng): 550 : 6 x 12 = 1.100 triệu, vượt 1 tỷ.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-35",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Năm 2025 công ty có doanh thu bán hàng 950 triệu, giảm giá hàng bán 30 triệu, doanh thu tài chính 40 triệu và thu nhập khác 50 triệu đồng. Về miễn thuế theo ngưỡng 1 tỷ đồng cho năm 2026:",
+   "options": [
+    "Được miễn, vì doanh thu bán hàng dưới 1 tỷ đồng",
+    "Được miễn, vì sau khi trừ giảm giá còn 920 triệu đồng",
+    "Không được miễn, vì tổng doanh thu gồm cả doanh thu tài chính và thu nhập khác đã vượt 1 tỷ đồng",
+    "Chỉ được miễn phần doanh thu bán hàng"
+   ],
+   "answer": 2,
+   "explain": "BẪY: tổng doanh thu xét ngưỡng gồm doanh thu bán hàng, cung cấp dịch vụ (không gồm giảm trừ), doanh thu tài chính và thu nhập khác: 950 - 30 + 40 + 50 = 1.010 triệu.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-36",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp mới thành lập dự kiến doanh thu năm không quá 1 tỷ đồng nên không tạm nộp thuế TNDN, cuối năm doanh thu thực tế vượt 1 tỷ đồng. Doanh nghiệp:",
+   "options": [
+    "Vẫn được miễn thuế năm đầu",
+    "Bị phạt khai sai và tiền chậm nộp",
+    "Bị tính tiền chậm nộp cho các quý không tạm nộp",
+    "Kê khai, quyết toán thuế TNDN và không phải tính tiền chậm nộp"
+   ],
+   "answer": 3,
+   "explain": "Doanh nghiệp mới thành lập dự kiến không quá 1 tỷ thì không phải tạm nộp; vượt ngưỡng thì quyết toán và không tính tiền chậm nộp.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-37",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Quy định miễn thuế đối với tổng doanh thu năm từ 1 tỷ đồng trở xuống áp dụng cho:",
+   "options": [
+    "Mọi doanh nghiệp, kể cả công ty con của tập đoàn lớn",
+    "Doanh nghiệp, tổ chức thành lập theo pháp luật Việt Nam, trừ trường hợp có quan hệ liên kết với bên không đáp ứng điều kiện",
+    "Chỉ hộ kinh doanh",
+    "Cả doanh nghiệp và hộ kinh doanh"
+   ],
+   "answer": 1,
+   "explain": "BẪY: ngưỡng 1 tỷ đồng trong Luật TNDN không áp dụng cho hộ kinh doanh, và loại trừ công ty con, công ty có quan hệ liên kết với doanh nghiệp không đủ điều kiện.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-38",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty A góp vốn vào Công ty B (Việt Nam). B đang trong thời gian được miễn thuế TNDN theo ưu đãi. Lợi nhuận B chia cho A:",
+   "options": [
+    "Là thu nhập miễn thuế của A, kể cả khi B đang được hưởng ưu đãi thuế",
+    "A phải nộp thuế vì B chưa nộp thuế",
+    "A nộp thuế 10% trên lợi nhuận được chia",
+    "Là thu nhập khác của A"
+   ],
+   "answer": 0,
+   "explain": "BẪY: thu nhập được chia từ góp vốn trong nước sau khi bên nhận góp vốn đã nộp thuế được miễn, kể cả trường hợp bên nhận góp vốn đang hưởng ưu đãi.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-39",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty Việt Nam nhận lợi nhuận được chia từ khoản đầu tư ra nước ngoài. Khoản này:",
+   "options": [
+    "Là thu nhập miễn thuế như cổ tức trong nước",
+    "Không phải kê khai",
+    "Là thu nhập chịu thuế tại Việt Nam, thuế đã nộp ở nước ngoài được trừ theo quy định",
+    "Chỉ chịu thuế 10%"
+   ],
+   "answer": 2,
+   "explain": "Miễn thuế chỉ áp dụng với thu nhập được chia từ góp vốn với doanh nghiệp trong nước.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-40",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Trung tâm văn hóa tư nhân nhận khoản tài trợ để tổ chức chương trình nghệ thuật từ thiện tại Việt Nam và dùng đúng mục đích. Khoản tài trợ:",
+   "options": [
+    "Chỉ miễn 50%",
+    "Chỉ miễn khi nhận từ cơ quan nhà nước",
+    "Là thu nhập miễn thuế",
+    "Là thu nhập khác chịu thuế"
+   ],
+   "answer": 2,
+   "explain": "Tài trợ cho giáo dục, văn hóa, nghệ thuật, từ thiện, nhân đạo và hoạt động xã hội khác tại Việt Nam được miễn; dùng sai mục đích thì bị truy thu và xử phạt.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-41",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty con nhận khoản tài trợ 2 tỷ đồng từ công ty mẹ (có quan hệ liên kết) để làm nghiên cứu phát triển công nghệ. Khoản này:",
+   "options": [
+    "Được miễn 50%",
+    "Được miễn vì dùng cho nghiên cứu khoa học",
+    "Không được miễn thuế vì nhận từ doanh nghiệp có quan hệ liên kết",
+    "Được miễn nếu dùng hết trong 3 năm"
+   ],
+   "answer": 2,
+   "explain": "BẪY: tài trợ cho nghiên cứu, đổi mới sáng tạo, chuyển đổi số chỉ miễn khi nhận từ doanh nghiệp không có quan hệ liên kết hoặc tổ chức, cá nhân khác, và dùng đúng mục đích.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-42",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Khoản nào sau đây là thu nhập được miễn thuế TNDN?",
+   "options": [
+    "Khoản hỗ trợ trực tiếp từ ngân sách nhà nước",
+    "Tiền phạt vi phạm hợp đồng nhận từ khách hàng",
+    "Khoản nợ khó đòi đã xóa nay đòi được",
+    "Lãi bán cổ phiếu niêm yết"
+   ],
+   "answer": 0,
+   "explain": "Hỗ trợ trực tiếp từ ngân sách nhà nước, từ Quỹ hỗ trợ đầu tư do Chính phủ thành lập, khoản bồi thường của Nhà nước là thu nhập miễn thuế. Ba khoản còn lại là thu nhập khác.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-43",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Doanh nghiệp được cấp tín chỉ các-bon và bán lần đầu sau khi phát hành. Thu nhập này:",
+   "options": [
+    "Chịu thuế suất 20%",
+    "Chỉ miễn khi bán cho tổ chức nước ngoài",
+    "Được miễn thuế TNDN",
+    "Chịu thuế 10% trên doanh thu"
+   ],
+   "answer": 2,
+   "explain": "Thu nhập từ chuyển nhượng chứng chỉ giảm phát thải, tín chỉ các-bon lần đầu sau khi phát hành của doanh nghiệp được cấp là thu nhập miễn thuế.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-44",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Công ty B mua lại tín chỉ các-bon từ doanh nghiệp được cấp rồi bán lại, có lãi. Khoản lãi của B:",
+   "options": [
+    "Là thu nhập chịu thuế, vì chỉ lần chuyển nhượng đầu tiên của doanh nghiệp được cấp mới được miễn",
+    "Được miễn thuế như doanh nghiệp được cấp",
+    "Không phải kê khai",
+    "Được miễn 50%"
+   ],
+   "answer": 0,
+   "explain": "BẪY: miễn thuế chỉ áp dụng cho chuyển nhượng lần đầu sau phát hành của doanh nghiệp được cấp.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-45",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Thu nhập nào sau đây từ trái phiếu xanh được miễn thuế TNDN?",
+   "options": [
+    "Lãi bán trái phiếu xanh mua lại trên thị trường thứ cấp",
+    "Mọi thu nhập từ trái phiếu doanh nghiệp",
+    "Chỉ lãi trái phiếu xanh phát hành ở nước ngoài",
+    "Tiền lãi và thu nhập chuyển nhượng lần đầu của trái phiếu xanh mua trực tiếp từ tổ chức phát hành"
+   ],
+   "answer": 3,
+   "explain": "Miễn thuế với lãi trái phiếu xanh và chuyển nhượng trái phiếu xanh lần đầu sau phát hành (mua trực tiếp từ tổ chức phát hành).",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-46",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Theo Luật Thuế TNDN 67/2025/QH15, tiền lãi trái phiếu Chính phủ Việt Nam mà nhà đầu tư nhận được:",
+   "options": [
+    "Là thu nhập được miễn thuế",
+    "Chịu thuế 5% trên tiền lãi",
+    "Chỉ miễn cho ngân hàng thương mại",
+    "Là thu nhập khác chịu thuế 20%"
+   ],
+   "answer": 0,
+   "explain": "Lãi trái phiếu Chính phủ Việt Nam của nhà đầu tư thuộc cụm miễn thuế cùng nhiệm vụ Nhà nước giao.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b2-47",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Chênh lệch do đánh giá lại tài sản khi cổ phần hóa doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ:",
+   "options": [
+    "Là thu nhập khác chịu thuế",
+    "Được phân bổ 10 năm vào thu nhập",
+    "Là thu nhập được miễn thuế",
+    "Chỉ miễn phần đánh giá lại quyền sử dụng đất"
+   ],
+   "answer": 2,
+   "explain": "Khác với đánh giá lại tài sản để góp vốn thông thường (là thu nhập khác), chênh lệch đánh giá lại để cổ phần hóa, sắp xếp lại doanh nghiệp 100% vốn nhà nước được miễn.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b2-48",
+   "topic": "tndn",
+   "lesson": "Buổi 2: Thu nhập chịu thuế, thu nhập miễn thuế",
+   "q": "Đơn vị sự nghiệp công lập có thu nhập từ cung cấp dịch vụ sự nghiệp công cơ bản, thiết yếu sử dụng ngân sách nhà nước. Khoản thu nhập này:",
+   "options": [
+    "Chịu thuế suất 20%",
+    "Nộp thuế theo tỷ lệ % trên doanh thu",
+    "Được miễn thuế TNDN",
+    "Chỉ miễn ở địa bàn đặc biệt khó khăn"
+   ],
+   "answer": 2,
+   "explain": "Thu nhập của đơn vị sự nghiệp công lập từ dịch vụ sự nghiệp công cơ bản, thiết yếu dùng ngân sách nhà nước thuộc diện miễn thuế.",
+   "ref": "Điều 4 Luật Thuế TNDN 67/2025/QH15; Điều 4 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "b18-tndn-b3-01",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh thu để tính thu nhập chịu thuế TNDN là:",
+   "options": [
+    "Tiền bán hàng sau khi trừ trợ giá của Nhà nước",
+    "Chỉ số tiền doanh nghiệp đã thu được trong kỳ",
+    "Tiền bán hàng đã xuất hóa đơn và đã thu tiền",
+    "Toàn bộ tiền bán hàng, gia công, cung ứng dịch vụ, kể cả trợ giá, phụ thu, phụ trội doanh nghiệp được hưởng, không phân biệt đã thu tiền hay chưa"
+   ],
+   "answer": 3,
+   "explain": "Doanh thu tính thuế gồm cả trợ giá, phụ thu, phụ trội và không phụ thuộc việc đã thu tiền.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-02",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp vận tải hành khách công cộng được Nhà nước trợ giá 200 triệu đồng trong năm. Khoản trợ giá này:",
+   "options": [
+    "Ghi giảm chi phí nhiên liệu",
+    "Là thu nhập miễn thuế",
+    "Tính vào doanh thu tính thuế TNDN",
+    "Không phải kê khai vì là tiền ngân sách"
+   ],
+   "answer": 2,
+   "explain": "Doanh thu tính thuế gồm cả khoản trợ giá doanh nghiệp được hưởng.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-03",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp nộp thuế GTGT theo phương pháp khấu trừ bán hàng giá chưa thuế 100 triệu đồng, thuế GTGT 10 triệu, phụ thu 5 triệu đồng (chưa thuế). Doanh thu tính thuế TNDN là:",
+   "options": [
+    "110 triệu đồng",
+    "105 triệu đồng",
+    "115 triệu đồng",
+    "100 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "Theo phương pháp khấu trừ, doanh thu không có thuế GTGT nhưng gồm cả phụ thu: 100 + 5 = 105 triệu.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-04",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp nộp thuế GTGT theo phương pháp trực tiếp trên GTGT, tổng tiền thanh toán của một hóa đơn bán hàng là 110 triệu đồng (đã gồm thuế GTGT). Doanh thu tính thuế TNDN là:",
+   "options": [
+    "100 triệu đồng",
+    "110 triệu đồng",
+    "105 triệu đồng",
+    "99 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "BẪY: nộp GTGT theo phương pháp trực tiếp thì doanh thu tính thuế TNDN bao gồm cả thuế GTGT.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-05",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Tháng 12/2026 doanh nghiệp ký hợp đồng và nhận đủ tiền bán lô hàng, nhưng tháng 01/2027 mới giao hàng và chuyển quyền sở hữu cho người mua. Doanh thu tính thuế được xác định vào:",
+   "options": [
+    "Năm 2027, thời điểm chuyển giao quyền sở hữu hàng hóa",
+    "Chia đều cho hai năm",
+    "Năm 2026, thời điểm ký hợp đồng",
+    "Năm 2026, thời điểm thu tiền"
+   ],
+   "answer": 0,
+   "explain": "Bán hàng hóa: thời điểm xác định doanh thu là thời điểm chuyển giao quyền sở hữu, quyền sử dụng cho người mua.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-06",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hợp đồng tư vấn gồm 3 giai đoạn. Giai đoạn 1 hoàn thành và được khách nghiệm thu tháng 12/2026, chưa thu tiền. Doanh thu giai đoạn 1:",
+   "options": [
+    "Tính vào năm 2026, thời điểm hoàn thành từng phần việc cung ứng dịch vụ",
+    "Chỉ tính khi hoàn thành cả hợp đồng",
+    "Tính vào năm thu được tiền",
+    "Tính vào năm xuất hóa đơn cuối cùng"
+   ],
+   "answer": 0,
+   "explain": "Cung ứng dịch vụ: thời điểm hoàn thành việc cung ứng hoặc hoàn thành từng phần việc cung ứng dịch vụ.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-07",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Thời điểm xác định doanh thu đối với hàng hóa xuất khẩu là:",
+   "options": [
+    "Ngày xuất hóa đơn thương mại",
+    "Ngày chuyển giao quyền sở hữu theo hợp đồng xuất khẩu; nếu không xác định được thì căn cứ quy định của pháp luật hải quan",
+    "Ngày ký hợp đồng xuất khẩu",
+    "Ngày nhận được tiền từ khách hàng nước ngoài"
+   ],
+   "answer": 1,
+   "explain": "Theo TT 20/2026: theo ngày chuyển giao quyền sở hữu trong hợp đồng xuất khẩu; không xác định được thì theo cơ sở xác định hàng xuất khẩu của pháp luật hải quan.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-08",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hãng hàng không bán vé tháng 12/2026 cho chuyến bay thực hiện tháng 01/2027. Doanh thu tính thuế được xác định vào:",
+   "options": [
+    "Năm 2027, khi hoàn thành việc vận chuyển",
+    "Năm 2026, khi bán vé",
+    "Chia đều hai năm",
+    "Năm 2026, khi thu tiền"
+   ],
+   "answer": 0,
+   "explain": "Vận tải hàng không: thời điểm hoàn thành việc cung ứng dịch vụ vận chuyển cho người mua.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-09",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp xây dựng được nghiệm thu khối lượng công trình tháng 12/2026 nhưng chủ đầu tư tháng 3/2027 mới thanh toán. Doanh thu của khối lượng này tính vào:",
+   "options": [
+    "Năm xuất hóa đơn",
+    "Năm bàn giao toàn bộ công trình",
+    "Năm 2027, thời điểm thanh toán",
+    "Năm 2026, thời điểm nghiệm thu"
+   ],
+   "answer": 3,
+   "explain": "Xây dựng, lắp đặt: thời điểm nghiệm thu công trình, hạng mục, khối lượng, không phân biệt đã thu tiền hay chưa.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-10",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Năm 2026 công ty xây dựng nhận tiền tạm ứng 2 tỷ đồng của chủ đầu tư, đến tháng 5/2027 mới nghiệm thu khối lượng đầu tiên. Khoản 2 tỷ đồng:",
+   "options": [
+    "Là thu nhập khác năm 2026",
+    "Chưa là doanh thu tính thuế năm 2026; doanh thu xác định khi nghiệm thu năm 2027",
+    "Là doanh thu năm 2026 vì đã thu tiền",
+    "Phân bổ đều cho thời gian thi công"
+   ],
+   "answer": 1,
+   "explain": "Doanh thu xây dựng gắn với thời điểm nghiệm thu, không phải thời điểm nhận tiền tạm ứng.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-11",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Nhà máy đóng tàu xác định doanh thu tính thuế TNDN theo:",
+   "options": [
+    "Thời điểm khách hàng trả đủ tiền",
+    "Thời điểm ký hợp đồng đóng tàu",
+    "Thời điểm nghiệm thu công trình, hạng mục, khối lượng như hoạt động xây dựng, lắp đặt",
+    "Thời điểm đăng kiểm tàu"
+   ],
+   "answer": 2,
+   "explain": "Đóng tàu được xếp cùng xây dựng, lắp đặt: theo thời điểm nghiệm thu.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-12",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Công ty cấp nước chốt chỉ số đồng hồ nước ngày 28/12/2026, ghi trên hóa đơn tiền nước; khách trả tiền ngày 10/01/2027. Doanh thu tính vào:",
+   "options": [
+    "Năm 2026, theo ngày xác nhận chỉ số đồng hồ ghi trên hóa đơn",
+    "Năm 2027, ngày thu tiền",
+    "Do doanh nghiệp tự chọn",
+    "Năm 2027, ngày nộp tờ khai"
+   ],
+   "answer": 0,
+   "explain": "Cung cấp điện, nước: ngày xác nhận chỉ số công tơ điện, nước ghi trên hóa đơn.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-13",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Công ty bán nhà (không theo dự án thu tiền theo tiến độ), bàn giao cho người mua ngày 20/12/2026; tháng 3/2027 người mua mới được cấp giấy chứng nhận quyền sở hữu. Doanh thu tính vào:",
+   "options": [
+    "Năm 2027, khi người mua có giấy chứng nhận",
+    "Năm thu đủ tiền",
+    "Năm 2026, thời điểm bàn giao bất động sản",
+    "Năm ký hợp đồng"
+   ],
+   "answer": 2,
+   "explain": "Chuyển nhượng BĐS thông thường: thời điểm bàn giao cho bên mua, không phụ thuộc việc bên mua đã đăng ký quyền sở hữu hay chưa.",
+   "ref": "Điều 8, khoản 1 Điều 17 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-14",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Với dự án nhà để bán có thu tiền ứng trước của khách hàng theo tiến độ, thời điểm xác định doanh thu để tạm nộp thuế TNDN là:",
+   "options": [
+    "Thời điểm bàn giao nhà",
+    "Thời điểm cấp giấy chứng nhận cho người mua",
+    "Thời điểm hoàn thành dự án",
+    "Thời điểm thu tiền của khách hàng"
+   ],
+   "answer": 3,
+   "explain": "Dự án có thu tiền ứng trước theo tiến độ: thời điểm xác định doanh thu tạm nộp là thời điểm thu tiền.",
+   "ref": "Điều 8, khoản 1 Điều 17 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-15",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Năm 2026 chủ dự án nhà ở thu tiền theo tiến độ 22 tỷ đồng (đã gồm GTGT 10%), chưa xác định được chi phí tương ứng. Số thuế TNDN tạm nộp là:",
+   "options": [
+    "220 triệu đồng",
+    "440 triệu đồng",
+    "200 triệu đồng",
+    "4 tỷ đồng"
+   ],
+   "answer": 2,
+   "explain": "BẪY: tạm nộp 1% trên doanh thu thu tiền không gồm GTGT: 22 : 1,1 = 20 tỷ; 20 tỷ x 1% = 200 triệu.",
+   "ref": "Điều 8, khoản 1 Điều 17 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-16",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Chủ dự án bất động sản tạm nộp 1% trên tiền thu theo tiến độ năm 2026. Chi phí quảng cáo, khuyến mại, hoa hồng môi giới phát sinh năm 2026 của dự án:",
+   "options": [
+    "Không bao giờ được trừ",
+    "Được trừ ngay vào số thuế tạm nộp 1%",
+    "Chưa tính vào chi phí năm 2026, được tính vào chi phí được trừ năm đầu tiên bàn giao bất động sản",
+    "Tính vào chi phí được trừ năm 2026"
+   ],
+   "answer": 2,
+   "explain": "BẪY: các khoản này phải gác lại đến năm đầu tiên bàn giao BĐS, phát sinh doanh thu tính thuế.",
+   "ref": "Điều 8, khoản 1 Điều 17 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-17",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Chủ dự án bất động sản thu tiền theo tiến độ và xác định được chi phí tương ứng với doanh thu (kể cả chi phí trích trước theo dự toán phần chưa hoàn thành). Doanh nghiệp:",
+   "options": [
+    "Nộp 2% trên doanh thu",
+    "Vẫn bắt buộc tạm nộp 1% trên doanh thu",
+    "Không phải kê khai đến khi bàn giao",
+    "Kê khai nộp thuế theo doanh thu trừ chi phí"
+   ],
+   "answer": 3,
+   "explain": "Xác định được chi phí tương ứng thì kê khai theo doanh thu trừ chi phí; chỉ khi chưa xác định được chi phí mới tạm nộp 1%.",
+   "ref": "Điều 8, khoản 1 Điều 17 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-18",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Công ty chuyển nhượng quyền sử dụng đất với giá trên hợp đồng 3 tỷ đồng, trong khi giá theo bảng giá đất của UBND cấp tỉnh tại thời điểm ký hợp đồng là 3,5 tỷ đồng. Doanh thu tính thuế là:",
+   "options": [
+    "Do cơ quan thuế tự ấn định theo giá thị trường",
+    "3,5 tỷ đồng",
+    "3 tỷ đồng",
+    "3,25 tỷ đồng"
+   ],
+   "answer": 1,
+   "explain": "Giá chuyển quyền sử dụng đất trên hợp đồng thấp hơn bảng giá đất của UBND cấp tỉnh thì tính theo bảng giá đất.",
+   "ref": "Điều 8, khoản 1 Điều 17 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "b18-tndn-b3-19",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp nước ngoài chuyển nhượng phần vốn góp tại một công ty Việt Nam. Thời điểm xác định doanh thu tính thuế là:",
+   "options": [
+    "Thời điểm hợp đồng chuyển nhượng vốn có hiệu lực theo quy định",
+    "Thời điểm đăng ký thay đổi thành viên",
+    "Thời điểm cuối năm tài chính",
+    "Thời điểm bên mua thanh toán đủ tiền"
+   ],
+   "answer": 0,
+   "explain": "Theo TT 20/2026, chuyển nhượng vốn của DNNN: thời điểm hợp đồng chuyển nhượng vốn có hiệu lực.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b3-20",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Với hợp đồng tương lai (chứng khoán phái sinh) của doanh nghiệp nước ngoài, thời điểm xác định doanh thu là:",
+   "options": [
+    "Ngày cuối mỗi quý",
+    "Thời điểm ký quỹ",
+    "Thời điểm khớp lệnh mua, bán trên hệ thống của Sở Giao dịch chứng khoán hoặc thời điểm hợp đồng đáo hạn",
+    "Thời điểm thanh toán tiền"
+   ],
+   "answer": 2,
+   "explain": "Chứng khoán phái sinh: thời điểm khớp lệnh hoặc thời điểm hợp đồng tương lai đáo hạn.",
+   "ref": "Điều 8 NĐ 320/2025/NĐ-CP; Điều 5 TT 20/2026/TT-BTC",
+   "review": true
+  },
+  {
+   "id": "b18-tndn-b3-21",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hợp đồng gia công: tiền công 500 triệu, chi phí vật liệu phụ và nhiên liệu do bên nhận gia công bỏ ra và tính vào giá là 80 triệu, nguyên liệu chính bên thuê giao trị giá 2 tỷ đồng. Doanh thu tính thuế của bên nhận gia công là:",
+   "options": [
+    "500 triệu đồng",
+    "580 triệu đồng",
+    "2.500 triệu đồng",
+    "2.580 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "Doanh thu gia công gồm tiền công, chi phí nhiên liệu, động lực, vật liệu phụ và chi phí khác phục vụ gia công; không gồm nguyên liệu chính của bên thuê.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-22",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp bán xe máy trả góp: giá bán trả tiền một lần 40 triệu đồng, tổng số tiền khách trả góp 44,8 triệu đồng. Doanh thu bán hàng tính thuế là:",
+   "options": [
+    "Chỉ số tiền khách đã trả trong năm",
+    "40 triệu đồng, tiền lãi trả góp 4,8 triệu ghi nhận riêng",
+    "4,8 triệu đồng",
+    "44,8 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "BẪY: doanh thu bán trả góp, trả chậm là giá bán trả tiền một lần, không gồm tiền lãi trả góp.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-23",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Công ty nhận làm đại lý bán đúng giá hưởng hoa hồng 5%, trong năm bán được 1 tỷ đồng hàng của bên giao đại lý. Doanh thu tính thuế TNDN của công ty là:",
+   "options": [
+    "50 triệu đồng tiền hoa hồng",
+    "1 tỷ đồng",
+    "1,05 tỷ đồng",
+    "950 triệu đồng"
+   ],
+   "answer": 0,
+   "explain": "Bên nhận đại lý bán đúng giá: doanh thu là tiền hoa hồng được hưởng.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-24",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp bán hàng đa cấp giao hàng cho mạng lưới đại lý bán đúng giá hưởng hoa hồng. Doanh thu tính thuế của doanh nghiệp bán hàng đa cấp là:",
+   "options": [
+    "Tổng số tiền bán hàng hóa",
+    "Tổng tiền bán hàng trừ hoa hồng trả cho đại lý",
+    "Số tiền hoa hồng",
+    "Chỉ phần tiền đại lý đã chuyển về"
+   ],
+   "answer": 0,
+   "explain": "Bên giao đại lý, kể cả bán hàng đa cấp: doanh thu là tổng số tiền bán hàng; hoa hồng là chi phí.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-25",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp đổi 1.000 sản phẩm (giá bán thị trường 200.000 đồng/sp, giá vốn 150.000 đồng/sp) lấy nguyên liệu của đối tác. Doanh thu tính thuế của giao dịch này:",
+   "options": [
+    "200 triệu đồng, theo giá bán sản phẩm cùng loại trên thị trường tại thời điểm trao đổi",
+    "150 triệu đồng theo giá vốn",
+    "Theo giá trị nguyên liệu nhận về do hai bên tự thỏa thuận",
+    "Không có doanh thu vì không thu tiền"
+   ],
+   "answer": 0,
+   "explain": "Hàng hóa dùng để trao đổi, tiêu dùng nội bộ: theo giá bán sản phẩm cùng loại hoặc tương đương trên thị trường tại thời điểm trao đổi.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-26",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Công ty dệt xuất sợi do mình sản xuất để tiếp tục dệt vải. Lượng sợi này:",
+   "options": [
+    "Tính doanh thu theo giá thành sợi",
+    "Tính doanh thu theo giá bán sợi trên thị trường",
+    "Tính doanh thu khi vải được bán",
+    "Không phải tính doanh thu, vì dùng để tiếp tục quá trình sản xuất của doanh nghiệp"
+   ],
+   "answer": 3,
+   "explain": "Doanh thu tiêu dùng nội bộ không bao gồm hàng hóa, dịch vụ dùng để tiếp tục quá trình SXKD của doanh nghiệp.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-27",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Năm 2026 công ty cho thuê nhà xưởng nhận trước 2,5 tỷ đồng tiền thuê cho 5 năm và chọn phương pháp phân bổ. Doanh thu tính thuế năm 2026 là:",
+   "options": [
+    "Chưa có doanh thu đến khi hết hợp đồng",
+    "500 triệu đồng",
+    "2,5 tỷ đồng",
+    "250 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "Chọn phân bổ: số tiền trả trước chia cho số năm trả trước: 2,5 tỷ : 5 = 500 triệu.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-28",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp đang hưởng ưu đãi miễn, giảm thuế cho thuê tài sản nhận trước tiền 4 năm và chọn ghi nhận doanh thu một lần. Số thuế TNDN được miễn, giảm từng năm xác định bằng:",
+   "options": [
+    "Toàn bộ số thuế của năm ghi nhận doanh thu",
+    "Không được hưởng ưu đãi khi ghi nhận một lần",
+    "Số thuế năm đầu nhân với 4",
+    "Tổng số thuế TNDN của số năm trả tiền trước chia cho số năm bên thuê trả tiền trước"
+   ],
+   "answer": 3,
+   "explain": "Ghi nhận một lần khi đang hưởng ưu đãi: số thuế miễn, giảm từng năm = tổng thuế của số năm trả trước : số năm trả trước.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-29",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp cho thuê lại đất nhận trước tiền thuê nhiều năm chỉ được chọn ghi nhận doanh thu một lần khi:",
+   "options": [
+    "Thời hạn thuê dưới 5 năm",
+    "Đã hoàn thành trách nhiệm tài chính với Nhà nước và bảo đảm nghĩa vụ với các bên thuê lại cho hết thời hạn thuê",
+    "Bên thuê lại đồng ý bằng văn bản",
+    "Doanh nghiệp không hưởng ưu đãi thuế"
+   ],
+   "answer": 1,
+   "explain": "Cho thuê lại đất có điều kiện riêng để ghi nhận một lần.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-30",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp thu trước tiền dịch vụ nhiều năm, chọn ghi nhận toàn bộ vào doanh thu năm thu tiền nhưng vẫn còn nghĩa vụ thực hiện hợp đồng các năm sau. Về chi phí:",
+   "options": [
+    "Được trích trước chi phí tương ứng với doanh thu đã ghi nhận và điều chỉnh khi kết thúc hợp đồng",
+    "Phải chuyển sang phương pháp phân bổ",
+    "Không được trích trước, chi phí năm sau không được trừ",
+    "Chi phí các năm sau được trừ vào năm phát sinh như bình thường"
+   ],
+   "answer": 0,
+   "explain": "BẪY: ghi nhận doanh thu một lần thì được trích trước chi phí tương ứng, điều chỉnh tăng, giảm khi kết thúc hợp đồng.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-31",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp kinh doanh sân gôn bán thẻ hội viên cho 10 năm, thu tiền một lần. Doanh thu tính thuế:",
+   "options": [
+    "Chỉ ghi nhận khi hội viên sử dụng",
+    "Bắt buộc chia đều 10 năm",
+    "Bắt buộc ghi nhận toàn bộ năm bán thẻ",
+    "Được chia đều cho số năm sử dụng thẻ hoặc xác định theo doanh thu trả tiền một lần"
+   ],
+   "answer": 3,
+   "explain": "Sân gôn: vé, thẻ theo ngày tính theo tiền thu trong kỳ; thẻ hội viên trả trước nhiều năm được chọn phân bổ hoặc ghi nhận một lần.",
+   "ref": "Điều 8 Luật Thuế TNDN 67/2025/QH15; Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-32",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hai công ty A và B góp vốn theo hợp đồng hợp tác kinh doanh, chia kết quả bằng doanh thu: A 60%, B 40%. Tổng doanh thu năm 10 tỷ đồng. Doanh thu tính thuế của A là:",
+   "options": [
+    "6 tỷ đồng",
+    "4 tỷ đồng",
+    "Bằng lợi nhuận được chia",
+    "10 tỷ đồng"
+   ],
+   "answer": 0,
+   "explain": "BCC chia doanh thu: doanh thu tính thuế là phần doanh thu từng bên được chia theo hợp đồng.",
+   "ref": "Điểm p khoản 3 Điều 3, Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-33",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hợp đồng hợp tác kinh doanh chia kết quả bằng sản phẩm. Doanh thu tính thuế của từng bên là:",
+   "options": [
+    "Không có doanh thu cho đến khi bán sản phẩm ra ngoài hợp đồng",
+    "Doanh thu của sản phẩm được chia cho từng bên theo hợp đồng",
+    "Lợi nhuận sau thuế được chia",
+    "Toàn bộ doanh thu của hợp đồng"
+   ],
+   "answer": 1,
+   "explain": "BCC chia sản phẩm: doanh thu là doanh thu sản phẩm được chia cho từng bên.",
+   "ref": "Điểm p khoản 3 Điều 3, Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-34",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hợp đồng hợp tác kinh doanh chia lợi nhuận trước thuế. Nghĩa vụ thuế TNDN được thực hiện:",
+   "options": [
+    "Một bên đại diện xuất hóa đơn, ghi nhận doanh thu, chi phí, xác định lợi nhuận trước thuế chia cho các bên; mỗi bên tự nộp thuế TNDN của mình",
+    "Mỗi bên tự xuất hóa đơn toàn bộ doanh thu",
+    "Bên đại diện nộp thuế thay cho tất cả các bên",
+    "Không bên nào nộp thuế vì chưa phải lợi nhuận sau thuế"
+   ],
+   "answer": 0,
+   "explain": "Chia lợi nhuận trước thuế: mỗi bên tự thực hiện nghĩa vụ TNDN trên phần lợi nhuận được chia.",
+   "ref": "Điểm p khoản 3 Điều 3, Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-35",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Hợp đồng hợp tác kinh doanh chia lợi nhuận sau thuế. Nghĩa vụ thuế TNDN được thực hiện:",
+   "options": [
+    "Cơ quan thuế ấn định cho từng bên",
+    "Mỗi bên tự kê khai phần lợi nhuận được chia",
+    "Bên đại diện ghi nhận doanh thu, chi phí và kê khai, nộp thuế TNDN thay cho các bên còn lại",
+    "Không bên nào phải nộp thuế"
+   ],
+   "answer": 2,
+   "explain": "BẪY: chia lợi nhuận sau thuế thì bên đại diện nộp thuế TNDN thay; chia trước thuế thì mỗi bên tự nộp.",
+   "ref": "Điểm p khoản 3 Điều 3, Điều 8 NĐ 320/2025/NĐ-CP"
+  },
+  {
+   "id": "b18-tndn-b3-36",
+   "topic": "tndn",
+   "lesson": "Buổi 3: Doanh thu, thời điểm xác định doanh thu",
+   "q": "Doanh nghiệp đang hưởng ưu đãi thuế TNDN cho dự án sản xuất bán phế liệu tạo ra trong quá trình sản xuất sản phẩm được ưu đãi. Thu nhập từ bán phế liệu (sau khi trừ chi phí thu hồi, tiêu thụ):",
+   "options": [
+    "Được hưởng ưu đãi thuế TNDN như sản phẩm của dự án",
+    "Là thu nhập miễn thuế hoàn toàn",
+    "Luôn là thu nhập khác chịu thuế 20%",
+    "Không phải kê khai"
+   ],
+   "answer": 0,
+   "explain": "Phế liệu, phế phẩm tạo ra từ sản xuất sản phẩm thuộc ngành, nghề, địa bàn ưu đãi thì được hưởng ưu đãi; từ sản phẩm không ưu đãi thì tính vào thu nhập khác.",
+   "ref": "Điểm p khoản 3 Điều 3, Điều 8 NĐ 320/2025/NĐ-CP"
+  }
+ ]
+}
