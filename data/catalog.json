@@ -1,5 +1,5 @@
 {
- "updated": "29/12/2026 (bản 20 – TNDN Buổi 7, 8: thêm 76 câu trắc nghiệm, 40 bài tính, 14 bài tự luận)",
+ "updated": "29/12/2026 (bản 21 – TNDN Buổi 4, 5, 6: thêm 81 câu trắc nghiệm, 44 bài tính, 8 bài tự luận)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -23,7 +23,8 @@
       "data/dai-ly-thue/bo-sung-thue-6.json",
       "data/dai-ly-thue/bo-sung-thue-7.json",
       "data/dai-ly-thue/bo-sung-thue-8.json",
-      "data/dai-ly-thue/bo-sung-thue-9.json"
+      "data/dai-ly-thue/bo-sung-thue-9.json",
+      "data/dai-ly-thue/bo-sung-thue-10.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {

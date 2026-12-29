@@ -12638,6 +12638,719 @@
    "points": 5.5,
    "solution": "a) Loại tiền phạt 150, chi phí chung được trừ còn 9.000. Tỷ lệ doanh thu 80.000 : 40.000 nên sản xuất chịu 6.000, thương mại chịu 3.000.\nSản xuất: 80.000 − 62.000 − 6.000 = 12.000. Thương mại: 40.000 − 35.000 − 3.000 = 2.000.\nb) Thuế suất 10%: 2021–2035 (từ năm đầu có doanh thu). Miễn: 2022–2025 (từ năm đầu có thu nhập chịu thuế). Giảm 50%: 2026–2034. Năm 2026 là năm đầu giảm 50%.\nThuế = 12.000 × 10% × 50% = 600.\nc) Lỗ năm 2020 chỉ được chuyển đến 2025, đã hết hạn. Chuyển lỗ năm 2023: 800.\nThương mại: (2.000 − 800) × 20% = 1.200 × 20% = 240.\nCổ tức 500 được miễn. Lãi tiền gửi không được ưu đãi: 300 × 20% = 60.\nd) Thu nhập trước thuế 1.760 / (1 − 12%) = 2.000; đã nộp 240. Thuế theo luật Việt Nam 2.000 × 20% = 400. Nộp thêm 160.\ne) Tổng = 600 + 240 + 60 + 160 = 1.060; giảm 100 do lao động nữ, còn 960.\nCòn phải nộp khi quyết toán: 960 − 700 = 260.\nMức tạm nộp tối thiểu 80%: 768. Thiếu 768 − 700 = 68.\nTiền chậm nộp từ 02/02/2027 đến ngày liền trước ngày nộp 24/3/2027: 27 + 24 = 51 ngày: 68 × 0,03% × 51 = 1,04.",
    "ref": "Điều 4, 7, 12, 19, 20, 21, 23 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC); Luật Thuế TNDN 67/2025/QH15 (VBHN 113); Điều 16 Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP"
+  },
+  {
+   "id": "tv21-tndn-01",
+   "topic": "tndn",
+   "title": "Bù trừ lãi lỗ: hoạt động ưu đãi, bất động sản, khoáng sản",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty A có tổng doanh thu mỗi năm trên 50 tỷ đồng, các hoạt động hạch toán riêng. Kết quả năm 2026 (số âm là lỗ):\n– Sản xuất đang hưởng thuế suất 10% (đã hết miễn, giảm): 4.000.\n– Thương mại không ưu đãi: 1.500.\n– Chuyển nhượng bất động sản: −1.800.\n– Chuyển nhượng quyền khai thác khoáng sản: 900.\nLỗ các năm trước chưa chuyển: thương mại năm 2024 là 300; chuyển nhượng quyền khai thác khoáng sản năm 2023 là 200.",
+   "asks": [
+    "a) Nêu nguyên tắc bù trừ lỗ của chuyển nhượng bất động sản và khoáng sản.",
+    "b) Thực hiện bù trừ trong kỳ và chuyển lỗ các năm trước.",
+    "c) Tính thuế TNDN năm 2026.",
+    "d) Năm 2027: sản xuất lãi 4.000, thương mại lãi 1.000, không có khoản khác. Tính thuế TNDN năm 2027. Lỗ bất động sản còn lại được chuyển đến năm nào?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Lỗ bất động sản không bù vào hoạt động đang hưởng ưu đãi",
+     "pts": 0.5,
+     "key": [
+      "không được bù|không bù"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoáng sản xác định riêng, không bù trừ với hoạt động khác",
+     "pts": 0.5,
+     "key": [
+      "riêng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Bất động sản bù vào thương mại 1.500, còn lỗ 300",
+     "pts": 0.6,
+     "key": [
+      1500,
+      300
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Lỗ thương mại 2024 chuyển vào sản xuất: 4.000 − 300 = 3.700",
+     "pts": 0.5,
+     "key": [
+      3700
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Khoáng sản 900 − 200 = 700",
+     "pts": 0.4,
+     "key": [
+      700
+     ]
+    },
+    {
+     "a": 2,
+     "t": "370 + 140 = 510",
+     "pts": 0.5,
+     "key": [
+      370,
+      140,
+      510
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Thương mại 1.000 − 300 = 700; thuế 400 + 140 = 540",
+     "pts": 0.6,
+     "key": [
+      700,
+      540
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Lỗ phát sinh 2026 được chuyển đến 2031",
+     "pts": 0.3,
+     "key": [
+      2031
+     ]
+    }
+   ],
+   "points": 3.9,
+   "solution": "a) Lỗ chuyển nhượng bất động sản KHÔNG được bù vào hoạt động sản xuất, kinh doanh đang hưởng ưu đãi, chỉ bù vào hoạt động không ưu đãi. Chuyển nhượng quyền khai thác khoáng sản phải xác định riêng, không bù trừ lãi, lỗ với hoạt động khác; lỗ chỉ chuyển vào thu nhập của chính hoạt động đó.\nb) Bất động sản lỗ 1.800 bù vào thương mại 1.500: thương mại còn 0, bất động sản còn lỗ 300, không được bù vào sản xuất ưu đãi.\nLỗ thương mại năm 2024 là 300 phải chuyển toàn bộ, liên tục: thương mại không còn thu nhập nên chuyển vào sản xuất: 4.000 − 300 = 3.700.\nKhoáng sản: 900 − 200 = 700.\nc) 3.700 × 10% + 700 × 20% = 370 + 140 = 510.\nd) Lỗ bất động sản 300 của năm 2026 chuyển vào thương mại (không ưu đãi): 1.000 − 300 = 700.\nThuế 2027 = 4.000 × 10% + 700 × 20% = 400 + 140 = 540. Lỗ phát sinh năm 2026 được chuyển liên tục đến hết năm 2031.",
+   "ref": "Điều 7 Luật Thuế TNDN 67/2025/QH15 (VBHN 113); Điều 6, 7, khoản 4 Điều 25 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "tv21-tndn-02",
+   "topic": "tndn",
+   "title": "Chuyển nhượng bất động sản: doanh thu, giá vốn, phân bổ hạ tầng, tạm nộp 1%",
+   "minutes": 50,
+   "unit": "triệu đồng",
+   "prompt": "Công ty B làm dự án phân lô đất nền, tổng diện tích được giao 50.000 m2, trong đó 10.000 m2 dùng vào mục đích công cộng. Tiền sử dụng đất đã nộp 80.000, chi phí đầu tư hạ tầng 60.000, đủ chứng từ, cùng phân bổ theo diện tích đất chuyển quyền.\n– Năm 2025: thu tiền theo tiến độ 30.000 (chưa gồm GTGT), chưa xác định được chi phí tương ứng, chưa bàn giao; chi hoa hồng môi giới, quảng cáo 900.\n– Năm 2026: bàn giao 12.000 m2, gồm 10.000 m2 giá hợp đồng 6 triệu đồng/m2 và 2.000 m2 giá hợp đồng 4,5 triệu đồng/m2 (giá chưa gồm GTGT). Bảng giá đất tại thời điểm ký hợp đồng là 5 triệu đồng/m2. Chi phí bán hàng năm 2026 là 1.100.",
+   "asks": [
+    "a) Năm 2025 Công ty tạm nộp thuế TNDN bao nhiêu? Khoản 900 được trừ vào năm nào?",
+    "b) Tính doanh thu tính thuế năm 2026.",
+    "c) Tính giá vốn đất, hạ tầng của 12.000 m2.",
+    "d) Tính thuế TNDN năm 2026 và số còn phải nộp.",
+    "e) Nếu chia chi phí cho cả 50.000 m2 thì thuế sai lệch bao nhiêu?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Tạm nộp 30.000 × 1% = 300",
+     "pts": 0.5,
+     "key": [
+      300
+     ]
+    },
+    {
+     "a": 0,
+     "t": "900 được trừ vào năm 2026, năm đầu tiên bàn giao",
+     "pts": 0.5,
+     "key": [
+      2026
+     ]
+    },
+    {
+     "a": 1,
+     "t": "2.000 m2 tính theo bảng giá 5 triệu: 10.000",
+     "pts": 0.6,
+     "key": [
+      10000
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Doanh thu 60.000 + 10.000 = 70.000",
+     "pts": 0.4,
+     "key": [
+      70000
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Mẫu số 40.000 m2, trừ đất công cộng",
+     "pts": 0.5,
+     "key": [
+      40000
+     ]
+    },
+    {
+     "a": 2,
+     "t": "3,5 triệu/m2 × 12.000 = 42.000",
+     "pts": 0.5,
+     "key": [
+      3.5,
+      42000
+     ]
+    },
+    {
+     "a": 3,
+     "t": "70.000 − 42.000 − 2.000 = 26.000; thuế 5.200",
+     "pts": 0.7,
+     "key": [
+      26000,
+      5200
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Còn phải nộp 4.900",
+     "pts": 0.3,
+     "key": [
+      4900
+     ]
+    },
+    {
+     "a": 4,
+     "t": "Giá vốn chỉ còn 33.600, thuế tăng sai 1.680",
+     "pts": 0.4,
+     "key": [
+      33600,
+      1680
+     ]
+    }
+   ],
+   "points": 4.4,
+   "solution": "a) Thu tiền theo tiến độ, chưa xác định được chi phí: tạm nộp 1% trên số tiền thu, không gồm GTGT: 30.000 × 1% = 300. Doanh thu này chưa tính vào doanh thu tính thuế năm 2025, nên chi phí môi giới, quảng cáo 900 chưa được trừ năm 2025 mà trừ vào năm đầu tiên bàn giao: 2026.\nb) 10.000 m2 × 6 = 60.000. 2.000 m2 có giá hợp đồng 4,5 thấp hơn bảng giá đất nên tính theo 5: 10.000. Doanh thu = 70.000.\nc) Diện tích phân bổ = 50.000 − 10.000 = 40.000 m2.\nChi phí mỗi m2 = (80.000 + 60.000) / 40.000 = 3,5. Giá vốn = 12.000 × 3,5 = 42.000.\nd) Thu nhập = 70.000 − 42.000 − 900 − 1.100 = 26.000. Thuế = 26.000 × 20% = 5.200.\nCòn phải nộp 5.200 − 300 = 4.900.\ne) Nếu chia cho 50.000 m2: 2,8 × 12.000 = 33.600, giá vốn thiếu 8.400, thuế tăng sai 8.400 × 20% = 1.680.",
+   "ref": "Điều 16, 17 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "tv21-tndn-03",
+   "topic": "tndn",
+   "title": "Tách doanh nghiệp: phân bổ lỗ; kiểm tra thuế điều chỉnh số lỗ",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty C có lỗ chưa chuyển: năm 2023 là 900, năm 2024 là 600. Ngày 01/01/2026 Công ty C tách thành C và D; vốn chủ sở hữu sau tách: C 70%, D 30%. Mỗi công ty có tổng doanh thu mỗi năm trên 50 tỷ đồng, không ưu đãi.\nThu nhập trước chuyển lỗ: năm 2026: C 800, D 200; năm 2027: C 500, D 300.\nGiữa năm 2027, khi hai công ty chưa quyết toán năm 2027, cơ quan thuế kiểm tra và kết luận lỗ năm 2024 của Công ty C (trước khi tách) chỉ là 400.",
+   "asks": [
+    "a) Phân bổ lỗ cho C và D theo số tự xác định ban đầu. Mỗi khoản lỗ được chuyển đến năm nào?",
+    "b) Tính chuyển lỗ năm 2026 của từng công ty.",
+    "c) Sau kết luận kiểm tra, xác định số lỗ còn được chuyển sang năm 2027 của từng công ty.",
+    "d) Tính thuế TNDN năm 2027 của C và D."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "C: 630 (2023) và 420 (2024); D: 270 và 180",
+     "pts": 0.7,
+     "key": [
+      630,
+      420,
+      270,
+      180
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Lỗ 2023 đến 2028; lỗ 2024 đến 2029, không tính lại từ năm tách",
+     "pts": 0.4,
+     "key": [
+      2028,
+      2029
+     ]
+    },
+    {
+     "a": 1,
+     "t": "C chuyển 630 + 170 = 800; D chuyển 200 của năm 2023; đều không phải nộp",
+     "pts": 0.6,
+     "key": [
+      170,
+      200
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Lỗ 2024 còn 400: C 280, D 120",
+     "pts": 0.5,
+     "key": [
+      280,
+      120
+     ]
+    },
+    {
+     "a": 2,
+     "t": "C còn 110; D còn 70 + 120 = 190",
+     "pts": 0.6,
+     "key": [
+      110,
+      190
+     ]
+    },
+    {
+     "a": 3,
+     "t": "C: (500 − 110) × 20% = 78",
+     "pts": 0.4,
+     "key": [
+      390,
+      78
+     ]
+    },
+    {
+     "a": 3,
+     "t": "D: (300 − 190) × 20% = 22",
+     "pts": 0.4,
+     "key": [
+      22
+     ]
+    }
+   ],
+   "points": 3.6,
+   "solution": "a) Phân bổ theo tỷ lệ vốn chủ sở hữu:\nC: 900 × 70% = 630 (năm 2023); 600 × 70% = 420 (năm 2024). D: 270 và 180.\nTheo dõi theo năm phát sinh: lỗ 2023 đến hết 2028, lỗ 2024 đến hết 2029. Việc tách không làm tính lại 5 năm.\nb) C: 800 − 630 (2023) − 170 (2024) = 0; còn lỗ 2024 là 250. D: 200 − 200 (2023) = 0; còn lỗ 2023 là 70, lỗ 2024 là 180.\nc) Theo kết luận, lỗ 2024 là 400: C 280, D 120.\nC đã dùng 170, còn 280 − 170 = 110. D còn 70 + 120 = 190. Thuế năm 2026 của hai công ty không đổi.\nd) C: (500 − 110) × 20% = 390 × 20% = 78. D: (300 − 190) × 20% = 110 × 20% = 22.",
+   "ref": "Khoản 2, 4 Điều 7 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC); Điều 16 Luật Thuế TNDN 67/2025/QH15 (VBHN 113)"
+  },
+  {
+   "id": "tv21-tndn-04",
+   "topic": "tndn",
+   "title": "Chi phí nghiên cứu và phát triển được trừ 200%",
+   "minutes": 35,
+   "unit": "triệu đồng",
+   "prompt": "Năm 2026, bốn công ty (tổng doanh thu mỗi năm trên 50 tỷ đồng, không ưu đãi, không có lỗ năm trước) có chi phí nghiên cứu và phát triển thực tế, đủ hồ sơ, đã ghi vào chi phí. Lợi nhuận kế toán dưới đây tính sau khi đã trừ chi phí này, không có điều chỉnh khác:\n– X1: chi nghiên cứu 1.000; lợi nhuận 3.000.\n– X2: chi nghiên cứu 1.000; lợi nhuận 600.\n– X3: chi nghiên cứu 800; lỗ 200.\n– X4: chi nghiên cứu 1.500, trong đó 500 lấy từ Quỹ phát triển KH&CN của công ty; lợi nhuận 4.000.",
+   "asks": [
+    "a) Nêu mức được trừ và điều kiện khống chế.",
+    "b) Tính phần được trừ bổ sung và thuế TNDN của từng công ty.",
+    "c) So với chỉ trừ 100%, X1 giảm được bao nhiêu thuế?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Tối đa 200% chi phí thực tế, tức bổ sung tối đa thêm 100%",
+     "pts": 0.5,
+     "key": [
+      200,
+      100
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Sau khi trừ bổ sung không được lỗ",
+     "pts": 0.4,
+     "key": [
+      "không bị lỗ|không được lỗ|không lỗ"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "X1: bổ sung 1.000; thuế 2.000 × 20% = 400",
+     "pts": 0.5,
+     "key": [
+      1000,
+      400
+     ]
+    },
+    {
+     "a": 1,
+     "t": "X2: bổ sung 600; thuế 0",
+     "pts": 0.5,
+     "key": [
+      600,
+      0
+     ]
+    },
+    {
+     "a": 1,
+     "t": "X3: không được bổ sung; lỗ vẫn 200",
+     "pts": 0.4,
+     "key": [
+      200
+     ]
+    },
+    {
+     "a": 1,
+     "t": "X4: loại 500 chi từ Quỹ; căn cứ chỉ 1.000",
+     "pts": 0.6,
+     "key": [
+      500,
+      1000
+     ]
+    },
+    {
+     "a": 1,
+     "t": "X4: 4.000 + 500 − 1.000 = 3.500; thuế 700",
+     "pts": 0.5,
+     "key": [
+      3500,
+      700
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Giảm 200",
+     "pts": 0.3,
+     "key": [
+      200
+     ]
+    }
+   ],
+   "points": 3.7,
+   "solution": "a) Chi phí nghiên cứu và phát triển được trừ tối đa 200% chi phí thực tế, tức ngoài 100% đã ghi sổ được trừ BỔ SUNG tối đa thêm 100%. Điều kiện: sau khi trừ bổ sung doanh nghiệp không bị lỗ. Không tính phần chi từ Quỹ KH&CN hoặc được bù đắp bằng nguồn khác.\nb) X1: bổ sung 1.000. Thuế = (3.000 − 1.000) × 20% = 400.\nX2: bổ sung tối đa 600, không phải 1.000. Thu nhập còn 0, thuế 0.\nX3: đang lỗ nên không được bổ sung. Lỗ chuyển năm sau vẫn là 200.\nX4: phần 500 chi từ Quỹ không được trừ, phải cộng lại. Căn cứ tính là 1.500 − 500 = 1.000, bổ sung 1.000.\nThu nhập = 4.000 + 500 − 1.000 = 3.500. Thuế = 700.\nc) Nếu chỉ trừ 100%: 3.000 × 20% = 600. Giảm được 600 − 400 = 200.",
+   "ref": "Điểm a khoản 1 Điều 9; khoản 3 Điều 10 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "tv21-tndn-05",
+   "topic": "tndn",
+   "title": "Hóa đơn, chứng từ và thanh toán không dùng tiền mặt",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty E ở Hải Phòng (địa bàn không khó khăn), tổng doanh thu mỗi năm trên 50 tỷ đồng, lợi nhuận kế toán trước thuế năm 2026 là 1.500. Các khoản sau đã ghi vào chi phí, trừ khoản 5 (đã ghi chi phí năm 2025):\n1. Nhân viên mua hộ vật tư 18, trả người bán bằng tiền mặt; Công ty chuyển khoản trả lại nhân viên.\n2. Nhân viên mua hộ vật tư 12 bằng thẻ cá nhân; có hóa đơn, quy chế cho phép, Công ty chuyển khoản trả lại.\n3. Trong một ngày mua của một cửa hàng ba lần: 2; 1,8; 1,9, đều trả tiền mặt, có hóa đơn.\n4. Mua hàng 90 đã bán hết, cuối năm chưa trả tiền; có hóa đơn, hợp đồng, biên bản bàn giao.\n5. Năm 2026 trả bằng tiền mặt khoản nợ mua hàng 40 của năm 2025.\n6. Thuê nhà của cá nhân 240, chuyển khoản; hợp đồng ghi giá chưa gồm thuế, Công ty nộp thay 24, có chứng từ nộp thuế.\n7. Mua cá của ngư dân 25 trong một ngày, trả tiền mặt, có Bảng kê; nơi ở hiện tại của người bán thuộc địa bàn đặc biệt khó khăn.\n8. Trả lương bằng tiền mặt cho một lao động làm việc tại Hải Phòng 14/tháng trong 6 tháng: 84.",
+   "asks": [
+    "a) Xét từng khoản 1 đến 8 và giải thích.",
+    "b) Tính tổng số điều chỉnh tăng thu nhập chịu thuế và thuế TNDN năm 2026.",
+    "c) Khoản 5 điều chỉnh vào năm 2025 hay 2026? Nếu cơ quan thuế đang kiểm tra năm 2025 thì sao?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Khoản 1 loại 18: nhân viên trả tiền mặt",
+     "pts": 0.4,
+     "key": [
+      18
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 2 được trừ",
+     "pts": 0.3,
+     "key": [
+      "khoản 2|2."
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 3 loại 5,7: cộng dồn trong ngày từ 5 triệu",
+     "pts": 0.4,
+     "key": [
+      5.7
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 4 được trừ",
+     "pts": 0.3,
+     "key": [
+      90
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 6 được trừ cả 240 và 24 thuế nộp thay",
+     "pts": 0.4,
+     "key": [
+      240,
+      24
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 7 được trừ theo NĐ 441/2026",
+     "pts": 0.4,
+     "key": [
+      "441"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 8 loại 84: từ 5 triệu trả tiền mặt, không thuộc địa bàn ngoại lệ",
+     "pts": 0.5,
+     "key": [
+      84
+     ]
+    },
+    {
+     "a": 1,
+     "t": "18 + 5,7 + 40 + 84 = 147,7",
+     "pts": 0.5,
+     "key": [
+      147.7
+     ]
+    },
+    {
+     "a": 1,
+     "t": "(1.500 + 147,7) × 20% = 329,54",
+     "pts": 0.4,
+     "key": [
+      329.54
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Năm 2026, kỳ trả tiền mặt, kể cả khi đang kiểm tra năm 2025",
+     "pts": 0.4,
+     "key": [
+      2026
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) 1. Loại 18. Người lao động mua hộ cũng phải thanh toán không dùng tiền mặt.\n2. Được trừ: đủ hóa đơn, quy chế và chứng từ thanh toán của cả hai bước.\n3. Loại 5,7. Cùng một người bán trong ngày, tổng từ 5 triệu đồng trở lên phải thanh toán không dùng tiền mặt.\n4. Được trừ 90; sau này phải trả không dùng tiền mặt.\n5. Giảm chi phí 40.\n6. Được trừ 240 và 24 thuế nộp thay, vì hợp đồng ghi giá chưa gồm thuế và có chứng từ nộp thuế.\n7. Được trừ 25: NĐ 441/2026 không yêu cầu thanh toán không dùng tiền mặt khi người bán có nơi ở hiện tại tại địa bàn khó khăn, đặc biệt khó khăn.\n8. Loại 84. Mỗi lần trả 14 triệu đồng, từ 5 triệu trở lên; người lao động không làm việc ở địa bàn được ngoại lệ.\nb) Điều chỉnh tăng = 18 + 5,7 + 40 + 84 = 147,7.\nThuế = (1.500 + 147,7) × 20% = 1.647,7 × 20% = 329,54.\nc) Điều chỉnh vào năm 2026, là kỳ thanh toán bằng tiền mặt, kể cả khi cơ quan thuế đã có quyết định kiểm tra năm 2025.",
+   "ref": "Khoản 1 Điều 9 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC), sđ NĐ 441/2026/NĐ-CP; khoản 13 Điều 3 TT 20/2026/TT-BTC"
+  },
+  {
+   "id": "tv21-tndn-06",
+   "topic": "tndn",
+   "title": "Lãi vay không được trừ: vốn điều lệ góp thiếu, vay cá nhân, giai đoạn đầu tư",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Bốn công ty độc lập, không có giao dịch liên kết, số liệu năm 2026:\n– F1: vốn điều lệ còn thiếu 3.000 theo tiến độ từ đầu năm, góp đủ ngày 01/10/2026. Chỉ có một khoản vay ngân hàng 8.000 trong cả năm, lãi suất 10%/năm.\n– F2: vốn điều lệ còn thiếu 3.000 trong cả năm. Vay ngân hàng X 4.000, lãi 9%/năm; vay ngân hàng Y 2.000, lãi 12%/năm, đều cả năm.\n– F3: vốn điều lệ còn thiếu 3.000 trong cả năm. Vay ngân hàng 2.500, lãi cả năm 250.\n– F4: đã góp đủ vốn điều lệ. Vay một cá nhân 1.500 cả năm, lãi suất 24%/năm; vay ngân hàng để góp vốn vào công ty khác, lãi 300; vay ngân hàng xây nhà xưởng đang dở dang, lãi 180, lãi tiền gửi của số tiền vay chưa dùng 30. Kế toán ghi toàn bộ lãi vay vào chi phí, lãi tiền gửi vào doanh thu tài chính.",
+   "asks": [
+    "a) Nêu cách xác định lãi vay không được trừ khi góp thiếu vốn điều lệ.",
+    "b) Tính lãi vay không được trừ của F1, F2, F3.",
+    "c) Xử lý từng khoản lãi vay của F4."
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Vay không quá vốn thiếu: loại toàn bộ",
+     "pts": 0.4,
+     "key": [
+      "toàn bộ"
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Một khoản vay: vốn thiếu × lãi suất × thời gian; nhiều khoản: tỷ lệ vốn thiếu trên tổng vay × tổng lãi",
+     "pts": 0.6,
+     "key": [
+      "thời gian",
+      "tỷ lệ|tổng"
+     ]
+    },
+    {
+     "a": 1,
+     "t": "F1: 3.000 × 10% × 9/12 = 225",
+     "pts": 0.6,
+     "key": [
+      225
+     ]
+    },
+    {
+     "a": 1,
+     "t": "F2: 3.000/6.000 × 600 = 300",
+     "pts": 0.6,
+     "key": [
+      600,
+      300
+     ]
+    },
+    {
+     "a": 1,
+     "t": "F3: 250",
+     "pts": 0.4,
+     "key": [
+      250
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Vay cá nhân: vượt 20%/năm, loại 1.500 × 4% = 60",
+     "pts": 0.5,
+     "key": [
+      20,
+      60
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Vay để góp vốn: 300 được trừ",
+     "pts": 0.3,
+     "key": [
+      300
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Vay xây xưởng: đưa 180 ra khỏi chi phí, ghi giá trị công trình 180 − 30 = 150",
+     "pts": 0.6,
+     "key": [
+      180,
+      150
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) – Số tiền vay nhỏ hơn hoặc bằng vốn điều lệ còn thiếu: loại toàn bộ lãi vay.\n– Số tiền vay lớn hơn: một khoản vay thì loại = vốn còn thiếu × lãi suất × thời gian còn thiếu; nhiều khoản vay thì loại = tỷ lệ vốn còn thiếu trên tổng số tiền vay × tổng lãi vay.\nb) F1: thiếu 9 tháng: 3.000 × 10% × 9/12 = 225.\nF2: tổng lãi = 360 + 240 = 600; loại 3.000 / 6.000 × 600 = 300.\nF3: vay 2.500 nhỏ hơn 3.000: loại toàn bộ 250.\nc) F4: – Vay cá nhân: mức tối đa theo Bộ luật Dân sự 20%/năm; loại 1.500 × (24% − 20%) = 60.\n– Vay để góp vốn vào công ty khác: đã góp đủ vốn điều lệ nên 300 được trừ.\n– Vay xây nhà xưởng: trong giai đoạn đầu tư, bù trừ lãi vay 180 với lãi tiền gửi 30, còn 150 ghi vào giá trị công trình. Phải loại 180 khỏi chi phí và 30 khỏi doanh thu tài chính.",
+   "ref": "Khoản 9, 10, điểm b khoản 18 Điều 10 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC); khoản 1 Điều 468 Bộ luật Dân sự 2015"
+  },
+  {
+   "id": "tv21-tndn-07",
+   "topic": "tndn",
+   "title": "Quỹ tiền lương thực hiện: dự phòng lương và phúc lợi có số liệu gây nhiễu",
+   "minutes": 40,
+   "unit": "triệu đồng",
+   "prompt": "Công ty G hoạt động đủ 12 tháng, tổng doanh thu mỗi năm trên 50 tỷ đồng, lợi nhuận kế toán trước thuế năm 2026 là 2.000. Số liệu:\n– Tiền lương của năm 2026 thực chi đến hạn nộp hồ sơ quyết toán: 6.000. Ngoài ra còn 150 tiền lương đã ghi chi phí năm 2026 nhưng đến hạn nộp hồ sơ quyết toán vẫn chưa chi (không thuộc quỹ dự phòng).\n– Quỹ dự phòng tiền lương trích năm 2025 là 700; đến 30/6/2026 đã chi 500, còn 200 chưa sử dụng, kế toán chưa xử lý.\n– Cuối năm 2026 trích quỹ dự phòng tiền lương 1.100, ghi vào chi phí.\n– Chi phúc lợi trực tiếp cho người lao động 560, đủ chứng từ.",
+   "asks": [
+    "a) Xác định quỹ tiền lương thực hiện năm 2026. Vì sao không cộng, không trừ 500?",
+    "b) Tính phần không được trừ của dự phòng tiền lương và phúc lợi.",
+    "c) Xử lý khoản 200 của quỹ dự phòng năm 2025 và khoản lương 150.",
+    "d) Tính thuế TNDN năm 2026.",
+    "e) Nếu thu nhập trước khi trích dự phòng lương chỉ còn 600 thì được trích tối đa bao nhiêu?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "6.000; khoản 500 là chi từ dự phòng năm trước, đề đã tách riêng",
+     "pts": 0.7,
+     "key": [
+      6000
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Dự phòng tối đa 17% × 6.000 = 1.020; loại 80",
+     "pts": 0.6,
+     "key": [
+      1020,
+      80
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Phúc lợi tối đa 500; loại 60",
+     "pts": 0.5,
+     "key": [
+      500,
+      60
+     ]
+    },
+    {
+     "a": 2,
+     "t": "200 quá 6 tháng chưa dùng: giảm chi phí năm 2026",
+     "pts": 0.5,
+     "key": [
+      200
+     ]
+    },
+    {
+     "a": 2,
+     "t": "150 chưa chi: không được trừ",
+     "pts": 0.4,
+     "key": [
+      150
+     ]
+    },
+    {
+     "a": 3,
+     "t": "Điều chỉnh 80 + 60 + 200 + 150 = 490; thuế 498",
+     "pts": 0.6,
+     "key": [
+      490,
+      498
+     ]
+    },
+    {
+     "a": 4,
+     "t": "Tối đa 600, vì không được lỗ",
+     "pts": 0.4,
+     "key": [
+      600
+     ]
+    }
+   ],
+   "points": 3.7,
+   "solution": "a) Quỹ tiền lương thực hiện là tiền lương CỦA NĂM quyết toán đã thực chi đến hạn nộp hồ sơ quyết toán: 6.000. Khoản 500 chi từ quỹ dự phòng năm 2025 không thuộc quỹ lương thực hiện năm 2026. Đề đã tách riêng nên không cộng vào, cũng không trừ ra khỏi 6.000. Chỉ trừ khi đề ghi \"trong đó có\" khoản chi từ dự phòng năm trước.\nb) Dự phòng tối đa = 17% × 6.000 = 1.020; loại 1.100 − 1.020 = 80.\nPhúc lợi tối đa = 6.000 / 12 = 500; loại 560 − 500 = 60.\nc) Quỹ dự phòng năm 2025 sau 6 tháng còn 200 chưa dùng: tính giảm chi phí năm 2026, tức cộng 200 vào thu nhập.\nLương 150 chưa chi khi hết hạn nộp hồ sơ quyết toán: không được trừ.\nd) Điều chỉnh tăng = 80 + 60 + 200 + 150 = 490. Thu nhập tính thuế = 2.490. Thuế = 2.490 × 20% = 498.\ne) Mức 17% là 1.020 nhưng sau khi trích không được lỗ, nên chỉ được trích tối đa 600.",
+   "ref": "Điểm d khoản 4; điểm a, c khoản 8 Điều 10 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC)"
+  },
+  {
+   "id": "tv21-tndn-08",
+   "topic": "tndn",
+   "title": "Khoản chi không gắn trực tiếp với doanh thu: tổn thất, hủy hàng, tài trợ",
+   "minutes": 45,
+   "unit": "triệu đồng",
+   "prompt": "Công ty H có tổng doanh thu mỗi năm trên 50 tỷ đồng, lợi nhuận kế toán trước thuế năm 2026 là 3.000. Trong chi phí đã ghi:\n1. Chi phí dự thầu một gói thầu không trúng: 120, đủ hồ sơ.\n2. Tổn thất hàng hóa do cháy kho: 2.000. Công ty bảo hiểm phải bồi thường 1.500, dự kiến trả năm 2027.\n3. Hủy hàng hết hạn: giá vốn 300 và chi phí tiêu hủy 20, đủ hồ sơ; lô hàng này đã trích dự phòng giảm giá 100 vào chi phí các năm trước.\n4. Tài trợ một trường trung học phổ thông 200, đủ biên bản theo mẫu.\n5. Tài trợ trực tiếp cho một người bệnh 50; biên bản chỉ có chữ ký của Công ty và người bệnh.\n6. Ủng hộ giải thể thao của một hội đồng hương: 80.\n7. Nghiên cứu sản phẩm mới nhưng dừng triển khai: 400, có báo cáo nghiên cứu lưu tại Công ty.\n8. Lỗ do đánh giá lại cuối năm: tiền gửi ngoại tệ 60; nợ phải trả ngoại tệ 90.\n9. Mua quyền sử dụng nhãn hiệu ngày 01/01/2026: 600, ghi một lần vào chi phí; Công ty chọn phân bổ 3 năm khi tính thuế.",
+   "asks": [
+    "a) Xét từng khoản: được trừ bao nhiêu, loại bao nhiêu, vì sao.",
+    "b) Tính tổng điều chỉnh tăng và thuế TNDN năm 2026.",
+    "c) Nếu năm 2026 Công ty đã trừ toàn bộ 2.000 tổn thất thì khoản bồi thường nhận năm 2027 xử lý thế nào?"
+   ],
+   "rubric": [
+    {
+     "a": 0,
+     "t": "Khoản 1, 4, 7 được trừ toàn bộ",
+     "pts": 0.6,
+     "key": [
+      120,
+      200,
+      400
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 2 chỉ trừ 500, loại 1.500",
+     "pts": 0.5,
+     "key": [
+      500,
+      1500
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 3 trừ 220, loại 100 đã trích dự phòng",
+     "pts": 0.5,
+     "key": [
+      220,
+      100
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 5 loại 50: thiếu xác nhận của tổ chức huy động tài trợ",
+     "pts": 0.4,
+     "key": [
+      50
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 6 loại 80",
+     "pts": 0.2,
+     "key": [
+      80
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 8 loại 60, được trừ 90",
+     "pts": 0.4,
+     "key": [
+      60,
+      90
+     ]
+    },
+    {
+     "a": 0,
+     "t": "Khoản 9 mỗi năm 200, loại 400",
+     "pts": 0.4,
+     "key": [
+      200,
+      400
+     ]
+    },
+    {
+     "a": 1,
+     "t": "Tổng 2.190; thuế 5.190 × 20% = 1.038",
+     "pts": 0.6,
+     "key": [
+      2190,
+      1038
+     ]
+    },
+    {
+     "a": 2,
+     "t": "Tính vào thu nhập khác năm 2027",
+     "pts": 0.4,
+     "key": [
+      "thu nhập khác"
+     ]
+    }
+   ],
+   "points": 4.0,
+   "solution": "a) 1. Được trừ 120: chi phí dự thầu không trúng thuộc khoản chi được trừ dù chưa có doanh thu.\n2. Chỉ phần tổn thất KHÔNG được bồi thường: 2.000 − 1.500 = 500. Loại 1.500, dù chưa nhận tiền, vì bảo hiểm phải bồi thường.\n3. Chi phí hủy = 300 − 100 đã trích dự phòng + 20 = 220. Loại 100.\n4. Được trừ 200: tài trợ giáo dục, đủ hồ sơ.\n5. Loại 50: tài trợ cho người bệnh phải thông qua, có xác nhận của tổ chức có chức năng huy động tài trợ.\n6. Loại 80: không thuộc các nhóm tài trợ được trừ.\n7. Được trừ 400: có báo cáo nghiên cứu lưu tại doanh nghiệp.\n8. Loại 60 (đánh giá lại tiền gửi). Được trừ 90 (đánh giá lại nợ phải trả).\n9. Phân bổ tối đa 3 năm: 600 / 3 = 200. Loại 400.\nb) Điều chỉnh tăng = 1.500 + 100 + 50 + 80 + 60 + 400 = 2.190.\nThuế = (3.000 + 2.190) × 20% = 5.190 × 20% = 1.038.\nc) Khoản bồi thường chưa trừ vào giá trị tổn thất thì tính vào thu nhập khác của kỳ nhận bồi thường, năm 2027.",
+   "ref": "Khoản 2 Điều 9; khoản 15, 16, 17 Điều 10 NĐ 320/2025/NĐ-CP (VBHN 19/VBHN-BTC); Điều 3 TT 20/2026/TT-BTC"
   }
  ]
 }
