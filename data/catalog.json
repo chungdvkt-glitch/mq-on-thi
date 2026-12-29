@@ -1,5 +1,5 @@
 {
- "updated": "29/12/2026 (bản 19 – thêm 14 bài tự luận TNDN: ưu đãi, miễn, giảm thuế và thuế đã nộp ở nước ngoài)",
+ "updated": "29/12/2026 (bản 20 – TNDN Buổi 7, 8: thêm 76 câu trắc nghiệm, 40 bài tính, 14 bài tự luận)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -22,7 +22,8 @@
       "data/dai-ly-thue/bo-sung-thue-5.json",
       "data/dai-ly-thue/bo-sung-thue-6.json",
       "data/dai-ly-thue/bo-sung-thue-7.json",
-      "data/dai-ly-thue/bo-sung-thue-8.json"
+      "data/dai-ly-thue/bo-sung-thue-8.json",
+      "data/dai-ly-thue/bo-sung-thue-9.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {
