@@ -1,5 +1,5 @@
 {
- "updated": "29/12/2026 (bản 21 – TNDN Buổi 4, 5, 6: thêm 81 câu trắc nghiệm, 44 bài tính, 8 bài tự luận)",
+ "updated": "29/12/2026 (bản 22 – đề thi thử tổng hợp môn Thuế: 30 câu trắc nghiệm + 3 bài tính toán GTGT, TNCN, TNDN)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -7,7 +7,7 @@
    "short": "Ôn thi Đại lý thuế",
    "examDate": "2027-05-15",
    "plan": "data/dai-ly-thue/lich-hoc.json",
-   "note": "Cấu trúc đề mặc định theo các kỳ thi gần đây: mỗi môn 150 phút, 30 câu trắc nghiệm (30 điểm) và bài tập tình huống (70 điểm), đạt từ 50/100. TT 109/2026/TT-BTC chuyển sang cơ chế đánh giá năng lực nên cấu trúc kỳ 2027 có thể thay đổi; chỉnh lại trong data/catalog.json khi có quy chế chính thức.",
+   "note": "Cấu trúc đề mặc định theo các kỳ thi gần đây: mỗi môn 150 phút, 30 câu trắc nghiệm (30 điểm) và bài tập (70 điểm), đạt từ 50/100. Môn Thuế: 3 bài tính toán gồm GTGT 25 điểm, TNCN 20 điểm, TNDN 25 điểm. TT 109/2026/TT-BTC chuyển sang cơ chế đánh giá năng lực nên cấu trúc kỳ 2027 có thể thay đổi; chỉnh lại trong data/catalog.json khi có quy chế chính thức.",
    "subjects": [
     {
      "id": "thue",
@@ -38,6 +38,23 @@
        "count": 2,
        "points": 70
       },
+      "slots": [
+       {
+        "topic": "gtgt",
+        "name": "Thuế GTGT",
+        "points": 25
+       },
+       {
+        "topic": "tncn",
+        "name": "Thuế TNCN",
+        "points": 20
+       },
+       {
+        "topic": "tndn",
+        "name": "Thuế TNDN",
+        "points": 25
+       }
+      ],
       "essayPoints": 7,
       "weights": {
        "qlt": 2,

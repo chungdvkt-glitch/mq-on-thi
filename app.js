@@ -2,7 +2,7 @@
    Nội dung nằm trong data/: catalog.json liệt kê kỳ thi → môn → file gói câu hỏi.
    Thêm chứng chỉ mới = thêm 1 mục trong catalog.json + các file môn, không sửa code. */
 'use strict';
-const APP_VERSION = '1.5.0';
+const APP_VERSION = '1.6.0';
 const STORE_KEY = 'mqonthi.v1';
 const DAY = 86400000;
 
@@ -110,7 +110,7 @@ route(/^\/s\/([^/]+)$/, async sid => {
     topics += `<a class="tile" href="#/s/${sid}/${tp.id}">${chip(tp.id)}<div class="row"><b>${esc(tp.name)}</b><span class="small muted">${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div></a>`;
   }
   view(`<div class="card"><h1>${esc(s.name)}</h1><p class="muted small">${esc(s.scope || '')}</p>
-  <p class="small">Đề tổng hợp cả môn: ${t.minutes || '?'} phút · ${t.mcq?.count || 0} câu trắc nghiệm + tự luận · đạt từ ${t.pass || 50}/100. Muốn thi riêng một sắc thuế, chọn chuyên đề bên dưới rồi bấm Thi thử.</p>
+  <p class="small">Đề tổng hợp cả môn: ${t.minutes || '?'} phút · ${t.mcq?.count || 0} câu trắc nghiệm + ${t.slots ? t.slots.length + ' bài tập tính toán (' + t.slots.map(x => esc(x.name)).join(', ') + ')' : 'tự luận'} · đạt từ ${t.pass || 50}/100. Muốn thi riêng một sắc thuế, chọn chuyên đề bên dưới rồi bấm Thi thử.</p>
   <a class="btn primary block" href="#/mock/${sid}">Thi thử tổng hợp cả môn</a></div>
   <h2>Chọn chuyên đề để học</h2><div class="grid">${topics}</div>`);
 });

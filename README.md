@@ -37,7 +37,7 @@ Mẫu file môn:
 - `review: true` hiện nhãn "Cần duyệt lại".
 - Không đổi `id` của câu đã có, vì tiến độ học gắn theo `id`.
 
-Cấu hình đề thi thử trong `catalog.json`: `minutes`, `pass`, `mcq.count`, `mcq.points`, `exercises.count`, `exercises.points`, `weights` (tỷ trọng câu theo chuyên đề).
+Cấu hình đề thi thử trong `catalog.json`: `minutes`, `pass`, `mcq.count`, `mcq.points`, `exercises.count`, `exercises.points`, `weights` (tỷ trọng câu theo chuyên đề). `slots` (nếu có): cấu trúc tự luận cố định của đề tổng hợp, mỗi ô `{topic, name, points}` lấy 1 bài tính toán của chuyên đề đó; tổng `points` phải bằng 100 trừ điểm trắc nghiệm. Không khai `slots` thì đề lấy bài tự luận ngẫu nhiên theo `essayPoints`.
 
 ## Dữ liệu cá nhân
 Tiến độ lưu trong trình duyệt của từng máy (localStorage), không gửi đi đâu. Dùng Cài đặt → Xuất/Nhập sao lưu để chuyển giữa các máy.
