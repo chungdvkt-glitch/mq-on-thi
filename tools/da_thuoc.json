@@ -1,0 +1,399 @@
+{
+ "_ghi_chu": "Câu/bài anh Chung đã thuộc, bị loại khỏi ngân hàng (tools/ap_dung_da_thuoc.py). 'thay' là mã câu/bài mới thay thế.",
+ "dai-ly-thue/thue": {
+  "questions": [
+   {
+    "id": "d1q-12",
+    "thay": "d1q-12-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q4",
+    "thay": "q4-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q18",
+    "thay": "q18-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-7",
+    "thay": "d1q-7-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q6",
+    "thay": "q6-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q5",
+    "thay": "q5-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d4t-17",
+    "thay": "d4t-17-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-4",
+    "thay": "d1q-4-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-2",
+    "thay": "d1q-2-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d4t-16",
+    "thay": "d4t-16-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q12",
+    "thay": "q12-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q7",
+    "thay": "q7-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q8",
+    "thay": "q8-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d4t-18",
+    "thay": "d4t-18-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-3",
+    "thay": "d1q-3-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q2",
+    "thay": "q2-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-6",
+    "thay": "d1q-6-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-1",
+    "thay": "d1q-1-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-5",
+    "thay": "d1q-5-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d4t-20",
+    "thay": "d4t-20-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-14",
+    "thay": "d1q-14-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q13",
+    "thay": "q13-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q1",
+    "thay": "q1-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1q-15",
+    "thay": "d1q-15-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-1",
+    "thay": "d1h-1-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-21",
+    "thay": "d1h-21-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-5",
+    "thay": "d1h-5-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q26",
+    "thay": "q26-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q21",
+    "thay": "q21-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-17",
+    "thay": "d1h-17-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "bs2t-2",
+    "thay": "bs2t-2-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-9",
+    "thay": "d1h-9-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q22",
+    "thay": "q22-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q23",
+    "thay": "q23-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-3",
+    "thay": "d1h-3-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-4",
+    "thay": "d1h-4-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-10",
+    "thay": "d1h-10-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-11",
+    "thay": "d1h-11-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-13",
+    "thay": "d1h-13-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-7",
+    "thay": "d1h-7-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-6",
+    "thay": "d1h-6-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1h-22",
+    "thay": "d1h-22-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d4t-2",
+    "thay": "d4t-2-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-35",
+    "thay": "d1g-35-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-33",
+    "thay": "d1g-33-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-26",
+    "thay": "d1g-26-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-10",
+    "thay": "d1g-10-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-2",
+    "thay": "d1g-2-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q35",
+    "thay": "q35-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-20",
+    "thay": "d1g-20-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d1g-9",
+    "thay": "d1g-9-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d4t-4",
+    "thay": "d4t-4-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d2n-5",
+    "thay": "d2n-5-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q61",
+    "thay": "q61-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d2n-2",
+    "thay": "d2n-2-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d2n-4",
+    "thay": "d2n-4-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q39",
+    "thay": "q39-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d2d-11",
+    "thay": "d2d-11-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "d2p-11",
+    "thay": "d2p-11-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "q59",
+    "thay": "q59-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   }
+  ],
+  "exercises": [
+   {
+    "id": "bt-p-05-003",
+    "thay": "bt-p-05-003-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "bt-q-06-004",
+    "thay": "bt-q-06-004-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "x1",
+    "thay": "x1-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "bt-q-01-001",
+    "thay": "bt-q-01-001-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   },
+   {
+    "id": "bt-g-05-003",
+    "thay": "bt-g-05-003-m2701",
+    "dot": "01/2027",
+    "nguon": "MQ-OnThi-saoluu-2026-12-27.json"
+   }
+  ]
+ }
+}

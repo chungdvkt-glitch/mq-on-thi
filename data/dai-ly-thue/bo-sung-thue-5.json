@@ -1515,16 +1515,17 @@
   {
    "id": "b13-khac-5",
    "topic": "khac",
-   "q": "Mức thuế BVMT đối với xăng (trừ etanol) áp dụng trong năm 2026 là:",
+   "q": "Từ 01/01/2027 đến hết 31/3/2027, mức thuế BVMT đối với xăng (trừ etanol) áp dụng là:",
    "options": [
-    "1.000 đồng/lít",
     "2.000 đồng/lít",
+    "0 đồng/lít",
     "4.000 đồng/lít",
     "3.000 đồng/lít"
    ],
    "answer": 1,
-   "explain": "Năm 2026: xăng 2.000 đồng/lít; từ 01/01/2027 theo văn bản hiện có là 4.000 đồng/lít.",
-   "ref": "NQ 109/2025/UBTVQH15"
+   "explain": "NQ 19/2026/QH16 đưa thuế BVMT xăng về 0 đồng/lít từ 16/4/2026; NQ 43/2026/NQ-CP kéo dài đến 31/12/2026 và NQ 54/2026/NQ-CP kéo dài đến hết 31/3/2027. Trước 16/4/2026 là 2.000 đồng/lít (NQ 109/2025/UBTVQH15).",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b13-khac-6",
@@ -2495,7 +2496,7 @@
   {
    "id": "b13-khac-33",
    "topic": "khac",
-   "q": "Doanh nghiệp đầu mối nhập khẩu 250.000 lít xăng không pha etanol, mức thuế BVMT năm 2026 là 2.000 đồng/lít. Thuế BVMT phải nộp là:",
+   "q": "Doanh nghiệp đầu mối nhập khẩu 250.000 lít xăng không pha etanol, mức thuế BVMT cho trong đề là 2.000 đồng/lít. Thuế BVMT phải nộp là:",
    "options": [
     "50 triệu đồng",
     "1.000 triệu đồng",
@@ -2503,13 +2504,14 @@
     "500 triệu đồng"
    ],
    "answer": 3,
-   "explain": "250.000 × 2.000 đồng = 500 triệu đồng; mức thuế tuyệt đối, thu một lần.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "250.000 × 2.000 đồng = 500 triệu đồng; mức thuế tuyệt đối, thu một lần. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b13-khac-34",
    "topic": "khac",
-   "q": "Doanh nghiệp đầu mối nhập khẩu 480.000 lít dầu diesel, mức thuế BVMT năm 2026 là 1.000 đồng/lít. Thuế BVMT phải nộp là:",
+   "q": "Doanh nghiệp đầu mối nhập khẩu 480.000 lít dầu diesel, mức thuế BVMT cho trong đề là 1.000 đồng/lít. Thuế BVMT phải nộp là:",
    "options": [
     "528 triệu đồng",
     "48 triệu đồng",
@@ -2517,13 +2519,14 @@
     "960 triệu đồng"
    ],
    "answer": 2,
-   "explain": "480.000 × 1.000 đồng = 480 triệu đồng; mức thuế tuyệt đối, thu một lần.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "480.000 × 1.000 đồng = 480 triệu đồng; mức thuế tuyệt đối, thu một lần. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b13-khac-35",
    "topic": "khac",
-   "q": "Doanh nghiệp đầu mối nhập khẩu 150.000 lít dầu hỏa, mức thuế BVMT năm 2026 là 600 đồng/lít. Thuế BVMT phải nộp là:",
+   "q": "Doanh nghiệp đầu mối nhập khẩu 150.000 lít dầu hỏa, mức thuế BVMT cho trong đề là 600 đồng/lít. Thuế BVMT phải nộp là:",
    "options": [
     "90 triệu đồng",
     "99 triệu đồng",
@@ -2531,8 +2534,9 @@
     "9 triệu đồng"
    ],
    "answer": 0,
-   "explain": "150.000 × 600 đồng = 90 triệu đồng; mức thuế tuyệt đối, thu một lần.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "150.000 × 600 đồng = 90 triệu đồng; mức thuế tuyệt đối, thu một lần. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b13-khac-36",

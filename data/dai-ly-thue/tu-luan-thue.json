@@ -75,7 +75,7 @@
      "explain": "126 − 270,4 − 30 = −174,4"
     }
    ],
-   "solution": "Đầu vào được khấu trừ = 110 + 160 + 0,4 = 270,4. Đầu ra = 120 + 2 + 4 = 126.\nThuế phải nộp = 126 − 270,4 − 30 = −174,4: không phát sinh số phải nộp, còn được khấu trừ 174,4 chuyển tháng 4.\nTờ khai 01/GTGT: thuế kỳ trước chuyển sang 30; đầu vào được khấu trừ 270,4; doanh thu 0% 500; doanh thu 10% 1.220 (gồm 20 biếu tặng); doanh thu 8% 50; thuế đầu ra 126; còn được khấu trừ chuyển kỳ sau 174,4.\nGhi chú: mức 8% áp dụng đến 31/12/2026 theo NQ 204/2025/QH15, kiểm tra lại khi thi năm 2027. Lưu ý: mức giảm còn 8% theo NQ 204/2025 chỉ áp dụng đến hết 31/12/2026; từ 2027 nếu không được gia hạn thì áp 10%.",
+   "solution": "Đầu vào được khấu trừ = 110 + 160 + 0,4 = 270,4. Đầu ra = 120 + 2 + 4 = 126.\nThuế phải nộp = 126 − 270,4 − 30 = −174,4: không phát sinh số phải nộp, còn được khấu trừ 174,4 chuyển tháng 4.\nTờ khai 01/GTGT: thuế kỳ trước chuyển sang 30; đầu vào được khấu trừ 270,4; doanh thu 0% 500; doanh thu 10% 1.220 (gồm 20 biếu tặng); doanh thu 8% 50; thuế đầu ra 126; còn được khấu trừ chuyển kỳ sau 174,4.\nGhi chú: mức 8% áp dụng đến 31/12/2026 theo NQ 204/2025/QH15, từ 01/01/2027 đã hết giảm, trở lại 10%. Lưu ý: mức giảm còn 8% theo NQ 204/2025 chỉ áp dụng đến hết 31/12/2026; từ 2027 nếu không được gia hạn thì áp 10%.",
    "ref": "Luật Thuế GTGT 48/2024/QH15; NĐ 181/2025/NĐ-CP; NQ 204/2025/QH15",
    "topic": "gtgt"
   },
@@ -11332,7 +11332,7 @@
     }
    ],
    "points": 3.6,
-   "solution": "a) BVMT = 100.000 × 2.000 đồng = 200 triệu đồng.\nPhải trừ BVMT trước khi tách TTĐB: (24.000 − 2.000) / (1 + 10%) = 20.000 đồng/lít. TTĐB = 100.000 × 20.000 × 10% = 200 triệu đồng.\nGTGT tính trên giá đã gồm cả BVMT và TTĐB: 2.400 × 10% = 240 triệu đồng.\nb) BVMT = 50.000 × 1.000 đồng = 50 triệu đồng. GTGT = 50.000 × 19.000 × 10% = 95 triệu đồng. Dầu diesel không thuộc đối tượng chịu TTĐB; chỉ xăng các loại chịu.\nc) Giá bán chưa GTGT = 20.000 + 2.000 (TTĐB) + 4.000 (BVMT) = 26.000 đồng/lít. GTGT = 100.000 × 26.000 × 10% = 260 triệu đồng, tăng 20 triệu dù giá gốc không đổi, vì GTGT tính chồng lên BVMT.\nd) Không. BVMT và TTĐB thu một lần ở khâu sản xuất, nhập khẩu. Cửa hàng bán lẻ chỉ tính GTGT.\nBẪY: lấy 24.000 / 1,1 mà quên trừ BVMT.\nLưu ý: mức BVMT xăng dầu năm 2027 có thể được điều chỉnh, xem lại trước kỳ thi.",
+   "solution": "a) BVMT = 100.000 × 2.000 đồng = 200 triệu đồng.\nPhải trừ BVMT trước khi tách TTĐB: (24.000 − 2.000) / (1 + 10%) = 20.000 đồng/lít. TTĐB = 100.000 × 20.000 × 10% = 200 triệu đồng.\nGTGT tính trên giá đã gồm cả BVMT và TTĐB: 2.400 × 10% = 240 triệu đồng.\nb) BVMT = 50.000 × 1.000 đồng = 50 triệu đồng. GTGT = 50.000 × 19.000 × 10% = 95 triệu đồng. Dầu diesel không thuộc đối tượng chịu TTĐB; chỉ xăng các loại chịu.\nc) Giá bán chưa GTGT = 20.000 + 2.000 (TTĐB) + 4.000 (BVMT) = 26.000 đồng/lít. GTGT = 100.000 × 26.000 × 10% = 260 triệu đồng, tăng 20 triệu dù giá gốc không đổi, vì GTGT tính chồng lên BVMT.\nd) Không. BVMT và TTĐB thu một lần ở khâu sản xuất, nhập khẩu. Cửa hàng bán lẻ chỉ tính GTGT.\nBẪY: lấy 24.000 / 1,1 mà quên trừ BVMT.\nLưu ý: thực tế từ 16/4/2026 đến hết 31/3/2027 mức BVMT xăng dầu là 0 đồng/lít (NQ 19/2026/QH16, NQ 54/2026/NQ-CP); đề cho mức thuế để luyện cách tính.",
    "ref": "Luật Thuế TTĐB 66/2025/QH15 (VBHN 111); NĐ 360/2025/NĐ-CP; Luật Thuế BVMT 57/2010/QH12"
   },
   {

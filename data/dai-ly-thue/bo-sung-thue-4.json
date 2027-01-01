@@ -125,9 +125,10 @@
    "id": "ng-n16",
    "topic": "gtgt",
    "title": "BẢNG NGƯỠNG 2 – Các mốc thời gian",
-   "body": "• Phương pháp tính thuế: ổn định 02 năm liên tục. Doanh thu xét ngưỡng 1 tỷ: tháng 11 năm trước đến tháng 10 năm nay, hoặc quý 4 năm trước đến quý 3 năm nay.\n• Kỳ khai (tháng/quý): ổn định trọn năm dương lịch; muốn chuyển từ tháng sang quý gửi văn bản chậm nhất 31/01.\n• Hoàn thuế hàng chịu 5%: sau 12 tháng hoặc 04 quý liên tục.\n• Hoàn thuế dự án đầu tư: nộp hồ sơ trong 01 năm từ ngày dự án, giai đoạn, hạng mục hoàn thành.\n• Điện, nước, viễn thông theo kỳ: thời điểm xác định thuế chậm nhất ngày 07 tháng sau, hoặc 07 ngày từ khi kết thúc kỳ quy ước. Cước kết nối viễn thông: không quá 02 tháng.\n• Khai sót đầu vào: khai bổ sung trước khi có quyết định kiểm tra, thanh tra, trong 05 năm.\n• Hạn nộp tờ khai: tháng – ngày 20 tháng sau; quý – ngày cuối tháng đầu quý sau.\n• Thuế suất 8% (NQ 204/2025): hết ngày 31/12/2026. Đến 21/12/2026 chưa thấy văn bản gia hạn, từ 01/01/2027 trở về 10%.",
+   "body": "• Phương pháp tính thuế: ổn định 02 năm liên tục. Doanh thu xét ngưỡng 1 tỷ: tháng 11 năm trước đến tháng 10 năm nay, hoặc quý 4 năm trước đến quý 3 năm nay.\n• Kỳ khai (tháng/quý): ổn định trọn năm dương lịch; muốn chuyển từ tháng sang quý gửi văn bản chậm nhất 31/01.\n• Hoàn thuế hàng chịu 5%: sau 12 tháng hoặc 04 quý liên tục.\n• Hoàn thuế dự án đầu tư: nộp hồ sơ trong 01 năm từ ngày dự án, giai đoạn, hạng mục hoàn thành.\n• Điện, nước, viễn thông theo kỳ: thời điểm xác định thuế chậm nhất ngày 07 tháng sau, hoặc 07 ngày từ khi kết thúc kỳ quy ước. Cước kết nối viễn thông: không quá 02 tháng.\n• Khai sót đầu vào: khai bổ sung trước khi có quyết định kiểm tra, thanh tra, trong 05 năm.\n• Hạn nộp tờ khai: tháng – ngày 20 tháng sau; quý – ngày cuối tháng đầu quý sau.\n• Thuế suất 8% (NQ 204/2025): hết ngày 31/12/2026, không được gia hạn; từ 01/01/2027 trở về 10%, cơ sở tính theo tỷ lệ % doanh thu cũng hết giảm 20%.",
    "ref": "Điều 16, 21, 30, 31 NĐ 181/2025/NĐ-CP (VBHN 67/2026/VBHN-NĐ-BTC); Điều 14, 15 Luật Thuế GTGT; khoản 5 Điều 12 Luật QLT 108/2025/QH15; Điều 10 NĐ 252/2026/NĐ-CP; Điều 19 TT 89/2026/TT-BTC; NQ 204/2025/QH15",
-   "pin": true
+   "pin": true,
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "ng-n17",
@@ -141,9 +142,10 @@
    "id": "ng-n18",
    "topic": "qlt",
    "title": "BẢNG NGƯỠNG 2 – Nợ thuế, cưỡng chế, xuất cảnh",
-   "body": "• Tiền chậm nộp: 0,03%/ngày.\n• Quá hạn 30 ngày chưa nộp: cơ quan thuế gửi thông báo nợ.\n• Nợ quá 90 ngày: bị cưỡng chế, công khai thông tin.\n• Chưa cưỡng chế khi tổng nợ thuộc diện cưỡng chế không quá 3 triệu đồng (tổ chức), 1 triệu đồng (hộ, cá nhân).\n• Nộp dần nợ: tối đa 12 tháng, phải có bảo lãnh của tổ chức tín dụng.\n• Khấu trừ lương để cưỡng chế: 10%–30% tiền lương tháng; thu nhập khác không quá 50%.\n• Đang bị ngừng hóa đơn mà xin dùng từng lần: nộp ngay ít nhất 18% giá trị thanh toán trên hóa đơn.\n• Tạm hoãn xuất cảnh: cá nhân, chủ HKD nợ từ 50 triệu và quá hạn từ 120 ngày; người đại diện, chủ sở hữu hưởng lợi của DN, HTX nợ từ 500 triệu và quá hạn từ 120 ngày; không hoạt động tại địa chỉ đăng ký quá 120 ngày từ khi có thông báo. Báo trước 30 ngày.\n• Người nước ngoài, người ra nước ngoài định cư: còn nợ quá hạn là bị tạm hoãn, không có ngưỡng tiền.\n• Xóa nợ: nợ quá 10 năm, đã cưỡng chế hết biện pháp mà không thu được.",
+   "body": "• Tiền chậm nộp: 0,03%/ngày.\n• Quá hạn 30 ngày chưa nộp: cơ quan thuế gửi thông báo nợ.\n• Nợ quá 90 ngày: bị cưỡng chế, công khai thông tin.\n• Chưa cưỡng chế khi tổng nợ thuộc diện cưỡng chế không quá 3 triệu đồng (tổ chức), 1 triệu đồng (hộ, cá nhân).\n• Nộp dần nợ: tối đa 12 tháng, phải có bảo lãnh của tổ chức tín dụng.\n• Khấu trừ lương để cưỡng chế: 10%–30% tiền lương tháng; thu nhập khác không quá 50%.\n• Đang bị ngừng hóa đơn mà xin dùng từng lần: nộp ngay ít nhất 18% giá trị thanh toán trên hóa đơn.\n• Tạm hoãn xuất cảnh: cá nhân, chủ HKD nợ từ 50 triệu và quá hạn từ 120 ngày; người đại diện, chủ sở hữu hưởng lợi của DN, HTX nợ từ 500 triệu và quá hạn từ 120 ngày; không hoạt động tại địa chỉ đăng ký quá 120 ngày từ khi có thông báo. Báo trước 30 ngày.\n• Người nước ngoài, người ra nước ngoài định cư: còn nợ quá hạn là bị tạm hoãn, không có ngưỡng tiền.\n• Xóa nợ (điểm c khoản 1 Điều 21 Luật 108/2025): nợ quá 10 năm kể từ ngày hết thời hạn nộp thuế, đã áp dụng biện pháp cưỡng chế thu hồi giấy chứng nhận đăng ký doanh nghiệp, giấy phép mà không có khả năng thu hồi.",
    "ref": "Điều 16, 21, 48 Luật QLT 108/2025/QH15; Điều 4, 28, 65, 67, 69 NĐ 252/2026/NĐ-CP",
-   "pin": true
+   "pin": true,
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "ng-n19",
@@ -205,10 +207,11 @@
    "id": "ng-n26",
    "topic": "khac",
    "title": "BẢNG NGƯỠNG 2 – Thuế BVMT, tài nguyên, lệ phí môn bài",
-   "body": "THUẾ BVMT xăng dầu (đồng/lít, mỡ nhờn đồng/kg): năm 2026 | từ 01/01/2027\n• Xăng (trừ etanol): 2.000 | 4.000\n• Nhiên liệu bay: 1.500 | 3.000\n• Dầu diesel: 1.000 | 2.000\n• Dầu hỏa: 600 | 1.000\n• Dầu mazut, dầu nhờn, mỡ nhờn: 1.000 | 2.000\n• Khung của Luật: túi ni lông 30.000–50.000 đồng/kg; than 10.000–50.000 đồng/tấn (than antraxit 20.000–50.000, than khác 10.000–30.000); HCFC 1.000–5.000 đồng/kg.\nĐề thi thường cho sẵn mức thuế trong đề; mức 2027 có thể được điều chỉnh, cần xem lại trước kỳ thi.\nTHUẾ TÀI NGUYÊN: khai thác thủ công, phân tán, sản lượng dự kiến dưới 200 triệu đồng/năm thì khoán sản lượng. Khung thuế suất: vàng 9–25%; than 4–20%; đất san lấp 3–10%; đá, cát, sỏi 5–15%; nước mặt 1–3%; nước dưới đất 3–8%; dầu thô 6–40%. Hải sản tự nhiên: miễn.\nLỆ PHÍ MÔN BÀI: bỏ từ 01/01/2026.",
-   "ref": "NQ 109/2025/UBTVQH15; NQ 579/2018/UBTVQH14; Điều 8 Luật Thuế BVMT 57/2010/QH12; Điều 5, 7, 9 Luật Thuế tài nguyên (VBHN 23/VBHN-VPQH); khoản 7 Điều 10 NQ 198/2025/QH15",
+   "body": "THUẾ BVMT xăng dầu (đồng/lít; mỡ nhờn đồng/kg):\n• 01/01/2026 đến 15/4/2026 (NQ 109/2025/UBTVQH15): xăng (trừ etanol) 2.000; nhiên liệu bay 1.500; dầu diesel 1.000; dầu hỏa 600; dầu mazut, dầu nhờn, mỡ nhờn 1.000.\n• Từ 16/4/2026 đến hết 31/3/2027 (NQ 19/2026/QH16, kéo dài bởi NQ 43/2026/NQ-CP và NQ 54/2026/NQ-CP): xăng (trừ etanol), dầu diesel, dầu hỏa, dầu mazut, nhiên liệu bay 0 đồng/lít. Cùng kỳ: thuế TTĐB xăng 0% (NQ 45/2026/NQ-CP, 01/11/2026–31/3/2027); thuế nhập khẩu ưu đãi xăng, dầu 0%.\n• Hết thời hạn giảm, nếu không có văn bản mới: biểu thuế NQ 579/2018/UBTVQH14: xăng 4.000; nhiên liệu bay 3.000; dầu diesel 2.000; dầu hỏa 1.000; dầu mazut, dầu nhờn 2.000; mỡ nhờn 2.000 đồng/kg.\n• Khung của Luật: túi ni lông 30.000–50.000 đồng/kg; than 10.000–50.000 đồng/tấn (than antraxit 20.000–50.000, than khác 10.000–30.000); HCFC 1.000–5.000 đồng/kg.\nĐề thi thường cho sẵn mức thuế trong đề; kiểm tra văn bản gia hạn sau 31/3/2027.\nTHUẾ TÀI NGUYÊN: khai thác thủ công, phân tán, sản lượng dự kiến dưới 200 triệu đồng/năm thì khoán sản lượng. Khung thuế suất: vàng 9–25%; than 4–20%; đất san lấp 3–10%; đá, cát, sỏi 5–15%; nước mặt 1–3%; nước dưới đất 3–8%; dầu thô 6–40%. Hải sản tự nhiên: miễn.\nLỆ PHÍ MÔN BÀI: bỏ từ 01/01/2026. NQ 63/2026/QH16: xóa nợ lệ phí môn bài và tiền chậm nộp cho người nộp thuế ngừng hoạt động chưa chấm dứt mã số thuế hoặc không hoạt động tại địa chỉ đăng ký tính đến hết 23/10/2026; không phải lập hồ sơ.",
+   "ref": "NQ 109/2025/UBTVQH15; NQ 579/2018/UBTVQH14; Điều 8 Luật Thuế BVMT 57/2010/QH12; Điều 5, 7, 9 Luật Thuế tài nguyên (VBHN 23/VBHN-VPQH); khoản 7 Điều 10 NQ 198/2025/QH15; NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP; NQ 63/2026/QH16",
    "pin": true,
-   "review": true
+   "review": true,
+   "checked": "NotebookLM 01/01/2027"
   }
  ],
  "cards": [

@@ -1,5 +1,5 @@
 {
- "updated": "29/12/2026 (bản 22 – đề thi thử tổng hợp môn Thuế: 30 câu trắc nghiệm + 3 bài tính toán GTGT, TNCN, TNDN)",
+ "updated": "01/01/2027 (cập nhật tháng 1/2027: hết giảm GTGT 8%, thuế xăng dầu quý I/2027, NQ 63/2026, Luật 28/2026; thay 60 câu và 5 bài đã thuộc; thêm 11 câu, 3 bài mới)",
  "exams": [
   {
    "id": "dai-ly-thue",
@@ -24,7 +24,8 @@
       "data/dai-ly-thue/bo-sung-thue-7.json",
       "data/dai-ly-thue/bo-sung-thue-8.json",
       "data/dai-ly-thue/bo-sung-thue-9.json",
-      "data/dai-ly-thue/bo-sung-thue-10.json"
+      "data/dai-ly-thue/bo-sung-thue-10.json",
+      "data/dai-ly-thue/bo-sung-thue-11.json"
      ],
      "scope": "Quản lý thuế, hóa đơn điện tử, GTGT, TNDN, TNCN, hộ kinh doanh, thuế nhà thầu nước ngoài.",
      "exam": {

@@ -1971,13 +1971,14 @@
     "Dịch vụ ngân hàng"
    ],
    "answer": 2,
-   "explain": "Loại trừ: viễn thông, tài chính, ngân hàng, bảo hiểm, bất động sản, kim loại, khai khoáng, hàng chịu TTĐB.",
-   "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026)"
+   "explain": "Loại trừ: viễn thông, tài chính, ngân hàng, bảo hiểm, bất động sản, kim loại, khai khoáng, hàng chịu TTĐB. Từ 01/01/2027 chính sách giảm đã hết, quần áo trở lại 10%.",
+   "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026)",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14a-gtgt-23",
    "topic": "gtgt",
-   "q": "Công ty bán bàn ghế gỗ giao hàng ngày 04/01/2027. Theo quy định đến 21/12/2026, thuế suất GTGT là:",
+   "q": "Công ty bán bàn ghế gỗ giao hàng ngày 04/01/2027. Thuế suất GTGT là:",
    "options": [
     "5%",
     "0%",
@@ -1985,8 +1986,9 @@
     "8%"
    ],
    "answer": 2,
-   "explain": "Mức 8% theo NQ 204/2025 hết ngày 31/12/2026; đề thi 2027 cần kiểm tra có văn bản gia hạn hay không.",
-   "ref": "Luật Thuế GTGT (VBHN 114); NĐ 181/2025/NĐ-CP (VBHN 67/2026)"
+   "explain": "Mức 8% theo NQ 204/2025/QH15 chỉ áp dụng đến hết 31/12/2026 và không được gia hạn; từ 01/01/2027 áp dụng 10%.",
+   "ref": "Khoản 1 Điều 1 NQ 204/2025/QH15; Luật Thuế GTGT (VBHN 114)",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14a-gtgt-24",
@@ -4973,7 +4975,7 @@
   {
    "id": "b14a-khac-31",
    "topic": "khac",
-   "q": "Mức thuế BVMT đối với dầu diesel năm 2026 là:",
+   "q": "Theo NQ 109/2025/UBTVQH15 (áp dụng từ 01/01/2026 đến trước khi NQ 19/2026/QH16 có hiệu lực ngày 16/4/2026), mức thuế BVMT đối với dầu diesel là:",
    "options": [
     "500 đồng/lít",
     "1.000 đồng/lít",
@@ -4981,13 +4983,14 @@
     "2.000 đồng/lít"
    ],
    "answer": 1,
-   "explain": "Xăng 2.000; diesel 1.000; dầu hỏa 600; nhiên liệu bay 1.500.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "NQ 109/2025: xăng 2.000; diesel 1.000; dầu hỏa 600; nhiên liệu bay 1.500. Từ 16/4/2026 đến hết 31/3/2027: xăng, diesel, dầu hỏa, mazut, nhiên liệu bay 0 đồng/lít (NQ 19/2026/QH16, NQ 43/2026/NQ-CP, NQ 54/2026/NQ-CP).",
+   "ref": "NQ 109/2025/UBTVQH15; NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14a-khac-32",
    "topic": "khac",
-   "q": "Mức thuế BVMT đối với nhiên liệu bay năm 2026 là:",
+   "q": "Theo NQ 109/2025/UBTVQH15 (áp dụng từ 01/01/2026 đến trước ngày 16/4/2026), mức thuế BVMT đối với nhiên liệu bay là:",
    "options": [
     "2.000 đồng/lít",
     "1.000 đồng/lít",
@@ -4995,13 +4998,14 @@
     "1.500 đồng/lít"
    ],
    "answer": 3,
-   "explain": "Nhiên liệu bay năm 2026: 1.500; từ 2027 là 3.000 theo nghị quyết hiện có.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "NQ 109/2025: nhiên liệu bay 1.500 đồng/lít. Từ 16/4/2026 đến hết 31/3/2027: 0 đồng/lít (NQ 19/2026/QH16, kéo dài bởi NQ 43, 54/2026/NQ-CP). Hết giảm, nếu không có văn bản mới: 3.000 theo NQ 579/2018/UBTVQH14.",
+   "ref": "NQ 109/2025/UBTVQH15; NQ 579/2018/UBTVQH14; NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "review": true
   },
   {
    "id": "b14a-khac-33",
    "topic": "khac",
-   "q": "Theo nghị quyết hiện có, mức thuế BVMT đối với xăng từ 01/01/2027 là:",
+   "q": "Khi hết thời hạn áp dụng mức 0 đồng/lít (sau 31/3/2027), nếu không có văn bản mới, mức thuế BVMT đối với xăng (trừ etanol) trở về theo NQ 579/2018/UBTVQH14 là:",
    "options": [
     "2.000 đồng/lít",
     "4.000 đồng/lít",
@@ -5009,8 +5013,9 @@
     "1.000 đồng/lít"
    ],
    "answer": 1,
-   "explain": "Cần kiểm tra lại trước kỳ thi vì mức 2027 có thể được điều chỉnh.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "Quý I/2027 xăng 0 đồng/lít (NQ 19/2026/QH16, NQ 54/2026/NQ-CP). Hết thời hạn, nếu không gia hạn thì áp dụng biểu thuế NQ 579/2018/UBTVQH14: xăng 4.000 đồng/lít.",
+   "ref": "NQ 579/2018/UBTVQH14; NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14a-khac-34",
@@ -9075,7 +9080,7 @@
   {
    "id": "b14b-khac-24",
    "topic": "khac",
-   "q": "Năm 2026, doanh nghiệp đầu mối nhập khẩu 90.000 lít dầu diesel. Thuế BVMT là:",
+   "q": "Doanh nghiệp đầu mối nhập khẩu 90.000 lít dầu diesel, mức thuế BVMT cho trong đề là 1.000 đồng/lít. Thuế BVMT là:",
    "options": [
     "180 triệu đồng",
     "135 triệu đồng",
@@ -9083,8 +9088,9 @@
     "90 triệu đồng"
    ],
    "answer": 3,
-   "explain": "90.000 × 1.000 đồng = 90 triệu.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "90.000 × 1.000 đồng = 90 triệu. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14b-khac-25",
@@ -9103,7 +9109,7 @@
   {
    "id": "b14b-khac-26",
    "topic": "khac",
-   "q": "Năm 2026, doanh nghiệp đầu mối nhập khẩu 70.000 lít dầu hỏa. Thuế BVMT là:",
+   "q": "Doanh nghiệp đầu mối nhập khẩu 70.000 lít dầu hỏa, mức thuế BVMT cho trong đề là 600 đồng/lít. Thuế BVMT là:",
    "options": [
     "70 triệu đồng",
     "42 triệu đồng",
@@ -9111,13 +9117,14 @@
     "105 triệu đồng"
    ],
    "answer": 1,
-   "explain": "70.000 × 600 đồng = 42 triệu.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "70.000 × 600 đồng = 42 triệu. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14b-khac-27",
    "topic": "khac",
-   "q": "Năm 2026, doanh nghiệp bán 100.000 lít xăng E5 (chứa 5% etanol), mức thuế BVMT của xăng 2.000 đồng/lít. Thuế BVMT là:",
+   "q": "Doanh nghiệp bán 100.000 lít xăng E5 (chứa 5% etanol), mức thuế BVMT của xăng cho trong đề là 2.000 đồng/lít. Thuế BVMT là:",
    "options": [
     "190 triệu đồng",
     "95 triệu đồng",
@@ -9125,13 +9132,14 @@
     "200 triệu đồng"
    ],
    "answer": 0,
-   "explain": "Chỉ tính phần xăng hóa thạch 95%: 95.000 lít × 2.000.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "Chỉ tính phần xăng hóa thạch 95%: 95.000 lít × 2.000. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14b-khac-28",
    "topic": "khac",
-   "q": "Năm 2026, doanh nghiệp bán 300.000 lít xăng E10 (chứa 10% etanol), mức thuế BVMT của xăng 2.000 đồng/lít. Thuế BVMT là:",
+   "q": "Doanh nghiệp bán 300.000 lít xăng E10 (chứa 10% etanol), mức thuế BVMT của xăng cho trong đề là 2.000 đồng/lít. Thuế BVMT là:",
    "options": [
     "60 triệu đồng",
     "600 triệu đồng",
@@ -9139,8 +9147,9 @@
     "540 triệu đồng"
    ],
    "answer": 3,
-   "explain": "Chỉ tính phần xăng hóa thạch 90%: 270.000 lít × 2.000.",
-   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15"
+   "explain": "Chỉ tính phần xăng hóa thạch 90%: 270.000 lít × 2.000. (Đề cho mức thuế để luyện cách tính; thực tế từ 16/4/2026 đến hết 31/3/2027 thuế BVMT xăng, dầu diesel, dầu hỏa, mazut, nhiên liệu bay là 0 đồng/lít theo NQ 19/2026/QH16.)",
+   "ref": "Luật Thuế BVMT 57/2010/QH12; NQ 109/2025/UBTVQH15; NQ 19/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
   },
   {
    "id": "b14b-khac-29",

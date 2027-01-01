@@ -1,0 +1,1377 @@
+{
+ "notes": [
+  {
+   "id": "th27-n1",
+   "topic": "khac",
+   "pin": true,
+   "title": "XĂNG DẦU 2026–2027: thuế BVMT, TTĐB, nhập khẩu",
+   "body": "• NQ 19/2026/QH16 (12/4/2026; hiệu lực 16/4–30/6/2026): thuế BVMT xăng (trừ etanol), dầu diesel, dầu hỏa, dầu mazut, nhiên liệu bay 0 đồng/lít; TTĐB xăng 0%; xăng dầu không phải kê khai, tính nộp GTGT khi bán ra, nhập khẩu nhưng được khấu trừ đầu vào. Chính phủ được rút ngắn hoặc kéo dài thời hạn.\n• NQ 43/2026/NQ-CP (hiệu lực 01/10–31/12/2026): kéo dài phần BVMT, GTGT của NQ 19/2026 và thuế nhập khẩu ưu đãi (NQ 25/2026/NQ-CP, NĐ 72/2026/NĐ-CP) đến hết 31/12/2026; TTĐB xăng theo Luật 66/2025/QH15.\n• NQ 45/2026/NQ-CP (31/10/2026): TTĐB xăng các loại 0% từ 01/11/2026 đến hết 31/3/2027; sau đó theo Luật Thuế TTĐB 66/2025/QH15.\n• NQ 54/2026/NQ-CP (31/12/2026; hiệu lực 01/01/2027): kéo dài đến hết 31/3/2027 thuế BVMT 0 đồng/lít và thuế nhập khẩu ưu đãi 0% (xăng 10% → 0%; diesel, dầu nhiên liệu, nhiên liệu bay, kerosine 7% → 0%). Thuế GTGT xăng dầu theo Luật Thuế GTGT.\n• Hết giảm, nếu không có văn bản mới: BVMT theo NQ 579/2018/UBTVQH14 (xăng 4.000; nhiên liệu bay 3.000; diesel 2.000; dầu hỏa 1.000 đồng/lít).",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP; NĐ 72/2026/NĐ-CP; NQ 579/2018/UBTVQH14",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-n2",
+   "topic": "gtgt",
+   "pin": true,
+   "title": "HẾT HIỆU LỰC TỪ 01/01/2027",
+   "body": "• Giảm 2% thuế GTGT (10% còn 8%) theo NQ 204/2025/QH15, NĐ 174/2025/NĐ-CP: hết ngày 31/12/2026, không được gia hạn; trở lại 10%. Cơ sở tính theo tỷ lệ % trên doanh thu hết giảm 20% mức tỷ lệ.\n• Gia hạn nộp thuế, tiền thuê đất năm 2026 (NĐ 245/2026/NĐ-CP): các kỳ gia hạn kết thúc chậm nhất 30/12/2026.\n• Phân bổ thuế GTGT phải nộp cho các địa phương (khoản 2 Điều 74 NĐ 252/2026/NĐ-CP, khoản 2 Điều 100 TT 89/2026/TT-BTC): chỉ thực hiện đến hết 31/12/2026, trừ kinh doanh xổ số điện toán và trường hợp đặc thù.\n• Biên lai giấy tự in, đặt in theo NĐ 123/2020: chỉ dùng tiếp đến 31/12/2026 (Điều 44 NĐ 254/2026/NĐ-CP); từ 01/01/2027 tiêu hủy phần chưa dùng, chuyển sang biên lai điện tử.\n• Xăng dầu không phải kê khai GTGT (NQ 19/2026/QH16): hết 31/12/2026.",
+   "ref": "NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP; NĐ 245/2026/NĐ-CP; khoản 2 Điều 74 NĐ 252/2026/NĐ-CP; Điều 44 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-n3",
+   "topic": "qlt",
+   "title": "NQ 63/2026/QH16: xóa nợ lệ phí môn bài, tiền chậm nộp",
+   "body": "• Thông qua 21/11/2026; hiệu lực từ 21/11/2026 đến hết 30/6/2028.\n• Đối tượng: người nộp thuế ngừng hoạt động nhưng chưa hoàn thành thủ tục chấm dứt mã số thuế, hoặc không hoạt động tại địa chỉ đã đăng ký, tính đến hết 23/10/2026, do cơ quan thuế xác định.\n• Lệ phí môn bài: xóa nợ lệ phí môn bài và tiền chậm nộp lệ phí môn bài; người chưa kê khai thì không phải kê khai, nộp.\n• Tiền chậm nộp khác: chỉ xóa khi đã nộp đủ tiền thuế nợ gốc, tiền phạt (nếu có) và đã nộp hồ sơ khôi phục hoặc chấm dứt mã số thuế.\n• Không xóa tiền chậm nộp: trốn thuế, gian lận thuế, dùng hóa đơn, chứng từ bất hợp pháp; chi nhánh ngừng hoạt động khi doanh nghiệp vẫn hoạt động; có phát sinh kinh doanh, nghĩa vụ thuế trong thời gian đó (trừ bán, thanh lý tài sản để chấm dứt hoạt động đã nộp đủ thuế).\n• Không phải lập hồ sơ: thủ trưởng cơ quan thuế xóa nợ theo cơ sở dữ liệu, công khai trên trang thông tin điện tử.",
+   "ref": "Điều 1, 3, 4 NQ 63/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-n4",
+   "topic": "tndn",
+   "title": "Luật 28/2026/QH16: tiêu chí doanh nghiệp nhỏ và vừa",
+   "body": "• Thông qua 20/11/2026. Hiệu lực chung 01/7/2027; tiêu chí Điều 4 để hưởng chính sách thuế có hiệu lực từ 01/01/2027, thực hiện từ kỳ tính thuế năm 2027. Thay Luật Hỗ trợ DNNVV 04/2017/QH14.\n• Tiêu chí (Điều 4): lao động bình quân năm trước không quá 300 người và đáp ứng một trong hai: tổng nguồn vốn năm trước không quá 150 tỷ đồng hoặc tổng doanh thu năm trước không quá 400 tỷ đồng; xác định theo 3 lĩnh vực; Chính phủ quy định chi tiết (kể cả năm đầu thành lập).\n• Thuế (Điều 9): DN siêu nhỏ, nhỏ hưởng thuế suất TNDN thấp hơn mức thông thường; DNNVV miễn TNDN thời gian đầu mới thành lập (Luật 33/2026: 03 năm); DN doanh thu năm không quá 10 tỷ được chọn phương pháp tính thuế TNDN; DN siêu nhỏ áp dụng chế độ kế toán, thủ tục thuế đơn giản.\n• DN chuyển đổi từ hộ kinh doanh: áp dụng cơ chế kê khai, kế toán của DN siêu nhỏ trong 36 tháng (khoản 4 Điều 20).",
+   "ref": "Điều 4, 9, 20, 31 Luật 28/2026/QH16; Luật 33/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  }
+ ],
+ "cards": [
+  {
+   "id": "th27-c1",
+   "topic": "khac",
+   "front": "Thuế BVMT xăng dầu từ 01/01/2027 đến hết 31/3/2027?",
+   "back": "0 đồng/lít với xăng (trừ etanol), dầu diesel, dầu hỏa, dầu mazut, nhiên liệu bay (NQ 19/2026/QH16, kéo dài bởi NQ 54/2026/NQ-CP).",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-c2",
+   "topic": "khac",
+   "front": "Thuế TTĐB xăng từ 01/11/2026 đến hết 31/3/2027?",
+   "back": "0% (NQ 45/2026/NQ-CP); sau đó theo Luật Thuế TTĐB 66/2025/QH15.",
+   "ref": "NQ 45/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-c3",
+   "topic": "gtgt",
+   "front": "Năm 2027 còn thuế suất GTGT 8% không?",
+   "back": "Không. NQ 204/2025/QH15 hết hạn 31/12/2026, không gia hạn; từ 01/01/2027 trở lại 10%, tỷ lệ % doanh thu hết giảm 20%.",
+   "ref": "NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-c4",
+   "topic": "qlt",
+   "front": "NQ 63/2026/QH16 xóa nợ lệ phí môn bài cho ai?",
+   "back": "Người nộp thuế ngừng hoạt động chưa chấm dứt mã số thuế hoặc không hoạt động tại địa chỉ đăng ký tính đến hết 23/10/2026; không phải lập hồ sơ.",
+   "ref": "NQ 63/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-c5",
+   "topic": "tndn",
+   "front": "Tiêu chí DNNVV hưởng chính sách thuế từ kỳ tính thuế 2027?",
+   "back": "Lao động bình quân ≤ 300 người và (nguồn vốn ≤ 150 tỷ hoặc doanh thu ≤ 400 tỷ) năm trước liền kề.",
+   "ref": "Điều 4, khoản 2 Điều 31 Luật 28/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-c6",
+   "topic": "qlt",
+   "front": "Từ 2027 còn phân bổ thuế GTGT cho các địa phương không?",
+   "back": "Không, chỉ thực hiện đến hết 31/12/2026 (trừ xổ số điện toán và trường hợp đặc thù).",
+   "ref": "Khoản 2 Điều 74 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  }
+ ],
+ "questions": [
+  {
+   "id": "d1q-12-m2701",
+   "topic": "qlt",
+   "q": "Hồ sơ đề nghị hoàn thuế thuộc diện kiểm tra trước, hoàn thuế sau thì cơ quan thuế quyết định hoàn thuế trong thời hạn:",
+   "options": [
+    "30 ngày làm việc kể từ ngày nộp hồ sơ",
+    "06 ngày làm việc kể từ ngày thông báo tiếp nhận hồ sơ",
+    "40 ngày kể từ ngày nộp hồ sơ",
+    "10 ngày làm việc kể từ ngày có kết luận kiểm tra hoặc quyết định xử lý sau kiểm tra"
+   ],
+   "answer": 3,
+   "explain": "Hoàn trước, kiểm tra sau: 06 ngày làm việc. Kiểm tra trước, hoàn sau: 10 ngày làm việc kể từ khi có kết luận, quyết định xử lý sau kiểm tra.",
+   "ref": "Điều 31 NĐ 252/2026/NĐ-CP; Điều 15 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q4-m2701",
+   "topic": "qlt",
+   "q": "Điều kiện nào sau đây KHÔNG thuộc điều kiện để người nộp thuế được áp dụng chế độ ưu tiên trong quản lý thuế?",
+   "options": [
+    "Tuân thủ tốt, rủi ro thấp tối thiểu 02 năm liên tục liền kề",
+    "Có kết nối dữ liệu điện tử với cơ quan thuế",
+    "Có vốn điều lệ từ 100 tỷ đồng trở lên",
+    "Có hệ thống kiểm soát nội bộ"
+   ],
+   "answer": 2,
+   "explain": "Chế độ ưu tiên xét theo lịch sử tuân thủ (ít nhất 02 năm liên tục), kết nối dữ liệu điện tử và kiểm soát nội bộ; không có tiêu chí vốn điều lệ.",
+   "ref": "Điều 34 Luật QLT 108/2025/QH15; Điều 48 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q18-m2701",
+   "topic": "qlt",
+   "q": "Người nộp thuế thuộc chế độ ưu tiên được hưởng quyền lợi nào sau đây về kiểm tra thuế?",
+   "options": [
+    "Không bị đưa vào kế hoạch kiểm tra tại trụ sở người nộp thuế",
+    "Được gia hạn nộp thuế 02 năm",
+    "Được xóa toàn bộ tiền chậm nộp",
+    "Được miễn toàn bộ thanh tra, kiểm tra"
+   ],
+   "answer": 0,
+   "explain": "Ưu tiên gồm hoàn thuế trước, kiểm tra sau và không đưa vào kế hoạch kiểm tra tại trụ sở; không có quyền miễn thanh tra hay xóa tiền chậm nộp.",
+   "ref": "Điều 34 Luật QLT 108/2025/QH15; Điều 48 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-7-m2701",
+   "topic": "qlt",
+   "q": "Theo Luật QLT 108/2025/QH15, khoản tiền thuế nợ của doanh nghiệp được xóa trong trường hợp nào sau đây?",
+   "options": [
+    "Nợ quá 05 năm, doanh nghiệp đang hoạt động bình thường",
+    "Nợ quá hạn 90 ngày và doanh nghiệp có đơn đề nghị",
+    "Nợ quá 10 năm kể từ ngày hết thời hạn nộp thuế, cơ quan quản lý thuế đã áp dụng biện pháp cưỡng chế thu hồi giấy chứng nhận đăng ký doanh nghiệp, giấy phép mà không có khả năng thu hồi",
+    "Doanh nghiệp bị lỗ 03 năm liên tục"
+   ],
+   "answer": 2,
+   "explain": "Điểm c khoản 1 Điều 21 Luật 108/2025: khoản nợ quá 10 năm kể từ ngày hết thời hạn nộp thuế, đã áp dụng biện pháp cưỡng chế thu hồi giấy chứng nhận đăng ký doanh nghiệp, giấy phép (điểm h khoản 1 Điều 49) mà không có khả năng thu hồi.",
+   "ref": "Điểm c khoản 1 Điều 21, điểm h khoản 1 Điều 49 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q6-m2701",
+   "topic": "qlt",
+   "q": "Người làm việc tại đại lý thuế phải cập nhật kiến thức hằng năm với thời lượng tối thiểu:",
+   "options": [
+    "24 giờ/năm, không quá 4 giờ/buổi và 8 giờ/ngày",
+    "12 giờ/năm",
+    "40 giờ/năm",
+    "24 giờ/năm, không giới hạn số giờ mỗi ngày"
+   ],
+   "answer": 0,
+   "explain": "Cập nhật kiến thức tối thiểu 24 giờ/năm; mỗi buổi không quá 4 giờ, mỗi ngày không quá 8 giờ.",
+   "ref": "Điều 4, 8, 12 TT 109/2026/TT-BTC; Điều 64 NĐ 252/2026/NĐ-CP; Điều 40, 51 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q5-m2701",
+   "topic": "qlt",
+   "q": "Môn thi đạt yêu cầu trong kỳ đánh giá năng lực hành nghề dịch vụ thuế được bảo lưu trong thời hạn:",
+   "options": [
+    "60 tháng",
+    "12 tháng",
+    "24 tháng",
+    "36 tháng"
+   ],
+   "answer": 3,
+   "explain": "Kết quả môn đạt được bảo lưu 36 tháng.",
+   "ref": "Điều 4, 8, 12 TT 109/2026/TT-BTC; Điều 64 NĐ 252/2026/NĐ-CP; Điều 40, 51 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d4t-17-m2701",
+   "topic": "qlt",
+   "q": "Tờ khai thuế GTGT tháng 01/2027 (khai theo tháng) có hạn nộp ngày 20/02/2027 là thứ Bảy. Hạn nộp thực tế là:",
+   "options": [
+    "Thứ Hai 22/02/2027",
+    "Chủ nhật 21/02/2027",
+    "Thứ Sáu 19/02/2027",
+    "Thứ Bảy 20/02/2027"
+   ],
+   "answer": 0,
+   "explain": "Hạn nộp trùng ngày nghỉ thì lùi sang ngày làm việc tiếp theo: thứ Hai 22/02/2027.",
+   "ref": "Điều 10 NĐ 252/2026/NĐ-CP; khoản 4, 5 Điều 12 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-4-m2701",
+   "topic": "qlt",
+   "q": "Thời hiệu xử phạt vi phạm hành chính đối với hành vi vi phạm thủ tục thuế, hóa đơn là:",
+   "options": [
+    "10 năm",
+    "01 năm",
+    "02 năm",
+    "05 năm"
+   ],
+   "answer": 2,
+   "explain": "Thủ tục thuế, hóa đơn: 02 năm; khai sai dẫn đến thiếu thuế, trốn thuế: 05 năm.",
+   "ref": "Điều 8 NĐ 125/2020/NĐ-CP (VBHN 27/2026/VBHN-NĐ-BTC); Điều 44 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-2-m2701",
+   "topic": "qlt",
+   "q": "Người nộp thuế đã đăng ký thuế, khai thiếu thuế bị phát hiện. Thời hạn truy thu thuế là:",
+   "options": [
+    "05 năm trở về trước",
+    "Toàn bộ thời gian",
+    "02 năm trở về trước",
+    "10 năm trở về trước kể từ ngày phát hiện"
+   ],
+   "answer": 3,
+   "explain": "Truy thu thuế: 10 năm trở về trước; riêng người không đăng ký thuế thì truy thu toàn bộ thời gian.",
+   "ref": "Điều 44 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d4t-16-m2701",
+   "topic": "qlt",
+   "q": "Công ty phải nộp 120 triệu đồng thuế, hạn nộp 20/3/2026. Ngày 20/3 công ty nộp 70 triệu, số còn lại nộp ngày 31/3/2026. Tiền chậm nộp là:",
+   "options": [
+    "165.000 đồng",
+    "360.000 đồng",
+    "150.000 đồng",
+    "180.000 đồng"
+   ],
+   "answer": 2,
+   "explain": "Chỉ tính trên 50 triệu còn chậm, từ 21/3 đến 30/3 = 10 ngày: 50 triệu × 0,03% × 10 = 150.000 đồng.",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q12-m2701",
+   "topic": "qlt",
+   "q": "Hồ sơ khai thuế tài nguyên, TNDN đối với dầu thô theo từng lần xuất bán nộp chậm nhất là:",
+   "options": [
+    "Ngày thứ 45 kể từ ngày xuất bán",
+    "Ngày thứ 20 của tháng sau",
+    "Ngày thứ 10 kể từ ngày xuất bán",
+    "Ngày thứ 35 kể từ ngày xuất bán dầu thô"
+   ],
+   "answer": 3,
+   "explain": "Dầu thô khai theo lần xuất bán: chậm nhất ngày thứ 35 kể từ ngày xuất bán.",
+   "ref": "Điều 10 NĐ 252/2026/NĐ-CP; khoản 4, 5 Điều 12 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q7-m2701",
+   "topic": "qlt",
+   "q": "Người nộp thuế được khai bổ sung hồ sơ khai thuế có sai sót trong 05 năm kể từ ngày hết hạn nộp hồ sơ của kỳ có sai sót, nhưng phải trước thời điểm:",
+   "options": [
+    "Nộp báo cáo tài chính năm",
+    "Kết thúc năm tài chính",
+    "Cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra thuế",
+    "Cơ quan thuế gửi thông báo tiền thuế nợ"
+   ],
+   "answer": 2,
+   "explain": "Khai bổ sung trong 05 năm kể từ ngày hết hạn nộp hồ sơ khai thuế của kỳ có sai sót, trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra.",
+   "ref": "Khoản 5 Điều 12 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q8-m2701",
+   "topic": "qlt",
+   "q": "Hồ sơ khai thuế theo từng lần phát sinh nghĩa vụ thuế nộp chậm nhất là:",
+   "options": [
+    "Ngày cuối cùng của tháng đầu quý sau",
+    "Ngày thứ 30 kể từ ngày phát sinh",
+    "Ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế",
+    "Ngày thứ 20 tháng sau"
+   ],
+   "answer": 2,
+   "explain": "Lần phát sinh: chậm nhất ngày thứ 10 kể từ ngày tiếp theo ngày phát sinh nghĩa vụ thuế; tháng: ngày 20 tháng sau; quý: ngày cuối tháng đầu quý sau.",
+   "ref": "Khoản 1 Điều 10 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d4t-18-m2701",
+   "topic": "qlt",
+   "q": "Hạn nộp hồ sơ quyết toán thuế TNDN năm 2026 (năm tài chính theo năm dương lịch) là:",
+   "options": [
+    "20/01/2027",
+    "31/01/2027",
+    "31/03/2027",
+    "30/04/2027"
+   ],
+   "answer": 2,
+   "explain": "Quyết toán năm: ngày cuối cùng của tháng thứ 3 kể từ ngày kết thúc năm tài chính; 31/3/2027 là thứ Tư, ngày làm việc.",
+   "ref": "Điều 10 NĐ 252/2026/NĐ-CP; khoản 4, 5 Điều 12 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-3-m2701",
+   "topic": "qlt",
+   "q": "Tiền thuế nộp thừa mà người nộp thuế không đề nghị xử lý thì không được hoàn trả khi đã quá:",
+   "options": [
+    "10 năm kể từ ngày nộp tiền vào ngân sách",
+    "03 năm",
+    "02 năm",
+    "05 năm"
+   ],
+   "answer": 0,
+   "explain": "Tiền nộp thừa quá 10 năm không đề nghị xử lý thì không được hoàn trả, ghi thu ngân sách.",
+   "ref": "Điều 29 NĐ 252/2026/NĐ-CP; Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q2-m2701",
+   "topic": "qlt",
+   "q": "Cơ quan thuế gửi thông báo tiền thuế nợ cho người nộp thuế khi khoản nợ quá hạn:",
+   "options": [
+    "10 ngày",
+    "30 ngày",
+    "60 ngày",
+    "90 ngày"
+   ],
+   "answer": 1,
+   "explain": "Quá hạn 30 ngày: thông báo tiền thuế nợ; quá 90 ngày: cưỡng chế và công khai thông tin.",
+   "ref": "Điều 16, 21, 48 Luật QLT 108/2025/QH15; Điều 4, 28, 65, 67 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-6-m2701",
+   "topic": "qlt",
+   "q": "Người nộp thuế khai bổ sung làm GIẢM số thuế phải nộp thì:",
+   "options": [
+    "Bị phạt 20% số thuế giảm",
+    "Được điều chỉnh giảm; số đã nộp thừa được bù trừ hoặc đề nghị hoàn",
+    "Phải nộp tiền chậm nộp trên số giảm",
+    "Không được khai bổ sung giảm"
+   ],
+   "answer": 1,
+   "explain": "Khai bổ sung tăng thì nộp phần tăng và tiền chậm nộp; khai bổ sung giảm thì điều chỉnh giảm, bù trừ hoặc hoàn.",
+   "ref": "Khoản 5 Điều 12 Luật QLT 108/2025/QH15; NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-1-m2701",
+   "topic": "qlt",
+   "q": "Theo nguyên tắc quản lý thuế, nghĩa vụ thuế được xác định căn cứ vào:",
+   "options": [
+    "Đề nghị của người nộp thuế",
+    "Hình thức và tên gọi của hợp đồng",
+    "Số liệu sổ kế toán, không xét giao dịch thực tế",
+    "Bản chất của hoạt động, giao dịch"
+   ],
+   "answer": 3,
+   "explain": "Luật 108/2025: bản chất hoạt động, giao dịch quyết định nghĩa vụ thuế; giao dịch liên kết theo nguyên tắc giao dịch độc lập.",
+   "ref": "Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-5-m2701",
+   "topic": "qlt",
+   "q": "Do thiên tai, hỏa hoạn, người nộp thuế được gia hạn nộp hồ sơ khai quyết toán thuế năm tối đa:",
+   "options": [
+    "120 ngày",
+    "60 ngày",
+    "90 ngày",
+    "30 ngày"
+   ],
+   "answer": 1,
+   "explain": "Gia hạn nộp hồ sơ: không quá 30 ngày với hồ sơ khai tháng, quý, năm, lần phát sinh; không quá 60 ngày với hồ sơ quyết toán.",
+   "ref": "Điều 6 NĐ 252/2026/NĐ-CP; Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d4t-20-m2701",
+   "topic": "qlt",
+   "q": "Cá nhân có thu nhập tiền lương tự quyết toán thuế TNCN năm 2026, số thuế còn phải nộp sau quyết toán là 45.000 đồng. Cá nhân:",
+   "options": [
+    "Phải nộp gấp đôi",
+    "Phải nộp 45.000 đồng và tiền chậm nộp",
+    "Chuyển sang kỳ quyết toán sau",
+    "Được miễn số thuế này vì từ 50.000 đồng trở xuống"
+   ],
+   "answer": 3,
+   "explain": "Miễn thuế với số thuế phải nộp sau quyết toán TNCN tiền lương từ 50.000 đồng trở xuống.",
+   "ref": "Điều 33 NĐ 252/2026/NĐ-CP; Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-14-m2701",
+   "topic": "qlt",
+   "q": "Hộ kinh doanh có tổng tiền thuế nợ thuộc diện cưỡng chế bao nhiêu thì CHƯA áp dụng biện pháp cưỡng chế?",
+   "options": [
+    "Không quá 5 triệu đồng",
+    "Không quá 500.000 đồng",
+    "Không quá 1 triệu đồng",
+    "Không quá 3 triệu đồng"
+   ],
+   "answer": 2,
+   "explain": "Chưa cưỡng chế khi tổng nợ thuộc diện cưỡng chế không quá 3 triệu đồng (tổ chức), 1 triệu đồng (hộ, cá nhân).",
+   "ref": "Điều 16, 21, 48 Luật QLT 108/2025/QH15; Điều 4, 28, 65, 67 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q13-m2701",
+   "topic": "qlt",
+   "q": "Người nộp thuế được chấp thuận nộp dần tiền thuế nợ thì thời hạn nộp dần tối đa là:",
+   "options": [
+    "Không quá 36 tháng, phải có tài sản thế chấp",
+    "Không quá 12 tháng kể từ ngày có văn bản chấp thuận nộp dần, trong thời gian thư bảo lãnh có hiệu lực",
+    "Không quá 24 tháng, không cần bảo lãnh",
+    "Không quá 06 tháng kể từ ngày hết hạn nộp thuế"
+   ],
+   "answer": 1,
+   "explain": "Nộp dần không quá 12 tháng kể từ ngày cơ quan có thẩm quyền ban hành văn bản chấp thuận, trong thời gian thư bảo lãnh của tổ chức tín dụng có hiệu lực.",
+   "ref": "Khoản 6 Điều 48 Luật QLT 108/2025/QH15; điểm b khoản 3 Điều 86 TT 89/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q1-m2701",
+   "topic": "qlt",
+   "q": "Luật Quản lý thuế 108/2025/QH15 có hiệu lực từ 01/7/2026, nhưng quy định nào được áp dụng sớm từ 01/01/2026?",
+   "options": [
+    "Quy định về hoàn thuế",
+    "Toàn bộ chương về đại lý thuế",
+    "Điều 13 (thuế đối với hộ, cá nhân kinh doanh) và quy định về sử dụng hóa đơn điện tử của hộ, cá nhân kinh doanh tại Điều 26",
+    "Quy định về cưỡng chế nợ thuế"
+   ],
+   "answer": 2,
+   "explain": "Khoản 2 Điều 52: Điều 13 và việc sử dụng hóa đơn điện tử của hộ, cá nhân kinh doanh tại Điều 26 có hiệu lực từ 01/01/2026; các quy định khác từ 01/7/2026.",
+   "ref": "Khoản 2 Điều 52 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1q-15-m2701",
+   "topic": "qlt",
+   "q": "Doanh nghiệp tạm ngừng kinh doanh hoặc tiếp tục kinh doanh trước thời hạn đã thông báo phải thông báo trước ít nhất:",
+   "options": [
+    "01 ngày làm việc",
+    "15 ngày",
+    "10 ngày làm việc",
+    "03 ngày làm việc"
+   ],
+   "answer": 0,
+   "explain": "Tạm ngừng kinh doanh, hoạt động trở lại sớm: thông báo trước ít nhất 01 ngày làm việc.",
+   "ref": "Điều 6 NĐ 252/2026/NĐ-CP; TT 90/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-1-m2701",
+   "topic": "hoadon",
+   "q": "Ký tự thứ tư là chữ M trong ký hiệu hóa đơn điện tử cho biết:",
+   "options": [
+    "Hóa đơn điện tử khởi tạo từ máy tính tiền",
+    "Hóa đơn thương mại điện tử",
+    "Phiếu xuất kho kiêm vận chuyển nội bộ",
+    "Hóa đơn do cơ quan thuế cấp theo từng lần phát sinh"
+   ],
+   "answer": 0,
+   "explain": "Ký tự thứ 4: T doanh nghiệp đăng ký sử dụng, L cấp từng lần, M máy tính tiền, N xuất kho nội bộ, B gửi bán đại lý.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-21-m2701",
+   "topic": "hoadon",
+   "q": "Hóa đơn điện tử có thời điểm ký số khác thời điểm lập. Người bán gửi hóa đơn để cơ quan thuế cấp mã chậm nhất:",
+   "options": [
+    "Ngày 20 tháng sau",
+    "Ngày làm việc tiếp theo kể từ thời điểm lập hóa đơn",
+    "Cùng thời điểm kê khai thuế",
+    "03 ngày làm việc"
+   ],
+   "answer": 1,
+   "explain": "Ký số khác ngày lập thì chậm nhất ngày làm việc tiếp theo kể từ thời điểm lập hóa đơn.",
+   "ref": "Điều 9 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-5-m2701",
+   "topic": "hoadon",
+   "q": "Ký tự thứ tư là chữ B trong ký hiệu cho biết chứng từ là:",
+   "options": [
+    "Phiếu xuất kho kiêm vận chuyển nội bộ",
+    "Hóa đơn bán tài sản công",
+    "Phiếu xuất kho hàng gửi bán đại lý điện tử",
+    "Hóa đơn khởi tạo từ máy tính tiền"
+   ],
+   "answer": 2,
+   "explain": "N: phiếu xuất kho kiêm vận chuyển nội bộ; B: phiếu xuất kho hàng gửi bán đại lý.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q26-m2701",
+   "topic": "hoadon",
+   "q": "Số 7 ở vị trí ký hiệu mẫu số hóa đơn dùng cho loại nào?",
+   "options": [
+    "Tem, vé, thẻ",
+    "Hóa đơn thương mại điện tử",
+    "Hóa đơn bán hàng dự trữ quốc gia",
+    "Hóa đơn bán tài sản công"
+   ],
+   "answer": 1,
+   "explain": "Mẫu 3: bán tài sản công; 4: hàng dự trữ quốc gia; 5: tem, vé, thẻ; 6: phiếu xuất kho; 7: hóa đơn thương mại điện tử.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q21-m2701",
+   "topic": "hoadon",
+   "q": "Ký hiệu 1K26TXY cho biết:",
+   "options": [
+    "Hóa đơn GTGT có mã, lập năm 2026 từ máy tính tiền",
+    "Hóa đơn GTGT không có mã của cơ quan thuế, lập năm 2026, doanh nghiệp đăng ký sử dụng",
+    "Hóa đơn bán hàng có mã, lập năm 2026",
+    "Hóa đơn GTGT không có mã, cấp theo từng lần phát sinh"
+   ],
+   "answer": 1,
+   "explain": "1: hóa đơn GTGT; K: không có mã; 26: năm 2026; T: doanh nghiệp đăng ký sử dụng; XY: người bán tự đặt.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-17-m2701",
+   "topic": "hoadon",
+   "q": "Ký tự thứ hai và thứ ba trong ký hiệu hóa đơn điện tử thể hiện:",
+   "options": [
+    "Mã tỉnh nơi người bán đặt trụ sở",
+    "Số thứ tự mẫu do người bán tự đặt",
+    "Hai chữ số cuối của năm lập hóa đơn",
+    "Loại hóa đơn"
+   ],
+   "answer": 2,
+   "explain": "Ký tự 1: C/K; ký tự 2–3: năm lập; ký tự 4: loại sử dụng; ký tự 5–6: người bán tự đặt.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "bs2t-2-m2701",
+   "topic": "hoadon",
+   "q": "Ký tự thứ tư là chữ L trong ký hiệu hóa đơn điện tử cho biết:",
+   "options": [
+    "Hóa đơn điện tử có mã do cơ quan thuế cấp theo từng lần phát sinh",
+    "Hóa đơn khởi tạo từ máy tính tiền",
+    "Phiếu xuất kho hàng gửi bán đại lý",
+    "Hóa đơn do doanh nghiệp đăng ký sử dụng"
+   ],
+   "answer": 0,
+   "explain": "Ký tự thứ 4: T doanh nghiệp đăng ký sử dụng, L cơ quan thuế cấp theo từng lần phát sinh, M máy tính tiền, N phiếu xuất kho kiêm vận chuyển nội bộ, B phiếu xuất kho gửi bán đại lý.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-9-m2701",
+   "topic": "hoadon",
+   "q": "Hóa đơn điện tử đã gửi người mua bị sai mã số thuế người mua. Người bán xử lý:",
+   "options": [
+    "Lập hóa đơn điều chỉnh hoặc hóa đơn thay thế",
+    "Không phải xử lý nếu đúng tên người mua",
+    "Lập phiếu điều chỉnh nội bộ",
+    "Chỉ gửi Mẫu 04/SS-HĐĐT, không lập lại"
+   ],
+   "answer": 0,
+   "explain": "Sai tên, địa chỉ mà đúng MST, số tiền: chỉ thông báo Mẫu 04/SS-HĐĐT. Sai MST, số tiền, thuế suất, tiền thuế, hàng hóa: lập hóa đơn điều chỉnh hoặc thay thế.",
+   "ref": "Điều 10 TT 91/2026/TT-BTC; NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q22-m2701",
+   "topic": "hoadon",
+   "q": "Người mua trả lại một phần hàng hóa đã nhận hóa đơn. Cách xử lý hóa đơn đúng là:",
+   "options": [
+    "Người mua gửi Mẫu 04/SS-HĐĐT",
+    "Người bán hủy hóa đơn gốc",
+    "Không phải xử lý hóa đơn",
+    "Người bán lập hóa đơn điều chỉnh giảm, hoặc người mua lập hóa đơn trả hàng nếu hai bên thỏa thuận"
+   ],
+   "answer": 3,
+   "explain": "Trả lại hàng: người bán lập hóa đơn điều chỉnh giảm; nếu thỏa thuận, người mua lập hóa đơn trả lại hàng.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q23-m2701",
+   "topic": "hoadon",
+   "q": "Sự cố hạ tầng kỹ thuật phía người bán làm không lập được hóa đơn điện tử. Sau khi khắc phục, người bán lập và gửi hóa đơn trong:",
+   "options": [
+    "02 ngày làm việc",
+    "01 ngày làm việc",
+    "10 ngày",
+    "03 ngày làm việc"
+   ],
+   "answer": 3,
+   "explain": "Sự cố hệ thống cơ quan thuế: chuyển dữ liệu trong 02 ngày làm việc khi hoạt động lại; sự cố phía người bán: lập, gửi trong 03 ngày làm việc.",
+   "ref": "Điều 16 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-3-m2701",
+   "topic": "hoadon",
+   "q": "Ký tự thứ tư là chữ N trong ký hiệu cho biết chứng từ là:",
+   "options": [
+    "Hóa đơn bán hàng dự trữ quốc gia",
+    "Hóa đơn khởi tạo từ máy tính tiền",
+    "Hóa đơn điện tử không có mã",
+    "Phiếu xuất kho kiêm vận chuyển nội bộ điện tử"
+   ],
+   "answer": 3,
+   "explain": "N: phiếu xuất kho kiêm vận chuyển nội bộ; B: phiếu xuất kho hàng gửi bán đại lý; M: máy tính tiền; L: cấp theo từng lần phát sinh.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-4-m2701",
+   "topic": "hoadon",
+   "q": "Giao dịch nào sau đây người có tài sản KHÔNG phải lập hóa đơn?",
+   "options": [
+    "Xuất hàng biếu tặng khách hàng",
+    "Góp vốn bằng tài sản vào doanh nghiệp khác",
+    "Xuất hàng trả thay lương cho người lao động",
+    "Thanh lý tài sản cố định"
+   ],
+   "answer": 1,
+   "explain": "Không lập hóa đơn khi góp vốn bằng tài sản, điều chuyển tài sản nội bộ khi chia tách, sáp nhập, luân chuyển nội bộ để tiếp tục sản xuất.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-10-m2701",
+   "topic": "hoadon",
+   "q": "Hệ thống của cơ quan thuế gặp sự cố. Sau khi hệ thống hoạt động trở lại, người bán phải chuyển dữ liệu hóa đơn điện tử đã lập trong thời gian sự cố chậm nhất trong:",
+   "options": [
+    "02 ngày làm việc",
+    "03 ngày làm việc",
+    "05 ngày làm việc",
+    "01 ngày làm việc"
+   ],
+   "answer": 0,
+   "explain": "Sự cố hệ thống cơ quan thuế: chuyển dữ liệu trong 02 ngày làm việc kể từ khi hệ thống hoạt động lại; sự cố hạ tầng của người bán: lập, gửi trong 03 ngày làm việc.",
+   "ref": "Điều 16 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-11-m2701",
+   "topic": "hoadon",
+   "q": "Cung cấp dịch vụ mà người bán thu tiền trước khi hoàn thành dịch vụ (không phải tiền đặt cọc) thì thời điểm lập hóa đơn là:",
+   "options": [
+    "Thời điểm thu tiền",
+    "Thời điểm hoàn thành dịch vụ",
+    "Cuối tháng",
+    "Thời điểm ký hợp đồng"
+   ],
+   "answer": 0,
+   "explain": "Dịch vụ: lập khi hoàn thành; thu tiền trước hoặc trong khi cung cấp thì lập khi thu tiền, trừ tiền đặt cọc.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-13-m2701",
+   "topic": "hoadon",
+   "q": "Chữ số đầu tiên của ký hiệu mẫu số hóa đơn là 2 cho biết đó là:",
+   "options": [
+    "Hóa đơn bán tài sản công",
+    "Phiếu xuất kho kiêm vận chuyển nội bộ",
+    "Hóa đơn bán hàng",
+    "Hóa đơn GTGT"
+   ],
+   "answer": 2,
+   "explain": "1: hóa đơn GTGT; 2: hóa đơn bán hàng (người bán khai theo phương pháp trực tiếp, tổ chức trong khu phi thuế quan).",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-7-m2701",
+   "topic": "hoadon",
+   "q": "Thời điểm lập hóa đơn khi bán hàng hóa là:",
+   "options": [
+    "Thời điểm ký hợp đồng",
+    "Thời điểm thu tiền",
+    "Thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa, không phân biệt đã thu tiền hay chưa",
+    "Thời điểm xuất kho"
+   ],
+   "answer": 2,
+   "explain": "Bán hàng hóa: lập khi chuyển giao quyền sở hữu, quyền sử dụng, không phân biệt đã thu tiền hay chưa.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-6-m2701",
+   "topic": "hoadon",
+   "q": "Hàng hóa giao nhiều lần theo một hợp đồng thì người bán lập hóa đơn:",
+   "options": [
+    "Mỗi lần giao hàng lập hóa đơn cho khối lượng, giá trị hàng giao",
+    "Một hóa đơn vào cuối tháng",
+    "Một hóa đơn khi ký hợp đồng",
+    "Một hóa đơn khi giao lần cuối"
+   ],
+   "answer": 0,
+   "explain": "Giao hàng nhiều lần hoặc bàn giao từng hạng mục: mỗi lần giao lập hóa đơn tương ứng.",
+   "ref": "NĐ 254/2026/NĐ-CP; TT 91/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1h-22-m2701",
+   "topic": "hoadon",
+   "q": "Hạn lập hóa đơn đối với hàng hóa xuất khẩu là:",
+   "options": [
+    "Cùng ngày ký hợp đồng",
+    "Ngày 10 tháng sau",
+    "Chậm nhất ngày làm việc tiếp theo kể từ ngày hàng hóa được thông quan",
+    "Ngày 07 tháng sau"
+   ],
+   "answer": 2,
+   "explain": "Xuất khẩu: chậm nhất ngày làm việc tiếp theo kể từ ngày thông quan.",
+   "ref": "Điều 9 NĐ 254/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d4t-2-m2701",
+   "topic": "gtgt",
+   "q": "Công ty xuất 50 sản phẩm khuyến mại theo đúng pháp luật thương mại và 30 sản phẩm biếu tặng đối tác, giá bán chưa thuế cùng loại 400.000 đồng/sp, thuế suất 10%. Thuế GTGT đầu ra phải kê khai là:",
+   "options": [
+    "2 triệu đồng",
+    "1,2 triệu đồng",
+    "0 đồng",
+    "3,2 triệu đồng"
+   ],
+   "answer": 1,
+   "explain": "Khuyến mại đúng luật: giá tính thuế bằng 0. Biếu tặng: giá hàng cùng loại: 30 × 400.000 × 10% = 1,2 triệu.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-35-m2701",
+   "topic": "gtgt",
+   "q": "Kỳ này doanh thu chịu thuế 4,5 tỷ, doanh thu không chịu thuế 1,5 tỷ; thuế đầu vào dùng riêng cho hàng chịu thuế 30 triệu; thuế đầu vào dùng chung 120 triệu. Tổng thuế đầu vào được khấu trừ là:",
+   "options": [
+    "112,5 triệu",
+    "90 triệu",
+    "120 triệu",
+    "150 triệu"
+   ],
+   "answer": 2,
+   "explain": "Dùng chung phân bổ theo doanh thu: 120 × 4,5/6 = 90; cộng đầu vào riêng 30 → 120 triệu.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-33-m2701",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp đang khai thuế GTGT theo tháng, đủ điều kiện và muốn chuyển sang khai theo quý từ năm 2027. Doanh nghiệp phải:",
+   "options": [
+    "Gửi văn bản chậm nhất ngày 31/12/2027",
+    "Gửi văn bản đề nghị thay đổi kỳ khai (mẫu 01/ĐK-TĐKTT) chậm nhất ngày 31/01/2027; kỳ khai áp dụng ổn định trọn năm",
+    "Không phải gửi văn bản, tự chuyển từ tháng bất kỳ",
+    "Xin chấp thuận của UBND cấp tỉnh"
+   ],
+   "answer": 1,
+   "explain": "Chuyển từ khai tháng sang khai quý phải gửi văn bản đề nghị (mẫu 01/ĐK-TĐKTT) chậm nhất ngày 31/01 của năm bắt đầu khai quý; chuyển từ quý sang tháng thì không phải gửi văn bản đề nghị.",
+   "ref": "Điểm b.2 khoản 1 Điều 19 TT 89/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-26-m2701",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp phát hiện bỏ sót hóa đơn GTGT đầu vào hợp pháp của kỳ trước, chưa có quyết định thanh tra, kiểm tra. Thuế GTGT đầu vào này:",
+   "options": [
+    "Chỉ được tính vào chi phí được trừ",
+    "Phải lập lại tờ khai của kỳ có hóa đơn và nộp phạt",
+    "Không còn được khấu trừ",
+    "Được kê khai, khấu trừ bổ sung vào kỳ phát hiện sai sót"
+   ],
+   "answer": 3,
+   "explain": "Điểm đ khoản 1 Điều 14 Luật Thuế GTGT: đầu vào bỏ sót được kê khai bổ sung; trường hợp làm tăng số thuế được khấu trừ hoặc giảm số thuế phải nộp thì khai vào kỳ phát hiện sai sót, trước khi công bố quyết định thanh tra, kiểm tra.",
+   "ref": "Điểm đ khoản 1 Điều 14 Luật Thuế GTGT (VBHN 114/VBHN-VPQH); khoản 6 Điều 23 NĐ hướng dẫn (VBHN 18/VBHN-BTC)",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-10-m2701",
+   "topic": "gtgt",
+   "q": "Khoản thu nào sau đây PHẢI kê khai, tính nộp thuế GTGT?",
+   "options": [
+    "Tiền bán phế liệu thu hồi",
+    "Cổ tức được chia",
+    "Tiền thu hộ không phải doanh thu của doanh nghiệp",
+    "Tiền bồi thường thiệt hại nhận được"
+   ],
+   "answer": 0,
+   "explain": "Bồi thường, cổ tức, thu hộ không phải kê khai, tính nộp GTGT; bán phế liệu là bán hàng hóa chịu thuế.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-2-m2701",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp mua sản phẩm trồng trọt chưa qua chế biến rồi bán cho hộ kinh doanh ở khâu kinh doanh thương mại thì:",
+   "options": [
+    "Kê khai, tính thuế GTGT thuế suất 5%",
+    "Tính thuế suất 10%",
+    "Thuộc đối tượng không chịu thuế",
+    "Không phải kê khai, tính nộp thuế"
+   ],
+   "answer": 0,
+   "explain": "Chỉ bán cho doanh nghiệp, hợp tác xã mới không phải kê khai, tính nộp; bán cho hộ, cá nhân kinh doanh và đối tượng khác ở khâu thương mại áp dụng 5%.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q35-m2701",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp xuất sản phẩm để trả thay tiền lương cho người lao động thì:",
+   "options": [
+    "Phải tính thuế GTGT theo giá bán của sản phẩm cùng loại tại thời điểm phát sinh",
+    "Tính theo giá vốn",
+    "Không phải tính thuế GTGT",
+    "Tính thuế suất 0%"
+   ],
+   "answer": 0,
+   "explain": "Hàng hóa dùng để trao đổi, biếu tặng, trả thay lương: giá tính thuế là giá của hàng hóa cùng loại hoặc tương đương tại thời điểm phát sinh.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-20-m2701",
+   "topic": "gtgt",
+   "q": "Doanh nghiệp chuyển nhượng căn hộ giá chưa thuế 3 tỷ, giá đất được trừ 1,2 tỷ, thuế suất 10%. Thuế GTGT đầu ra là:",
+   "options": [
+    "300 triệu",
+    "120 triệu",
+    "180 triệu",
+    "163,6 triệu"
+   ],
+   "answer": 2,
+   "explain": "Giá tính thuế = 3 − 1,2 = 1,8 tỷ; × 10% = 180 triệu.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d1g-9-m2701",
+   "topic": "gtgt",
+   "q": "Hộ kinh doanh có doanh thu năm 2026 là 950 triệu đồng. Về thuế GTGT:",
+   "options": [
+    "Được giảm 50% thuế GTGT",
+    "Nộp GTGT 1% doanh thu",
+    "Nộp GTGT theo phương pháp khấu trừ",
+    "Không chịu thuế GTGT vì doanh thu từ 01 tỷ đồng/năm trở xuống"
+   ],
+   "answer": 3,
+   "explain": "Hộ, cá nhân kinh doanh doanh thu năm từ 01 tỷ đồng trở xuống không chịu thuế GTGT.",
+   "ref": "Luật 09/2026/QH16; khoản 1 Điều 3 NĐ 68/2026/NĐ-CP (sđ NĐ 141/2026/NĐ-CP)",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d4t-4-m2701",
+   "topic": "gtgt",
+   "q": "Bán xe máy trả góp: giá bán trả một lần chưa thuế 40 triệu, tổng số tiền trả góp chưa thuế 46 triệu, thuế suất 10%. Thuế GTGT đầu ra là:",
+   "options": [
+    "4 triệu",
+    "4,18 triệu",
+    "4,6 triệu",
+    "0,6 triệu"
+   ],
+   "answer": 0,
+   "explain": "Trả góp: giá tính thuế là giá bán trả một lần chưa thuế, không gồm lãi trả góp: 40 × 10% = 4 triệu.",
+   "ref": "Luật Thuế GTGT 48/2024/QH15 (VBHN 114/VBHN-VPQH); NĐ 181/2025/NĐ-CP (VBHN 67/2026); TT 69/2025/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d2n-5-m2701",
+   "topic": "ntnn",
+   "q": "Hợp đồng dịch vụ tư vấn ký theo giá net: nhà thầu nước ngoài nhận 95 triệu đồng (chưa gồm thuế TNDN), tỷ lệ TNDN 5%. Thuế TNDN nhà thầu là:",
+   "options": [
+    "4,75 triệu đồng",
+    "9,5 triệu đồng",
+    "5 triệu đồng",
+    "5,26 triệu đồng"
+   ],
+   "answer": 2,
+   "explain": "Doanh thu tính thuế TNDN = 95 / (1 − 5%) = 100 triệu; TNDN = 100 × 5% = 5 triệu.",
+   "ref": "Khoản 3 Điều 12 NĐ 320/2025/NĐ-CP (VBHN 74/2026/VBHN-NĐ-BTC); Điều 7 TT 20/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q61-m2701",
+   "topic": "ntnn",
+   "q": "Tỷ lệ % thuế TNDN nhà thầu nước ngoài đối với cho thuê máy bay, động cơ máy bay, tàu biển là:",
+   "options": [
+    "1%",
+    "5%",
+    "2%",
+    "10%"
+   ],
+   "answer": 2,
+   "explain": "Cho thuê máy bay, tàu biển: 2%; cho thuê giàn khoan, máy móc, thiết bị, phương tiện vận tải khác: 5%.",
+   "ref": "Khoản 3 Điều 12 NĐ 320/2025/NĐ-CP (VBHN 74/2026/VBHN-NĐ-BTC); Điều 7 TT 20/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d2n-2-m2701",
+   "topic": "ntnn",
+   "q": "Tỷ lệ % thuế TNDN nhà thầu nước ngoài đối với dịch vụ quản lý nhà hàng, khách sạn, casino là:",
+   "options": [
+    "10%",
+    "1%",
+    "5%",
+    "2%"
+   ],
+   "answer": 0,
+   "explain": "Dịch vụ nói chung 5%; riêng quản lý nhà hàng, khách sạn, casino 10%.",
+   "ref": "Khoản 3 Điều 12 NĐ 320/2025/NĐ-CP (VBHN 74/2026/VBHN-NĐ-BTC); Điều 7 TT 20/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d2n-4-m2701",
+   "topic": "ntnn",
+   "q": "Theo quy định mới, doanh nghiệp nước ngoài không có cơ sở thường trú tại Việt Nam chuyển nhượng vốn thì thuế TNDN được tính:",
+   "options": [
+    "2% trên doanh thu chuyển nhượng vốn",
+    "5% trên doanh thu",
+    "0,1% trên doanh thu",
+    "20% trên thu nhập từ chuyển nhượng"
+   ],
+   "answer": 0,
+   "explain": "Điểm mới: chuyển nhượng vốn của doanh nghiệp nước ngoài tính 2% trên doanh thu, không còn 20% trên lãi.",
+   "ref": "Khoản 3 Điều 12 NĐ 320/2025/NĐ-CP (VBHN 74/2026/VBHN-NĐ-BTC); Điều 7 TT 20/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q39-m2701",
+   "topic": "tndn",
+   "q": "Theo Luật Phát triển doanh nghiệp nhỏ và vừa 28/2026/QH16, tiêu chí doanh nghiệp nhỏ và vừa để hưởng chính sách thuế từ kỳ tính thuế 2027 là lao động bình quân năm trước không quá 300 người và:",
+   "options": [
+    "Tổng nguồn vốn năm trước không quá 150 tỷ đồng hoặc tổng doanh thu năm trước không quá 400 tỷ đồng",
+    "Tổng nguồn vốn không quá 100 tỷ đồng hoặc doanh thu không quá 300 tỷ đồng",
+    "Tổng nguồn vốn không quá 150 tỷ đồng và doanh thu không quá 400 tỷ đồng",
+    "Doanh thu không quá 200 tỷ đồng"
+   ],
+   "answer": 0,
+   "explain": "Điều 4: lao động bình quân năm trước ≤ 300 người và đáp ứng MỘT trong hai: nguồn vốn ≤ 150 tỷ hoặc doanh thu ≤ 400 tỷ. Tiêu chí này có hiệu lực từ 01/01/2027, thực hiện từ kỳ tính thuế 2027 (khoản 2 Điều 31).",
+   "ref": "Điều 4, khoản 2 Điều 31 Luật 28/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d2d-11-m2701",
+   "topic": "tndn",
+   "q": "Doanh nghiệp không thuộc diện ưu đãi có tổng doanh thu năm trước liền kề 48 tỷ đồng. Thuế suất thuế TNDN áp dụng là:",
+   "options": [
+    "15%",
+    "10%",
+    "20%",
+    "17%"
+   ],
+   "answer": 3,
+   "explain": "Doanh thu năm đến 3 tỷ: 15%; trên 3 tỷ đến 50 tỷ: 17%; còn lại 20%.",
+   "ref": "Điều 10 Luật Thuế TNDN 67/2025/QH15; NĐ 320/2025/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "d2p-11-m2701",
+   "topic": "tncn",
+   "q": "Cá nhân cư trú có tiền lương 30 triệu đồng/tháng, đóng BHXH, BHYT, BHTN bắt buộc 2,1 triệu đồng, có 01 người phụ thuộc đã đăng ký. Thu nhập tính thuế tháng là:",
+   "options": [
+    "6,2 triệu đồng",
+    "12,4 triệu đồng",
+    "8,3 triệu đồng",
+    "14,5 triệu đồng"
+   ],
+   "answer": 0,
+   "explain": "Thu nhập tính thuế = 30 − 2,1 − 15,5 (bản thân) − 6,2 (người phụ thuộc) = 6,2 triệu đồng.",
+   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "q59-m2701",
+   "topic": "hkd",
+   "q": "Hộ kinh doanh có doanh thu trên 01 tỷ đồng/năm phải sử dụng:",
+   "options": [
+    "Chỉ cần bảng kê bán hàng",
+    "Không phải sử dụng hóa đơn",
+    "Hóa đơn điện tử có mã của cơ quan thuế hoặc hóa đơn điện tử khởi tạo từ máy tính tiền",
+    "Hóa đơn giấy do cơ quan thuế bán"
+   ],
+   "answer": 2,
+   "explain": "Hộ kinh doanh doanh thu trên 01 tỷ đồng/năm bắt buộc sử dụng hóa đơn điện tử (có mã hoặc từ máy tính tiền).",
+   "ref": "Khoản 5 Điều 8 NĐ 68/2026/NĐ-CP (VBHN 25/2026/VBHN-NĐ-BTC)",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-gtgt-01",
+   "topic": "gtgt",
+   "q": "Công ty bán quần áo may sẵn, giao hàng và lập hóa đơn ngày 05/01/2027. Thuế suất thuế GTGT áp dụng là:",
+   "options": [
+    "10%",
+    "5%",
+    "0%",
+    "8%"
+   ],
+   "answer": 0,
+   "explain": "Giảm 2% thuế suất (10% còn 8%) theo NQ 204/2025/QH15 chỉ áp dụng đến hết 31/12/2026 và không được gia hạn; từ 01/01/2027 trở lại 10%.",
+   "ref": "Khoản 1 Điều 1 NQ 204/2025/QH15; điểm d khoản 1 Điều 9 Luật Thuế GTGT 48/2024/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-gtgt-02",
+   "topic": "gtgt",
+   "q": "Cơ sở tính thuế GTGT theo tỷ lệ % trên doanh thu. Từ 01/01/2027, mức giảm 20% tỷ lệ % để tính thuế GTGT (áp dụng năm 2026):",
+   "options": [
+    "Chỉ áp dụng cho hộ kinh doanh",
+    "Không còn được áp dụng",
+    "Tiếp tục áp dụng đến hết năm 2027",
+    "Nâng lên giảm 30%"
+   ],
+   "answer": 1,
+   "explain": "Chính sách giảm thuế GTGT theo NQ 204/2025/QH15, NĐ 174/2025/NĐ-CP hết hạn 31/12/2026, gồm cả mức giảm 20% tỷ lệ % trên doanh thu.",
+   "ref": "NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-khac-01",
+   "topic": "khac",
+   "q": "Từ 01/01/2027 đến hết 31/3/2027, mức thuế bảo vệ môi trường đối với xăng (trừ etanol) là:",
+   "options": [
+    "2.000 đồng/lít",
+    "0 đồng/lít",
+    "4.000 đồng/lít",
+    "1.000 đồng/lít"
+   ],
+   "answer": 1,
+   "explain": "NQ 19/2026/QH16 đưa thuế BVMT xăng, dầu diesel, dầu hỏa, dầu mazut, nhiên liệu bay về 0 đồng/lít từ 16/4/2026; NQ 43/2026/NQ-CP kéo dài đến 31/12/2026, NQ 54/2026/NQ-CP (31/12/2026) kéo dài đến hết 31/3/2027.",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-khac-02",
+   "topic": "khac",
+   "q": "Thuế suất thuế TTĐB đối với xăng các loại trong thời gian từ 01/11/2026 đến hết 31/3/2027 là:",
+   "options": [
+    "8%",
+    "0%",
+    "10%",
+    "7%"
+   ],
+   "answer": 1,
+   "explain": "NQ 45/2026/NQ-CP ngày 31/10/2026: thuế suất TTĐB đối với xăng các loại là 0%, hiệu lực từ 01/11/2026 đến hết 31/3/2027; sau đó áp dụng Luật Thuế TTĐB 66/2025/QH15.",
+   "ref": "Điều 1, 2 NQ 45/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-khac-03",
+   "topic": "khac",
+   "q": "Văn bản kéo dài thời hạn áp dụng mức thuế BVMT 0 đồng/lít với xăng dầu và thuế nhập khẩu ưu đãi 0% với xăng, dầu đến hết 31/3/2027 là:",
+   "options": [
+    "NQ 109/2025/UBTVQH15",
+    "NQ 579/2018/UBTVQH14",
+    "NQ 204/2025/QH15",
+    "NQ 54/2026/NQ-CP"
+   ],
+   "answer": 3,
+   "explain": "NQ 54/2026/NQ-CP ký 31/12/2026, hiệu lực 01/01/2027, kéo dài NQ 25/2026/NQ-CP, NĐ 72/2026/NĐ-CP (thuế nhập khẩu) và quy định thuế BVMT của NQ 19/2026/QH16 đến hết 31/3/2027.",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-khac-04",
+   "topic": "khac",
+   "q": "Quý I/2027, doanh nghiệp đầu mối nhập khẩu 200.000 lít dầu diesel. Thuế bảo vệ môi trường phải nộp là:",
+   "options": [
+    "400 triệu đồng",
+    "200 triệu đồng",
+    "0 đồng",
+    "100 triệu đồng"
+   ],
+   "answer": 2,
+   "explain": "Từ 01/01/2027 đến hết 31/3/2027, thuế BVMT dầu diesel là 0 đồng/lít (NQ 19/2026/QH16, kéo dài bởi NQ 54/2026/NQ-CP).",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-khac-05",
+   "topic": "khac",
+   "q": "Thuế suất thuế nhập khẩu ưu đãi đối với xăng động cơ không pha chì áp dụng đến hết 31/3/2027 là:",
+   "options": [
+    "10%",
+    "0% (giảm từ 10%)",
+    "7%",
+    "3%"
+   ],
+   "answer": 1,
+   "explain": "NĐ 72/2026/NĐ-CP, kéo dài bởi NQ 54/2026/NQ-CP: xăng động cơ 10% → 0%; diesel, dầu nhiên liệu, nhiên liệu bay 7% → 0%.",
+   "ref": "NQ 19/2026/QH16; NQ 43/2026/NQ-CP; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP; NĐ 72/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-qlt-01",
+   "topic": "qlt",
+   "q": "Theo NQ 63/2026/QH16, người nộp thuế được xóa nợ lệ phí môn bài và tiền chậm nộp lệ phí môn bài khi:",
+   "options": [
+    "Có doanh thu dưới 100 triệu đồng/năm",
+    "Đang hoạt động bình thường và nộp đơn đề nghị",
+    "Đã ngừng hoạt động nhưng chưa hoàn thành thủ tục chấm dứt mã số thuế, hoặc không hoạt động tại địa chỉ đã đăng ký, tính đến hết 23/10/2026",
+    "Bị lỗ 03 năm liên tục"
+   ],
+   "answer": 2,
+   "explain": "NQ 63/2026/QH16 (21/11/2026, hiệu lực đến 30/6/2028) áp dụng cho người nộp thuế ngừng hoạt động chưa chấm dứt mã số thuế hoặc không hoạt động tại địa chỉ đăng ký tính đến hết 23/10/2026.",
+   "ref": "Điều 1, 3 NQ 63/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-qlt-02",
+   "topic": "qlt",
+   "q": "Thủ tục xóa nợ lệ phí môn bài theo NQ 63/2026/QH16 được thực hiện thế nào?",
+   "options": [
+    "Người nộp thuế lập hồ sơ đề nghị gửi UBND cấp tỉnh",
+    "Người nộp thuế phải nộp đủ tiền chậm nộp trước",
+    "Người nộp thuế không phải lập hồ sơ; thủ trưởng cơ quan thuế xóa nợ căn cứ cơ sở dữ liệu quản lý thuế và công khai kết quả",
+    "Tòa án quyết định xóa nợ"
+   ],
+   "answer": 2,
+   "explain": "Cơ quan thuế tự rà soát trên Hệ thống thông tin quản lý thuế, ra quyết định xóa nợ và công khai trên trang thông tin điện tử; không yêu cầu hồ sơ.",
+   "ref": "Điều 3 NQ 63/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-qlt-03",
+   "topic": "qlt",
+   "q": "Từ 01/01/2027, quy định phân bổ số thuế GTGT phải nộp cho các địa phương (khoản 2 Điều 74 NĐ 252/2026/NĐ-CP):",
+   "options": [
+    "Tiếp tục áp dụng cho mọi dự án ngoại tỉnh",
+    "Không còn thực hiện, trừ kinh doanh xổ số điện toán và trường hợp đặc thù theo quy định",
+    "Áp dụng thêm cho hộ kinh doanh",
+    "Chuyển thành bắt buộc với mọi doanh nghiệp"
+   ],
+   "answer": 1,
+   "explain": "Việc phân bổ thuế GTGT cho địa phương theo khoản 2 Điều 74 NĐ 252/2026 và khoản 2 Điều 100 TT 89/2026 chỉ thực hiện đến hết 31/12/2026.",
+   "ref": "Khoản 2 Điều 74 NĐ 252/2026/NĐ-CP; khoản 2 Điều 100 TT 89/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27-tndn-01",
+   "topic": "tndn",
+   "q": "Luật Phát triển doanh nghiệp nhỏ và vừa 28/2026/QH16 quy định doanh nghiệp có tổng doanh thu năm không quá bao nhiêu được lựa chọn phương pháp tính thuế TNDN theo pháp luật thuế TNDN?",
+   "options": [
+    "3 tỷ đồng",
+    "10 tỷ đồng",
+    "400 tỷ đồng",
+    "50 tỷ đồng"
+   ],
+   "answer": 1,
+   "explain": "Khoản 3 Điều 9 Luật 28/2026/QH16: doanh nghiệp có tổng doanh thu năm không quá 10 tỷ đồng được lựa chọn phương pháp tính thuế TNDN. Luật có hiệu lực chung từ 01/7/2027 (riêng tiêu chí DNNVV tại Điều 4 áp dụng từ kỳ tính thuế 2027).",
+   "ref": "Khoản 3 Điều 9, Điều 31 Luật 28/2026/QH16",
+   "checked": "NotebookLM 01/01/2027"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "bt-p-05-003-m2701",
+   "topic": "tncn",
+   "title": "Thuế TNCN từ đầu tư vốn: lãi trái phiếu và cổ tức",
+   "prompt": "Năm 2026, cá nhân cư trú nhận lãi trái phiếu doanh nghiệp 64 triệu đồng và cổ tức bằng tiền 36 triệu đồng.\nYêu cầu: thuế TNCN từng khoản và tổng số thuế.",
+   "steps": [
+    {
+     "label": "Thuế TNCN lãi trái phiếu",
+     "answer": 3200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TNCN cổ tức",
+     "answer": 1800000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế TNCN",
+     "answer": 5000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Lãi trái phiếu doanh nghiệp (không phải trái phiếu Chính phủ) và cổ tức đều là thu nhập từ đầu tư vốn, thuế suất 5% trên từng lần nhận: 64 × 5% = 3,2 triệu; 36 × 5% = 1,8 triệu; tổng 5 triệu.",
+   "ref": "Luật Thuế TNCN 109/2025/QH15 (sđ Luật 09/2026/QH16); NĐ 253/2026/NĐ-CP; TT 87/2026/TT-BTC",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "bt-q-06-004-m2701",
+   "topic": "qlt",
+   "title": "Chậm nộp thuế khai quý, hạn nộp rơi vào ngày nghỉ",
+   "prompt": "Thuế GTGT quý 3/2026 khai theo quý, số phải nộp 150 triệu đồng. Hạn nộp là ngày cuối cùng của tháng đầu quý sau (31/10/2026 là thứ Bảy). Doanh nghiệp nộp tiền ngày 12/11/2026.\nYêu cầu: số ngày chậm nộp và tiền chậm nộp.",
+   "steps": [
+    {
+     "label": "Số ngày chậm nộp",
+     "answer": 9,
+     "unit": "ngày",
+     "tol": 0
+    },
+    {
+     "label": "Tiền chậm nộp",
+     "answer": 405000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Hạn nộp 31/10/2026 là thứ Bảy nên lùi sang thứ Hai 02/11/2026. Tính từ 03/11 đến 11/11: 9 ngày. Tiền chậm nộp = 150 triệu × 0,03% × 9 = 405.000 đồng.",
+   "ref": "Khoản 3, khoản 7 Điều 10 NĐ 252/2026/NĐ-CP; Điều 16 Luật QLT 108/2025/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "x1-m2701",
+   "topic": "qlt",
+   "title": "Tiền chậm nộp khi khai bổ sung làm tăng thuế",
+   "prompt": "Tờ khai thuế GTGT tháng 8/2026 (hạn nộp 20/9/2026 là Chủ nhật). Ngày 05/10/2026 doanh nghiệp tự phát hiện sai sót, khai bổ sung làm tăng số thuế phải nộp 40 triệu đồng và nộp ngay số tăng thêm trong ngày.\nYêu cầu: số ngày chậm nộp và tiền chậm nộp.",
+   "steps": [
+    {
+     "label": "Số ngày chậm nộp",
+     "answer": 13,
+     "unit": "ngày",
+     "tol": 0
+    },
+    {
+     "label": "Tiền chậm nộp",
+     "answer": 156000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Hạn nộp lùi sang thứ Hai 21/9/2026. Khai bổ sung tăng thuế phải nộp tiền chậm nộp trên số tăng, tính từ 22/9 đến 04/10: 13 ngày. Tiền = 40 triệu × 0,03% × 13 = 156.000 đồng.",
+   "ref": "Khoản 5 Điều 12, Điều 16 Luật QLT 108/2025/QH15; Điều 10 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "bt-q-01-001-m2701",
+   "topic": "qlt",
+   "title": "Tiền chậm nộp khi nộp thuế thành nhiều lần",
+   "prompt": "Thuế TNCN tháng 11/2026 doanh nghiệp phải nộp 80 triệu đồng, hạn nộp 20/12/2026 là Chủ nhật. Doanh nghiệp nộp 30 triệu ngày 28/12/2026 và nộp 50 triệu còn lại ngày 08/01/2027.\nYêu cầu: số ngày chậm nộp của từng lần và tổng tiền chậm nộp.",
+   "steps": [
+    {
+     "label": "Số ngày chậm nộp lần 1",
+     "answer": 6,
+     "unit": "ngày",
+     "tol": 0
+    },
+    {
+     "label": "Số ngày chậm nộp lần 2",
+     "answer": 17,
+     "unit": "ngày",
+     "tol": 0
+    },
+    {
+     "label": "Tổng tiền chậm nộp",
+     "answer": 309000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Hạn nộp lùi sang thứ Hai 21/12/2026. Lần 1: 22/12 đến 27/12 = 6 ngày; 30 triệu × 0,03% × 6 = 54.000 đồng. Lần 2: 22/12/2026 đến 07/01/2027 = 17 ngày; 50 triệu × 0,03% × 17 = 255.000 đồng. Tổng 309.000 đồng.",
+   "ref": "Điều 16 Luật QLT 108/2025/QH15; khoản 2, khoản 7 Điều 10 NĐ 252/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "bt-g-05-003-m2701",
+   "topic": "gtgt",
+   "title": "Khấu trừ thuế đầu vào dùng chung cho hàng chịu thuế và không chịu thuế",
+   "prompt": "Tháng 10/2026, công ty E (khấu trừ):\n• Doanh thu hàng chịu thuế 10% (chưa thuế) 1.000 triệu; doanh thu hàng không chịu thuế GTGT 250 triệu.\n• Thuế GTGT đầu vào dùng riêng cho hàng chịu thuế 35 triệu; đầu vào dùng chung cho cả hai loại 50 triệu (không hạch toán riêng được).\nYêu cầu: thuế đầu ra, thuế đầu vào được khấu trừ, thuế GTGT phải nộp.",
+   "steps": [
+    {
+     "label": "Thuế GTGT đầu ra",
+     "answer": 100000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế đầu vào được khấu trừ",
+     "answer": 75000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế GTGT phải nộp",
+     "answer": 25000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Đầu ra = 1.000 × 10% = 100 triệu. Đầu vào dùng chung phân bổ theo tỷ lệ doanh thu chịu thuế: 50 × 1.000/1.250 = 40; cộng đầu vào riêng 35 → 75 triệu. Phải nộp = 100 − 75 = 25 triệu.",
+   "ref": "Điều 14 Luật Thuế GTGT 48/2024/QH15; NĐ 181/2025/NĐ-CP (VBHN 67/2026)",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27x-khac-01",
+   "topic": "khac",
+   "title": "Thuế khâu nhập khẩu xăng trong quý I/2027",
+   "prompt": "Ngày 15/01/2027, doanh nghiệp đầu mối nhập khẩu 300.000 lít xăng RON95 không pha etanol, trị giá tính thuế nhập khẩu 15.000 đồng/lít. Thuế suất GTGT 10%. Áp dụng chính sách thuế xăng dầu hiện hành trong quý I/2027.\nYêu cầu: thuế nhập khẩu, thuế TTĐB, thuế BVMT, thuế GTGT khâu nhập khẩu.",
+   "steps": [
+    {
+     "label": "Thuế nhập khẩu",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế TTĐB",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế BVMT",
+     "answer": 0,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế GTGT khâu nhập khẩu",
+     "answer": 450000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Đến hết 31/3/2027: thuế nhập khẩu ưu đãi xăng 0% (NĐ 72/2026, kéo dài bởi NQ 54/2026/NQ-CP); TTĐB xăng 0% (NQ 45/2026/NQ-CP); BVMT 0 đồng/lít (NQ 19/2026/QH16, kéo dài bởi NQ 54/2026/NQ-CP). Thuế GTGT tính theo Luật Thuế GTGT: (4.500 triệu + 0 + 0 + 0) × 10% = 450 triệu.",
+   "ref": "NQ 19/2026/QH16; NQ 45/2026/NQ-CP; NQ 54/2026/NQ-CP; Luật Thuế GTGT 48/2024/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27x-gtgt-01",
+   "topic": "gtgt",
+   "title": "Thuế suất GTGT trước và sau khi hết giảm thuế 8%",
+   "prompt": "Công ty bán đồ nội thất (thuộc diện giảm thuế năm 2026, thuế suất thông thường 10%):\n• Lô 1 giao hàng, lập hóa đơn ngày 28/12/2026, giá chưa thuế 500 triệu.\n• Lô 2 giao hàng, lập hóa đơn ngày 04/01/2027, giá chưa thuế 300 triệu.\nYêu cầu: thuế GTGT đầu ra từng lô và tổng.",
+   "steps": [
+    {
+     "label": "Thuế GTGT lô 1",
+     "answer": 40000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế GTGT lô 2",
+     "answer": 30000000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Tổng thuế GTGT đầu ra",
+     "answer": 70000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Lô 1 thuộc thời gian giảm thuế (đến hết 31/12/2026): 500 × 8% = 40 triệu. Lô 2 từ 01/01/2027 không còn giảm: 300 × 10% = 30 triệu. Tổng 70 triệu.",
+   "ref": "Khoản 1 Điều 1 NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP; Luật Thuế GTGT 48/2024/QH15",
+   "checked": "NotebookLM 01/01/2027"
+  },
+  {
+   "id": "th27x-hkd-01",
+   "topic": "hkd",
+   "title": "Hộ kinh doanh tính GTGT theo tỷ lệ % khi hết giảm 20%",
+   "prompt": "Hộ kinh doanh bán hàng hóa, doanh thu năm trên 01 tỷ đồng, tỷ lệ % tính thuế GTGT là 1%. Doanh thu quý 4/2026 là 900 triệu, quý 1/2027 là 900 triệu.\nYêu cầu: thuế GTGT từng quý.",
+   "steps": [
+    {
+     "label": "Thuế GTGT quý 4/2026",
+     "answer": 7200000,
+     "unit": "đồng",
+     "tol": 2
+    },
+    {
+     "label": "Thuế GTGT quý 1/2027",
+     "answer": 9000000,
+     "unit": "đồng",
+     "tol": 2
+    }
+   ],
+   "solution": "Năm 2026 được giảm 20% mức tỷ lệ %: 900 × 1% × 80% = 7,2 triệu. Từ 01/01/2027 hết giảm: 900 × 1% = 9 triệu.",
+   "ref": "NQ 204/2025/QH15; NĐ 174/2025/NĐ-CP; NĐ 68/2026/NĐ-CP",
+   "checked": "NotebookLM 01/01/2027"
+  }
+ ]
+}

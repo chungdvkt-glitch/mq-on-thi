@@ -516,6 +516,10 @@ for _p in (T, K):
             if _s["label"].startswith("Số ngày"): _s["unit"] = "ngày"; _s["tol"] = 0
             if "(đ/kg)" in _s["label"]: _s["label"] = _s["label"].replace(" (đ/kg)", ""); _s["unit"] = "đ/kg"
 
+# Bỏ câu/bài tập anh Chung đã thuộc (tools/da_thuoc.json, cập nhật hàng tháng)
+exec(open(os.path.join(HERE, "ap_dung_da_thuoc.py"), encoding="utf-8").read().split('if __name__ == "__main__":')[0])
+loc(T, "dai-ly-thue/thue"); loc(K, "dai-ly-thue/ketoan")
+
 for p, fname in ((T, "phap-luat-thue.json"), (K, "ke-toan.json")):
     with open(os.path.join(OUT, "dai-ly-thue", fname), "w", encoding="utf-8") as f:
         json.dump(p, f, ensure_ascii=False, indent=1)
